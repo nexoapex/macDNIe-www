@@ -1,0 +1,15 @@
+# Netlify configuration for macdnie.com.
+#
+# Headers and redirects live in _headers / _redirects (portable to Cloudflare
+# Pages); this file exists for one reason: to turn OFF "Pretty URLs" asset
+# post-processing.
+#
+# With it on, Netlify rewrote every internal <a href="privacidad.html"> in the
+# served HTML to <a href='/privacidad'> — so every internal link pointed at an
+# extensionless URL while every canonical, hreflang and sitemap entry pointed
+# at the .html form. Both URLs returned 200, leaving Google to reconcile the
+# site's own link graph against its own canonicals. The .html form is the
+# canonical one (and the only form that works on a plain static host), so the
+# links must match it.
+[build.processing.html]
+  pretty_urls = false

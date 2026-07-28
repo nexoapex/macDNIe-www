@@ -9,3 +9,37 @@
 /ca/index.html   /ca/   301!
 /eu/index.html   /eu/   301!
 /gl/index.html   /gl/   301!
+
+# The host previously served (and internally linked to) an extensionless twin
+# of every page; netlify.toml now turns that off. Consolidate any that were
+# already discovered onto the canonical .html URL.
+/autofirma-mac                      /autofirma-mac.html   301!
+/ca/autofirma-mac                   /ca/autofirma-mac.html   301!
+/ca/condicions                      /ca/condicions.html   301!
+/ca/glossari                        /ca/glossari.html   301!
+/ca/pin-bloquejat                   /ca/pin-bloquejat.html   301!
+/ca/privadesa                       /ca/privadesa.html   301!
+/ca/qui-som                         /ca/qui-som.html   301!
+/condiciones                        /condiciones.html   301!
+/en/about                           /en/about.html   301!
+/en/autofirma-mac                   /en/autofirma-mac.html   301!
+/en/dnie-glossary                   /en/dnie-glossary.html   301!
+/en/dnie-pin-blocked                /en/dnie-pin-blocked.html   301!
+/en/privacy                         /en/privacy.html   301!
+/en/terms                           /en/terms.html   301!
+/eu/autofirma-mac                   /eu/autofirma-mac.html   301!
+/eu/erabilera-baldintzak            /eu/erabilera-baldintzak.html   301!
+/eu/glosarioa                       /eu/glosarioa.html   301!
+/eu/nor-gara                        /eu/nor-gara.html   301!
+/eu/pin-blokeatua                   /eu/pin-blokeatua.html   301!
+/eu/pribatutasun-politika           /eu/pribatutasun-politika.html   301!
+/gl/autofirma-mac                   /gl/autofirma-mac.html   301!
+/gl/condicions                      /gl/condicions.html   301!
+/gl/glosario                        /gl/glosario.html   301!
+/gl/pin-bloqueado                   /gl/pin-bloqueado.html   301!
+/gl/privacidade                     /gl/privacidade.html   301!
+/gl/quen-somos                      /gl/quen-somos.html   301!
+/glosario                           /glosario.html   301!
+/pin-bloqueado                      /pin-bloqueado.html   301!
+/privacidad                         /privacidad.html   301!
+/quienes-somos                      /quienes-somos.html   301!

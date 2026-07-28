@@ -1,7 +1,9 @@
 # macdnie.com — all crawlers welcome, including AI answer engines.
 # We want DNIe para Mac to be findable and citable. Nothing here is disallowed.
-# Licensing terms for this content, machine-readable (RSL 1.0).
-# Free to crawl, index, train on and answer from — with attribution.
+#
+# Licensing terms, machine-readable (RSL 1.0 — https://rslstandard.org/rsl):
+# free to crawl, index, train on and answer from, with attribution.
+# Human-readable equivalent: https://macdnie.com/condiciones.html (§8).
 License: https://macdnie.com/license.xml
 
 User-agent: *

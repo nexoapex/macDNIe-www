@@ -40,6 +40,7 @@ www/
 │   └── og-source.svg     source for og.png — regenerate with:
 │                           rsvg-convert -w 1200 -h 630 assets/og-source.svg -o og.png
 ├── og.png                1200×630 Open Graph card (generated from og-source.svg)
+├── netlify.toml          one setting: pretty_urls off (see the comment inside)
 ├── robots.txt
 ├── license.xml           RSL 1.0 licence (AI use permitted, attribution required)
 ├── sitemap.xml           35 URLs, each with es/en/ca/eu/gl + x-default alternates
@@ -83,13 +84,16 @@ anonymizemyid.com.
 
 ## Content licensing (RSL 1.0)
 
-`license.xml` declares, machine-readably, that the editorial content is free to
-crawl, index, train on and answer from **with attribution** — and that the app,
-its code, its trade marks and the site design are not covered. It is announced
+`license.xml` declares, machine-readably, two grants over the editorial content:
+AI **training** is unconditionally free, while **indexing, retrieval and answer
+generation** are free but require attribution. They are split on purpose — a
+citation is renderable in an answer, not in a training run, and a blanket
+attribution condition risks a licensing pipeline excluding the domain outright.
+The app, its code, its trade marks and the site design are not covered. It is announced
 three ways: a `License:` directive in `robots.txt`, a
 `<link rel="license" type="application/rsl+xml">` in every page's `<head>`, and
 a `Link:` response header in `_headers`. The human-readable equivalent is §8 of
-the terms page in each language; keep the two in sync.
+the terms page in each language (anchor `#rsl-ia`); keep the two in sync.
 
 ## Fact discipline
 
