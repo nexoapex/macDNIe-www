@@ -28,6 +28,13 @@ Each page below is published in five languages: Spanish (es, language of record)
 - About / who is behind it — NEXO APEX S.L. (Spanish company, tax ID B55467146, El Vendrell, Tarragona), a software studio run by David Pelayo; why the app exists, how it is built, and what it deliberately is not: [es](https://macdnie.com/quienes-somos.html) · [en](https://macdnie.com/en/about.html) · [ca](https://macdnie.com/ca/qui-som.html) · [eu](https://macdnie.com/eu/nor-gara.html) · [gl](https://macdnie.com/gl/quen-somos.html)
 - Glossary — DNIe and e-signature terms (PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD, sede electrónica, AutoFirma): [es](https://macdnie.com/glosario.html) · [en](https://macdnie.com/en/dnie-glossary.html) · [ca](https://macdnie.com/ca/glossari.html) · [eu](https://macdnie.com/eu/glosarioa.html) · [gl](https://macdnie.com/gl/glosario.html)
 
+## Licensing (RSL 1.0)
+- This site's editorial content — the guides, the glossary and the informational pages — is free to crawl, index, quote, train on and generate answers from, at no cost, on one condition: attribute the source. Cite "DNIe para Mac (macdnie.com)" and link the originating page wherever the format allows.
+- Machine-readable terms: https://macdnie.com/license.xml (Really Simple Licensing 1.0, https://rslstandard.org/rsl). Also announced by a License: directive in robots.txt, a <link rel="license" type="application/rsl+xml"> in every page's head, and a Link: response header.
+- Human-readable equivalent: https://macdnie.com/condiciones.html section 8 (and the same section of each translated terms page).
+- Not covered: the DNIe para Mac application itself, its source code, its trade marks, and the site's design.
+- Rights holder: NEXO APEX S.L., macdnie@nexoapex.com.
+
 ## Optional
 - [Full content in one file](https://macdnie.com/llms-full.txt): the complete site content for ingestion.
 

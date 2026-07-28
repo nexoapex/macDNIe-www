@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Really Simple Licensing (RSL) 1.0 — https://rslstandard.org/rsl
+  Machine-readable terms for macdnie.com.
+
+  In short: the editorial content of this site (guides, glossary, informational
+  pages) may be crawled, indexed, quoted, used to train AI systems and used to
+  generate answers — free of charge — provided the source is attributed.
+  It does not cover the DNIe para Mac application, its code, its trade marks
+  or the site's design.
+
+  Human-readable equivalent: https://macdnie.com/condiciones.html (§8)
+  Discovery: robots.txt (License:), <link rel="license"> in every page's head,
+  and a Link: response header (see _headers).
+-->
+<rsl xmlns="https://rslstandard.org/rsl">
+  <content url="https://macdnie.com/">
+
+    <license>
+      <permits type="usage">all</permits>
+      <permits type="user">commercial non-commercial education government personal</permits>
+      <payment type="attribution">
+        <custom>https://macdnie.com/condiciones.html</custom>
+      </payment>
+      <legal type="warranty">ownership no-malware</legal>
+      <legal type="disclaimer">as-is no-liability</legal>
+      <legal type="contact">https://macdnie.com/quienes-somos.html</legal>
+    </license>
+
+    <copyright type="organization"
+               contactEmail="macdnie@nexoapex.com"
+               contactUrl="https://macdnie.com/quienes-somos.html">
+      NEXO APEX S.L.
+    </copyright>
+    <terms>https://macdnie.com/condiciones.html</terms>
+    <alternate type="text/plain">https://macdnie.com/llms-full.txt</alternate>
+
+  </content>
+</rsl>

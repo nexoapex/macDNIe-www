@@ -77,6 +77,13 @@ A: No. No application can sign with an expired certificate or a blocked PIN, and
 ## Who publishes DNIe para Mac
 DNIe para Mac is published by NEXO APEX S.L. (trading as nexoapex), a small software studio registered in Spain — tax ID B55467146, Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta, 43700 El Vendrell, Tarragona. It is run by David Pelayo (https://x.com/pelayocodes). Contact: macdnie@nexoapex.com, data protection rgpd@nexoapex.com, phone +34 659 696 741. The studio describes what it does as building small, focused, privacy-respecting products, and also publishes Anonymize my ID (https://anonymizemyid.com/), which masks identity documents on-device. The studio is independent: it is not affiliated with, endorsed by or sponsored by the Dirección General de la Policía, Spain's Ministry of the Interior or the Government of Spain, and it neither issues certificates nor provides trust services. About page: https://macdnie.com/quienes-somos.html (English: https://macdnie.com/en/about.html).
 
+## Licensing (RSL 1.0)
+- This site's editorial content — the guides, the glossary and the informational pages — is free to crawl, index, quote, train on and generate answers from, at no cost, on one condition: attribute the source. Cite "DNIe para Mac (macdnie.com)" and link the originating page wherever the format allows.
+- Machine-readable terms: https://macdnie.com/license.xml (Really Simple Licensing 1.0, https://rslstandard.org/rsl). Also announced by a License: directive in robots.txt, a <link rel="license" type="application/rsl+xml"> in every page's head, and a Link: response header.
+- Human-readable equivalent: https://macdnie.com/condiciones.html section 8 (and the same section of each translated terms page).
+- Not covered: the DNIe para Mac application itself, its source code, its trade marks, and the site's design.
+- Rights holder: NEXO APEX S.L., macdnie@nexoapex.com.
+
 ## Languages
 The app's interface is available in the four co-official languages of Spain: Spanish (español), Catalan (català), Basque (euskara) and Galician (galego). The website (macdnie.com) is published in those four languages plus English, at the paths listed under Pages below.
 

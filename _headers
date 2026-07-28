@@ -12,6 +12,7 @@
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' https://www.google-analytics.com https://*.google-analytics.com; style-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
   Cache-Control: public, max-age=3600, must-revalidate
+  Link: <https://macdnie.com/license.xml>; rel="license"; type="application/rsl+xml"
 
 # Static assets (filenames not content-hashed) — cache a week, override the default above.
 /assets/*
@@ -28,6 +29,11 @@
 /site.webmanifest
   Content-Type: application/manifest+json; charset=utf-8
   Cache-Control: public, max-age=604800
+
+# RSL 1.0 licence document (https://rslstandard.org/rsl).
+/license.xml
+  Content-Type: application/rsl+xml; charset=utf-8
+  Cache-Control: public, max-age=86400
 
 # GEO artifacts — correct content type + a day's cache.
 /llms.txt
