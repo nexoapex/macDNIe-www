@@ -56,7 +56,7 @@ Full glossary: https://macdnie.com/glosario.html (English: https://macdnie.com/e
 ## Pricing
 - €10 per year (annual subscription), or
 - €150 once (lifetime license).
-Both via native Apple In-App Purchase. Status: in review on the Mac App Store; not yet available to download.
+Both via native Apple In-App Purchase. Status: available now on the Mac App Store, listed as "DNIe - Firma y autenticación": https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12
 
 ## Languages
 The app's interface is available in the four co-official languages of Spain: Spanish (español), Catalan (català), Basque (euskara) and Galician (galego). The website (macdnie.com) is published in those four languages plus English, at the paths listed under Pages below.

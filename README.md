@@ -78,10 +78,14 @@ Do not add capability claims that are not shipped.
 
 ## TODOs
 
-- **Mac App Store badge + URL**: the download buttons currently point at
-  `#descargar` / `#download` (marked with `TODO` comments in both index
-  pages). Replace with the official badge artwork and the real store URL when
-  the app is published. Also add the direct-download `.zip` link when
+- **Mac App Store badge artwork**: the app is live (listed as *DNIe - Firma y
+  autenticación*, `id6790735098`) and every download button in the five index
+  pages links to
+  `https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12`
+  (the `/en/` page adds `l=en-GB` so the listing renders in English). The
+  buttons use the site's own type-based styling, not Apple's badge artwork —
+  swap in the official badge if/when it is worth hosting locally (the CSP
+  forbids remote images). Also add the direct-download `.zip` link when
   `scripts/package-devid.sh` artifacts are hosted.
 - **DNS**: point `macdnie.com` (+ `www`) at the chosen host; enable TLS.
 - **Privacy-policy URL in App Store Connect**: `docs/app-store.md` references
