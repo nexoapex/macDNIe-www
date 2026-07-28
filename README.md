@@ -11,9 +11,8 @@ Upload the contents of this directory (`www/`) to any static host — GitHub
 Pages, Cloudflare Pages, Netlify, an S3 bucket + CloudFront, or a plain nginx
 `root`. There is nothing to compile.
 
-- **DNS**: `macdnie.com` is **not configured yet**. Canonical URLs, hreflang,
-  `sitemap.xml` and `robots.txt` already point at `https://macdnie.com/`, so
-  once DNS + TLS are live nothing needs editing.
+- **Host**: live on Netlify, deployed on push to `main`. `_headers` and
+  `_redirects` are in Netlify/Cloudflare Pages format.
 - **404**: configure the host to serve `404.html` for missing paths (GitHub
   Pages and Netlify pick it up automatically). It uses root-absolute URLs, so
   it works from any depth.
@@ -28,8 +27,10 @@ www/
 ├── privacidad.html       Spanish privacy policy (real, complete)
 ├── condiciones.html      Spanish terms of use
 ├── 404.html              not-found page (bilingual, root-absolute links, noindex)
+├── quienes-somos.html    who is behind it: NEXO APEX S.L., David Pelayo, principles
 ├── en/
 │   ├── index.html        English home
+│   ├── about.html        English about page
 │   ├── privacy.html      English privacy policy
 │   └── terms.html        English terms of use
 ├── assets/
@@ -40,20 +41,20 @@ www/
 │                           rsvg-convert -w 1200 -h 630 assets/og-source.svg -o og.png
 ├── og.png                1200×630 Open Graph card (generated from og-source.svg)
 ├── robots.txt
-├── sitemap.xml           6 URLs with es/en hreflang alternates
+├── sitemap.xml           35 URLs, each with es/en/ca/eu/gl + x-default alternates
 └── scripts/
     └── check-links.py    internal link + anchor + tag-structure checker (stdlib only)
 ```
 
-## The es/en content-parity rule
+## The five-language content-parity rule
 
-Spanish (site root) is the language of record; `/en/` is its mirror. **Every
-content change must land in both languages in the same commit**, and every
-page must keep its counterpart wired in three places:
+Spanish (site root) is the language of record; `/en/`, `/ca/`, `/eu/` and `/gl/`
+are its mirrors. **Every content change must land in all five languages in the
+same commit**, and every page must keep its counterparts wired in three places:
 
-1. the `EN`/`ES` toggle in the header,
-2. the `English`/`Español` link in the footer,
-3. the `hreflang` pair in `<head>` (plus the matching entry in `sitemap.xml`).
+1. the language menu in the header,
+2. the language links in the footer,
+3. the full `hreflang` set in `<head>` (plus the matching entry in `sitemap.xml`).
 
 `x-default` always points at the Spanish version. Anchors are localized
 (`#descargar` ↔ `#download`, `#funciones` ↔ `#features`, `#como-funciona` ↔
@@ -68,6 +69,16 @@ python3 scripts/check-links.py
 It verifies every internal href/src resolves, every `#anchor` exists in its
 target document, and that tags balance; it also prints the external URLs so
 they can be spot-checked (all were returning HTTP 200 on 2026-07-10).
+
+## Publisher identity
+
+`NEXO APEX S.L.` (trading as nexoapex), NIF `B55467146`, Edificio Camí Reial,
+c/ Camí Reial 13-17, 3a planta, 43700 El Vendrell, Tarragona — run by David
+Pelayo. This appears in §1 of the terms and privacy pages in all five languages,
+on the about pages, in the `Organization` JSON-LD (`legalName`, `taxID`,
+`address`, `founder`) on every page, and in `llms.txt`. Change it in all of
+those places at once. Same identity as the studio's other product,
+anonymizemyid.com.
 
 ## Fact discipline
 
@@ -87,15 +98,6 @@ Do not add capability claims that are not shipped.
   swap in the official badge if/when it is worth hosting locally (the CSP
   forbids remote images). Also add the direct-download `.zip` link when
   `scripts/package-devid.sh` artifacts are hosted.
-- **Legal identity (LSSI Art. 10 + E-E-A-T)**: `condiciones.html` §1 and
-  `privacidad.html` §1 (and their four translations) identify the publisher only
-  as "nexoapex" + email. A paid product handling a government ID should also
-  state the legal name, NIF/CIF and postal address. Needs the real values —
-  do not invent them.
-- **"Quiénes somos" page**: there is no about/author page in any language, so
-  nothing on the site attributes its (accurate, standards-level) content to a
-  named person or team. This is the largest remaining E-E-A-T gap; it needs a
-  real bio to be worth publishing.
 - **Real app screenshots + a short demo video**: the site has no `<img>` at all,
   only inline SVG and the OG card. The `SoftwareApplication.screenshot` property
   was removed rather than keep pointing at `og.png` (a marketing card, not a UI
@@ -106,7 +108,6 @@ Do not add capability claims that are not shipped.
   `http://www` reaches the canonical URL in two hops instead of one. The five
   `/<lang>/index.html` duplicates are handled in `_redirects`; the extensionless
   aliases would need the host's pretty-URL behaviour turned off.
-- **DNS**: point `macdnie.com` (+ `www`) at the chosen host; enable TLS.
 - **Privacy-policy URL in App Store Connect**: `docs/app-store.md` references
   `https://nexoapex.com/macDNIe/privacidad`; once macdnie.com is live, prefer
   `https://macdnie.com/privacidad.html` and update `LINK_PRIVACY` in

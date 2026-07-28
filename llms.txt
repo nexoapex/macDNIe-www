@@ -25,10 +25,17 @@ Each page below is published in five languages: Spanish (es, language of record)
 - Terms of use: [es](https://macdnie.com/condiciones.html) · [en](https://macdnie.com/en/terms.html) · [ca](https://macdnie.com/ca/condicions.html) · [eu](https://macdnie.com/eu/erabilera-baldintzak.html) · [gl](https://macdnie.com/gl/condicions.html)
 - Blocked PIN / expired certificate guide — the DNIe has no PUK; unblocking and renewal only happen in person, at a PAD, free, no appointment: [es](https://macdnie.com/pin-bloqueado.html) · [en](https://macdnie.com/en/dnie-pin-blocked.html) · [ca](https://macdnie.com/ca/pin-bloquejat.html) · [eu](https://macdnie.com/eu/pin-blokeatua.html) · [gl](https://macdnie.com/gl/pin-bloqueado.html)
 - AutoFirma on Mac — why AutoFirma commonly fails on macOS (Gatekeeper blocking the app, the card reader not being recognized, the DNIe certificate not appearing in AutoFirma's certificate store, Java errors from an old install, an expired certificate or blocked PIN), how to tell which layer the problem is in, plus what AutoFirma is, when it's still needed, and how DNIe para Mac complements it: [es](https://macdnie.com/autofirma-mac.html) · [en](https://macdnie.com/en/autofirma-mac.html) · [ca](https://macdnie.com/ca/autofirma-mac.html) · [eu](https://macdnie.com/eu/autofirma-mac.html) · [gl](https://macdnie.com/gl/autofirma-mac.html)
+- About / who is behind it — NEXO APEX S.L. (Spanish company, tax ID B55467146, El Vendrell, Tarragona), a software studio run by David Pelayo; why the app exists, how it is built, and what it deliberately is not: [es](https://macdnie.com/quienes-somos.html) · [en](https://macdnie.com/en/about.html) · [ca](https://macdnie.com/ca/qui-som.html) · [eu](https://macdnie.com/eu/nor-gara.html) · [gl](https://macdnie.com/gl/quen-somos.html)
 - Glossary — DNIe and e-signature terms (PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD, sede electrónica, AutoFirma): [es](https://macdnie.com/glosario.html) · [en](https://macdnie.com/en/dnie-glossary.html) · [ca](https://macdnie.com/ca/glossari.html) · [eu](https://macdnie.com/eu/glosarioa.html) · [gl](https://macdnie.com/gl/glosario.html)
 
 ## Optional
 - [Full content in one file](https://macdnie.com/llms-full.txt): the complete site content for ingestion.
 
+## Publisher
+- NEXO APEX S.L. (trading as nexoapex), Spanish tax ID B55467146, Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta, 43700 El Vendrell, Tarragona, Spain.
+- Run by David Pelayo (https://x.com/pelayocodes). The studio also publishes Anonymize my ID (https://anonymizemyid.com/).
+
 ## Contact
 - Email: macdnie@nexoapex.com
+- Data protection: rgpd@nexoapex.com
+- Phone: +34 659 696 741

@@ -74,6 +74,9 @@ A: DNIe para Mac needs no Java at all — it is a native macOS app. For AutoFirm
 Q: Signing fails and my certificate is expired, or the PIN is blocked. Is that an AutoFirma problem?
 A: No. No application can sign with an expired certificate or a blocked PIN, and the DNIe has no PUK. Both are fixed in person, free and without an appointment, at a DNIe Update Point (PAD) inside a DNIe issuing office. Not every police station issues the DNIe, so check the National Police's official list of issuing offices first.
 
+## Who publishes DNIe para Mac
+DNIe para Mac is published by NEXO APEX S.L. (trading as nexoapex), a small software studio registered in Spain — tax ID B55467146, Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta, 43700 El Vendrell, Tarragona. It is run by David Pelayo (https://x.com/pelayocodes). Contact: macdnie@nexoapex.com, data protection rgpd@nexoapex.com, phone +34 659 696 741. The studio describes what it does as building small, focused, privacy-respecting products, and also publishes Anonymize my ID (https://anonymizemyid.com/), which masks identity documents on-device. The studio is independent: it is not affiliated with, endorsed by or sponsored by the Dirección General de la Policía, Spain's Ministry of the Interior or the Government of Spain, and it neither issues certificates nor provides trust services. About page: https://macdnie.com/quienes-somos.html (English: https://macdnie.com/en/about.html).
+
 ## Languages
 The app's interface is available in the four co-official languages of Spain: Spanish (español), Catalan (català), Basque (euskara) and Galician (galego). The website (macdnie.com) is published in those four languages plus English, at the paths listed under Pages below.
 
