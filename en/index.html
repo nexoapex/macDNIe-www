@@ -120,6 +120,7 @@
       "@type": "SoftwareApplication",
       "@id": "https://macdnie.com/en/#app",
       "name": "DNIe for Mac",
+      "alternateName": "DNIe - Firma y autenticación",
       "url": "https://macdnie.com/en/",
       "operatingSystem": "macOS 13.0+",
       "applicationCategory": "UtilitiesApplication",
@@ -189,7 +190,7 @@
         },
         {
           "@type": "Question",
-          "name": "My PIN is blocked. What do I do?",
+          "name": "My PIN is blocked. What now?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "After 3 failed attempts the DNIe blocks and there is no PUK: the only way to set a new PIN is in person, and no appointment is needed. Go to a DNIe issuing office (police station), use a DNIe Update Point (PAD) and identify yourself with your fingerprint. It cannot be unblocked online or by phone."
@@ -197,7 +198,7 @@
         },
         {
           "@type": "Question",
-          "name": "My certificates have expired. Is the card useless?",
+          "name": "My certificates have expired. Is the card useless now?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The card still works. DNIe certificates expire about every 2 years, before the physical document. With them expired you can still read your data but not sign in or sign. Renewing is free and needs no appointment at a DNIe Update Point (PAD); there is no online renewal."
@@ -205,7 +206,7 @@
         },
         {
           "@type": "Question",
-          "name": "Does it work with my DNIe? (generations 1.0 to 4.0)",
+          "name": "Will it work with my DNIe? (generations 1.0 to 4.0)",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. DNIe for Mac works with a contact card reader (USB, CCID) and detects the generation automatically. DNIe 1.0 and 2.0 are contact-only; DNIe 3.0 and 4.0 add NFC, but with DNIe for Mac they are used through the reader like the rest."
@@ -237,7 +238,7 @@
   <a class="skip" href="#content">Skip to content</a>
 
   <header class="wrap site-head">
-    <a class="brand" href="index.html" aria-label="DNIe for Mac, home">
+    <a class="brand" href="./" aria-label="DNIe for Mac, home">
       <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
         <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
@@ -459,6 +460,7 @@
           <summary>What do I need to get started?</summary>
           <div class="answer">
             <p>A Mac running macOS 13 or later (Intel or Apple Silicon), a USB contact card reader, your DNIe and its PIN. Nothing else: no Java, no system tweaks, no odd configuration profiles.</p>
+            <p>Any reader that follows the <a href="dnie-glossary.html#ccid">CCID</a> standard will do: macOS recognizes them without installing drivers. Make sure it is a <strong>contact</strong> reader — with a slot for the chip — not NFC-only, and if your Mac only has USB-C ports, prefer a direct adapter over an unpowered hub.</p>
           </div>
         </details>
       </div>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AutoFirma en Mac: por que falla e como usar o teu DNIe</title>
+  <title>AutoFirma en Mac: por que falla e onde encaixa DNIe para Mac</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
   <meta name="description" content="Por que falla AutoFirma en macOS (Gatekeeper, lector, certificado, Java), como saber onde está o problema e en que a complementa DNIe para Mac.">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/gl/autofirma-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="AutoFirma en Mac: por que falla e como usar o teu DNIe">
+  <meta property="og:title" content="AutoFirma en Mac: por que falla e onde encaixa DNIe para Mac">
   <meta property="og:description" content="Por que falla AutoFirma no Mac, como localizar o problema e en que a complementa DNIe para Mac.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -95,7 +95,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/gl/autofirma-mac.html#webpage",
       "url": "https://macdnie.com/gl/autofirma-mac.html",
-      "name": "AutoFirma en Mac: por que falla e como usar o teu DNIe",
+      "name": "AutoFirma en Mac: por que falla e onde encaixa DNIe para Mac",
       "inLanguage": "gl",
       "isPartOf": {
         "@id": "https://macdnie.com/gl/#website"
@@ -128,6 +128,14 @@
       "@id": "https://macdnie.com/gl/autofirma-mac.html#faq",
       "inLanguage": "gl",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AutoFirma precisa Rosetta 2 nun Mac con Apple Silicon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon; segundo cal instales, macOS pode pedirche Rosetta 2 para executar compoñentes compilados para Intel. Se a app non chega a abrirse, instálao desde o Terminal con «softwareupdate --install-rosetta» e téntao de novo. DNIe para Mac é unha app universal: en Apple Silicon funciona de forma nativa e non precisa Rosetta."
+          }
+        },
         {
           "@type": "Question",
           "name": "Por que AutoFirma non mostra o certificado do meu DNIe no Mac?",
@@ -194,7 +202,7 @@
   <a class="skip" href="#contenido">Saltar ao contido</a>
 
   <header class="wrap site-head">
-    <a class="brand" href="index.html" aria-label="DNIe para Mac, inicio">
+    <a class="brand" href="./" aria-label="DNIe para Mac, inicio">
       <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
         <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
@@ -211,9 +219,9 @@
       <b><span>DNIe para Mac</span></b>
     </a>
     <nav class="site-nav" aria-label="Principal">
-      <a class="nav-link" href="index.html#funciones">Funcións</a>
-      <a class="nav-link" href="index.html#precio">Prezo</a>
-      <a class="nav-link" href="index.html#faq">Preguntas</a>
+      <a class="nav-link" href="./#funciones">Funcións</a>
+      <a class="nav-link" href="./#precio">Prezo</a>
+      <a class="nav-link" href="./#faq">Preguntas</a>
       <details class="lang-menu">
         <summary aria-label="Cambiar de idioma">GL</summary>
         <div class="lang-menu-list">
@@ -223,7 +231,7 @@
           <a href="../eu/autofirma-mac.html" hreflang="eu" lang="eu">Euskara</a>
         </div>
       </details>
-      <a class="nav-cta" href="index.html#descargar">Descargar</a>
+      <a class="nav-cta" href="./#descargar">Descargar</a>
     </nav>
   </header>
 
@@ -251,6 +259,9 @@
 
     <h3>AutoFirma dá un erro de Java</h3>
     <p>As versións actuais de AutoFirma para macOS traen o seu propio contorno de execución de Java, así que reinstalar a versión vixente desde o web oficial adoita resolver os erros herdados dunha instalación antiga que dependía do Java do sistema. DNIe para Mac non usa Java en absoluto: é unha aplicación nativa de macOS.</p>
+
+    <h3>AutoFirma non abre nun Mac con Apple Silicon (M1, M2, M3)</h3>
+    <p>AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon. Segundo cal instales, macOS pode pedirche <strong>Rosetta 2</strong> para executar compoñentes compilados para Intel; se a app non chega a abrirse, instálao desde o Terminal con <code>softwareupdate --install-rosetta</code> e téntao de novo. DNIe para Mac é unha app universal: en Apple Silicon funciona de forma nativa e non precisa Rosetta.</p>
 
     <h3>O certificado do DNIe caducou ou o PIN está bloqueado</h3>
     <p>Entón non é AutoFirma: ningunha aplicación pode asinar cun certificado caducado nin co PIN bloqueado, e o DNIe non ten PUK. As dúas cousas resólvense en persoa, de balde e sen cita previa, nun Punto de Actualización do DNIe (PAD). Contámosche o paso a paso na guía de <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
@@ -289,9 +300,33 @@
     <h2>E en Firefox?</h2>
     <p>Firefox non usa a integración nativa de macOS (CryptoTokenKit) que si aproveitan Safari, Chrome e Edge. Por iso DNIe para Mac inclúe o seu propio <a href="glosario.html#pkcs11">módulo PKCS#11</a>, dispoñible na versión de descarga directa (proximamente), para que o teu certificado do DNIe tamén apareza en Firefox.</p>
 
-    <p>Máis sobre <a href="index.html#funciones">que fai DNIe para Mac</a> ou como <a href="index.html#descargar">conseguilo</a>. Se o que buscas é axuda cun PIN bloqueado ou un certificado caducado, consulta a guía de <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
+    <p>Máis sobre <a href="./#funciones">que fai DNIe para Mac</a> ou como <a href="./#descargar">conseguilo</a>. Se o que buscas é axuda cun PIN bloqueado ou un certificado caducado, consulta a guía de <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
 
     <div class="faq">
+      <details>
+        <summary>AutoFirma precisa Rosetta 2 nun Mac con Apple Silicon?</summary>
+        <div class="answer">
+          <p>AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon; segundo cal instales, macOS pode pedirche Rosetta 2 para executar compoñentes compilados para Intel. Se a app non chega a abrirse, instálao desde o Terminal con «softwareupdate --install-rosetta» e téntao de novo. DNIe para Mac é unha app universal: en Apple Silicon funciona de forma nativa e non precisa Rosetta.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Por que AutoFirma non mostra o certificado do meu DNIe no Mac?</summary>
+        <div class="answer">
+          <p>Hai tres capas que descartar por orde: que macOS recoñeza o lector de tarxetas, que a tarxeta se lea, e que o almacén de certificados que usa AutoFirma vexa o DNIe. Se outra aplicación —por exemplo DNIe para Mac— le a tarxeta e amosa os teus datos e o estado dos teus certificados, o lector e o DNIe funcionan e o que queda é configuración de AutoFirma. Se tampouco os ve, o problema está antes: o lector ou a propia tarxeta.</p>
+        </div>
+      </details>
+      <details>
+        <summary>macOS non me deixa abrir AutoFirma. Que fago?</summary>
+        <div class="answer">
+          <p>É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Abre a app co botón dereito e escolle Abrir, ou vai a Configuración do Sistema → Privacidade e seguridade e preme «Abrir igualmente» no aviso que aparece xusto despois do intento. Descarga AutoFirma sempre desde o seu web oficial.</p>
+        </div>
+      </details>
+      <details>
+        <summary>O Mac non recoñece o meu lector de tarxetas. Preciso un driver?</summary>
+        <div class="answer">
+          <p>Non: os lectores de contacto compatibles con CCID funcionan en macOS sen instalar drivers. Comproba en Menú Apple → Acerca deste Mac → Máis información → Informe do sistema → USB que o lector aparece na lista. Se non aparece, proba outro porto ou cable e evita os hubs sen alimentación propia.</p>
+        </div>
+      </details>
       <details>
         <summary>DNIe para Mac substitúe a AutoFirma?</summary>
         <div class="answer">

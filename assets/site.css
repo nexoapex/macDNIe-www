@@ -375,6 +375,11 @@ a { color: inherit; }
 .prose .updated { font-family: var(--mono); font-size: 12.5px; color: var(--ink-faint); letter-spacing: 0.06em; }
 .prose h2 { font-size: 21px; font-weight: 680; letter-spacing: -0.015em; margin: 44px 0 10px; }
 .prose h2 .n { font-family: var(--mono); font-size: 14px; color: var(--gold-text); font-weight: 600; margin-right: 10px; }
+.prose code {
+  font-family: var(--mono); font-size: 0.9em;
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
+  border-radius: 5px; padding: 2px 6px; overflow-wrap: anywhere;
+}
 /* Symptom-level subheads inside a guide section (e.g. the AutoFirma failures). */
 .prose h3 { font-size: 17px; font-weight: 660; letter-spacing: -0.012em; margin: 30px 0 8px; }
 .prose p, .prose li { color: var(--ink-soft); font-size: 15.5px; line-height: 1.7; }
