@@ -10,11 +10,11 @@ It is not an official government app. DNIe para Mac is an independent product by
 
 ## The three things it does
 1. Read — insert the DNIe and DNIe para Mac opens the secure channel, checks the certificates and (with your PIN) shows your full personal data and photo. It detects your DNIe generation and warns you if something is wrong.
-2. Sign in (authenticate) — log in to Spanish e-government sites (sedes electrónicas) such as the Agencia Tributaria, Seguridad Social or DGT. In Safari, Chrome and Edge this uses macOS's native integration (CryptoTokenKit): your DNIe certificate appears in the browser's own dialog. Firefox does not use that integration, so DNIe para Mac includes its own PKCS#11 module — available in the direct-download edition, not the App Store build — so you can sign in from Firefox too.
+2. Sign in (authenticate) — log in to Spanish e-government sites (sedes electrónicas) such as the Agencia Tributaria, Seguridad Social or DGT. In Safari, Chrome and Edge this uses macOS's native integration (CryptoTokenKit): your DNIe certificate appears in the browser's own dialog. Firefox does not use that integration, so DNIe para Mac includes its own PKCS#11 module — shipping in the direct-download edition, which is not released yet, and not part of the App Store build — so you will be able to sign in from Firefox too.
 3. Sign documents — sign PDFs and any file in the standard European formats: PAdES (PDF), CAdES and XAdES, with an RFC-3161 timestamp and, optionally, a visible signature with your logo on the first, last or all pages. DNIe para Mac also validates already-signed documents. No Adobe required.
 
 ## AutoFirma
-AutoFirma is the official e-signature application distributed free of charge by the Government of Spain; many e-government sites invoke it directly from the browser to sign a submission on the spot. Sites that require AutoFirma keep working: DNIe para Mac is interoperable with it and does not replace it by force. What DNIe para Mac adds independently: browser sign-in via macOS's native CryptoTokenKit integration (Safari, Chrome, Edge) or its own PKCS#11 module (Firefox, direct-download edition), plus standalone document signing and validation that doesn't require going through a government site at all. Full comparison: https://macdnie.com/autofirma-mac.html (English: https://macdnie.com/en/autofirma-mac.html).
+AutoFirma is the official e-signature application distributed free of charge by the Government of Spain; many e-government sites invoke it directly from the browser to sign a submission on the spot. Sites that require AutoFirma keep working: DNIe para Mac is interoperable with it and does not replace it by force. What DNIe para Mac adds independently: browser sign-in via macOS's native CryptoTokenKit integration (Safari, Chrome, Edge) or its own PKCS#11 module (Firefox, direct-download edition, not released yet), plus standalone document signing and validation that doesn't require going through a government site at all. Full comparison: https://macdnie.com/autofirma-mac.html (English: https://macdnie.com/en/autofirma-mac.html).
 
 ## Privacy
 Everything happens on your device; your PIN and personal data never leave the Mac. The app has no telemetry. This website uses Google Analytics 4, but only if you explicitly accept it in the cookie banner — until then, no Google script loads and no analytics cookie is set; consent can be withdrawn anytime via the footer's "Cookie preferences" link. The app's only outbound connections are: OCSP (certificate revocation checks against the official responder), optional RFC-3161 timestamping when you sign, and Apple's In-App Purchase processing. Privacy policy: https://macdnie.com/privacidad.html (English: https://macdnie.com/en/privacy.html).
@@ -43,7 +43,7 @@ DNIe certificates are valid for about 2 years — they expire before the physica
 - PAdES / CAdES / XAdES: European standards (ETSI EN 319 142 / 122 / 132) for electronically signing PDF, any file type, and XML documents respectively.
 - RFC 3161 timestamp: cryptographic proof from a Time Stamping Authority (TSA) that a document existed at a given instant; only the document's hash is sent, never its content.
 - OCSP: protocol to check in real time whether a digital certificate has been revoked.
-- PKCS#11: standard interface letting applications (e.g. Firefox) access smart cards and cryptographic tokens; DNIe para Mac ships its own PKCS#11 module for Firefox in the direct-download edition.
+- PKCS#11: standard interface letting applications (e.g. Firefox) access smart cards and cryptographic tokens; DNIe para Mac's own PKCS#11 module for Firefox ships in the direct-download edition, which is not released yet.
 - PKCS#15: standard for how certificates and keys are organized inside a smart card's chip.
 - CWA 14890: European specification for the encrypted secure channel between a card like the DNIe and the reading application.
 - ISO/IEC 7816-4: international standard for the commands a reader uses to talk to a contact smart card's chip.
@@ -57,6 +57,22 @@ Full glossary: https://macdnie.com/glosario.html (English: https://macdnie.com/e
 - €10 per year (annual subscription), or
 - €150 once (lifetime license).
 Both via native Apple In-App Purchase. Status: available now on the Mac App Store, listed as "DNIe - Firma y autenticación": https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12
+
+## Why AutoFirma fails on a Mac (and how to tell where the problem is)
+Q: macOS won't let AutoFirma open ("developer cannot be verified"). What do I do?
+A: That is Gatekeeper, macOS's app control, not a bug in AutoFirma. Right-click the app and choose Open, or go to System Settings > Privacy & Security and click "Open Anyway" in the notice that appears right after the attempt. Always download AutoFirma from its official site, firmaelectronica.gob.es.
+
+Q: Why doesn't AutoFirma show my DNIe certificate on a Mac?
+A: This is the most common AutoFirma failure on macOS. There are three layers to rule out, in order: that macOS recognizes the card reader, that the card itself can be read, and that the certificate store AutoFirma uses can see the DNIe. If another application — DNIe para Mac, for instance — reads the card and shows your data and the state of your certificates, then the reader and the card are fine and what remains is AutoFirma configuration. If it cannot see them either, the problem is upstream: the reader or the card.
+
+Q: My Mac doesn't recognize my card reader. Do I need a driver?
+A: No. Contact readers that follow the CCID standard work on macOS with no drivers to install. Check under Apple menu > About This Mac > More Info > System Report > USB that the reader appears in the list. If it does not, try another port or cable and avoid unpowered USB hubs. Insert the card chip-first, all the way in.
+
+Q: AutoFirma throws a Java error. Does DNIe para Mac need Java?
+A: DNIe para Mac needs no Java at all — it is a native macOS app. For AutoFirma, current macOS builds ship their own Java runtime, so reinstalling the current version from the official site usually clears Java errors inherited from an older install that relied on a system Java.
+
+Q: Signing fails and my certificate is expired, or the PIN is blocked. Is that an AutoFirma problem?
+A: No. No application can sign with an expired certificate or a blocked PIN, and the DNIe has no PUK. Both are fixed in person, free and without an appointment, at a DNIe Update Point (PAD) inside a DNIe issuing office. Not every police station issues the DNIe, so check the National Police's official list of issuing offices first.
 
 ## Languages
 The app's interface is available in the four co-official languages of Spain: Spanish (español), Catalan (català), Basque (euskara) and Galician (galego). The website (macdnie.com) is published in those four languages plus English, at the paths listed under Pages below.
@@ -75,7 +91,7 @@ Q: Does it work with my DNIe (generations 1.0 to 4.0)?
 A: Yes. DNIe para Mac works with a USB contact card reader (CCID) and detects the generation automatically. 1.0 and 2.0 are contact-only; 3.0 and 4.0 add NFC but are used through the reader with DNIe para Mac.
 
 Q: What about AutoFirma and Firefox?
-A: Sites that require AutoFirma keep working; DNIe para Mac is interoperable with it. Safari, Chrome and Edge use macOS's native CryptoTokenKit integration; Firefox uses DNIe para Mac's own PKCS#11 module, included in the direct-download edition.
+A: Sites that require AutoFirma keep working; DNIe para Mac is interoperable with it. Safari, Chrome and Edge use macOS's native CryptoTokenKit integration; for Firefox, DNIe para Mac's own PKCS#11 module ships in the direct-download edition.
 
 Q: What do I need to get started?
 A: A Mac with macOS 13 or later (Intel or Apple Silicon), a USB contact card reader, your DNIe and your PIN. Nothing else — no Java, no system configuration, no profiles.

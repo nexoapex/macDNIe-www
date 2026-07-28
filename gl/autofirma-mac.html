@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AutoFirma en Mac: que é e como se relaciona con DNIe para Mac</title>
+  <title>AutoFirma en Mac: por que falla e como usar o teu DNIe</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="AutoFirma é a app oficial de sinatura do Gobierno de España. Cando a precisas no teu Mac e como DNIe para Mac a complementa para identificarte e asinar.">
+  <meta name="description" content="Por que falla AutoFirma en macOS (Gatekeeper, lector, certificado, Java), como saber onde está o problema e en que a complementa DNIe para Mac.">
   <link rel="canonical" href="https://macdnie.com/gl/autofirma-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/autofirma-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/gl/autofirma-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="AutoFirma en Mac: que é e como se relaciona con DNIe para Mac">
-  <meta property="og:description" content="AutoFirma é a app oficial de sinatura electrónica do Gobierno de España. Cando a precisas e como DNIe para Mac a complementa no teu Mac.">
+  <meta property="og:title" content="AutoFirma en Mac: por que falla e como usar o teu DNIe">
+  <meta property="og:description" content="Por que falla AutoFirma no Mac, como localizar o problema e en que a complementa DNIe para Mac.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -67,7 +67,7 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://macdnie.com/#website",
+      "@id": "https://macdnie.com/gl/#website",
       "url": "https://macdnie.com/",
       "name": "DNIe para Mac",
       "publisher": {
@@ -78,17 +78,17 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/gl/autofirma-mac.html#webpage",
       "url": "https://macdnie.com/gl/autofirma-mac.html",
-      "name": "AutoFirma en Mac: que é e como se relaciona con DNIe para Mac",
+      "name": "AutoFirma en Mac: por que falla e como usar o teu DNIe",
       "inLanguage": "gl",
       "isPartOf": {
-        "@id": "https://macdnie.com/#website"
+        "@id": "https://macdnie.com/gl/#website"
       },
       "publisher": {
         "@id": "https://macdnie.com/#org"
       },
-      "description": "AutoFirma é a aplicación oficial de sinatura electrónica do Gobierno de España. Explicamos que é, cando fai falta nun Mac e como DNIe para Mac a complementa.",
+      "description": "Por que falla AutoFirma en macOS e como distinguir un problema de Gatekeeper, do lector de tarxetas, do certificado do DNIe ou de Java. Inclúe que é AutoFirma, cando fai falta nun Mac e como DNIe para Mac a complementa.",
       "datePublished": "2026-07-20",
-      "dateModified": "2026-07-20",
+      "dateModified": "2026-07-28",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": ["h1", ".lead"]
@@ -106,6 +106,30 @@
       "@id": "https://macdnie.com/gl/autofirma-mac.html#faq",
       "inLanguage": "gl",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que AutoFirma non mostra o certificado do meu DNIe no Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hai tres capas que descartar por orde: que macOS recoñeza o lector de tarxetas, que a tarxeta se lea, e que o almacén de certificados que usa AutoFirma vexa o DNIe. Se outra aplicación —por exemplo DNIe para Mac— le a tarxeta e amosa os teus datos e o estado dos teus certificados, o lector e o DNIe funcionan e o que queda é configuración de AutoFirma. Se tampouco os ve, o problema está antes: o lector ou a propia tarxeta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "macOS non me deixa abrir AutoFirma. Que fago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Abre a app co botón dereito e escolle Abrir, ou vai a Configuración do Sistema → Privacidade e seguridade e preme «Abrir igualmente» no aviso que aparece xusto despois do intento. Descarga AutoFirma sempre desde o seu web oficial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Mac non recoñece o meu lector de tarxetas. Preciso un driver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non: os lectores de contacto compatibles con CCID funcionan en macOS sen instalar drivers. Comproba en Menú Apple → Acerca deste Mac → Máis información → Informe do sistema → USB que o lector aparece na lista. Se non aparece, proba outro porto ou cable e evita os hubs sen alimentación propia."
+          }
+        },
         {
           "@type": "Question",
           "name": "DNIe para Mac substitúe a AutoFirma?",
@@ -183,13 +207,31 @@
 
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Axuda</p>
-    <h1>AutoFirma en Mac: que é e como se relaciona con DNIe para Mac</h1>
-    <p class="updated">Guía actualizada: 20 de xullo de 2026</p>
+    <h1>AutoFirma en Mac: por que falla e onde encaixa DNIe para Mac</h1>
+    <p class="updated">Guía actualizada: 28 de xullo de 2026</p>
 
-    <p class="lead">AutoFirma é a aplicación oficial de sinatura electrónica do Gobierno de España, e moitas sedes electrónicas invócana directamente para asinar. DNIe para Mac non a substitúe á forza: é interoperable con ela, e ademais cobre pola súa conta a identificación no navegador e a sinatura de documentos soltos, sen saír do teu Mac.</p>
+    <p class="lead">AutoFirma é a aplicación oficial de sinatura electrónica do Gobierno de España, e moitas sedes electrónicas invócana directamente para asinar. DNIe para Mac non a substitúe á forza: é interoperable con ela, e ademais cobre pola súa conta a identificación no navegador e a sinatura de documentos soltos, sen saír do teu Mac. Se chegaches buscando por que AutoFirma non che funciona, vai directo aos <a href="#problemas">fallos máis comúns en macOS</a>.</p>
 
     <h2>Que é AutoFirma?</h2>
     <p><a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> é o cliente de sinatura electrónica que distribúe gratuitamente o Gobierno de España. Moitas sedes electrónicas (Agencia Tributaria, Seguridad Social, DGT e outras) invócana desde o navegador cando precisan que asines un trámite no momento. DNIe para Mac non é AutoFirma nin un substituto oficial: é unha aplicación independente de nexoapex que le o teu DNIe, identifícate e asina documentos pola súa conta.</p>
+
+    <h2 id="problemas">AutoFirma non funciona no teu Mac: os fallos máis comúns</h2>
+    <p>Estes son os motivos polos que AutoFirma adoita fallar en macOS e como saber se o problema está en AutoFirma, no teu lector de tarxetas ou no propio DNIe. Para os fallos de AutoFirma en si, a fonte autorizada é o seu <a href="https://firmaelectronica.gob.es/" rel="noopener">web oficial</a>; aquí axudámoste a localizar onde está o problema.</p>
+
+    <h3>macOS non deixa abrir AutoFirma («non se pode comprobar o desenvolvedor»)</h3>
+    <p>É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Abre a app co botón dereito e escolle <em>Abrir</em>, ou vai a <em>Configuración do Sistema → Privacidade e seguridade</em> e preme <em>Abrir igualmente</em> no aviso que aparece xusto despois do intento. Descarga AutoFirma sempre desde o web oficial do Goberno, nunca dun repositorio de terceiros.</p>
+
+    <h3>AutoFirma non mostra o certificado do DNIe</h3>
+    <p>É o fallo máis habitual no Mac, e hai tres capas que descartar por orde: que macOS recoñeza o lector, que a tarxeta se lea, e que o almacén de certificados que usa AutoFirma vexa o DNIe. Para separar as dúas primeiras da terceira: se DNIe para Mac le a túa tarxeta e amosa os teus datos e o estado dos teus certificados, o lector e o DNIe funcionan, e o que queda é configuración de AutoFirma. Se tampouco os ve, o problema está antes: lector ou tarxeta.</p>
+
+    <h3>O Mac non recoñece o lector de tarxetas</h3>
+    <p>Os lectores de contacto compatibles con <a href="glosario.html#ccid">CCID</a> funcionan en macOS sen instalar ningún driver. Compróbao en <em>Menú Apple → Acerca deste Mac → Máis información → Informe do sistema → USB</em>: o lector debe aparecer na lista. Se non aparece, proba outro porto ou outro cable e evita os hubs sen alimentación propia. Insire a tarxeta co chip por diante e ata o fondo.</p>
+
+    <h3>AutoFirma dá un erro de Java</h3>
+    <p>As versións actuais de AutoFirma para macOS traen o seu propio contorno de execución de Java, así que reinstalar a versión vixente desde o web oficial adoita resolver os erros herdados dunha instalación antiga que dependía do Java do sistema. DNIe para Mac non usa Java en absoluto: é unha aplicación nativa de macOS.</p>
+
+    <h3>O certificado do DNIe caducou ou o PIN está bloqueado</h3>
+    <p>Entón non é AutoFirma: ningunha aplicación pode asinar cun certificado caducado nin co PIN bloqueado, e o DNIe non ten PUK. As dúas cousas resólvense en persoa, de balde e sen cita previa, nun Punto de Actualización do DNIe (PAD). Contámosche o paso a paso na guía de <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
 
     <h2>DNIe para Mac substitúe a AutoFirma?</h2>
     <p><strong>Non.</strong> As sedes que invocan AutoFirma directamente para asinar un trámite seguen precisándoa: iso non cambia. O que di DNIe para Mac é que é <strong>interoperable</strong> con AutoFirma — non interfire con ela e podes ter as dúas instaladas no mesmo Mac —, e que ademais resolve pola súa conta dúas cousas que non sempre requiren AutoFirma: identificarte nun navegador e asinar un documento que non forma parte dun trámite de sede.</p>
@@ -223,7 +265,7 @@
     <p>Para DNIe para Mac, non: é unha aplicación nativa de macOS, sen Java, sen configuracións de sistema nin perfís. Só precisas macOS 13 ou posterior (Intel ou Apple Silicon), un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN.</p>
 
     <h2>E en Firefox?</h2>
-    <p>Firefox non usa a integración nativa de macOS (CryptoTokenKit) que si aproveitan Safari, Chrome e Edge. Por iso DNIe para Mac inclúe o seu propio <a href="glosario.html#pkcs11">módulo PKCS#11</a>, dispoñible na versión de descarga directa, para que o teu certificado do DNIe tamén apareza en Firefox.</p>
+    <p>Firefox non usa a integración nativa de macOS (CryptoTokenKit) que si aproveitan Safari, Chrome e Edge. Por iso DNIe para Mac inclúe o seu propio <a href="glosario.html#pkcs11">módulo PKCS#11</a>, dispoñible na versión de descarga directa (proximamente), para que o teu certificado do DNIe tamén apareza en Firefox.</p>
 
     <p>Máis sobre <a href="index.html#funciones">que fai DNIe para Mac</a> ou como <a href="index.html#descargar">conseguilo</a>. Se o que buscas é axuda cun PIN bloqueado ou un certificado caducado, consulta a guía de <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
 

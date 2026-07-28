@@ -87,6 +87,25 @@ Do not add capability claims that are not shipped.
   swap in the official badge if/when it is worth hosting locally (the CSP
   forbids remote images). Also add the direct-download `.zip` link when
   `scripts/package-devid.sh` artifacts are hosted.
+- **Legal identity (LSSI Art. 10 + E-E-A-T)**: `condiciones.html` §1 and
+  `privacidad.html` §1 (and their four translations) identify the publisher only
+  as "nexoapex" + email. A paid product handling a government ID should also
+  state the legal name, NIF/CIF and postal address. Needs the real values —
+  do not invent them.
+- **"Quiénes somos" page**: there is no about/author page in any language, so
+  nothing on the site attributes its (accurate, standards-level) content to a
+  named person or team. This is the largest remaining E-E-A-T gap; it needs a
+  real bio to be worth publishing.
+- **Real app screenshots + a short demo video**: the site has no `<img>` at all,
+  only inline SVG and the OG card. The `SoftwareApplication.screenshot` property
+  was removed rather than keep pointing at `og.png` (a marketing card, not a UI
+  capture) — restore it once real screenshots exist. A 90-second demo on YouTube
+  is the single biggest AI-citation signal currently at zero.
+- **Host-level (not in this repo)**: the host serves every page at both
+  `/page.html` and `/page` (200 on both, canonicals point at `.html`), and
+  `http://www` reaches the canonical URL in two hops instead of one. The five
+  `/<lang>/index.html` duplicates are handled in `_redirects`; the extensionless
+  aliases would need the host's pretty-URL behaviour turned off.
 - **DNS**: point `macdnie.com` (+ `www`) at the chosen host; enable TLS.
 - **Privacy-policy URL in App Store Connect**: `docs/app-store.md` references
   `https://nexoapex.com/macDNIe/privacidad`; once macdnie.com is live, prefer

@@ -6,7 +6,7 @@
   <title>DNIe per a Mac — Llegeix, identifica't i signa amb el DNIe al Mac</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Llegeix el teu DNIe, identifica't a les seus electròniques (Safari, Chrome, Edge, Firefox i AutoFirma) i signa PAdES/CAdES/XAdES al teu Mac. Sense telemetria.">
+  <meta name="description" content="Lector i signador no oficial del DNIe per a Mac: identifica't a les seus electròniques i signa PAdES/CAdES/XAdES. Compatible amb AutoFirma, sense telemetria.">
   <link rel="canonical" href="https://macdnie.com/ca/">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/">
@@ -68,8 +68,8 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://macdnie.com/#website",
-      "url": "https://macdnie.com/",
+      "@id": "https://macdnie.com/ca/#website",
+      "url": "https://macdnie.com/ca/",
       "name": "DNIe per a Mac",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -81,12 +81,12 @@
       "url": "https://macdnie.com/ca/",
       "name": "DNIe per a Mac — Llegeix, identifica't i signa amb el teu DNIe al Mac",
       "isPartOf": {
-        "@id": "https://macdnie.com/#website"
+        "@id": "https://macdnie.com/ca/#website"
       },
       "inLanguage": "ca",
       "primaryImageOfPage": "https://macdnie.com/og.png",
       "about": {
-        "@id": "https://macdnie.com/#app"
+        "@id": "https://macdnie.com/ca/#app"
       },
       "description": "Lector i signador no oficial del DNIe per a macOS: lectura de dades i fotografia, identificació a les seus electròniques des de Safari, Chrome, Edge i Firefox, i signatura PAdES, CAdES i XAdES amb segell de temps. Tot el tractament té lloc al dispositiu.",
       "datePublished": "2026-07-20",
@@ -101,9 +101,9 @@
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://macdnie.com/#app",
+      "@id": "https://macdnie.com/ca/#app",
       "name": "DNIe per a Mac",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/ca/",
       "operatingSystem": "macOS 13.0+",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Security",
@@ -121,12 +121,14 @@
         "Signatura de documents PAdES, CAdES i XAdES amb segell de temps RFC-3161",
         "Validació de documents signats",
         "Interoperable amb AutoFirma",
-        "Mòdul PKCS#11 per a Firefox (a la versió de descàrrega directa)",
+        "Mòdul PKCS#11 per a Firefox (a la versió de descàrrega directa, properament)",
         "Guies per a PIN bloquejat o certificats caducats",
         "Processament 100% al dispositiu, sense telemetria",
         "Interfície en espanyol, català, basc i gallec"
       ],
-      "screenshot": "https://macdnie.com/og.png",
+      "sameAs": [
+        "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098"
+      ],
       "downloadUrl": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
       "installUrl": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
       "publisher": {
@@ -207,33 +209,6 @@
             "@type": "Answer",
             "text": "Un Mac amb macOS 13 o posterior (Intel o Apple Silicon), un lector de targetes USB de contacte, el teu DNIe i el teu PIN. Res més: ni Java, ni configuracions de sistema, ni perfils."
           }
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "@id": "https://macdnie.com/ca/#howto-unblock-pin",
-      "name": "Com desbloquejar el PIN del DNIe",
-      "inLanguage": "ca",
-      "description": "El DNIe no té PUK: un PIN bloquejat només es restableix en persona, en un Punt d'Actualització del DNIe (PAD), sense cita prèvia.",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Acudeix a una Oficina de Expedición del DNIe",
-          "text": "Ves a una comissaria amb Oficina de Expedición del DNIe, amb la teva targeta."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Fes servir un Punt d'Actualització del DNIe (PAD)",
-          "text": "Els PAD són quioscos d'autoservei; no necessites cita prèvia."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Identifica't amb la teva empremta i estableix un PIN nou",
-          "text": "Verifica la teva identitat amb l'empremta dactilar i defineix un PIN nou. És gratuït. No es pot fer per Internet ni per telèfon."
         }
       ]
     }
@@ -335,12 +310,12 @@
         <article class="journey">
           <p class="verb">Identifica't</p>
           <h3>Totes les seus, tots els navegadors</h3>
-          <p>Entra amb el teu DNIe a l'Agencia Tributaria, la Seguridad Social o la DGT des de Safari, Chrome i Edge — integració nativa amb macOS (CryptoTokenKit) — o des de Firefox, amb el mòdul PKCS#11 inclòs. I les seus que demanen AutoFirma continuen funcionant: DNIe per a Mac hi és compatible.</p>
+          <p>Entra amb el teu DNIe a l'Agencia Tributaria, la Seguridad Social o la DGT des de Safari, Chrome i Edge — integració nativa amb macOS (CryptoTokenKit) — o des de Firefox, amb el mòdul PKCS#11 de la versió de descàrrega directa (properament). I les seus que demanen AutoFirma continuen funcionant: DNIe per a Mac hi és compatible.</p>
           <span class="spec">SAFARI · CHROME · EDGE · FIREFOX · AUTOFIRMA</span>
         </article>
         <article class="journey">
           <p class="verb">Signa</p>
-          <h3>Documents signats, sense Adobe</h3>
+          <h3>Signa PDF amb el teu DNIe, sense Adobe</h3>
           <p>Signa PDF i qualsevol fitxer en PAdES, CAdES o XAdES amb la cadena de certificats completa, segell de temps RFC-3161 i, si vols, una signatura visible amb el teu logotip a la primera, l'última o totes les pàgines. Directament a l'app.</p>
           <span class="spec">PAdES · CAdES · XAdES · RFC-3161</span>
         </article>
@@ -459,7 +434,7 @@
           <summary>I l'AutoFirma? I el Firefox?</summary>
           <div class="answer">
             <p>Les seus que exigeixen <a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> continuen funcionant: DNIe per a Mac hi és interoperable, no la substitueix per força.</p>
-            <p>A Safari, Chrome i Edge la identificació passa per la integració nativa de macOS (CryptoTokenKit): el certificat del teu DNIe apareix al mateix diàleg del navegador. Firefox no fa servir aquesta integració, així que DNIe per a Mac inclou un mòdul PKCS#11 propi — disponible a la versió de descàrrega directa — perquè també et puguis identificar des de Firefox. Comparativa completa: <a href="autofirma-mac.html">AutoFirma al Mac</a>.</p>
+            <p>A Safari, Chrome i Edge la identificació passa per la integració nativa de macOS (CryptoTokenKit): el certificat del teu DNIe apareix al mateix diàleg del navegador. Firefox no fa servir aquesta integració, així que DNIe per a Mac inclou un mòdul PKCS#11 propi — disponible a la versió de descàrrega directa, properament — perquè també et puguis identificar des de Firefox. Comparativa completa: <a href="autofirma-mac.html">AutoFirma al Mac</a>.</p>
           </div>
         </details>
 
@@ -482,7 +457,7 @@
         </a>
       </div>
       <p class="direct">Fas servir Firefox? A més de la versió de l'App&nbsp;Store hi haurà una <strong>descàrrega directa</strong> (signada i notaritzada amb Developer&nbsp;ID) que inclou el mòdul PKCS#11 per a Firefox.</p>
-      <p class="store-note" id="descarga-nota">Ja disponible a la Mac App Store · macOS 13 o posterior i un lector de targetes USB. Algun dubte abans d'instal·lar-lo? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20per%20a%20Mac">Escriu-nos</a>.</p>
+      <p class="store-note" id="descarga-nota">Ja disponible a la Mac App Store, on hi apareix com «DNIe - Firma y autenticación» · macOS 13 o posterior i un lector de targetes USB. Algun dubte abans d'instal·lar-lo? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20per%20a%20Mac">Escriu-nos</a>.</p>
     </section>
   </main>
 

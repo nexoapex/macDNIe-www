@@ -1,3 +1,11 @@
 # macdnie.com — 301s for renamed URLs (Netlify / Cloudflare Pages format).
 /en/blocked-pin.html   /en/dnie-pin-blocked.html   301
 /en/glossary.html      /en/dnie-glossary.html      301
+
+# The host serves each home page at both /<lang>/ and /<lang>/index.html.
+# Canonicals point at the directory form, so consolidate the duplicate away.
+/index.html      /      301!
+/en/index.html   /en/   301!
+/ca/index.html   /ca/   301!
+/eu/index.html   /eu/   301!
+/gl/index.html   /gl/   301!

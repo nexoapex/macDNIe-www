@@ -6,7 +6,7 @@
   <title>DNIe for Mac — Read, sign in and sign with your DNIe on Mac</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Read your Spanish DNIe, sign in to e-government sites (Safari, Chrome, Edge, Firefox, AutoFirma) and sign PAdES/CAdES/XAdES on your Mac. No telemetry.">
+  <meta name="description" content="Unofficial DNIe reader and signer for Mac: sign in to Spanish e-government sites and sign PAdES/CAdES/XAdES. AutoFirma-compatible, no telemetry.">
   <link rel="canonical" href="https://macdnie.com/en/">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/">
@@ -68,8 +68,8 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://macdnie.com/#website",
-      "url": "https://macdnie.com/",
+      "@id": "https://macdnie.com/en/#website",
+      "url": "https://macdnie.com/en/",
       "name": "DNIe for Mac",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -81,12 +81,12 @@
       "url": "https://macdnie.com/en/",
       "name": "DNIe for Mac — Read, sign in and sign with your DNIe on Mac",
       "isPartOf": {
-        "@id": "https://macdnie.com/#website"
+        "@id": "https://macdnie.com/en/#website"
       },
       "inLanguage": "en",
       "primaryImageOfPage": "https://macdnie.com/og.png",
       "about": {
-        "@id": "https://macdnie.com/#app"
+        "@id": "https://macdnie.com/en/#app"
       },
       "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome, Edge and Firefox, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
       "datePublished": "2026-07-13",
@@ -101,9 +101,9 @@
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://macdnie.com/#app",
+      "@id": "https://macdnie.com/en/#app",
       "name": "DNIe for Mac",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/en/",
       "operatingSystem": "macOS 13.0+",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Security",
@@ -121,12 +121,14 @@
         "PAdES, CAdES and XAdES document signing with RFC-3161 timestamp",
         "Signed-document validation",
         "Interoperable with AutoFirma",
-        "PKCS#11 module for Firefox (in the direct-download edition)",
+        "PKCS#11 module for Firefox (in the direct-download edition, coming soon)",
         "Guidance for blocked PIN or expired certificates",
         "100% on-device processing, no telemetry",
         "Interface in Spanish, Catalan, Basque and Galician"
       ],
-      "screenshot": "https://macdnie.com/og.png",
+      "sameAs": [
+        "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098"
+      ],
       "downloadUrl": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?l=en-GB&mt=12",
       "installUrl": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?l=en-GB&mt=12",
       "publisher": {
@@ -197,7 +199,7 @@
           "name": "What about AutoFirma? And Firefox?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sites that require AutoFirma keep working: DNIe for Mac is interoperable with it. In Safari, Chrome and Edge sign-in uses macOS's native integration (CryptoTokenKit); Firefox doesn't use it, so DNIe for Mac includes its own PKCS#11 module, in the direct-download edition, so you can sign in from Firefox too."
+            "text": "Sites that require AutoFirma keep working: DNIe for Mac is interoperable with it. In Safari, Chrome and Edge sign-in uses macOS's native integration (CryptoTokenKit); Firefox doesn't use it, so DNIe for Mac includes its own PKCS#11 module, in the direct-download edition (coming soon), so you can sign in from Firefox too."
           }
         },
         {
@@ -207,33 +209,6 @@
             "@type": "Answer",
             "text": "A Mac with macOS 13 or later (Intel or Apple Silicon), a USB contact card reader, your DNIe and your PIN. Nothing else: no Java, no system configuration, no profiles."
           }
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "@id": "https://macdnie.com/en/#howto-unblock-pin",
-      "name": "How to unblock a DNIe PIN",
-      "inLanguage": "en",
-      "description": "The DNIe has no PUK: a blocked PIN can only be reset in person at a DNIe Update Point (PAD), with no appointment.",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Go to a DNIe issuing office",
-          "text": "Visit a police station with a DNIe issuing office (Oficina de Expedición del DNIe), bringing your card."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Use a DNIe Update Point (PAD)",
-          "text": "PADs are self-service kiosks; no appointment is needed."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Identify with your fingerprint and set a new PIN",
-          "text": "Verify your identity with your fingerprint and set a new PIN. It is free. It cannot be done online or by phone."
         }
       ]
     }
@@ -335,12 +310,12 @@
         <article class="journey">
           <p class="verb">Sign in</p>
           <h3>Every portal, every browser</h3>
-          <p>Log in with your DNIe to the Tax Agency, Social Security or the DGT from Safari, Chrome and Edge — native macOS integration via CryptoTokenKit — or from Firefox, with the bundled PKCS#11 module. Portals that require AutoFirma keep working too: DNIe for Mac is interoperable with it.</p>
+          <p>Log in with your DNIe to the Tax Agency, Social Security or the DGT from Safari, Chrome and Edge — native macOS integration via CryptoTokenKit — or from Firefox, with the PKCS#11 module of the direct-download edition (coming soon). Portals that require AutoFirma keep working too: DNIe for Mac is interoperable with it.</p>
           <span class="spec">SAFARI · CHROME · EDGE · FIREFOX · AUTOFIRMA</span>
         </article>
         <article class="journey">
           <p class="verb">Sign</p>
-          <h3>Signed documents, no Adobe</h3>
+          <h3>Sign PDFs with your DNIe, no Adobe</h3>
           <p>Sign PDFs and any other file in PAdES, CAdES or XAdES with the full certificate chain, an RFC-3161 timestamp and — if you want it — a visible signature stamp with your logo on the first, last or every page. Right inside the app.</p>
           <span class="spec">PAdES · CAdES · XAdES · RFC-3161</span>
         </article>
@@ -459,7 +434,7 @@
           <summary>What about AutoFirma? And Firefox?</summary>
           <div class="answer">
             <p>Portals that require <a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> keep working: DNIe for Mac is interoperable with it rather than forcibly replacing it.</p>
-            <p>In Safari, Chrome and Edge, sign-in goes through macOS's native integration (CryptoTokenKit): your DNIe certificate shows up in the browser's own dialog. Firefox doesn't use that integration, so DNIe for Mac ships its own PKCS#11 module — included in the direct-download edition — so you can sign in from Firefox too. Full comparison: <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
+            <p>In Safari, Chrome and Edge, sign-in goes through macOS's native integration (CryptoTokenKit): your DNIe certificate shows up in the browser's own dialog. Firefox doesn't use that integration, so DNIe for Mac ships its own PKCS#11 module — included in the direct-download edition (coming soon) — so you can sign in from Firefox too. Full comparison: <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
           </div>
         </details>
 
@@ -482,7 +457,7 @@
         </a>
       </div>
       <p class="direct">On Firefox? Alongside the App&nbsp;Store edition there will be a <strong>direct download</strong> (Developer&nbsp;ID signed and notarized) that additionally bundles the PKCS#11 module for Firefox.</p>
-      <p class="store-note" id="download-note">Now available on the Mac App Store · macOS 13 or later and a USB card reader. Questions before you install? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20for%20Mac">Email us</a>.</p>
+      <p class="store-note" id="download-note">Now available on the Mac App Store, listed there as “DNIe - Firma y autenticación” · macOS 13 or later and a USB card reader. Questions before you install? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20for%20Mac">Email us</a>.</p>
     </section>
   </main>
 

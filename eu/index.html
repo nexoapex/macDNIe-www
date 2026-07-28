@@ -6,7 +6,7 @@
   <title>DNIe Mac-erako — Irakurri, identifikatu eta sinatu DNIearekin Macen</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Irakurri DNIea, identifikatu zaitez egoitza elektronikoetan (Safari, Chrome, Edge, Firefox eta AutoFirma) eta sinatu PAdES/CAdES/XAdES Macen. Telemetriarik gabe.">
+  <meta name="description" content="DNIearen irakurgailu eta sinatzaile ez ofiziala Macerako: identifikatu egoitza elektronikoetan eta sinatu PAdES/CAdES/XAdES. AutoFirmarekin bateragarria.">
   <link rel="canonical" href="https://macdnie.com/eu/">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/">
@@ -68,8 +68,8 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://macdnie.com/#website",
-      "url": "https://macdnie.com/",
+      "@id": "https://macdnie.com/eu/#website",
+      "url": "https://macdnie.com/eu/",
       "name": "DNIe Mac-erako",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -81,12 +81,12 @@
       "url": "https://macdnie.com/eu/",
       "name": "DNIe Mac-erako — Irakurri, identifikatu eta sinatu zure DNIearekin Macen",
       "isPartOf": {
-        "@id": "https://macdnie.com/#website"
+        "@id": "https://macdnie.com/eu/#website"
       },
       "inLanguage": "eu",
       "primaryImageOfPage": "https://macdnie.com/og.png",
       "about": {
-        "@id": "https://macdnie.com/#app"
+        "@id": "https://macdnie.com/eu/#app"
       },
       "description": "DNIe irakurgailu eta sinatzaile ez-ofiziala macOS-erako: datuen eta argazkiaren irakurketa, egoitza elektronikoetan identifikatzeko aukera Safari, Chrome, Edge eta Firefoxetik, eta PAdES, CAdES eta XAdES sinadura denbora-zigiluarekin. Tratamendu osoa gailuan bertan gertatzen da.",
       "datePublished": "2026-07-20",
@@ -101,9 +101,9 @@
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://macdnie.com/#app",
+      "@id": "https://macdnie.com/eu/#app",
       "name": "DNIe Mac-erako",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/eu/",
       "operatingSystem": "macOS 13.0+",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Security",
@@ -121,12 +121,14 @@
         "PAdES, CAdES eta XAdES dokumentuen sinadura, RFC-3161 denbora-zigiluarekin",
         "Sinatutako dokumentuen balidazioa",
         "AutoFirmarekin elkarreragingarria",
-        "PKCS#11 modulua Firefoxerako (deskarga zuzeneko bertsioan)",
+        "PKCS#11 modulua Firefoxerako (deskarga zuzeneko bertsioan, laster)",
         "Gidak PIN blokeatuentzat edo iraungitako ziurtagirientzat",
         "%100 gailuan bertan prozesatua, telemetriarik gabe",
         "Interfazea gaztelaniaz, katalanez, euskaraz eta galizieraz"
       ],
-      "screenshot": "https://macdnie.com/og.png",
+      "sameAs": [
+        "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098"
+      ],
       "downloadUrl": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
       "installUrl": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
       "publisher": {
@@ -207,33 +209,6 @@
             "@type": "Answer",
             "text": "macOS 13 edo berriagoa duen Mac bat (Intel edo Apple Silicon), USB kontaktu-txartelen irakurgailu bat, zure DNIea eta zure PINa. Besterik ez: ez Javarik, ez sistemaren konfiguraziorik, ez profilik."
           }
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "@id": "https://macdnie.com/eu/#howto-unblock-pin",
-      "name": "Nola desblokeatu DNIearen PINa",
-      "inLanguage": "eu",
-      "description": "DNIeak ez du PUKrik: PIN blokeatu bat aurrez aurre bakarrik berrezar daiteke, PAD batean (DNIeren Eguneratze Puntua), aldez aurretiko hitzordurik gabe.",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Joan Oficina de Expedición del DNIe batera",
-          "text": "Joan Oficina de Expedición del DNIe duen komisaldegi batera, zure txartelarekin."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Erabili PAD bat (DNIeren Eguneratze Puntua)",
-          "text": "PADak autozerbitzuko kioskoak dira; ez duzu aldez aurretiko hitzordurik behar."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Identifikatu zaitez zure hatzarekin eta ezarri PIN berria",
-          "text": "Egiaztatu zure identitatea hatz-markarekin eta ezarri PIN berria. Doakoa da. Ezin da Internet bidez ez eta telefonoz ere egin."
         }
       ]
     }
@@ -335,12 +310,12 @@
         <article class="journey">
           <p class="verb">Identifikatu</p>
           <h3>Egoitza guztiak, nabigatzaile guztiak</h3>
-          <p>Sartu zure DNIearekin Agencia Tributarian, Seguridad Socialen edo DGTn, Safari, Chrome eta Edge nabigatzaileetatik — macOS-ekin jatorrizko integrazioa (CryptoTokenKit) — edo Firefoxetik, barnean duen PKCS#11 moduluarekin. Eta AutoFirma eskatzen duten egoitzek funtzionatzen jarraitzen dute: DNIe Mac-erako aplikazioa bateragarria da.</p>
+          <p>Sartu zure DNIearekin Agencia Tributarian, Seguridad Socialen edo DGTn, Safari, Chrome eta Edge nabigatzaileetatik — macOS-ekin jatorrizko integrazioa (CryptoTokenKit) — edo Firefoxetik, deskarga zuzeneko bertsioaren PKCS#11 moduluarekin (laster). Eta AutoFirma eskatzen duten egoitzek funtzionatzen jarraitzen dute: DNIe Mac-erako aplikazioa bateragarria da.</p>
           <span class="spec">SAFARI · CHROME · EDGE · FIREFOX · AUTOFIRMA</span>
         </article>
         <article class="journey">
           <p class="verb">Sinatu</p>
-          <h3>Sinatutako dokumentuak, Adobe gabe</h3>
+          <h3>Sinatu PDFak zure DNIearekin, Adobe gabe</h3>
           <p>Sinatu PDFak eta beste edozein fitxategi PAdES, CAdES edo XAdES formatuan, ziurtagiri-kate osoarekin, RFC-3161 denbora-zigiluarekin eta, nahi izanez gero, zure logotipoa duen sinadura ikusgai batekin, lehen orrian, azkenean edo orri guztietan. Zuzenean aplikazioan.</p>
           <span class="spec">PAdES · CAdES · XAdES · RFC-3161</span>
         </article>
@@ -459,7 +434,7 @@
           <summary>Eta AutoFirma? Eta Firefox?</summary>
           <div class="answer">
             <p><a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> eskatzen duten egoitzek funtzionatzen jarraitzen dute: DNIe Mac-erako aplikazioa harekin elkarreragingarria da, ez du behartuta ordezkatzen.</p>
-            <p>Safari, Chrome eta Edgen identifikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit): zure DNIearen ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan agertzen da. Firefoxek ez du integrazio hori erabiltzen, beraz DNIe Mac-erako aplikazioak berezko PKCS#11 modulu bat dakar — deskarga zuzeneko bertsioan eskuragarri — Firefoxetik ere identifikatu ahal izateko. Konparaketa osoa: <a href="autofirma-mac.html">AutoFirma Macen</a>.</p>
+            <p>Safari, Chrome eta Edgen identifikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit): zure DNIearen ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan agertzen da. Firefoxek ez du integrazio hori erabiltzen, beraz DNIe Mac-erako aplikazioak berezko PKCS#11 modulu bat dakar — deskarga zuzeneko bertsioan eskuragarri, laster — Firefoxetik ere identifikatu ahal izateko. Konparaketa osoa: <a href="autofirma-mac.html">AutoFirma Macen</a>.</p>
           </div>
         </details>
 
@@ -482,7 +457,7 @@
         </a>
       </div>
       <p class="direct">Firefox erabiltzen duzu? App&nbsp;Storeko bertsioaz gain, <strong>deskarga zuzena</strong> ere egongo da (Developer&nbsp;ID-rekin sinatua eta notarizatua), Firefoxerako PKCS#11 modulua barne dakarrena.</p>
-      <p class="store-note" id="descarga-nota">Jada eskuragarri Mac App Storen · macOS 13 edo berriagoa eta USB txartel-irakurgailua. Zalantzarik instalatu aurretik? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20Mac-erako">Idatzi guri</a>.</p>
+      <p class="store-note" id="descarga-nota">Jada eskuragarri Mac App Storen, «DNIe - Firma y autenticación» izenarekin · macOS 13 edo berriagoa eta USB txartel-irakurgailua. Zalantzarik instalatu aurretik? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20Mac-erako">Idatzi guri</a>.</p>
     </section>
   </main>
 

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AutoFirma Macen: zer den eta DNIe Mac-erako aplikazioarekin duen erlazioa</title>
+  <title>AutoFirma Macen: zergatik huts egiten du eta DNIea nola erabili</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="AutoFirma Gobierno de Españaren sinadura-aplikazio ofiziala da. Zure Macen noiz behar duzun eta DNIe Mac-erako aplikazioak nola osatzen duen identifikatzeko eta sinatzeko.">
+  <meta name="description" content="Zergatik huts egiten du AutoFirmak macOS-en (Gatekeeper, irakurgailua, ziurtagiria, Java) eta non dagoen arazoa nola jakin. DNIe Mac-erako aplikazioarekin.">
   <link rel="canonical" href="https://macdnie.com/eu/autofirma-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/autofirma-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/autofirma-mac.html">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="AutoFirma Macen: zer den eta DNIe Mac-erako aplikazioarekin duen erlazioa">
-  <meta property="og:description" content="AutoFirma Gobierno de Españaren sinadura elektronikoaren aplikazio ofiziala da. Noiz behar duzun eta DNIe Mac-erako aplikazioak zure Macen nola osatzen duen.">
+  <meta property="og:title" content="AutoFirma Macen: zergatik huts egiten du eta DNIea nola erabili">
+  <meta property="og:description" content="Zergatik huts egiten du AutoFirmak Macen, arazoa non dagoen nola aurkitu, eta DNIe Mac-erako aplikazioak nola osatzen duen.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -67,7 +67,7 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://macdnie.com/#website",
+      "@id": "https://macdnie.com/eu/#website",
       "url": "https://macdnie.com/",
       "name": "DNIe Mac-erako",
       "publisher": {
@@ -78,17 +78,17 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/autofirma-mac.html#webpage",
       "url": "https://macdnie.com/eu/autofirma-mac.html",
-      "name": "AutoFirma Macen: zer den eta DNIe Mac-erako aplikazioarekin duen erlazioa",
+      "name": "AutoFirma Macen: zergatik huts egiten du eta DNIea nola erabili",
       "inLanguage": "eu",
       "isPartOf": {
-        "@id": "https://macdnie.com/#website"
+        "@id": "https://macdnie.com/eu/#website"
       },
       "publisher": {
         "@id": "https://macdnie.com/#org"
       },
-      "description": "AutoFirma Gobierno de Españaren sinadura elektronikoaren aplikazio ofiziala da. Zer den, Mac batean noiz behar den eta DNIe Mac-erako aplikazioak nola osatzen duen azaltzen dugu.",
+      "description": "Zergatik huts egiten du AutoFirmak macOS-en eta nola bereizi Gatekeeper-en arazoa, txartel-irakurgailuarena, DNIearen ziurtagiriarena edo Javarena. Gainera: zer da AutoFirma, Macen noiz behar den eta DNIe Mac-erako aplikazioak nola osatzen duen.",
       "datePublished": "2026-07-20",
-      "dateModified": "2026-07-20",
+      "dateModified": "2026-07-28",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": ["h1", ".lead"]
@@ -106,6 +106,30 @@
       "@id": "https://macdnie.com/eu/autofirma-mac.html#faq",
       "inLanguage": "eu",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Zergatik ez du AutoFirmak nire DNIearen ziurtagiria erakusten Macen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hiru geruza daude hurrenez hurren baztertzeko: macOS-ek txartel-irakurgailua ezagutzea, txartela irakurtzea, eta AutoFirmak erabiltzen duen ziurtagiri-biltegiak DNIea ikustea. Beste aplikazio batek —adibidez DNIe Mac-erako aplikazioak— txartela irakurtzen badu eta zure datuak eta ziurtagirien egoera erakusten baditu, irakurgailua eta DNIea ondo daude eta gainerakoa AutoFirmaren konfigurazioa da. Berak ere ikusten ez baditu, arazoa lehenago dago: irakurgailua edo txartela bera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "macOS-ek ez dit AutoFirma irekitzen uzten. Zer egin dezaket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gatekeeper da, macOS-en aplikazio-kontrola, ez programaren akatsa. Ireki aplikazioa eskuineko botoiarekin eta hautatu Ireki, edo joan Sistemaren ezarpenak → Pribatutasuna eta segurtasuna atalera eta sakatu «Ireki hala ere» saiakeraren ondoren agertzen den oharrean. Deskargatu AutoFirma beti bere webgune ofizialetik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macek ez du nire txartel-irakurgailua ezagutzen. Driverra behar dut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ez: CCID estandarra betetzen duten kontaktu-irakurgailuak macOS-en funtzionatzen dute driverrik instalatu gabe. Egiaztatu Apple menua → Mac honi buruz → Informazio gehiago → Sistemaren txostena → USB atalean irakurgailua zerrendan agertzen dela. Agertzen ez bada, probatu beste ataka edo kable bat eta saihestu elikadura propiorik gabeko hub-ak."
+          }
+        },
         {
           "@type": "Question",
           "name": "DNIe Mac-erako aplikazioak AutoFirma ordezten al du?",
@@ -183,13 +207,31 @@
 
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Laguntza</p>
-    <h1>AutoFirma Macen: zer den eta DNIe Mac-erako aplikazioarekin duen erlazioa</h1>
-    <p class="updated">Gida eguneratua: 2026ko uztailaren 20a</p>
+    <h1>AutoFirma Macen: zergatik huts egiten du eta non kokatzen da DNIe Mac-erako</h1>
+    <p class="updated">Gida eguneratua: 2026ko uztailaren 28a</p>
 
-    <p class="lead">AutoFirma Gobierno de Españaren sinadura elektronikoaren aplikazio ofiziala da, eta egoitza elektroniko askok zuzenean deitzen diote sinatzeko. DNIe Mac-erako aplikazioak ez du behartuta ordezkatzen: harekin elkarreragingarria da, eta gainera, bere aldetik, nabigatzailean identifikatzea eta banakako dokumentuen sinadura ere bideratzen ditu, zure Macetik irten gabe.</p>
+    <p class="lead">AutoFirma Gobierno de Españaren sinadura elektronikoaren aplikazio ofiziala da, eta egoitza elektroniko askok zuzenean deitzen diote sinatzeko. DNIe Mac-erako aplikazioak ez du behartuta ordezkatzen: harekin elkarreragingarria da, eta gainera, bere aldetik, nabigatzailean identifikatzea eta banakako dokumentuen sinadura ere bideratzen ditu, zure Macetik irten gabe. AutoFirmak funtzionatzen ez dizulako iritsi bazara, joan zuzenean <a href="#arazoak">macOS-en ohikoenak diren hutsegiteetara</a>.</p>
 
     <h2>Zer da AutoFirma?</h2>
     <p><a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> Gobierno de Españak doan banatzen duen sinadura elektronikoaren bezeroa da. Egoitza elektroniko askok (Agencia Tributaria, Seguridad Social, DGT eta beste batzuek) nabigatzailetik deitzen diote, unean bertan izapide bat sinatzea behar dutenean. DNIe Mac-erako aplikazioa ez da AutoFirma, ezta ordezko ofiziala ere: nexoapexen aplikazio independentea da, zure DNIea irakurtzen duena, identifikatzen zaituena eta bere kabuz dokumentuak sinatzen dituena.</p>
+
+    <h2 id="arazoak">AutoFirmak ez du funtzionatzen zure Macen: hutsegite ohikoenak</h2>
+    <p>Hauek dira AutoFirmak macOS-en huts egiteko ohiko arrazoiak, eta nola jakin arazoa AutoFirmarena, zure txartel-irakurgailuarena edo DNIearena bera den. AutoFirmaren beraren hutsegiteetarako, iturri autorizatua bere <a href="https://firmaelectronica.gob.es/" rel="noopener">webgune ofiziala</a> da; hemen arazoa non dagoen kokatzen laguntzen dizugu.</p>
+
+    <h3>macOS-ek ez du AutoFirma irekitzen uzten («ezin da garatzailea egiaztatu»)</h3>
+    <p>Gatekeeper da, macOS-en aplikazio-kontrola, ez programaren akatsa. Ireki aplikazioa eskuineko botoiarekin eta hautatu <em>Ireki</em>, edo joan <em>Sistemaren ezarpenak → Pribatutasuna eta segurtasuna</em> atalera eta sakatu <em>Ireki hala ere</em> saiakeraren ondoren agertzen den oharrean. Deskargatu AutoFirma beti Gobernuaren webgune ofizialetik, inoiz ez hirugarrenen biltegietatik.</p>
+
+    <h3>AutoFirmak ez du DNIearen ziurtagiria erakusten</h3>
+    <p>Macen ohikoena den hutsegitea da, eta hiru geruza daude hurrenez hurren baztertzeko: macOS-ek irakurgailua ezagutzea, txartela irakurtzea, eta AutoFirmak erabiltzen duen ziurtagiri-biltegiak DNIea ikustea. Lehen biak hirugarrenetik bereizteko: DNIe Mac-erako aplikazioak zure txartela irakurtzen badu eta zure datuak eta ziurtagirien egoera erakusten baditu, irakurgailua eta DNIea ondo daude, eta gainerakoa AutoFirmaren konfigurazioa da. Berak ere ikusten ez baditu, arazoa lehenago dago: irakurgailua edo txartela.</p>
+
+    <h3>Macek ez du txartel-irakurgailua ezagutzen</h3>
+    <p><a href="glosarioa.html#ccid">CCID</a> estandarra betetzen duten kontaktu-irakurgailuak macOS-en funtzionatzen dute driverrik instalatu gabe. Egiaztatu hemen: <em>Apple menua → Mac honi buruz → Informazio gehiago → Sistemaren txostena → USB</em>: irakurgailua zerrendan agertu behar da. Agertzen ez bada, probatu beste ataka edo beste kable bat, eta saihestu elikadura propiorik gabeko hub-ak. Sartu txartela txipa aurretik eta bukaeraraino.</p>
+
+    <h3>AutoFirmak Java errorea ematen du</h3>
+    <p>AutoFirmaren macOS-erako bertsio gaurkotuek beren Java exekuzio-ingurunea dakarte, beraz webgune ofizialetik bertsio berria berrinstalatzeak sistemako Javaren mendeko instalazio zahar batetik heredatutako erroreak konpondu ohi ditu. DNIe Mac-erako aplikazioak ez du Java erabiltzen: macOS-en jatorrizko aplikazioa da.</p>
+
+    <h3>DNIearen ziurtagiria iraungi da edo PINa blokeatuta dago</h3>
+    <p>Orduan ez da AutoFirma: aplikazio batek ere ez dezake sinatu ziurtagiri iraungiarekin edo PINa blokeatuta, eta DNIeak ez du PUKik. Biak aurrez aurre konpontzen dira, doan eta zita hartu gabe, DNIearen Eguneratze Puntu batean (PAD). Urratsez urrats <a href="pin-blokeatua.html">PINa blokeatuta edo iraungita</a> gidan.</p>
 
     <h2>DNIe Mac-erako aplikazioak AutoFirma ordezten al du?</h2>
     <p><strong>Ez.</strong> Izapide bat sinatzeko AutoFirmari zuzenean deitzen dioten egoitzek behar izaten jarraitzen dute: hori ez da aldatzen. DNIe Mac-erako aplikazioak dioena da AutoFirmarekin <strong>elkarreragingarria</strong> dela — ez du hartaz eragozten, eta biak Mac berean instalatuta izan ditzakezu —, eta gainera bere kabuz konpontzen dituela AutoFirmak beti behar ez dituen bi gauza: nabigatzaile batean identifikatzea eta egoitza-izapide baten parte ez den dokumentu bat sinatzea.</p>
@@ -223,7 +265,7 @@
     <p>DNIe Mac-erako aplikazioaren kasuan, ez: macOS-en jatorrizko aplikazioa da, Javarik gabe, sistemaren konfiguraziorik eta profilik gabe. macOS 13 edo berriagoa (Intel edo Apple Silicon), USB kontaktu-txartelen irakurgailu bat, zure DNIea eta zure PINa baino ez dituzu behar.</p>
 
     <h2>Eta Firefoxen?</h2>
-    <p>Firefoxek ez du Safari, Chrome eta Edgek baliatzen duten macOS-en jatorrizko integrazioa erabiltzen (CryptoTokenKit). Horregatik DNIe Mac-erako aplikazioak bere <a href="glosarioa.html#pkcs11">PKCS#11 modulua</a> dakar, deskarga zuzeneko bertsioan eskuragarri, zure DNIearen ziurtagiria Firefoxen ere ager dadin.</p>
+    <p>Firefoxek ez du Safari, Chrome eta Edgek baliatzen duten macOS-en jatorrizko integrazioa erabiltzen (CryptoTokenKit). Horregatik DNIe Mac-erako aplikazioak bere <a href="glosarioa.html#pkcs11">PKCS#11 modulua</a> dakar, deskarga zuzeneko bertsioan eskuragarri (laster), zure DNIearen ziurtagiria Firefoxen ere ager dadin.</p>
 
     <p>Gehiago <a href="index.html#funciones">DNIe Mac-erako aplikazioak zer egiten duen</a> buruz, edo nola <a href="index.html#descargar">eskuratu</a> buruz. PIN blokeatu batekin edo iraungitako ziurtagiri batekin laguntza bila ari bazara, ikus <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a> gida.</p>
 

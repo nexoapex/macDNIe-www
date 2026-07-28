@@ -23,6 +23,12 @@
 /favicon.ico
   Cache-Control: public, max-age=604800
 
+# Netlify serves .webmanifest as application/octet-stream; some browsers then
+# ignore the manifest entirely (installability checks fail).
+/site.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+  Cache-Control: public, max-age=604800
+
 # GEO artifacts — correct content type + a day's cache.
 /llms.txt
   Content-Type: text/plain; charset=utf-8
