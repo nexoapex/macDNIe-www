@@ -164,6 +164,54 @@
         },
         {
           "@type": "Question",
+          "name": "El navegador diu «No se pudo contactar con AutoFirma». Què vol dir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La seu obre un enllaç afirma://, l'AutoFirma arrenca i aixeca un servidor local, i el navegador s'hi connecta per wss://127.0.0.1 amb un certificat SSL que l'instal·lador genera al teu Mac. Si aquest certificat no és al clauer o no és de confiança, el navegador talla la connexió. Prova primer «Herramientas → Restaurar instalación» dins de l'AutoFirma; si no es completa, instal·la a mà AutoFirma_ROOT.cer i autofirma.cer des de ~/Library/Application Support/AutoFirma i marca'ls com a sempre de confiança al clauer del sistema. No busquis cap port fix com el 8080: l'AutoFirma fa servir ports dinàmics."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Què és l'error SAF_45 de l'AutoFirma en un Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vol dir que l'AutoFirma no ha pogut obrir el socket amb què es comunica amb el navegador. A macOS acostuma a ser perquè la carpeta ~/Library/Application Support/AutoFirma va quedar amb root com a propietari després de la instal·lació. Comprova el propietari amb «ls -ld» sobre aquesta carpeta i torna-la al teu usuari amb «sudo chown -R \"$(whoami):staff\"» aplicat a la carpeta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L'AutoFirma ha deixat d'obrir-se després de reiniciar el Mac. Per què?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si has instal·lat la versió nova a sobre d'una d'anterior, l'instal·lador pot barrejar-les totes dues a la mateixa carpeta d'/Applications i deixar-hi fitxers antics que trenquen la signatura de codi; macOS ho detecta en reiniciar i bloqueja l'aplicació. Comprova-ho amb «codesign -vv /Applications/AutoFirma.app»: si respon «a sealed resource is missing or invalid», esborra l'app, buida la Paperera i torna a instal·lar des del web oficial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "macOS veu el meu lector però l'AutoFirma diu que no n'hi ha cap. Què passa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comprova al Terminal amb «system_profiler SPSmartCardsDataType» que el teu lector apareix sota Readers. Si hi és i l'AutoFirma continua sense veure'l, l'errada no és del lector ni de la targeta, sinó del pont entre el Java que l'AutoFirma inclou i la capa de targetes de macOS, i la solució correspon a l'AutoFirma. DNIe per a Mac no fa servir Java: accedeix al lector amb CryptoTokenKit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "És cert que l'AutoFirma 1.9 podia malmetre el clauer del Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A macOS 26.4 i 26.4.1, instal·lar o restaurar l'AutoFirma 1.9 o 1.9.1 podia deixar inaccessible el clauer d'inici de sessió; l'antic queda a ~/Library/Keychains amb «rename» afegit al nom. Es va corregir a l'AutoFirma 1.9.2 i a macOS 26.5. Els certificats del DNIe no es perden per això: són al xip de la targeta, no al clauer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "El meu certificat és al clauer però l'AutoFirma no el mostra. Què puc provar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A l'AutoFirma 1.8.3 i 1.8.4, marcar el certificat com a sempre de confiança fa que l'aplicació deixi de veure'l: torna'l a la confiança per omissió a la pestanya de confiança del clauer. Per descartar el certificat mateix, «security find-identity -v» al Terminal només llista els que conserven la clau privada i poden signar. Això afecta els certificats de programari; els del DNIe són a la targeta."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "DNIe per a Mac substitueix l'AutoFirma?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -259,11 +307,35 @@
     <h3>El Mac no reconeix el lector de targetes</h3>
     <p>Els lectors de contacte compatibles amb <a href="glossari.html#ccid">CCID</a> funcionen a macOS sense instal·lar cap driver. Comprova-ho a <em>Menú Apple → Quant a aquest Mac → Més informació → Informe del sistema → USB</em>: el lector ha d'aparèixer a la llista. Si no hi surt, prova un altre port o un altre cable i evita els hubs sense alimentació pròpia. Insereix la targeta amb el xip al davant i fins al fons.</p>
 
+    <h3>macOS veu el lector però l'AutoFirma diu que no n'hi ha cap</h3>
+    <p>Convé separar-ho del cas anterior: el lector va bé i macOS el reconeix, però l'entorn Java que l'AutoFirma porta a dins no hi arriba i l'aplicació anota «No se detectaron lectores de tarjetas en el sistema» o un error de targeta no present. Que macOS el vegi es comprova al Terminal amb <code>system_profiler SPSmartCardsDataType</code>: el teu lector hi ha d'aparèixer sota <em>Readers</em>.</p>
+    <p>Si hi surt i l'AutoFirma continua sense veure'l, l'errada no és del lector ni de la targeta, i no hi ha cap ajust del maquinari que ho resolgui: és cosa de l'AutoFirma i la solució correspon a <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a>. DNIe per a Mac no passa per Java: parla amb el lector a través de CryptoTokenKit, la capa de targetes intel·ligents de macOS.</p>
+
     <h3>L'AutoFirma dóna un error de Java</h3>
     <p>Les versions actuals de l'AutoFirma per a macOS porten el seu propi entorn d'execució de Java, així que reinstal·lar la versió vigent des del web oficial acostuma a resoldre els errors heretats d'una instal·lació antiga que depenia del Java del sistema. DNIe per a Mac no fa servir Java en absolut: és una aplicació nativa de macOS.</p>
 
     <h3>L'AutoFirma no s'obre en un Mac amb Apple Silicon (M1, M2, M3)</h3>
     <p>L'AutoFirma es distribueix en dues versions per a Mac, una per a Intel i una altra per a Apple Silicon. Segons quina instal·lis, macOS pot demanar-te <strong>Rosetta 2</strong> per executar components compilats per a Intel; si l'app no arriba a obrir-se, instal·la'l des del Terminal amb <code>softwareupdate --install-rosetta</code> i torna-ho a provar. DNIe per a Mac és una app universal: a Apple Silicon funciona de manera nativa i no necessita Rosetta.</p>
+
+    <h3>El navegador obre l'AutoFirma però després diu que no hi pot contactar</h3>
+    <p>És l'errada més repetida després de la del certificat. La seu obre un enllaç <code>afirma://</code>, l'AutoFirma arrenca en segon pla i aixeca un petit servidor local; el navegador s'hi ha de connectar per <code>wss://127.0.0.1</code> amb un certificat SSL que l'instal·lador de l'AutoFirma genera al teu Mac i afegeix al clauer. Si aquest certificat no hi és o no és de confiança, el navegador talla la connexió i veuràs «No se pudo contactar con AutoFirma» encara que l'aplicació estigui oberta.</p>
+    <p>El que funciona a la majoria és la funció de reparació de la mateixa aplicació: <em>Herramientas → Restaurar instalación</em>. Si no arriba a completar-se, instal·la els certificats a mà: obre <code>~/Library/Application Support/AutoFirma</code>, fes doble clic a <code>AutoFirma_ROOT.cer</code> i a <code>autofirma.cer</code>, i al clauer del sistema (<em>Accés a Clauers</em>, Keychain Access) marca'ls tots dos com a sempre de confiança; el segon hi surt com a «127.0.0.1» o com a «localhost», segons la instal·lació. No busquis cap port fix com el 8080: l'AutoFirma obre ports dinàmics i és normal que canviïn a cada intent.</p>
+
+    <h3>L'AutoFirma dóna l'error SAF_45 («no s'ha pogut obrir un socket»)</h3>
+    <p>És el mateix escenari vist des de l'AutoFirma: l'aplicació arrenca, però no aconsegueix aixecar el servidor local perquè no pot llegir el magatzem amb què xifra aquesta connexió. A macOS s'ha vist que l'instal·lador deixa la carpeta <code>~/Library/Application Support/AutoFirma</code> amb <code>root</code> com a propietari, de manera que el teu usuari no la pot obrir.</p>
+    <p>Comprova-ho al Terminal amb <code>ls -ld ~/Library/Application\ Support/AutoFirma</code>. Si el propietari és <code>root</code>, torna-la al teu usuari amb <code>sudo chown -R "$(whoami):staff" ~/Library/Application\ Support/AutoFirma</code> i repeteix el tràmit. El registre de l'aplicació, a <code>~/.afirma/AUTOFIRMA.afirma.log.xml</code>, anota just abans del SAF_45 que no ha pogut obrir el socket.</p>
+
+    <h3>L'AutoFirma deixa d'obrir-se després de reiniciar el Mac</h3>
+    <p>Passa quan instal·les una versió nova a sobre d'una d'anterior. El disc de macOS no distingeix majúscules de minúscules, així que <code>AutoFirma.app</code> i <code>Autofirma.app</code> són la mateixa carpeta i l'instal·lador pot barrejar les dues versions, deixant-hi fitxers antics que no encaixen amb la signatura de codi nova. Fins que no reinicies funciona; després macOS la rebutja i diu que no es pot obrir.</p>
+    <p>Es comprova al Terminal amb <code>codesign -vv /Applications/AutoFirma.app</code>: si respon «a sealed resource is missing or invalid», el paquet està barrejat. La solució és arrossegar l'aplicació a la Paperera, buidar-la i tornar a instal·lar des del web oficial, sense conservar la instal·lació anterior.</p>
+
+    <h3>L'AutoFirma 1.9 i 1.9.1 podien deixar inaccessible el clauer d'inici de sessió</h3>
+    <p>A macOS 26.4 i 26.4.1, instal·lar o restaurar aquestes versions podia deixar inservible el clauer d'inici de sessió: el sistema comença a demanar-ne la contrasenya i a rebutjar-la, i després de reiniciar apareix un clauer nou i buit. L'antic continua a <code>~/Library/Keychains</code> amb «rename» afegit al nom, però ja no s'obre. Es va corregir a l'AutoFirma 1.9.2 i a macOS 26.5, així que instal·la la 1.9.2 o posterior i no les anteriors.</p>
+    <p>El que es perd són les contrasenyes desades i els certificats de programari que hi hagués en aquell clauer; si tens Time Machine, restaurar <code>~/Library/Keychains/login.keychain-db</code> d'una còpia anterior sol recuperar-los. Els certificats del DNIe no hi són: viuen al xip de la targeta, així que un clauer malmès no se'ls emporta i tornen a estar disponibles tan bon punt connectes el lector amb la targeta a dins.</p>
+
+    <h3>El certificat és al clauer, però l'AutoFirma no el llista</h3>
+    <p>Això afecta els certificats de programari instal·lats al clauer —els del DNIe són a la targeta, no pas allà—. A l'AutoFirma 1.8.3 i 1.8.4 es va comprovar que marcar el certificat com a sempre de confiança fa que el Java que acompanya aquestes versions deixi de veure'l; tornar-lo a la confiança per omissió a la pestanya de confiança del clauer el fa reaparèixer.</p>
+    <p>Per saber si el problema és del certificat o de l'AutoFirma, executa <code>security find-identity -v</code> al Terminal: només llista els certificats que conserven la clau privada i que, per tant, poden signar. Si el teu no hi surt, no signarà en cap aplicació. DNIe per a Mac no gestiona certificats de programari com els de la FNMT: treballa amb els del DNIe, que són a la targeta.</p>
 
     <h3>El certificat del DNIe ha caducat o el PIN està bloquejat</h3>
     <p>Llavors no és l'AutoFirma: cap aplicació pot signar amb un certificat caducat ni amb el PIN bloquejat, i el DNIe no té PUK. Totes dues coses es resolen en persona, de franc i sense cita prèvia, en un Punt d'Actualització del DNIe (PAD). T'ho expliquem pas a pas a la guia de <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>.</p>
@@ -327,6 +399,42 @@
         <summary>El Mac no reconeix el meu lector de targetes. Necessito un driver?</summary>
         <div class="answer">
           <p>No: els lectors de contacte compatibles amb CCID funcionen a macOS sense instal·lar drivers. Comprova a Menú Apple → Quant a aquest Mac → Més informació → Informe del sistema → USB que el lector apareix a la llista. Si no hi surt, prova un altre port o cable i evita els hubs sense alimentació pròpia.</p>
+        </div>
+      </details>
+      <details>
+        <summary>El navegador diu «No se pudo contactar con AutoFirma». Què vol dir?</summary>
+        <div class="answer">
+          <p>La seu obre un enllaç afirma://, l'AutoFirma arrenca i aixeca un servidor local, i el navegador s'hi connecta per wss://127.0.0.1 amb un certificat SSL que l'instal·lador genera al teu Mac. Si aquest certificat no és al clauer o no és de confiança, el navegador talla la connexió. Prova primer «Herramientas → Restaurar instalación» dins de l'AutoFirma; si no es completa, instal·la a mà AutoFirma_ROOT.cer i autofirma.cer des de ~/Library/Application Support/AutoFirma i marca'ls com a sempre de confiança al clauer del sistema. No busquis cap port fix com el 8080: l'AutoFirma fa servir ports dinàmics.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Què és l'error SAF_45 de l'AutoFirma en un Mac?</summary>
+        <div class="answer">
+          <p>Vol dir que l'AutoFirma no ha pogut obrir el socket amb què es comunica amb el navegador. A macOS acostuma a ser perquè la carpeta ~/Library/Application Support/AutoFirma va quedar amb root com a propietari després de la instal·lació. Comprova el propietari amb «ls -ld» sobre aquesta carpeta i torna-la al teu usuari amb «sudo chown -R "$(whoami):staff"» aplicat a la carpeta.</p>
+        </div>
+      </details>
+      <details>
+        <summary>L'AutoFirma ha deixat d'obrir-se després de reiniciar el Mac. Per què?</summary>
+        <div class="answer">
+          <p>Si has instal·lat la versió nova a sobre d'una d'anterior, l'instal·lador pot barrejar-les totes dues a la mateixa carpeta d'/Applications i deixar-hi fitxers antics que trenquen la signatura de codi; macOS ho detecta en reiniciar i bloqueja l'aplicació. Comprova-ho amb «codesign -vv /Applications/AutoFirma.app»: si respon «a sealed resource is missing or invalid», esborra l'app, buida la Paperera i torna a instal·lar des del web oficial.</p>
+        </div>
+      </details>
+      <details>
+        <summary>macOS veu el meu lector però l'AutoFirma diu que no n'hi ha cap. Què passa?</summary>
+        <div class="answer">
+          <p>Comprova al Terminal amb «system_profiler SPSmartCardsDataType» que el teu lector apareix sota Readers. Si hi és i l'AutoFirma continua sense veure'l, l'errada no és del lector ni de la targeta, sinó del pont entre el Java que l'AutoFirma inclou i la capa de targetes de macOS, i la solució correspon a l'AutoFirma. DNIe per a Mac no fa servir Java: accedeix al lector amb CryptoTokenKit.</p>
+        </div>
+      </details>
+      <details>
+        <summary>És cert que l'AutoFirma 1.9 podia malmetre el clauer del Mac?</summary>
+        <div class="answer">
+          <p>A macOS 26.4 i 26.4.1, instal·lar o restaurar l'AutoFirma 1.9 o 1.9.1 podia deixar inaccessible el clauer d'inici de sessió; l'antic queda a ~/Library/Keychains amb «rename» afegit al nom. Es va corregir a l'AutoFirma 1.9.2 i a macOS 26.5. Els certificats del DNIe no es perden per això: són al xip de la targeta, no al clauer.</p>
+        </div>
+      </details>
+      <details>
+        <summary>El meu certificat és al clauer però l'AutoFirma no el mostra. Què puc provar?</summary>
+        <div class="answer">
+          <p>A l'AutoFirma 1.8.3 i 1.8.4, marcar el certificat com a sempre de confiança fa que l'aplicació deixi de veure'l: torna'l a la confiança per omissió a la pestanya de confiança del clauer. Per descartar el certificat mateix, «security find-identity -v» al Terminal només llista els que conserven la clau privada i poden signar. Això afecta els certificats de programari; els del DNIe són a la targeta.</p>
         </div>
       </details>
       <details>

@@ -171,6 +171,21 @@
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
+        },
+        {
+          "@type": "Offer",
+          "name": "Prueba gratuita de 3 días",
+          "description": "Prueba gratuita de 3 días con todas las funciones, mediante compra nativa de Apple (In-App Purchase). Al terminar, para seguir usando la app hace falta la suscripción anual o la licencia de por vida.",
+          "price": "0.00",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
+          "eligibleDuration": {
+            "@type": "QuantitativeValue",
+            "value": 3,
+            "unitCode": "DAY"
+          },
+          "category": "free trial"
         }
       ],
       "datePublished": "2026-07-13",
@@ -228,6 +243,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Un Mac con macOS 13 o posterior (Intel o Apple Silicon), un lector de tarjetas USB de contacto, tu DNIe y tu PIN. Nada más: ni Java, ni configuraciones de sistema, ni perfiles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo probarlo antes de pagar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. DNIe para Mac incluye una prueba gratuita de 3 días con todas las funciones: puedes leer tu tarjeta, identificarte en una sede electrónica y firmar un documento antes de decidir. La prueba se gestiona a través de tu cuenta de Apple, igual que las compras (In-App Purchase). Cuando termina, necesitas la suscripción anual (10 €/año) o la licencia de por vida (150 €) para seguir usando la app; el estado de tus compras y suscripciones se consulta y se cambia desde los ajustes de la App Store."
           }
         }
       ]
@@ -287,7 +310,7 @@
           </a>
           <a class="btn btn-ghost" href="#como-funciona">Cómo funciona</a>
         </div>
-        <p class="hero-note">macOS 13+ · lector de tarjetas USB · español, català, euskara, galego</p>
+        <p class="hero-note">3 días de prueba gratis · macOS 13+ · lector de tarjetas USB · español, català, euskara, galego</p>
       </div>
 
       <div class="instrument">
@@ -386,8 +409,8 @@
     <!-- ── pricing ── -->
     <section class="wrap section" id="precio">
       <p class="eyebrow">Precio</p>
-      <h2>Un precio que se entiende.</h2>
-      <p class="section-intro">Dos formas de tener DNIe para Mac, ninguna letra pequeña rara. Compra nativa de Apple (In-App Purchase): sin pagos web ni tarjetas en formularios.</p>
+      <h2>Tres días gratis. Luego, un precio que se entiende.</h2>
+      <p class="section-intro">Pruébalo antes de pagar: <strong>3 días gratis</strong>, con la app completa y con tu propio DNIe. Después, dos formas de tener DNIe para Mac, ninguna letra pequeña rara. Compra nativa de Apple (In-App Purchase): sin pagos web ni tarjetas en formularios.</p>
 
       <div class="plans">
         <div class="plan">
@@ -401,7 +424,7 @@
           <p>Un solo pago y DNIe para Mac es tuyo para siempre, con todas las funciones. Sin renovaciones, sin sorpresas.</p>
         </div>
       </div>
-      <p class="plans-foot">La suscripción anual se renueva automáticamente salvo que la canceles al menos 24&nbsp;horas antes del fin del periodo; se gestiona desde los ajustes de la App&nbsp;Store. «Restaurar compras» está siempre disponible en la app. Condiciones en las <a href="condiciones.html">condiciones de uso</a>.</p>
+      <p class="plans-foot">La prueba gratuita dura 3&nbsp;días e incluye todas las funciones; pasado ese plazo necesitas una de las dos modalidades para seguir usando la app. La suscripción anual se renueva automáticamente salvo que la canceles al menos 24&nbsp;horas antes del fin del periodo; se gestiona desde los ajustes de la App&nbsp;Store. «Restaurar compras» está siempre disponible en la app. Condiciones en las <a href="condiciones.html">condiciones de uso</a>.</p>
     </section>
 
     <!-- ── FAQ ── -->
@@ -465,6 +488,14 @@
             <p>El lector puede ser cualquiera compatible con el estándar <a href="glosario.html#ccid">CCID</a>: macOS los reconoce sin instalar drivers. Asegúrate de que sea <strong>de contacto</strong> —con ranura para el chip—, no solo NFC, y si tu Mac solo tiene puertos USB-C conéctalo con un adaptador directo antes que a través de un hub sin alimentación propia.</p>
           </div>
         </details>
+
+        <details>
+          <summary>¿Puedo probarlo antes de pagar?</summary>
+          <div class="answer">
+            <p>Sí. DNIe para Mac incluye una <strong>prueba gratuita de 3 días</strong> con todas las funciones: tiempo de sobra para leer tu tarjeta, identificarte en una sede y firmar un documento con tu propio lector antes de decidir.</p>
+            <p>La prueba se gestiona a través de tu cuenta de Apple, igual que las compras (In-App Purchase). Cuando termina, necesitas una de las dos modalidades —<a href="#precio">suscripción anual o licencia de por vida</a>— para seguir usando la app; el estado de tus compras y suscripciones puedes consultarlo y cambiarlo en cualquier momento desde los ajustes de la App&nbsp;Store.</p>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -478,7 +509,7 @@
         </a>
       </div>
       <p class="direct">¿Usas Firefox? Además de la versión del App&nbsp;Store habrá una <strong>descarga directa</strong> (firmada y notarizada con Developer&nbsp;ID) que incluye el módulo PKCS#11 para Firefox.</p>
-      <p class="store-note" id="descarga-nota">Ya disponible en el Mac App Store, donde aparece como «DNIe - Firma y autenticación» · macOS 13 o posterior y un lector de tarjetas USB. ¿Alguna duda antes de instalar? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20para%20Mac">Escríbenos</a>.</p>
+      <p class="store-note" id="descarga-nota">Ya disponible en el Mac App Store, donde aparece como «DNIe - Firma y autenticación» · 3 días de prueba gratis · macOS 13 o posterior y un lector de tarjetas USB. ¿Alguna duda antes de instalar? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20para%20Mac">Escríbenos</a>.</p>
     </section>
   </main>
 

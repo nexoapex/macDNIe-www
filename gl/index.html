@@ -171,6 +171,21 @@
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
+        },
+        {
+          "@type": "Offer",
+          "name": "Proba gratuíta de 3 días",
+          "description": "Proba gratuíta de 3 días con todas as funcións, mediante compra nativa de Apple (In-App Purchase). Ao rematar, para seguir usando a app cómpre a subscrición anual ou a licenza de por vida.",
+          "price": "0.00",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
+          "eligibleDuration": {
+            "@type": "QuantitativeValue",
+            "value": 3,
+            "unitCode": "DAY"
+          },
+          "category": "free trial"
         }
       ],
       "datePublished": "2026-07-13",
@@ -228,6 +243,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Un Mac con macOS 13 ou posterior (Intel ou Apple Silicon), un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN. Nada máis: nin Java, nin configuracións de sistema, nin perfís."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Podo probalo antes de pagar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si. DNIe para Mac inclúe unha proba gratuíta de 3 días con todas as funcións: podes ler a túa tarxeta, identificarte nunha sede electrónica e asinar un documento antes de decidir. A proba xestiónase a través da túa conta de Apple, igual que as compras (In-App Purchase). Cando remata, precisas a subscrición anual (10 €/ano) ou a licenza de por vida (150 €) para seguir usando a app; o estado das túas compras e subscricións consúltase e cámbiase desde os axustes da App Store."
           }
         }
       ]
@@ -287,7 +310,7 @@
           </a>
           <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
         </div>
-        <p class="hero-note">macOS 13+ · lector de tarxetas USB · español, català, euskara, galego</p>
+        <p class="hero-note">3 días de proba gratuíta · macOS 13+ · lector de tarxetas USB · español, català, euskara, galego</p>
       </div>
 
       <div class="instrument">
@@ -386,8 +409,8 @@
     <!-- ── pricing ── -->
     <section class="wrap section" id="precio">
       <p class="eyebrow">Prezo</p>
-      <h2>Un prezo que se entende.</h2>
-      <p class="section-intro">Dúas formas de ter DNIe para Mac, ningunha letra pequena rara. Compra nativa de Apple (In-App Purchase): sen pagamentos web nin tarxetas en formularios.</p>
+      <h2>Tres días gratis. Despois, un prezo que se entende.</h2>
+      <p class="section-intro">Próbao antes de pagar: <strong>3 días gratis</strong>, coa app completa e co teu propio DNIe. Despois, dúas formas de ter DNIe para Mac, ningunha letra pequena rara. Compra nativa de Apple (In-App Purchase): sen pagamentos web nin tarxetas en formularios.</p>
 
       <div class="plans">
         <div class="plan">
@@ -401,7 +424,7 @@
           <p>Un só pagamento e DNIe para Mac é teu para sempre, con todas as funcións. Sen renovacións, sen sorpresas.</p>
         </div>
       </div>
-      <p class="plans-foot">A subscrición anual renóvase automaticamente agás que a canceles polo menos 24&nbsp;horas antes do fin do período; xestiónase desde os axustes da App&nbsp;Store. «Restaurar compras» está sempre dispoñible na app. Condicións nas <a href="condicions.html">condicións de uso</a>.</p>
+      <p class="plans-foot">A proba gratuíta dura 3&nbsp;días e inclúe todas as funcións; pasado ese prazo precisas unha das dúas modalidades para seguir usando a app. A subscrición anual renóvase automaticamente agás que a canceles polo menos 24&nbsp;horas antes do fin do período; xestiónase desde os axustes da App&nbsp;Store. «Restaurar compras» está sempre dispoñible na app. Condicións nas <a href="condicions.html">condicións de uso</a>.</p>
     </section>
 
     <!-- ── FAQ ── -->
@@ -465,6 +488,14 @@
             <p>O lector pode ser calquera compatible co estándar <a href="glosario.html#ccid">CCID</a>: macOS recoñéceos sen instalar drivers. Asegúrate de que sexa <strong>de contacto</strong> —con rañura para o chip—, non só NFC, e se o teu Mac só ten portos USB-C conéctao cun adaptador directo antes que a través dun hub sen alimentación propia.</p>
           </div>
         </details>
+
+        <details>
+          <summary>Podo probalo antes de pagar?</summary>
+          <div class="answer">
+            <p>Si. DNIe para Mac inclúe unha <strong>proba gratuíta de 3 días</strong> con todas as funcións: tempo de sobra para ler a túa tarxeta, identificarte nunha sede e asinar un documento co teu propio lector antes de decidir.</p>
+            <p>A proba xestiónase a través da túa conta de Apple, igual que as compras (In-App Purchase). Cando remata, precisas unha das dúas modalidades —<a href="#precio">subscrición anual ou licenza de por vida</a>— para seguir usando a app; o estado das túas compras e subscricións podes consultalo e cambialo en calquera momento desde os axustes da App&nbsp;Store.</p>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -478,7 +509,7 @@
         </a>
       </div>
       <p class="direct">Usas Firefox? Ademais da versión da App&nbsp;Store haberá unha <strong>descarga directa</strong> (asinada e notarizada con Developer&nbsp;ID) que inclúe o módulo PKCS#11 para Firefox.</p>
-      <p class="store-note" id="descarga-nota">Xa dispoñible na Mac App Store, onde aparece como «DNIe - Firma y autenticación» · macOS 13 ou posterior e un lector de tarxetas USB. Algunha dúbida antes de instalalo? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20para%20Mac">Escríbenos</a>.</p>
+      <p class="store-note" id="descarga-nota">Xa dispoñible na Mac App Store, onde aparece como «DNIe - Firma y autenticación» · 3 días de proba gratuíta · macOS 13 ou posterior e un lector de tarxetas USB. Algunha dúbida antes de instalalo? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20para%20Mac">Escríbenos</a>.</p>
     </section>
   </main>
 

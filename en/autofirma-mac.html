@@ -164,6 +164,54 @@
         },
         {
           "@type": "Question",
+          "name": "The browser says \"could not contact AutoFirma\". What does that mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The government site opens an afirma:// link, AutoFirma starts and raises a local server, and the browser connects to it over wss://127.0.0.1 using an SSL certificate the installer generated on your Mac. If that certificate isn't in the keychain or isn't trusted, the browser drops the connection. Try Tools → Restore installation inside AutoFirma first; if that doesn't complete, install AutoFirma_ROOT.cer and autofirma.cer by hand from ~/Library/Application Support/AutoFirma and set both to Always Trust in Keychain Access. Don't look for a fixed port such as 8080: AutoFirma uses dynamic ports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is AutoFirma error SAF_45 on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means AutoFirma couldn't open the socket it uses to talk to the browser. On macOS this is usually because the folder ~/Library/Application Support/AutoFirma was left owned by root after installation. Check the owner with \"ls -ld\" on that folder and hand it back to your user with \"sudo chown -R \\\"$(whoami):staff\\\"\" applied to it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AutoFirma stopped opening after I restarted my Mac. Why?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you installed the new version on top of an older one, the installer can merge both into the same folder in /Applications and leave stale files that break the code signature; macOS notices on restart and blocks the app. Check it with \"codesign -vv /Applications/AutoFirma.app\": if it answers \"a sealed resource is missing or invalid\", delete the app, empty the Trash and reinstall from the official site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "macOS sees my reader but AutoFirma says there are no readers. What's going on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check in Terminal with \"system_profiler SPSmartCardsDataType\" that your reader appears under Readers. If it does and AutoFirma still can't see it, the fault is neither the reader nor the card but the bridge between the Java bundled with AutoFirma and the macOS smart card layer, and the fix belongs to AutoFirma. DNIe for Mac uses no Java: it reaches the reader through CryptoTokenKit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it true that AutoFirma 1.9 could damage the Mac keychain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On macOS 26.4 and 26.4.1, installing or restoring AutoFirma 1.9 or 1.9.1 could leave the login keychain inaccessible; the old one stays in ~/Library/Keychains with \"rename\" added to its name. It was fixed in AutoFirma 1.9.2 and in macOS 26.5. DNIe certificates aren't lost to this: they live on the card's chip, not in the keychain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My certificate is in the keychain but AutoFirma doesn't show it. What should I try?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With AutoFirma 1.8.3 and 1.8.4, marking the certificate as Always Trust in Keychain Access makes the app stop seeing it: set it back to Use System Defaults in the Trust panel. To rule out the certificate itself, \"security find-identity -v\" in Terminal lists only those that still have their private key and can sign. This affects software certificates; DNIe ones are on the card."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Does DNIe for Mac replace AutoFirma?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -259,11 +307,35 @@
     <h3>Your Mac doesn't recognize the card reader</h3>
     <p>Contact readers that follow <a href="dnie-glossary.html#ccid">CCID</a> work on macOS with no drivers to install. Check under <em>Apple menu → About This Mac → More Info → System Report → USB</em>: the reader must appear in the list. If it doesn't, try another port or cable and avoid unpowered hubs. Insert the card chip-first, all the way in.</p>
 
+    <h3>macOS sees the reader but AutoFirma says there is none</h3>
+    <p>Worth separating from the case above: the reader is fine and macOS recognizes it, but the Java runtime bundled inside AutoFirma never reaches it, and the app logs "no card readers detected on the system" or a card-not-present error. To confirm macOS sees it, run <code>system_profiler SPSmartCardsDataType</code> in Terminal: your reader must appear under <em>Readers</em>.</p>
+    <p>If it does and AutoFirma still doesn't see it, the fault is neither your reader nor the card, and no hardware setting will fix it: it belongs to AutoFirma, and the fix belongs to <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a>. DNIe for Mac doesn't go through Java: it talks to the reader through CryptoTokenKit, the macOS smart card layer.</p>
+
     <h3>AutoFirma throws a Java error</h3>
     <p>Current AutoFirma builds for macOS ship their own Java runtime, so reinstalling the current version from the official site usually clears Java errors inherited from an older install that relied on a system Java. DNIe for Mac uses no Java at all — it is a native macOS app.</p>
 
     <h3>AutoFirma won't open on an Apple Silicon Mac (M1, M2, M3)</h3>
     <p>AutoFirma ships in two Mac builds, one for Intel and one for Apple Silicon. Depending on which one you install, macOS may ask for <strong>Rosetta 2</strong> to run Intel-compiled components; if the app never opens, install it from Terminal with <code>softwareupdate --install-rosetta</code> and try again. DNIe for Mac is a universal app: on Apple Silicon it runs natively and needs no Rosetta.</p>
+
+    <h3>The browser launches AutoFirma, then says it can't reach it</h3>
+    <p>This is the most repeated failure after the certificate one. The government site opens an <code>afirma://</code> link, AutoFirma starts in the background and raises a small local server; the browser then has to connect to it over <code>wss://127.0.0.1</code> using an SSL certificate that the AutoFirma installer generates on your Mac and adds to the keychain. If that certificate is missing or untrusted, the browser drops the connection and you get "could not contact AutoFirma" even though the app is open.</p>
+    <p>What works for most people is AutoFirma's own repair function: <em>Tools → Restore installation</em>. If that doesn't complete, install the certificates by hand: open <code>~/Library/Application Support/AutoFirma</code>, double-click <code>AutoFirma_ROOT.cer</code> and <code>autofirma.cer</code>, then in <em>Keychain Access → System → Certificates</em> set both to <em>Always Trust</em> (the second one shows up as "127.0.0.1" or as "localhost", depending on the install). Don't go looking for a fixed port such as 8080: AutoFirma opens dynamic ports and they change on every attempt.</p>
+
+    <h3>AutoFirma reports error SAF_45 ("could not open a socket")</h3>
+    <p>Same scenario, seen from AutoFirma's side: the app starts but can't raise its local server, because it can't read the key store it uses to encrypt that connection. On macOS this has been traced to the installer leaving <code>~/Library/Application Support/AutoFirma</code> owned by <code>root</code>, so your own user can't open it.</p>
+    <p>Check it in Terminal with <code>ls -ld ~/Library/Application\ Support/AutoFirma</code>. If the owner is <code>root</code>, hand it back to your user with <code>sudo chown -R "$(whoami):staff" ~/Library/Application\ Support/AutoFirma</code> and retry the submission. AutoFirma's own log, at <code>~/.afirma/AUTOFIRMA.afirma.log.xml</code>, records the failed socket right before the SAF_45.</p>
+
+    <h3>AutoFirma stops opening after you restart the Mac</h3>
+    <p>This happens when you install a new version on top of an older one. The macOS disk isn't case-sensitive, so <code>AutoFirma.app</code> and <code>Autofirma.app</code> are the same folder and the installer can merge both versions, leaving stale files that don't match the new code signature. It keeps working until you restart; after that macOS refuses it and says the app can't be opened.</p>
+    <p>Check it in Terminal with <code>codesign -vv /Applications/AutoFirma.app</code>: if it answers "a sealed resource is missing or invalid", the bundle is merged. The way out is to drag the app to the Trash, empty it, and install again from the official site without keeping the previous install.</p>
+
+    <h3>AutoFirma 1.9 and 1.9.1 could leave the login keychain unusable</h3>
+    <p>On macOS 26.4 and 26.4.1, installing or restoring those versions could render the login keychain inaccessible: the system starts asking for its password and rejecting it, and after a restart you get a new, empty keychain. The old one stays in <code>~/Library/Keychains</code> with "rename" added to its name, but no longer opens. It was fixed in AutoFirma 1.9.2 and in macOS 26.5, so install 1.9.2 or later, not the earlier ones.</p>
+    <p>What you lose are the stored passwords and any software certificates that lived in that keychain; if you have Time Machine, restoring <code>~/Library/Keychains/login.keychain-db</code> from an earlier backup usually brings them back. DNIe certificates aren't there: they live on the card's chip, so a damaged keychain doesn't take them with it, and they're available again as soon as you plug in the reader with the card in it.</p>
+
+    <h3>The certificate is in the keychain, but AutoFirma doesn't list it</h3>
+    <p>This affects software certificates installed in the keychain — DNIe certificates are on the card, not there. With AutoFirma 1.8.3 and 1.8.4 it was confirmed that marking the certificate as <em>Always Trust</em> in Keychain Access makes the Java shipped with those versions stop seeing it; setting it back to <em>Use System Defaults</em> in the <em>Trust</em> panel brings it back.</p>
+    <p>To tell whether the problem is the certificate or AutoFirma, run <code>security find-identity -v</code> in Terminal: it lists only certificates that still have their private key and can therefore sign. If yours isn't there, it won't sign in any application. DNIe for Mac doesn't handle software certificates such as FNMT ones: it works with the DNIe certificates, which are on the card.</p>
 
     <h3>The DNIe certificate has expired, or the PIN is blocked</h3>
     <p>Then it isn't AutoFirma: no application can sign with an expired certificate or a blocked PIN, and the DNIe has no PUK. Both are fixed in person, free and without an appointment, at a DNIe Update Point (PAD). Step by step in our <a href="dnie-pin-blocked.html">blocked or expired PIN</a> guide.</p>
@@ -327,6 +399,42 @@
         <summary>My Mac doesn't recognize my card reader. Do I need a driver?</summary>
         <div class="answer">
           <p>No: contact readers that follow CCID work on macOS without installing drivers. Check under Apple menu → About This Mac → More Info → System Report → USB that the reader appears in the list. If it doesn't, try another port or cable and avoid unpowered hubs.</p>
+        </div>
+      </details>
+      <details>
+        <summary>The browser says "could not contact AutoFirma". What does that mean?</summary>
+        <div class="answer">
+          <p>The government site opens an afirma:// link, AutoFirma starts and raises a local server, and the browser connects to it over wss://127.0.0.1 using an SSL certificate the installer generated on your Mac. If that certificate isn't in the keychain or isn't trusted, the browser drops the connection. Try Tools → Restore installation inside AutoFirma first; if that doesn't complete, install AutoFirma_ROOT.cer and autofirma.cer by hand from ~/Library/Application Support/AutoFirma and set both to Always Trust in Keychain Access. Don't look for a fixed port such as 8080: AutoFirma uses dynamic ports.</p>
+        </div>
+      </details>
+      <details>
+        <summary>What is AutoFirma error SAF_45 on a Mac?</summary>
+        <div class="answer">
+          <p>It means AutoFirma couldn't open the socket it uses to talk to the browser. On macOS this is usually because the folder ~/Library/Application Support/AutoFirma was left owned by root after installation. Check the owner with "ls -ld" on that folder and hand it back to your user with "sudo chown -R \"$(whoami):staff\"" applied to it.</p>
+        </div>
+      </details>
+      <details>
+        <summary>AutoFirma stopped opening after I restarted my Mac. Why?</summary>
+        <div class="answer">
+          <p>If you installed the new version on top of an older one, the installer can merge both into the same folder in /Applications and leave stale files that break the code signature; macOS notices on restart and blocks the app. Check it with "codesign -vv /Applications/AutoFirma.app": if it answers "a sealed resource is missing or invalid", delete the app, empty the Trash and reinstall from the official site.</p>
+        </div>
+      </details>
+      <details>
+        <summary>macOS sees my reader but AutoFirma says there are no readers. What's going on?</summary>
+        <div class="answer">
+          <p>Check in Terminal with "system_profiler SPSmartCardsDataType" that your reader appears under Readers. If it does and AutoFirma still can't see it, the fault is neither the reader nor the card but the bridge between the Java bundled with AutoFirma and the macOS smart card layer, and the fix belongs to AutoFirma. DNIe for Mac uses no Java: it reaches the reader through CryptoTokenKit.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Is it true that AutoFirma 1.9 could damage the Mac keychain?</summary>
+        <div class="answer">
+          <p>On macOS 26.4 and 26.4.1, installing or restoring AutoFirma 1.9 or 1.9.1 could leave the login keychain inaccessible; the old one stays in ~/Library/Keychains with "rename" added to its name. It was fixed in AutoFirma 1.9.2 and in macOS 26.5. DNIe certificates aren't lost to this: they live on the card's chip, not in the keychain.</p>
+        </div>
+      </details>
+      <details>
+        <summary>My certificate is in the keychain but AutoFirma doesn't show it. What should I try?</summary>
+        <div class="answer">
+          <p>With AutoFirma 1.8.3 and 1.8.4, marking the certificate as Always Trust in Keychain Access makes the app stop seeing it: set it back to Use System Defaults in the Trust panel. To rule out the certificate itself, "security find-identity -v" in Terminal lists only those that still have their private key and can sign. This affects software certificates; DNIe ones are on the card.</p>
         </div>
       </details>
       <details>

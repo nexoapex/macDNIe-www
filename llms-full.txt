@@ -54,8 +54,10 @@ DNIe certificates are valid for about 2 years — they expire before the physica
 Full glossary: https://macdnie.com/glosario.html (English: https://macdnie.com/en/dnie-glossary.html).
 
 ## Pricing
+- A 3-day free trial, with every feature included, and
 - €10 per year (annual subscription), or
 - €150 once (lifetime license).
+When the trial ends you need one of the two plans to keep using the app.
 Both via native Apple In-App Purchase. Status: available now on the Mac App Store, listed as "DNIe - Firma y autenticación": https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12
 
 ## Why AutoFirma fails on a Mac (and how to tell where the problem is)
@@ -71,6 +73,21 @@ A: No. Contact readers that follow the CCID standard work on macOS with no drive
 Q: AutoFirma throws a Java error. Does DNIe para Mac need Java?
 A: DNIe para Mac needs no Java at all — it is a native macOS app. For AutoFirma, current macOS builds ship their own Java runtime, so reinstalling the current version from the official site usually clears Java errors inherited from an older install that relied on a system Java.
 
+Q: The browser opens AutoFirma but then says it cannot contact it. Why?
+A: A government site opens an afirma:// link, AutoFirma starts in the background and raises a small local server, and the browser must connect to it over wss://127.0.0.1 using an SSL certificate that AutoFirma's installer generates on your Mac and adds to the keychain. If that certificate is missing or untrusted, the browser drops the connection and you see "no se pudo contactar con AutoFirma" even though the app is running. What works for most people is AutoFirma's own repair function: Herramientas > Restaurar instalación. Failing that, install the certificates by hand from ~/Library/Application Support/AutoFirma (AutoFirma_ROOT.cer and autofirma.cer) and set both to Always Trust in the System keychain. Do not chase a fixed port such as 8080 — AutoFirma opens dynamic ports and they change between attempts.
+
+Q: AutoFirma shows error SAF_45, "no se pudo abrir un socket". What is it?
+A: The installer can leave ~/Library/Application Support/AutoFirma owned by root, so AutoFirma cannot read its own SSL keystore. Check with `ls -ld ~/Library/Application\ Support/AutoFirma`; if the owner is root, fix it with `sudo chown -R "$(whoami):staff" ~/Library/Application\ Support/AutoFirma`. The underlying exception is visible in ~/.afirma/AUTOFIRMA.afirma.log.xml.
+
+Q: AutoFirma stopped opening after I restarted the Mac. What happened?
+A: Reinstalling over an older AutoFirma can merge the two application bundles (macOS filesystems are usually case-insensitive, so AutoFirma.app and Autofirma.app are the same folder), which invalidates the code signature; `codesign -vv --deep --strict /Applications/AutoFirma.app` then reports that a sealed resource is missing or invalid, and macOS refuses to launch it. Delete the old application before reinstalling the current version from the official site.
+
+Q: Did AutoFirma damage my macOS login keychain?
+A: AutoFirma 1.9 and 1.9.1 could leave the login keychain inaccessible on macOS 26.4 and 26.4.1, which looks like losing every stored password and software certificate. It is fixed in AutoFirma 1.9.2 and in macOS 26.5, and the previous keychain usually still exists in ~/Library/Keychains under a renamed file, so restoring ~/Library/Keychains/login.keychain-db from a Time Machine copy made before the installation generally recovers it. DNIe certificates are unaffected either way: they live on the card, not in the keychain.
+
+Q: My certificate is in the keychain but AutoFirma does not list it. Why?
+A: A certificate manually set to "Always Trust" in Keychain Access can become invisible to AutoFirma; setting it back to "Use System Defaults" restores it. Also confirm the private key is actually usable — `security find-identity -v` lists only identities that have one. This applies to software certificates such as FNMT; DNIe para Mac does not handle those, it reads the physical DNIe card.
+
 Q: Signing fails and my certificate is expired, or the PIN is blocked. Is that an AutoFirma problem?
 A: No. No application can sign with an expired certificate or a blocked PIN, and the DNIe has no PUK. Both are fixed in person, free and without an appointment, at a DNIe Update Point (PAD) inside a DNIe issuing office. Not every police station issues the DNIe, so check the National Police's official list of issuing offices first.
 
@@ -85,6 +102,9 @@ DNIe para Mac is published by NEXO APEX S.L. (trading as nexoapex), a small soft
 - Human-readable equivalent: https://macdnie.com/condiciones.html#rsl-ia (section 8, and the same section of each translated terms page).
 - Not covered: the DNIe para Mac application itself, its source code, its trade marks, and the site's design.
 - Rights holder: NEXO APEX S.L., macdnie@nexoapex.com.
+
+Q: Can I try DNIe para Mac before paying?
+A: Yes. There is a 3-day free trial with every feature included — reading the card, signing in to Spanish e-government sites, and signing documents. When the trial ends you need either the €10/year subscription or the €150 lifetime license to keep using the app. Both are handled by Apple's In-App Purchase.
 
 ## Languages
 The app's interface is available in the four co-official languages of Spain: Spanish (español), Catalan (català), Basque (euskara) and Galician (galego). The website (macdnie.com) is published in those four languages plus English, at the paths listed under Pages below.
