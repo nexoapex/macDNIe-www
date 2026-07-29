@@ -29,8 +29,8 @@
   </g>
   <!-- wordmark + tagline -->
   <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-    <text x="330" y="240" font-size="104" font-weight="bold" letter-spacing="-3" fill="#e8e5da">mac<tspan fill="#d7a637">DNIe</tspan></text>
-    <text x="334" y="308" font-size="34" fill="#9a9c9f">Tu DNIe y tu Mac, por fin se entienden.</text>
+    <text x="330" y="238" font-size="86" font-weight="bold" letter-spacing="-2.5" fill="#e8e5da"><tspan fill="#d7a637">DNIe</tspan> para Mac</text>
+    <text x="333" y="304" font-size="34" fill="#9a9c9f">Tu DNIe y tu Mac, por fin se entienden.</text>
   </g>
   <!-- transcript strip -->
   <g font-family="Menlo, Courier New, monospace" font-size="24" fill="#9a9c9f">
