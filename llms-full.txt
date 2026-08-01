@@ -91,6 +91,14 @@ A: A certificate manually set to "Always Trust" in Keychain Access can become in
 Q: Signing fails and my certificate is expired, or the PIN is blocked. Is that an AutoFirma problem?
 A: No. No application can sign with an expired certificate or a blocked PIN, and the DNIe has no PUK. Both are fixed in person, free and without an appointment, at a DNIe Update Point (PAD) inside a DNIe issuing office. Not every police station issues the DNIe, so check the National Police's official list of issuing offices first.
 
+## Card readers on a Mac (which reader, and how to check it)
+The DNIe is a contact card, so a Mac needs a physical USB reader; NFC is not an option even on DNIe 3.0/4.0, because Macs do not expose an NFC reader to applications.
+No driver is required. Since macOS 10.15, macOS natively supports any USB CCID-class ("Chip Card Interface Device") reader through CryptoTokenKit, per Apple: https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web
+How to tell a reader will work before buying it: look for CCID, for ISO 7816 (the contact-card standard the DNIe follows), or for PC/SC. A "macOS compatible" label decides nothing; a mandatory vendor driver is a warning sign, because a CCID reader does not need one. A basic contact reader complies exactly as well as an expensive one.
+How to check a reader you already own: System Information > USB (hold Option and choose Apple menu > System Information), or `system_profiler SPUSBDataType` in the Terminal. If it appears there, the Mac sees the hardware.
+Common causes when it still does not work, in order: an unpowered USB-C hub or a monitor acting as one (desktop readers draw more current than expected — Apple flags this for desktop CCID readers); the card not seated chip-up and fully home; a blocked PIN or expired certificates, which is by far the most frequent cause; or AutoFirma failing rather than the system.
+Full guide: https://macdnie.com/lector-dnie-mac.html (English: https://macdnie.com/en/dnie-card-reader-mac.html)
+
 ## Who publishes DNIe para Mac
 DNIe para Mac is published by NEXO APEX S.L. (trading as nexoapex), a small software studio registered in Spain — tax ID B55467146, Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta, 43700 El Vendrell, Tarragona. It is run by David Pelayo (https://x.com/pelayocodes). Contact: macdnie@nexoapex.com, data protection rgpd@nexoapex.com, phone +34 659 696 741. The studio describes what it does as building small, focused, privacy-respecting products, and also publishes Anonymize my ID (https://anonymizemyid.com/), which masks identity documents on-device. The studio is independent: it is not affiliated with, endorsed by or sponsored by the Dirección General de la Policía, Spain's Ministry of the Interior or the Government of Spain, and it neither issues certificates nor provides trust services. About page: https://macdnie.com/quienes-somos.html (English: https://macdnie.com/en/about.html).
 
@@ -136,6 +144,7 @@ Each page is published in es (language of record), en, ca, eu, gl.
 - Terms of use: https://macdnie.com/condiciones.html · https://macdnie.com/en/terms.html · https://macdnie.com/ca/condicions.html · https://macdnie.com/eu/erabilera-baldintzak.html · https://macdnie.com/gl/condicions.html
 - Blocked PIN / expired certificate guide: https://macdnie.com/pin-bloqueado.html · https://macdnie.com/en/dnie-pin-blocked.html · https://macdnie.com/ca/pin-bloquejat.html · https://macdnie.com/eu/pin-blokeatua.html · https://macdnie.com/gl/pin-bloqueado.html
 - AutoFirma on Mac: https://macdnie.com/autofirma-mac.html · https://macdnie.com/en/autofirma-mac.html · https://macdnie.com/ca/autofirma-mac.html · https://macdnie.com/eu/autofirma-mac.html · https://macdnie.com/gl/autofirma-mac.html
+- Card readers on a Mac: https://macdnie.com/lector-dnie-mac.html · https://macdnie.com/en/dnie-card-reader-mac.html · https://macdnie.com/ca/lector-dnie-mac.html · https://macdnie.com/eu/dnie-irakurgailua-mac.html · https://macdnie.com/gl/lector-dnie-mac.html
 - Glossary: https://macdnie.com/glosario.html · https://macdnie.com/en/dnie-glossary.html · https://macdnie.com/ca/glossari.html · https://macdnie.com/eu/glosarioa.html · https://macdnie.com/gl/glosario.html
 
 ## Contact
