@@ -28,6 +28,7 @@ www/
 ├── condiciones.html      Spanish terms of use
 ├── 404.html              not-found page (bilingual, root-absolute links, noindex)
 ├── quienes-somos.html    who is behind it: NEXO APEX S.L., David Pelayo, principles
+├── lector-dnie-mac.html  which USB card readers work on a Mac, and how to check
 ├── en/
 │   ├── index.html        English home
 │   ├── about.html        English about page
@@ -45,7 +46,15 @@ www/
 ├── license.xml           RSL 1.0 licence (AI use permitted, attribution required)
 ├── sitemap.xml           35 URLs, each with es/en/ca/eu/gl + x-default alternates
 └── scripts/
-    └── check-links.py    internal link + anchor + tag-structure checker (stdlib only)
+    ├── check-links.py    internal link + anchor + tag-structure checker (stdlib only)
+    ├── audit.py          SEO/GEO audit: titles, descriptions, canonicals, the full
+    │                     hreflang set + reciprocity, headings, JSON-LD required
+    │                     properties, sitemap-to-page correspondence both ways,
+    │                     extensionless internal links. --external HEADs off-site
+    │                     URLs. Stdlib only; exits non-zero on any issue.
+    └── a11y.py           structural a11y in real Chromium at 390px: lang, landmarks,
+                          skip link, h1, overflow, table headers, form labels,
+                          WCAG 2.2 target size, contrast. Needs Playwright.
 ```
 
 ## The five-language content-parity rule
@@ -62,11 +71,19 @@ same commit**, and every page must keep its counterparts wired in three places:
 (`#descargar` ↔ `#download`, `#funciones` ↔ `#features`, `#como-funciona` ↔
 `#how-it-works`, `#precio` ↔ `#pricing`); `#faq` is shared.
 
-After any edit, run the checker from `www/`:
+After any edit, run all three checkers from `www/`:
 
 ```sh
-python3 scripts/check-links.py
+python3 scripts/check-links.py     # internal links, anchors, tag balance
+python3 scripts/audit.py           # SEO/GEO; exits non-zero on any issue
+python3 scripts/audit.py --external  # ...plus HEAD every off-site URL (network)
+python3 scripts/a11y.py            # real-browser a11y (needs Playwright)
 ```
+
+`audit.py` is the one that catches a new page drifting from the parity rule:
+it fails if any page is missing a language from its `hreflang` set, if the set
+is not reciprocal, if a canonical does not match the page's own URL, or if the
+sitemap and the set of real pages disagree in either direction.
 
 It verifies every internal href/src resolves, every `#anchor` exists in its
 target document, and that tags balance; it also prints the external URLs so
@@ -118,11 +135,11 @@ Do not add capability claims that are not shipped.
   was removed rather than keep pointing at `og.png` (a marketing card, not a UI
   capture) — restore it once real screenshots exist. A 90-second demo on YouTube
   is the single biggest AI-citation signal currently at zero.
-- **Host-level (not in this repo)**: the host serves every page at both
-  `/page.html` and `/page` (200 on both, canonicals point at `.html`), and
-  `http://www` reaches the canonical URL in two hops instead of one. The five
-  `/<lang>/index.html` duplicates are handled in `_redirects`; the extensionless
-  aliases would need the host's pretty-URL behaviour turned off.
+- **Host-level (not in this repo)**: `http://www` still reaches the canonical
+  URL in two hops, because Netlify forces HTTPS on the same host before any
+  custom redirect runs — not fixable from this repo. The extensionless-alias
+  duplication is **resolved**: `/privacidad` now 301s to `/privacidad.html`
+  rather than both returning 200.
 - **Privacy-policy URL in App Store Connect**: `docs/app-store.md` references
   `https://nexoapex.com/macDNIe/privacidad`; once macdnie.com is live, prefer
   `https://macdnie.com/privacidad.html` and update `LINK_PRIVACY` in
