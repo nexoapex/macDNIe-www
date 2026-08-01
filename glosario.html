@@ -65,7 +65,9 @@
         "@type": "Person",
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo",
-        "sameAs": ["https://x.com/pelayocodes"]
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
       },
       "logo": {
         "@type": "ImageObject",
@@ -77,7 +79,10 @@
         "@type": "ContactPoint",
         "email": "macdnie@nexoapex.com",
         "contactType": "customer support",
-        "availableLanguage": ["es", "en"]
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
       },
       "sameAs": [
         "https://nexoapex.com"
@@ -110,6 +115,38 @@
         "name": "David Pelayo"
       },
       "description": "Definiciones claras de los términos técnicos del DNIe y la firma electrónica: formatos de firma, estándares de tarjeta y conceptos de la Administración española.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Electronic signature",
+          "sameAs": "https://en.wikipedia.org/wiki/Electronic_signature"
+        },
+        {
+          "@type": "Thing",
+          "name": "Smart card",
+          "sameAs": "https://en.wikipedia.org/wiki/Smart_card"
+        },
+        {
+          "@type": "Thing",
+          "name": "macOS",
+          "sameAs": "https://en.wikipedia.org/wiki/MacOS"
+        },
+        {
+          "@type": "Thing",
+          "name": "Public key certificate",
+          "sameAs": "https://en.wikipedia.org/wiki/Public_key_certificate"
+        },
+        {
+          "@type": "Thing",
+          "name": "Card reader",
+          "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
+        }
+      ],
       "datePublished": "2026-07-20",
       "dateModified": "2026-07-28",
       "license": "https://macdnie.com/license.xml"
@@ -117,8 +154,18 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://macdnie.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Glosario", "item": "https://macdnie.com/glosario.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://macdnie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Glosario",
+          "item": "https://macdnie.com/glosario.html"
+        }
       ]
     },
     {
@@ -127,28 +174,113 @@
       "name": "Glosario del DNIe y la firma electrónica",
       "inLanguage": "es",
       "hasDefinedTerm": [
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#dnie", "name": "DNIe", "description": "Documento Nacional de Identidad electrónico, expedido por la Dirección General de la Policía. Es una tarjeta con un chip criptográfico que contiene la filiación del titular, su fotografía y certificados digitales." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#certificado", "name": "Certificado digital", "description": "Fichero criptográfico, emitido por una autoridad de certificación, que vincula una clave pública a una identidad. El DNIe incluye certificados de autenticación y de firma; caducan cada ~2 años." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#pin-puk", "name": "PIN y PUK", "description": "El PIN es el código que desbloquea el chip del DNIe para usarlo. A diferencia de una tarjeta SIM, el DNIe no tiene PUK: si el PIN se bloquea tras 3 intentos fallidos, solo se restablece en persona en un PAD." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#pades", "name": "PAdES", "description": "PDF Advanced Electronic Signatures. Estándar europeo (ETSI EN 319 142) para firmar electrónicamente archivos PDF conservando su formato." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#cades", "name": "CAdES", "description": "CMS Advanced Electronic Signatures. Estándar europeo (ETSI EN 319 122) para firma electrónica de cualquier tipo de archivo, no solo PDF, empaquetando la firma junto al documento." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#xades", "name": "XAdES", "description": "XML Advanced Electronic Signatures. Estándar europeo (ETSI EN 319 132) para firma electrónica de documentos XML, muy usado en trámites y facturación electrónica." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#rfc3161", "name": "Sello de tiempo (RFC 3161)", "description": "Prueba criptográfica, emitida por una Autoridad de Sellado de Tiempo (TSA), de que un documento existía en un instante concreto. Solo se envía el hash del documento, nunca su contenido." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#ocsp", "name": "OCSP", "description": "Online Certificate Status Protocol. Protocolo para comprobar en tiempo real si un certificado digital ha sido revocado, sin descargar listas completas de revocación." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#pkcs11", "name": "PKCS#11", "description": "Estándar criptográfico que define una interfaz común para que aplicaciones (como navegadores) accedan a tarjetas inteligentes y tokens criptográficos. Firefox en macOS lo usa para reconocer certificados de tarjeta." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#pkcs15", "name": "PKCS#15", "description": "Estándar que define cómo se organizan y almacenan certificados, claves y datos dentro del chip de una tarjeta inteligente como el DNIe, para que cualquier lector compatible sepa interpretarlos." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#cwa14890", "name": "CWA 14890", "description": "Especificación europea (CEN Workshop Agreement) que define el canal seguro cifrado entre una tarjeta como el DNIe y la aplicación que la lee, protegiendo el PIN y los datos en tránsito." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#iso7816", "name": "ISO/IEC 7816-4", "description": "Estándar internacional que define los comandos (APDU) con los que un lector se comunica con el chip de una tarjeta inteligente de contacto, como el DNIe." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#ccid", "name": "CCID", "description": "Chip/Smart Card Interface Device. Clase estándar de dispositivo USB para lectores de tarjetas inteligentes, reconocida de forma nativa por macOS sin controladores adicionales." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#cryptotokenkit", "name": "CryptoTokenKit", "description": "Framework de macOS que permite a Safari, Chrome y Edge reconocer de forma nativa los certificados de una tarjeta inteligente, mostrándolos en el propio diálogo del navegador." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#pad", "name": "PAD (Punto de Actualización del DNIe)", "description": "Quiosco de autoservicio en las Oficinas de Expedición del DNIe (comisarías) para desbloquear el PIN o renovar certificados caducados, verificando la identidad con huella dactilar, sin cita previa." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#sede", "name": "Sede electrónica", "description": "Dirección de Internet de un organismo público (Agencia Tributaria, Seguridad Social, DGT...) a través de la cual pueden realizarse trámites administrativos con validez legal, normalmente exigiendo identificación con certificado digital." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/glosario.html#autofirma", "name": "AutoFirma", "description": "Aplicación oficial de firma electrónica distribuida gratuitamente por el Gobierno de España, que muchas sedes electrónicas invocan directamente desde el navegador para firmar un trámite." }
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#dnie",
+          "name": "DNIe",
+          "description": "Documento Nacional de Identidad electrónico, expedido por la Dirección General de la Policía. Es una tarjeta con un chip criptográfico que contiene la filiación del titular, su fotografía y certificados digitales."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#certificado",
+          "name": "Certificado digital",
+          "description": "Fichero criptográfico, emitido por una autoridad de certificación, que vincula una clave pública a una identidad. El DNIe incluye certificados de autenticación y de firma; caducan cada ~2 años."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#pin-puk",
+          "name": "PIN y PUK",
+          "description": "El PIN es el código que desbloquea el chip del DNIe para usarlo. A diferencia de una tarjeta SIM, el DNIe no tiene PUK: si el PIN se bloquea tras 3 intentos fallidos, solo se restablece en persona en un PAD."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#pades",
+          "name": "PAdES",
+          "description": "PDF Advanced Electronic Signatures. Estándar europeo (ETSI EN 319 142) para firmar electrónicamente archivos PDF conservando su formato."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#cades",
+          "name": "CAdES",
+          "description": "CMS Advanced Electronic Signatures. Estándar europeo (ETSI EN 319 122) para firma electrónica de cualquier tipo de archivo, no solo PDF, empaquetando la firma junto al documento."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#xades",
+          "name": "XAdES",
+          "description": "XML Advanced Electronic Signatures. Estándar europeo (ETSI EN 319 132) para firma electrónica de documentos XML, muy usado en trámites y facturación electrónica."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#rfc3161",
+          "name": "Sello de tiempo (RFC 3161)",
+          "description": "Prueba criptográfica, emitida por una Autoridad de Sellado de Tiempo (TSA), de que un documento existía en un instante concreto. Solo se envía el hash del documento, nunca su contenido."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#ocsp",
+          "name": "OCSP",
+          "description": "Online Certificate Status Protocol. Protocolo para comprobar en tiempo real si un certificado digital ha sido revocado, sin descargar listas completas de revocación."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#pkcs11",
+          "name": "PKCS#11",
+          "description": "Estándar criptográfico que define una interfaz común para que aplicaciones (como navegadores) accedan a tarjetas inteligentes y tokens criptográficos. Firefox en macOS lo usa para reconocer certificados de tarjeta."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#pkcs15",
+          "name": "PKCS#15",
+          "description": "Estándar que define cómo se organizan y almacenan certificados, claves y datos dentro del chip de una tarjeta inteligente como el DNIe, para que cualquier lector compatible sepa interpretarlos."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#cwa14890",
+          "name": "CWA 14890",
+          "description": "Especificación europea (CEN Workshop Agreement) que define el canal seguro cifrado entre una tarjeta como el DNIe y la aplicación que la lee, protegiendo el PIN y los datos en tránsito."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#iso7816",
+          "name": "ISO/IEC 7816-4",
+          "description": "Estándar internacional que define los comandos (APDU) con los que un lector se comunica con el chip de una tarjeta inteligente de contacto, como el DNIe."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#ccid",
+          "name": "CCID",
+          "description": "Chip/Smart Card Interface Device. Clase estándar de dispositivo USB para lectores de tarjetas inteligentes, reconocida de forma nativa por macOS sin controladores adicionales."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#cryptotokenkit",
+          "name": "CryptoTokenKit",
+          "description": "Framework de macOS que permite a Safari, Chrome y Edge reconocer de forma nativa los certificados de una tarjeta inteligente, mostrándolos en el propio diálogo del navegador."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#pad",
+          "name": "PAD (Punto de Actualización del DNIe)",
+          "description": "Quiosco de autoservicio en las Oficinas de Expedición del DNIe (comisarías) para desbloquear el PIN o renovar certificados caducados, verificando la identidad con huella dactilar, sin cita previa."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#sede",
+          "name": "Sede electrónica",
+          "description": "Dirección de Internet de un organismo público (Agencia Tributaria, Seguridad Social, DGT...) a través de la cual pueden realizarse trámites administrativos con validez legal, normalmente exigiendo identificación con certificado digital."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#autofirma",
+          "name": "AutoFirma",
+          "description": "Aplicación oficial de firma electrónica distribuida gratuitamente por el Gobierno de España, que muchas sedes electrónicas invocan directamente desde el navegador para firmar un trámite."
+        }
       ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>

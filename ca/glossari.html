@@ -65,7 +65,9 @@
         "@type": "Person",
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo",
-        "sameAs": ["https://x.com/pelayocodes"]
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
       },
       "logo": {
         "@type": "ImageObject",
@@ -77,7 +79,10 @@
         "@type": "ContactPoint",
         "email": "macdnie@nexoapex.com",
         "contactType": "customer support",
-        "availableLanguage": ["es", "en"]
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
       },
       "sameAs": [
         "https://nexoapex.com"
@@ -110,14 +115,56 @@
         "name": "David Pelayo"
       },
       "description": "Definicions clares dels termes tècnics del DNIe i la signatura electrònica: formats de signatura, estàndards de targeta i conceptes de l'Administració espanyola.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Electronic signature",
+          "sameAs": "https://en.wikipedia.org/wiki/Electronic_signature"
+        },
+        {
+          "@type": "Thing",
+          "name": "Smart card",
+          "sameAs": "https://en.wikipedia.org/wiki/Smart_card"
+        },
+        {
+          "@type": "Thing",
+          "name": "macOS",
+          "sameAs": "https://en.wikipedia.org/wiki/MacOS"
+        },
+        {
+          "@type": "Thing",
+          "name": "Public key certificate",
+          "sameAs": "https://en.wikipedia.org/wiki/Public_key_certificate"
+        },
+        {
+          "@type": "Thing",
+          "name": "Card reader",
+          "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
+        }
+      ],
       "datePublished": "2026-07-20",
       "dateModified": "2026-07-28"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inici", "item": "https://macdnie.com/ca/" },
-        { "@type": "ListItem", "position": 2, "name": "Glossari", "item": "https://macdnie.com/ca/glossari.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inici",
+          "item": "https://macdnie.com/ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Glossari",
+          "item": "https://macdnie.com/ca/glossari.html"
+        }
       ]
     },
     {
@@ -129,28 +176,113 @@
       "dateModified": "2026-07-28",
       "license": "https://macdnie.com/license.xml",
       "hasDefinedTerm": [
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#dnie", "name": "DNIe", "description": "Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. És una targeta amb un xip criptogràfic que conté la filiació del titular, la seva fotografia i certificats digitals." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#certificado", "name": "Certificat digital", "description": "Fitxer criptogràfic, emès per una autoritat de certificació, que vincula una clau pública a una identitat. El DNIe inclou certificats d'autenticació i de signatura; caduquen cada ~2 anys." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#pin-puk", "name": "PIN i PUK", "description": "El PIN és el codi que desbloqueja el xip del DNIe per utilitzar-lo. A diferència d'una targeta SIM, el DNIe no té PUK: si el PIN es bloqueja després de 3 intents fallits, només es restableix en persona en un PAD." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#pades", "name": "PAdES", "description": "PDF Advanced Electronic Signatures. Estàndard europeu (ETSI EN 319 142) per signar electrònicament fitxers PDF conservant-ne el format." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#cades", "name": "CAdES", "description": "CMS Advanced Electronic Signatures. Estàndard europeu (ETSI EN 319 122) per a la signatura electrònica de qualsevol tipus de fitxer, no només PDF, empaquetant la signatura juntament amb el document." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#xades", "name": "XAdES", "description": "XML Advanced Electronic Signatures. Estàndard europeu (ETSI EN 319 132) per a la signatura electrònica de documents XML, molt utilitzat en tràmits i facturació electrònica." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#rfc3161", "name": "Segell de temps (RFC 3161)", "description": "Prova criptogràfica, emesa per una Autoritat de Segellat de Temps (TSA), que demostra que un document existia en un instant concret. Només s'envia el hash del document, mai el seu contingut." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#ocsp", "name": "OCSP", "description": "Online Certificate Status Protocol. Protocol per comprovar en temps real si un certificat digital ha estat revocat, sense descarregar llistes completes de revocació." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#pkcs11", "name": "PKCS#11", "description": "Estàndard criptogràfic que defineix una interfície comuna perquè les aplicacions (com els navegadors) accedeixin a targetes intel·ligents i tokens criptogràfics. Firefox a macOS l'utilitza per reconèixer certificats de targeta." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#pkcs15", "name": "PKCS#15", "description": "Estàndard que defineix com s'organitzen i s'emmagatzemen certificats, claus i dades dins del xip d'una targeta intel·ligent com el DNIe, perquè qualsevol lector compatible els sàpiga interpretar." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#cwa14890", "name": "CWA 14890", "description": "Especificació europea (CEN Workshop Agreement) que defineix el canal segur xifrat entre una targeta com el DNIe i l'aplicació que la llegeix, protegint el PIN i les dades en trànsit." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#iso7816", "name": "ISO/IEC 7816-4", "description": "Estàndard internacional que defineix les ordres (APDU) amb què un lector es comunica amb el xip d'una targeta intel·ligent de contacte, com el DNIe." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#ccid", "name": "CCID", "description": "Chip/Smart Card Interface Device. Classe estàndard de dispositiu USB per a lectors de targetes intel·ligents, reconeguda de forma nativa per macOS sense controladors addicionals." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#cryptotokenkit", "name": "CryptoTokenKit", "description": "Framework de macOS que permet a Safari, Chrome i Edge reconèixer de manera nativa els certificats d'una targeta intel·ligent, mostrant-los al mateix diàleg del navegador." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#pad", "name": "PAD (Punt d'Actualització del DNIe)", "description": "Quiosc d'autoservei a les Oficinas de Expedición del DNIe (comissaries) per desbloquejar el PIN o renovar certificats caducats, verificant la identitat amb empremta dactilar, sense cita prèvia." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#sede", "name": "Seu electrònica", "description": "Adreça d'Internet d'un organisme públic (Agencia Tributaria, Seguridad Social, DGT...) a través de la qual es poden fer tràmits administratius amb validesa legal, normalment exigint identificació amb certificat digital." },
-        { "@type": "DefinedTerm", "@id": "https://macdnie.com/ca/glossari.html#autofirma", "name": "AutoFirma", "description": "Aplicació oficial de signatura electrònica distribuïda gratuïtament pel Gobierno de España, que moltes seus electròniques invoquen directament des del navegador per signar un tràmit." }
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#dnie",
+          "name": "DNIe",
+          "description": "Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. És una targeta amb un xip criptogràfic que conté la filiació del titular, la seva fotografia i certificats digitals."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#certificado",
+          "name": "Certificat digital",
+          "description": "Fitxer criptogràfic, emès per una autoritat de certificació, que vincula una clau pública a una identitat. El DNIe inclou certificats d'autenticació i de signatura; caduquen cada ~2 anys."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#pin-puk",
+          "name": "PIN i PUK",
+          "description": "El PIN és el codi que desbloqueja el xip del DNIe per utilitzar-lo. A diferència d'una targeta SIM, el DNIe no té PUK: si el PIN es bloqueja després de 3 intents fallits, només es restableix en persona en un PAD."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#pades",
+          "name": "PAdES",
+          "description": "PDF Advanced Electronic Signatures. Estàndard europeu (ETSI EN 319 142) per signar electrònicament fitxers PDF conservant-ne el format."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#cades",
+          "name": "CAdES",
+          "description": "CMS Advanced Electronic Signatures. Estàndard europeu (ETSI EN 319 122) per a la signatura electrònica de qualsevol tipus de fitxer, no només PDF, empaquetant la signatura juntament amb el document."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#xades",
+          "name": "XAdES",
+          "description": "XML Advanced Electronic Signatures. Estàndard europeu (ETSI EN 319 132) per a la signatura electrònica de documents XML, molt utilitzat en tràmits i facturació electrònica."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#rfc3161",
+          "name": "Segell de temps (RFC 3161)",
+          "description": "Prova criptogràfica, emesa per una Autoritat de Segellat de Temps (TSA), que demostra que un document existia en un instant concret. Només s'envia el hash del document, mai el seu contingut."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#ocsp",
+          "name": "OCSP",
+          "description": "Online Certificate Status Protocol. Protocol per comprovar en temps real si un certificat digital ha estat revocat, sense descarregar llistes completes de revocació."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#pkcs11",
+          "name": "PKCS#11",
+          "description": "Estàndard criptogràfic que defineix una interfície comuna perquè les aplicacions (com els navegadors) accedeixin a targetes intel·ligents i tokens criptogràfics. Firefox a macOS l'utilitza per reconèixer certificats de targeta."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#pkcs15",
+          "name": "PKCS#15",
+          "description": "Estàndard que defineix com s'organitzen i s'emmagatzemen certificats, claus i dades dins del xip d'una targeta intel·ligent com el DNIe, perquè qualsevol lector compatible els sàpiga interpretar."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#cwa14890",
+          "name": "CWA 14890",
+          "description": "Especificació europea (CEN Workshop Agreement) que defineix el canal segur xifrat entre una targeta com el DNIe i l'aplicació que la llegeix, protegint el PIN i les dades en trànsit."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#iso7816",
+          "name": "ISO/IEC 7816-4",
+          "description": "Estàndard internacional que defineix les ordres (APDU) amb què un lector es comunica amb el xip d'una targeta intel·ligent de contacte, com el DNIe."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#ccid",
+          "name": "CCID",
+          "description": "Chip/Smart Card Interface Device. Classe estàndard de dispositiu USB per a lectors de targetes intel·ligents, reconeguda de forma nativa per macOS sense controladors addicionals."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#cryptotokenkit",
+          "name": "CryptoTokenKit",
+          "description": "Framework de macOS que permet a Safari, Chrome i Edge reconèixer de manera nativa els certificats d'una targeta intel·ligent, mostrant-los al mateix diàleg del navegador."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#pad",
+          "name": "PAD (Punt d'Actualització del DNIe)",
+          "description": "Quiosc d'autoservei a les Oficinas de Expedición del DNIe (comissaries) per desbloquejar el PIN o renovar certificats caducats, verificant la identitat amb empremta dactilar, sense cita prèvia."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#sede",
+          "name": "Seu electrònica",
+          "description": "Adreça d'Internet d'un organisme públic (Agencia Tributaria, Seguridad Social, DGT...) a través de la qual es poden fer tràmits administratius amb validesa legal, normalment exigint identificació amb certificat digital."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#autofirma",
+          "name": "AutoFirma",
+          "description": "Aplicació oficial de signatura electrònica distribuïda gratuïtament pel Gobierno de España, que moltes seus electròniques invoquen directament des del navegador per signar un tràmit."
+        }
       ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body>
   <a class="skip" href="#contenido">Salta al contingut</a>
