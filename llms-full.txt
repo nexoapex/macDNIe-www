@@ -149,3 +149,4 @@ Each page is published in es (language of record), en, ca, eu, gl.
 
 ## Contact
 Email: macdnie@nexoapex.com
+Telegram channel: https://t.me/macDNIe — a public channel for questions about using the DNIe on macOS, release notes, and compatibility alerts for Spanish e-government portals. No account details are required to read it.

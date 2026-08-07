@@ -47,5 +47,6 @@ Each page below is published in five languages: Spanish (es, language of record)
 
 ## Contact
 - Email: macdnie@nexoapex.com
+- Telegram channel (questions, release notes, compatibility alerts): https://t.me/macDNIe
 - Data protection: rgpd@nexoapex.com
 - Phone: +34 659 696 741
