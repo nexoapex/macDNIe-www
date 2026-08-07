@@ -517,3 +517,21 @@ a { color: inherit; }
   .tg { grid-template-columns: 1fr; row-gap: 20px; }
   .tg-cta { justify-content: center; width: 100%; }
 }
+
+/* Compact channel prompt directly under the hero CTA. Deliberately quiet —
+ * mono, faint ink, no chrome — because the store button is the one action
+ * that matters here. Glyph carries the only colour. */
+.hero-ask {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: 16px 0 0; padding: 6px 0;
+  font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.01em;
+  color: var(--ink-faint); text-decoration: none;
+}
+.hero-ask svg { width: 15px; height: 15px; flex: none; color: var(--gold-text); }
+.hero-ask span {
+  text-decoration: underline; text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--gold-text) 40%, transparent);
+}
+.hero-ask:hover { color: var(--gold-text); }
+.hero-ask:hover span { text-decoration-color: currentColor; }
+@media (max-width: 520px) { .hero-ask { font-size: 12px; gap: 7px; } }
