@@ -134,7 +134,7 @@
           "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
         }
       ],
-      "description": "Lector i signador no oficial del DNIe per a macOS: lectura de dades i fotografia, identificació a les seus electròniques des de Safari, Chrome, Edge i Firefox, i signatura PAdES, CAdES i XAdES amb segell de temps. Tot el tractament té lloc al dispositiu.",
+      "description": "Lector i signador no oficial del DNIe per a macOS: lectura de dades i fotografia, identificació a les seus electròniques des de Safari, Chrome i Edge, i signatura PAdES, CAdES i XAdES amb segell de temps. Tot el tractament té lloc al dispositiu.",
       "citation": [
         {
           "@type": "WebPage",
@@ -154,7 +154,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-07-28",
+      "dateModified": "2026-08-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -180,10 +180,11 @@
         "gl"
       ],
       "softwareVersion": "1.0",
-      "description": "Lector i signador no oficial del DNIe per a macOS: lectura de dades i fotografia, identificació a les seus electròniques des de Safari, Chrome, Edge i Firefox, i signatura PAdES, CAdES i XAdES amb segell de temps. Tot el tractament té lloc al dispositiu.",
+      "description": "Lector i signador no oficial del DNIe per a macOS: lectura de dades i fotografia, identificació a les seus electròniques des de Safari, Chrome i Edge, i signatura PAdES, CAdES i XAdES amb segell de temps. Tot el tractament té lloc al dispositiu.",
       "featureList": [
         "Lectura de dades personals i fotografia del DNIe",
-        "Identificació a les seus electròniques des de Safari, Chrome, Edge i Firefox",
+        "Lectura, signatura i validació gratuïtes, sense compte i sense caducitat",
+        "Identificació a les seus electròniques des de Safari, Chrome i Edge (DNIe Pro)",
         "Signatura de documents PAdES, CAdES i XAdES amb segell de temps RFC-3161",
         "Validació de documents signats",
         "Interoperable amb AutoFirma",
@@ -203,8 +204,19 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "Subscripció anual",
-          "price": "10.00",
+          "name": "DNIe per a Mac — lectura, signatura i validació",
+          "description": "Lectura del DNIe, signatura PAdES, CAdES i XAdES amb segell de temps i validació de documents signats. Gratis, sense compte i sense caducitat.",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
+          "category": "free"
+        },
+        {
+          "@type": "Offer",
+          "name": "Subscripció anual DNIe Pro",
+          "description": "DNIe Pro afegeix la identificació amb el DNIe a Safari, Chrome i Edge. Subscripció anual amb 3 dies de prova gratuïta, mitjançant compra nativa d'Apple (In-App Purchase).",
+          "price": "9.99",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
@@ -212,31 +224,18 @@
         },
         {
           "@type": "Offer",
-          "name": "Llicència de per vida",
-          "price": "150.00",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
-        },
-        {
-          "@type": "Offer",
-          "name": "Prova gratuïta de 3 dies",
-          "description": "Prova gratuïta de 3 dies amb totes les funcions, mitjançant compra nativa d'Apple (In-App Purchase). En acabar, per continuar utilitzant l'app cal la subscripció anual o la llicència de per vida.",
-          "price": "0.00",
+          "name": "DNIe Pro (de per vida)",
+          "description": "La mateixa funció de DNIe Pro amb un únic pagament, sense renovacions, mitjançant compra nativa d'Apple (In-App Purchase).",
+          "price": "149.99",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
-          "eligibleDuration": {
-            "@type": "QuantitativeValue",
-            "value": 3,
-            "unitCode": "DAY"
-          },
-          "category": "free trial"
+          "category": "one-time purchase"
         }
       ],
       "datePublished": "2026-07-13",
-      "dateModified": "2026-07-28",
-      "isAccessibleForFree": false
+      "dateModified": "2026-08-21",
+      "isAccessibleForFree": true
     },
     {
       "@type": "FAQPage",
@@ -264,7 +263,7 @@
           "name": "Els meus certificats han caducat. La targeta ja no serveix?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La targeta sí que serveix. Els certificats del DNIe caduquen cada ~2 anys, abans que el document físic. Amb ells caducats pots continuar llegint les teves dades, però no identificar-te ni signar. Renovar-los és gratuït i sense cita en un Punt d'Actualització del DNIe (PAD); no existeix renovació per Internet."
+            "text": "La targeta sí que serveix. Els certificats del DNIe caduquen cada dos anys, abans que el document físic. Amb ells caducats pots continuar llegint les teves dades, però no identificar-te ni signar. Renovar-los és gratuït i sense cita en un Punt d'Actualització del DNIe (PAD); no existeix renovació per Internet."
           }
         },
         {
@@ -293,10 +292,10 @@
         },
         {
           "@type": "Question",
-          "name": "Puc provar-lo abans de pagar?",
+          "name": "Què és gratis i què es paga?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. DNIe per a Mac inclou una prova gratuïta de 3 dies amb totes les funcions: pots llegir la teva targeta, identificar-te en una seu electrònica i signar un document abans de decidir. La prova es gestiona a través del teu compte d'Apple, igual que les compres (In-App Purchase). Quan s'acaba, necessites la subscripció anual (10 €/any) o la llicència de per vida (150 €) per continuar utilitzant l'app; l'estat de les teves compres i subscripcions es consulta i es canvia des dels ajustos de l'App Store."
+            "text": "Llegir el DNIe, signar en PAdES, CAdES i XAdES i validar documents signats és gratis per sempre: sense compte, sense caducitat i sense període de prova. L'única funció de pagament és DNIe Pro, que afegeix la identificació amb el DNIe dins de Safari, Chrome i Edge; costa 9,99 € l'any amb 3 dies de prova gratuïta, o 149,99 € en un pagament únic de per vida. Tot es compra mitjançant In-App Purchase d'Apple i l'estat de les compres i subscripcions es consulta i es canvia des dels ajustos de l'App Store."
           }
         }
       ]
@@ -358,7 +357,7 @@
           <a class="btn btn-ghost" href="#como-funciona">Com funciona</a>
         </div>
         <a class="hero-ask" href="https://t.me/macDNIe" rel="noopener" aria-label="Comunitat a Telegram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Dubtes? Pregunta al canal</span></a>
-        <p class="hero-note">3 dies de prova gratuïta · macOS 13+ · lector de targetes USB · español, català, euskara, galego</p>
+        <p class="hero-note">Llegir i signar, gratis · macOS 13+ · lector de targetes USB · español, català, euskara, galego</p>
       </div>
 
       <div class="instrument">
@@ -457,22 +456,35 @@
     <!-- ── pricing ── -->
     <section class="wrap section" id="precio">
       <p class="eyebrow">Preu</p>
-      <h2>Tres dies gratis. Després, un preu que s'entén.</h2>
-      <p class="section-intro">Prova'l abans de pagar: <strong>3 dies gratis</strong>, amb l'app sencera i amb el teu propi DNIe. Després, dues maneres de tenir DNIe per a Mac, cap lletra petita estranya. Compra nativa d'Apple (In-App Purchase): sense pagaments web ni targetes en formularis.</p>
+      <h2>Llegir i signar amb el teu DNIe: gratis, per sempre.</h2>
+      <p class="section-intro">L'essencial no es cobra ni caduca: llegeix la teva targeta, signa els teus documents i valida els que reps sense pagar res, sense crear cap compte i sense límit de temps. Només hi ha una funció de pagament —<strong>DNIe&nbsp;Pro</strong>, el teu DNIe dins del navegador— i és opcional. Compra nativa d'Apple (In-App Purchase): sense pagaments web ni targetes en formularis.</p>
+
+      <div class="free-band">
+        <p class="plan-name">Gratis, per sempre</p>
+        <p class="price">0&nbsp;€<small>&nbsp;sense compte, sense caducitat</small></p>
+        <ul class="free-list">
+          <li>Llegeix les teves dades de filiació i la teva fotografia del xip, protegides pel teu PIN.</li>
+          <li>Signa PDF (PAdES amb signatura visible i segell de temps), CAdES i XAdES.</li>
+          <li>Valida qualsevol PDF signat: integritat, cadena de confiança, revocació (OCSP) i segell de temps.</li>
+          <li>Llançador de seus: Agencia Tributaria, Seguridad Social, Carpeta Ciudadana, DGT, SEPE, Catastro i més.</li>
+          <li>Avisos i guies si el PIN es bloqueja o els certificats caduquen.</li>
+          <li>Mode demo per provar l'app sense targeta ni lector.</li>
+        </ul>
+      </div>
 
       <div class="plans">
         <div class="plan">
-          <p class="plan-name">Subscripció anual</p>
-          <p class="price">10&nbsp;€<small>/any</small></p>
-          <p>Totes les funcions, totes les actualitzacions. Es renova automàticament; cancel·la-la quan vulguis des dels ajustos de l'App&nbsp;Store.</p>
+          <p class="plan-name">DNIe Pro · subscripció anual</p>
+          <p class="price">9,99&nbsp;€<small>/any</small></p>
+          <p>El teu DNIe dins de Safari, Chrome i Edge per identificar-te a les seus electròniques. Inclou 3&nbsp;dies de prova gratuïta; es renova automàticament i la cancel·les quan vulguis des dels ajustos de l'App&nbsp;Store.</p>
         </div>
         <div class="plan">
-          <p class="plan-name">Llicència de per vida</p>
-          <p class="price">150&nbsp;€<small>&nbsp;pagament únic</small></p>
-          <p>Un únic pagament i DNIe per a Mac és teu per sempre, amb totes les funcions. Sense renovacions, sense sorpreses.</p>
+          <p class="plan-name">DNIe Pro · de per vida</p>
+          <p class="price">149,99&nbsp;€<small>&nbsp;pagament únic</small></p>
+          <p>La mateixa funció amb un sol pagament: DNIe&nbsp;Pro queda desbloquejat de manera permanent per al teu compte d'Apple. Sense renovacions.</p>
         </div>
       </div>
-      <p class="plans-foot">La prova gratuïta dura 3&nbsp;dies i inclou totes les funcions; passat aquest termini necessites una de les dues modalitats per continuar utilitzant l'app. La subscripció anual es renova automàticament llevat que la cancel·lis almenys 24&nbsp;hores abans de la fi del període; es gestiona des dels ajustos de l'App&nbsp;Store. «Restaurar compres» està sempre disponible a l'app. Condicions a les <a href="condicions.html">condicions d'ús</a>.</p>
+      <p class="plans-foot">Llegir, signar i validar continuaran sent gratis encara que no compris mai DNIe&nbsp;Pro: no hi ha cap període de prova que expiri sobre aquestes funcions. La subscripció anual inclou 3&nbsp;dies de prova gratuïta i es renova automàticament llevat que la cancel·lis almenys 24&nbsp;hores abans de la fi del període; es gestiona des dels ajustos de l'App&nbsp;Store. «Restaurar compres» està sempre disponible a l'app. Condicions a les <a href="condicions.html">condicions d'ús</a>.</p>
     </section>
 
     <!-- ── FAQ ── -->
@@ -505,7 +517,7 @@
         <details>
           <summary>Els meus certificats han caducat. La targeta ja no serveix?</summary>
           <div class="answer">
-            <p>La targeta sí que serveix: els certificats del DNIe caduquen cada ~2 anys, abans que el document físic. Amb ells caducats pots continuar llegint les teves dades, però cap seu et deixarà identificar-te ni signar.</p>
+            <p>La targeta sí que serveix: els certificats del DNIe caduquen cada dos anys, abans que el document físic. Amb ells caducats pots continuar llegint les teves dades, però cap seu et deixarà identificar-te ni signar.</p>
             <p>Renovar-los és gratuït i sense cita: en un Punt d'Actualització del DNIe (PAD) de qualsevol Oficina de Expedición (comissaria), amb la teva empremta dactilar, es generen certificats nous a la mateixa targeta. No existeix renovació per Internet. DNIe per a Mac t'avisa de la caducitat en llegir la targeta. Detalls a <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>. Si el document físic és el que ha vençut, demana cita a <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a>. Guia completa: <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>.</p>
           </div>
         </details>
@@ -538,10 +550,10 @@
         </details>
 
         <details>
-          <summary>Puc provar-lo abans de pagar?</summary>
+          <summary>Què és gratis i què es paga?</summary>
           <div class="answer">
-            <p>Sí. DNIe per a Mac inclou una <strong>prova gratuïta de 3 dies</strong> amb totes les funcions: temps de sobres per llegir la teva targeta, identificar-te en una seu i signar un document amb el teu propi lector abans de decidir.</p>
-            <p>La prova es gestiona a través del teu compte d'Apple, igual que les compres (In-App Purchase). Quan s'acaba, necessites una de les dues modalitats —<a href="#precio">subscripció anual o llicència de per vida</a>— per continuar utilitzant l'app; l'estat de les teves compres i subscripcions el pots consultar i canviar en qualsevol moment des dels ajustos de l'App&nbsp;Store.</p>
+            <p>Llegir el teu DNIe, <strong>signar</strong> en PAdES, CAdES i XAdES i <strong>validar</strong> documents signats és gratis per sempre: sense compte, sense caducitat i sense cap període de prova que expiri.</p>
+            <p>L'única funció de pagament és <strong>DNIe&nbsp;Pro</strong>, que afegeix la identificació amb el DNIe dins de Safari, Chrome i Edge: <a href="#precio">9,99&nbsp;€ l'any amb 3 dies de prova gratuïta, o 149,99&nbsp;€ una sola vegada</a>. Es compra mitjançant In-App Purchase d'Apple; l'estat de les teves compres i subscripcions el pots consultar i canviar en qualsevol moment des dels ajustos de l'App&nbsp;Store.</p>
           </div>
         </details>
       </div>
@@ -570,7 +582,7 @@
         </a>
       </div>
       <p class="direct">Fas servir Firefox? A més de la versió de l'App&nbsp;Store hi haurà una <strong>descàrrega directa</strong> (signada i notaritzada amb Developer&nbsp;ID) que inclou el mòdul PKCS#11 per a Firefox.</p>
-      <p class="store-note" id="descarga-nota">Ja disponible a la Mac App Store, on hi apareix com «DNIe - Firma y autenticación» · 3 dies de prova gratuïta · macOS 13 o posterior i un lector de targetes USB. Algun dubte abans d'instal·lar-lo? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20per%20a%20Mac">Escriu-nos</a>.</p>
+      <p class="store-note" id="descarga-nota">Ja disponible a la Mac App Store, on hi apareix com «DNIe - Firma y autenticación» · gratis per llegir, signar i validar · macOS 13 o posterior i un lector de targetes USB. Algun dubte abans d'instal·lar-lo? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20per%20a%20Mac">Escriu-nos</a>.</p>
     </section>
   </main>
 
@@ -584,6 +596,8 @@
         <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
         <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
         <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+        <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
+        <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
         <li><a href="glossari.html">Glossari</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>

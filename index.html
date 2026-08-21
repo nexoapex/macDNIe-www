@@ -134,7 +134,7 @@
           "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
         }
       ],
-      "description": "Lector y firmador no oficial del DNIe para macOS: lectura de datos y fotografía, identificación en sedes electrónicas desde Safari, Chrome, Edge y Firefox, y firma PAdES, CAdES y XAdES con sello de tiempo. Todo el tratamiento ocurre en el dispositivo.",
+      "description": "Lector y firmador no oficial del DNIe para macOS: lectura de datos y fotografía, identificación en sedes electrónicas desde Safari, Chrome y Edge, y firma PAdES, CAdES y XAdES con sello de tiempo. Todo el tratamiento ocurre en el dispositivo.",
       "citation": [
         {
           "@type": "WebPage",
@@ -154,7 +154,7 @@
         }
       ],
       "datePublished": "2026-07-13",
-      "dateModified": "2026-07-28",
+      "dateModified": "2026-08-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -180,10 +180,11 @@
         "gl"
       ],
       "softwareVersion": "1.0",
-      "description": "Lector y firmador no oficial del DNIe para macOS: lectura de datos y fotografía, identificación en sedes electrónicas desde Safari, Chrome, Edge y Firefox, y firma PAdES, CAdES y XAdES con sello de tiempo. Todo el tratamiento ocurre en el dispositivo.",
+      "description": "Lector y firmador no oficial del DNIe para macOS: lectura de datos y fotografía, identificación en sedes electrónicas desde Safari, Chrome y Edge, y firma PAdES, CAdES y XAdES con sello de tiempo. Todo el tratamiento ocurre en el dispositivo.",
       "featureList": [
         "Lectura de datos personales y fotografía del DNIe",
-        "Identificación en sedes electrónicas desde Safari, Chrome, Edge y Firefox",
+        "Lectura, firma y validación gratuitas, sin cuenta y sin caducidad",
+        "Identificación en sedes electrónicas desde Safari, Chrome y Edge (DNIe Pro)",
         "Firma de documentos PAdES, CAdES y XAdES con sello de tiempo RFC-3161",
         "Validación de documentos firmados",
         "Interoperable con AutoFirma",
@@ -203,8 +204,19 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "Suscripción anual",
-          "price": "10.00",
+          "name": "DNIe para Mac — lectura, firma y validación",
+          "description": "Lectura del DNIe, firma PAdES, CAdES y XAdES con sello de tiempo y validación de documentos firmados. Gratis, sin cuenta y sin caducidad.",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
+          "category": "free"
+        },
+        {
+          "@type": "Offer",
+          "name": "Suscripción anual DNIe Pro",
+          "description": "DNIe Pro añade la identificación con el DNIe en Safari, Chrome y Edge. Suscripción anual con 3 días de prueba gratuita, mediante compra nativa de Apple (In-App Purchase).",
+          "price": "9.99",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
@@ -212,31 +224,18 @@
         },
         {
           "@type": "Offer",
-          "name": "Licencia de por vida",
-          "price": "150.00",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
-        },
-        {
-          "@type": "Offer",
-          "name": "Prueba gratuita de 3 días",
-          "description": "Prueba gratuita de 3 días con todas las funciones, mediante compra nativa de Apple (In-App Purchase). Al terminar, para seguir usando la app hace falta la suscripción anual o la licencia de por vida.",
-          "price": "0.00",
+          "name": "DNIe Pro (de por vida)",
+          "description": "La misma función de DNIe Pro con un único pago, sin renovaciones, mediante compra nativa de Apple (In-App Purchase).",
+          "price": "149.99",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12",
-          "eligibleDuration": {
-            "@type": "QuantitativeValue",
-            "value": 3,
-            "unitCode": "DAY"
-          },
-          "category": "free trial"
+          "category": "one-time purchase"
         }
       ],
       "datePublished": "2026-07-13",
-      "dateModified": "2026-07-28",
-      "isAccessibleForFree": false
+      "dateModified": "2026-08-21",
+      "isAccessibleForFree": true
     },
     {
       "@type": "FAQPage",
@@ -264,7 +263,7 @@
           "name": "Mis certificados han caducado. ¿La tarjeta ya no sirve?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La tarjeta sí sirve. Los certificados del DNIe caducan cada ~2 años, antes que el documento físico. Con ellos caducados puedes seguir leyendo tus datos, pero no identificarte ni firmar. Renovarlos es gratis y sin cita en un Punto de Actualización del DNIe (PAD); no existe renovación por Internet."
+            "text": "La tarjeta sí sirve. Los certificados del DNIe caducan cada dos años, antes que el documento físico. Con ellos caducados puedes seguir leyendo tus datos, pero no identificarte ni firmar. Renovarlos es gratis y sin cita en un Punto de Actualización del DNIe (PAD); no existe renovación por Internet."
           }
         },
         {
@@ -293,10 +292,10 @@
         },
         {
           "@type": "Question",
-          "name": "¿Puedo probarlo antes de pagar?",
+          "name": "¿Qué es gratis y qué se paga?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. DNIe para Mac incluye una prueba gratuita de 3 días con todas las funciones: puedes leer tu tarjeta, identificarte en una sede electrónica y firmar un documento antes de decidir. La prueba se gestiona a través de tu cuenta de Apple, igual que las compras (In-App Purchase). Cuando termina, necesitas la suscripción anual (10 €/año) o la licencia de por vida (150 €) para seguir usando la app; el estado de tus compras y suscripciones se consulta y se cambia desde los ajustes de la App Store."
+            "text": "Leer el DNIe, firmar en PAdES, CAdES y XAdES y validar documentos firmados es gratis para siempre: sin cuenta, sin caducidad y sin periodo de prueba. La única función de pago es DNIe Pro, que añade la identificación con el DNIe dentro de Safari, Chrome y Edge; cuesta 9,99 € al año con 3 días de prueba gratuita, o 149,99 € en un pago único de por vida. Todo se compra mediante In-App Purchase de Apple y el estado de las compras y suscripciones se consulta y se cambia desde los ajustes de la App Store."
           }
         }
       ]
@@ -358,7 +357,7 @@
           <a class="btn btn-ghost" href="#como-funciona">Cómo funciona</a>
         </div>
         <a class="hero-ask" href="https://t.me/macDNIe" rel="noopener" aria-label="Comunidad en Telegram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>¿Dudas? Pregunta en el canal</span></a>
-        <p class="hero-note">3 días de prueba gratis · macOS 13+ · lector de tarjetas USB · español, català, euskara, galego</p>
+        <p class="hero-note">Leer y firmar, gratis · macOS 13+ · lector de tarjetas USB · español, català, euskara, galego</p>
       </div>
 
       <div class="instrument">
@@ -457,22 +456,35 @@
     <!-- ── pricing ── -->
     <section class="wrap section" id="precio">
       <p class="eyebrow">Precio</p>
-      <h2>Tres días gratis. Luego, un precio que se entiende.</h2>
-      <p class="section-intro">Pruébalo antes de pagar: <strong>3 días gratis</strong>, con la app completa y con tu propio DNIe. Después, dos formas de tener DNIe para Mac, ninguna letra pequeña rara. Compra nativa de Apple (In-App Purchase): sin pagos web ni tarjetas en formularios.</p>
+      <h2>Leer y firmar con tu DNIe: gratis, para siempre.</h2>
+      <p class="section-intro">Lo esencial no se cobra ni caduca: lee tu tarjeta, firma tus documentos y valida los que recibes sin pagar nada, sin crear una cuenta y sin límite de tiempo. Solo hay una función de pago —<strong>DNIe&nbsp;Pro</strong>, tu DNIe dentro del navegador— y es opcional. Compra nativa de Apple (In-App Purchase): sin pagos web ni tarjetas en formularios.</p>
+
+      <div class="free-band">
+        <p class="plan-name">Gratis, para siempre</p>
+        <p class="price">0&nbsp;€<small>&nbsp;sin cuenta, sin caducidad</small></p>
+        <ul class="free-list">
+          <li>Lee tus datos de filiación y tu fotografía del chip, protegidos por tu PIN.</li>
+          <li>Firma PDF (PAdES con firma visible y sello de tiempo), CAdES y XAdES.</li>
+          <li>Valida cualquier PDF firmado: integridad, cadena de confianza, revocación (OCSP) y sello de tiempo.</li>
+          <li>Lanzador de sedes: Agencia Tributaria, Seguridad Social, Carpeta Ciudadana, DGT, SEPE, Catastro y más.</li>
+          <li>Avisos y guías si el PIN se bloquea o los certificados caducan.</li>
+          <li>Modo demo para probar la app sin tarjeta ni lector.</li>
+        </ul>
+      </div>
 
       <div class="plans">
         <div class="plan">
-          <p class="plan-name">Suscripción anual</p>
-          <p class="price">10&nbsp;€<small>/año</small></p>
-          <p>Todas las funciones, todas las actualizaciones. Se renueva automáticamente; cancélala cuando quieras desde los ajustes de la App&nbsp;Store.</p>
+          <p class="plan-name">DNIe Pro · suscripción anual</p>
+          <p class="price">9,99&nbsp;€<small>/año</small></p>
+          <p>Tu DNIe dentro de Safari, Chrome y Edge para identificarte en las sedes electrónicas. Incluye 3&nbsp;días de prueba gratis; se renueva automáticamente y la cancelas cuando quieras desde los ajustes de la App&nbsp;Store.</p>
         </div>
         <div class="plan">
-          <p class="plan-name">Licencia de por vida</p>
-          <p class="price">150&nbsp;€<small>&nbsp;una vez</small></p>
-          <p>Un solo pago y DNIe para Mac es tuyo para siempre, con todas las funciones. Sin renovaciones, sin sorpresas.</p>
+          <p class="plan-name">DNIe Pro · de por vida</p>
+          <p class="price">149,99&nbsp;€<small>&nbsp;una vez</small></p>
+          <p>La misma función con un solo pago: DNIe&nbsp;Pro queda desbloqueado de forma permanente para tu cuenta de Apple. Sin renovaciones.</p>
         </div>
       </div>
-      <p class="plans-foot">La prueba gratuita dura 3&nbsp;días e incluye todas las funciones; pasado ese plazo necesitas una de las dos modalidades para seguir usando la app. La suscripción anual se renueva automáticamente salvo que la canceles al menos 24&nbsp;horas antes del fin del periodo; se gestiona desde los ajustes de la App&nbsp;Store. «Restaurar compras» está siempre disponible en la app. Condiciones en las <a href="condiciones.html">condiciones de uso</a>.</p>
+      <p class="plans-foot">Leer, firmar y validar seguirán siendo gratis aunque nunca compres DNIe&nbsp;Pro: no hay periodo de prueba que expire sobre esas funciones. La suscripción anual incluye 3&nbsp;días de prueba gratuita y se renueva automáticamente salvo que la canceles al menos 24&nbsp;horas antes del fin del periodo; se gestiona desde los ajustes de la App&nbsp;Store. «Restaurar compras» está siempre disponible en la app. Condiciones en las <a href="condiciones.html">condiciones de uso</a>.</p>
     </section>
 
     <!-- ── FAQ ── -->
@@ -505,7 +517,7 @@
         <details>
           <summary>Mis certificados han caducado. ¿La tarjeta ya no sirve?</summary>
           <div class="answer">
-            <p>La tarjeta sí sirve: los certificados del DNIe caducan cada ~2 años, antes que el documento físico. Con ellos caducados puedes seguir leyendo tus datos, pero ninguna sede te dejará identificarte ni firmar.</p>
+            <p>La tarjeta sí sirve: los certificados del DNIe caducan cada dos años, antes que el documento físico. Con ellos caducados puedes seguir leyendo tus datos, pero ninguna sede te dejará identificarte ni firmar.</p>
             <p>Renovarlos es gratis y sin cita: en un Punto de Actualización del DNIe (PAD) de cualquier Oficina de Expedición (comisaría), con tu huella dactilar, se generan certificados nuevos en la misma tarjeta. No existe renovación por Internet. DNIe para Mac te avisa de la caducidad al leer la tarjeta. Detalles en <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>. Si el documento físico es el que ha vencido, pide cita en <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a>. Guía completa: <a href="pin-bloqueado.html">PIN bloqueado o caducado</a>.</p>
           </div>
         </details>
@@ -538,10 +550,10 @@
         </details>
 
         <details>
-          <summary>¿Puedo probarlo antes de pagar?</summary>
+          <summary>¿Qué es gratis y qué se paga?</summary>
           <div class="answer">
-            <p>Sí. DNIe para Mac incluye una <strong>prueba gratuita de 3 días</strong> con todas las funciones: tiempo de sobra para leer tu tarjeta, identificarte en una sede y firmar un documento con tu propio lector antes de decidir.</p>
-            <p>La prueba se gestiona a través de tu cuenta de Apple, igual que las compras (In-App Purchase). Cuando termina, necesitas una de las dos modalidades —<a href="#precio">suscripción anual o licencia de por vida</a>— para seguir usando la app; el estado de tus compras y suscripciones puedes consultarlo y cambiarlo en cualquier momento desde los ajustes de la App&nbsp;Store.</p>
+            <p>Leer tu DNIe, <strong>firmar</strong> en PAdES, CAdES y XAdES y <strong>validar</strong> documentos firmados es gratis para siempre: sin cuenta, sin caducidad y sin periodo de prueba que expire.</p>
+            <p>La única función de pago es <strong>DNIe&nbsp;Pro</strong>, que añade la identificación con el DNIe dentro de Safari, Chrome y Edge: <a href="#precio">9,99&nbsp;€ al año con 3 días de prueba gratis, o 149,99&nbsp;€ una sola vez</a>. Se compra mediante In-App Purchase de Apple; el estado de tus compras y suscripciones puedes consultarlo y cambiarlo en cualquier momento desde los ajustes de la App&nbsp;Store.</p>
           </div>
         </details>
       </div>
@@ -570,7 +582,7 @@
         </a>
       </div>
       <p class="direct">¿Usas Firefox? Además de la versión del App&nbsp;Store habrá una <strong>descarga directa</strong> (firmada y notarizada con Developer&nbsp;ID) que incluye el módulo PKCS#11 para Firefox.</p>
-      <p class="store-note" id="descarga-nota">Ya disponible en el Mac App Store, donde aparece como «DNIe - Firma y autenticación» · 3 días de prueba gratis · macOS 13 o posterior y un lector de tarjetas USB. ¿Alguna duda antes de instalar? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20para%20Mac">Escríbenos</a>.</p>
+      <p class="store-note" id="descarga-nota">Ya disponible en el Mac App Store, donde aparece como «DNIe - Firma y autenticación» · gratis para leer, firmar y validar · macOS 13 o posterior y un lector de tarjetas USB. ¿Alguna duda antes de instalar? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20para%20Mac">Escríbenos</a>.</p>
     </section>
   </main>
 
@@ -584,6 +596,8 @@
         <li><a href="pin-bloqueado.html">PIN bloqueado o caducado</a></li>
         <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
         <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+        <li><a href="firmar-pdf-dnie-mac.html">Firmar un PDF</a></li>
+        <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
         <li><a href="glosario.html">Glosario</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>

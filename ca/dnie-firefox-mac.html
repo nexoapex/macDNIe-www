@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DNIe al Firefox en un Mac: el mòdul PKCS#11</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="«No és possible afegir el mòdul»: per què falla el DNIe al Firefox a macOS, quin mòdul PKCS#11 instal·lar segons el processador i com carregar-lo bé.">
+  <link rel="canonical" href="https://macdnie.com/ca/dnie-firefox-mac.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-firefox-mac.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-firefox-mac.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/dnie-firefox-mac.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/dnie-firefox-mac.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/dnie-firefox-mac.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/dnie-firefox-mac.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/ca/dnie-firefox-mac.html">
+  <meta property="og:site_name" content="DNIe para Mac">
+  <meta property="og:title" content="El DNIe al Firefox en un Mac, sense l'error del mòdul">
+  <meta property="og:description" content="El Firefox no fa servir el clauer de macOS: necessita el seu propi mòdul PKCS#11. Quin instal·lar, on és i per què surt «No és possible afegir el mòdul».">
+  <meta property="og:image" content="https://macdnie.com/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta property="og:locale" content="ca_ES">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="eu_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://macdnie.com/og.png">
+  <meta name="twitter:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/#website",
+      "url": "https://macdnie.com/",
+      "name": "DNIe para Mac",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/ca/dnie-firefox-mac.html#webpage",
+      "url": "https://macdnie.com/ca/dnie-firefox-mac.html",
+      "name": "DNIe al Firefox en un Mac: el mòdul PKCS#11",
+      "inLanguage": "ca",
+      "isPartOf": {
+        "@id": "https://macdnie.com/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "El Firefox no fa servir CryptoTokenKit, així que el DNIe només hi apareix a través d'un mòdul PKCS#11. Quin mòdul instal·lar a macOS segons el processador, la seva ruta exacta, com importar el certificat arrel i les causes de l'error «No és possible afegir el mòdul».",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "macOS",
+          "sameAs": "https://en.wikipedia.org/wiki/MacOS"
+        },
+        {
+          "@type": "Thing",
+          "name": "Firefox",
+          "sameAs": "https://en.wikipedia.org/wiki/Firefox"
+        },
+        {
+          "@type": "Thing",
+          "name": "PKCS 11",
+          "sameAs": "https://en.wikipedia.org/wiki/PKCS_11"
+        },
+        {
+          "@type": "Thing",
+          "name": "Card reader",
+          "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web"
+        }
+      ],
+      "datePublished": "2026-08-21",
+      "dateModified": "2026-08-21",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inici",
+          "item": "https://macdnie.com/ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "DNIe al Firefox en un Mac",
+          "item": "https://macdnie.com/ca/dnie-firefox-mac.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://macdnie.com/ca/dnie-firefox-mac.html#howto",
+      "name": "Com carregar el mòdul PKCS#11 del DNIe al Firefox en un Mac",
+      "inLanguage": "ca",
+      "description": "Instal·lar el mòdul criptogràfic oficial del DNIe i carregar-lo al Firefox a macOS.",
+      "totalTime": "PT10M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Descarrega el mòdul de la teva arquitectura",
+          "text": "A l'àrea de descàrregues de dnielectronico.es hi ha dues versions: la normal per a Mac amb Intel i la marcada _arm per a Apple Silicon. Instal·lar la que no toca és la causa número u de l'error en afegir el mòdul."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Instal·la el paquet",
+          "text": "Obre el .dmg i fes doble clic a l'instal·lador, o instal·la el .pkg. Els fitxers queden a /Library/Libpkcs11-dnie."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Obre Dispositius de seguretat al Firefox",
+          "text": "Ves a Firefox > Configuració > Privadesa i seguretat, baixa fins a Certificats i prem «Dispositius de seguretat»."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Carrega el mòdul",
+          "text": "Prem «Carrega», posa-li un nom (per exemple «DNIe Mòdul P11») i indica la ruta /Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Importa el certificat arrel",
+          "text": "A Certificats > Mostra els certificats > Autoritats, prem «Importa» i tria /Library/Libpkcs11-dnie/share/ac_raiz_dnie.crt. Marca les tres caselles de confiança."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/ca/dnie-firefox-mac.html#faq",
+      "inLanguage": "ca",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Per què el DNIe funciona al Safari però no al Firefox?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perquè fan servir magatzems diferents. El Safari, el Chrome i l'Edge llegeixen els certificats de la targeta a través de CryptoTokenKit, la integració nativa de macOS, que no requereix instal·lar res. El Firefox té el seu propi magatzem i no fa servir aquesta integració: per veure el DNIe necessita que li carreguis un mòdul PKCS#11."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quina ruta he de posar en carregar el mòdul?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so, que és on l'instal·lador oficial deixa la biblioteca a macOS. Compte: el mòdul de la FNMT és un altre de diferent i viu a /Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so; carregar el que no toca també produeix l'error."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Em surt «No és possible afegir el mòdul». Què vol dir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Que el Firefox ha trobat la ruta però no ha pogut carregar la biblioteca. Les causes habituals són quatre: haver instal·lat el mòdul de l'arquitectura equivocada (Intel en un Mac amb Apple Silicon o a l'inrevés), que la ruta no existeixi perquè la instal·lació no es va completar, tenir ja carregat un mòdul amb aquest mateix nom, o intentar carregar-lo sense el lector connectat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Necessito instal·lar un controlador per al lector?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Des de macOS 10.15, qualsevol lector USB de classe CCID funciona de sèrie a través de CryptoTokenKit, sense programari addicional. El mòdul PKCS#11 no és un controlador del lector: és la peça que ensenya el Firefox a parlar amb la targeta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "DNIe per a Mac em serveix per al Firefox?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La versió de la Mac App Store, no: cobreix el Safari, el Chrome i l'Edge a través de la integració nativa de macOS. El mòdul PKCS#11 propi per al Firefox va a l'edició de descàrrega directa, que encara no s'ha publicat. Mentrestant, per al Firefox la via és el mòdul oficial que explica aquesta guia."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Salta al contingut</a>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe per a Mac, inici">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe per a Mac</span></b>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a class="nav-link" href="./#funciones">Funcions</a>
+      <a class="nav-link" href="./#precio">Preu</a>
+      <a class="nav-link" href="./#faq">Preguntes</a>
+      <details class="lang-menu">
+        <summary aria-label="Canviar d'idioma">CA</summary>
+        <div class="lang-menu-list">
+          <a href="../dnie-firefox-mac.html" hreflang="es" lang="es">Español</a>
+          <a href="../en/dnie-firefox-mac.html" hreflang="en" lang="en">English</a>
+          <a href="../eu/dnie-firefox-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="../gl/dnie-firefox-mac.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#descargar">Descarrega</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="wrap prose">
+    <p class="eyebrow">Ajuda</p>
+    <h1>El DNIe al Firefox en un Mac: el mòdul PKCS#11</h1>
+    <p class="updated">Guia actualitzada: 21 d'agost de 2026 · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">Si el teu DNIe funciona al Safari però el Firefox es comporta com si no existís, no s'ha trencat res: és que el Firefox <strong>no fa servir el magatzem de certificats de macOS</strong>. Té el seu propi, i perquè vegi la targeta cal carregar-li un mòdul PKCS#11. Aquesta guia explica quin, on és i per què apareix l'error «No és possible afegir el mòdul».</p>
+
+    <h2>Per què el Firefox necessita un mòdul a part</h2>
+    <p>El Safari, el Chrome i l'Edge accedeixen als certificats del DNIe a través de <strong>CryptoTokenKit</strong>, el subsistema de targetes intel·ligents de macOS. Apple documenta que el sistema reconeix de manera nativa qualsevol lector USB de classe CCID, sense programari addicional: per això en aquests navegadors el certificat apareix sol, al diàleg del mateix navegador.</p>
+    <p>El Firefox no participa d'això. Manté el seu propi magatzem (NSS) i parla amb les targetes per l'estàndard <strong>PKCS#11</strong>, que és una interfície genèrica per a dispositius criptogràfics. Sense un mòdul PKCS#11 carregat, el Firefox literalment no té manera de veure el teu DNIe.</p>
+    <p>Hi ha una excepció parcial que convé conèixer: des del Firefox 75 existeix una preferència, <code>security.osclientcerts.autoload</code>, que carrega un mòdul intern anomenat <em>osclientcerts</em> per llegir certificats de client del sistema al Windows i a macOS. Està pensada sobretot per a certificats importats al clauer, i Mozilla té informes oberts que a macOS no sempre els presenta correctament. Per al DNIe, la via fiable continua sent el mòdul PKCS#11 de la targeta.</p>
+
+    <h2>Quin mòdul instal·lar (i quin no)</h2>
+    <p>El mòdul oficial del DNIe el publica la Dirección General de la Policía a l'<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">àrea de descàrregues de dnielectronico.es</a>. A dia d'avui la versió és la <strong>1.6.8</strong> i s'ofereix en quatre fitxers:</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <tr><th scope="col">Mac</th><th scope="col">Fitxers</th></tr>
+        <tr><td>Intel (x64)</td><td><code>libpkcs11-dnie-1.6.8.dmg</code> · <code>libpkcs11-dnie-1.6.8.pkg</code></td></tr>
+        <tr><td>Apple Silicon (ARM)</td><td><code>libpkcs11-dnie-1.6.8_arm.dmg</code> · <code>libpkcs11-dnie-1.6.8_arm.pkg</code></td></tr>
+      </table>
+    </div>
+    <p>La mateixa pàgina indica que totes dues cobreixen <strong>macOS 26 Tahoe, 15 Sequoia, 14 Sonoma i 13 Ventura</strong>. Triar malament aquí és l'error més freqüent de tots, i l'expliquem més avall.</p>
+    <p>I una confusió clàssica: la FNMT publica <em>un altre</em> mòdul diferent, per a la seva pròpia targeta i el DNIe, que s'instal·la a <code>/Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so</code>. No és el mateix fitxer ni la mateixa ruta. Si segueixes un tutorial i la ruta no coincideix amb la que tens instal·lada, el Firefox no carregarà res.</p>
+
+    <h2>Instal·lar-lo i carregar-lo al Firefox</h2>
+    <ol>
+      <li>Descarrega el fitxer que correspon al teu Mac. Si no saps quin tens: menú Apple &gt; Quant a aquest Mac; si el xip comença per «Apple», necessites la versió <code>_arm</code>.</li>
+      <li>Obre el <code>.dmg</code> i fes doble clic a la icona de l'instal·lador (o instal·la el <code>.pkg</code>) i segueix l'assistent. Tot queda dins de <code>/Library/Libpkcs11-dnie</code>.</li>
+      <li>Al Firefox, ves a <strong>Configuració &gt; Privadesa i seguretat</strong>, baixa fins a <strong>Certificats</strong> i prem <strong>Dispositius de seguretat</strong>.</li>
+      <li>Prem <strong>Carrega</strong>, posa-li un nom al mòdul —el manual oficial suggereix «DNIe Módulo P11»— i indica la ruta:<br><code>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so</code></li>
+      <li>Accepta. Si tot ha anat bé, el mòdul apareix a la llista amb una ranura per cada lector connectat.</li>
+    </ol>
+    <p>El manual oficial descriu el menú com a «Preferencias &gt; Avanzado &gt; Cifrado &gt; Dispositivos de seguridad»: és la ruta d'un Firefox de fa més d'una dècada — el document està escrit per a Mac OS X Mountain Lion i Mavericks. La ubicació d'avui és la del pas 3; la resta del procediment continua sent exactament la mateixa.</p>
+
+    <h2>Importar el certificat arrel</h2>
+    <p>Amb el mòdul carregat, el Firefox ja veu els teus certificats, però encara pot no fiar-se de qui els va emetre. L'instal·lador deixa el certificat arrel del DNIe al costat del mòdul:</p>
+    <ol>
+      <li>A <strong>Configuració &gt; Privadesa i seguretat &gt; Certificats</strong>, prem <strong>Mostra els certificats</strong> i ves a la pestanya <strong>Autoritats</strong>.</li>
+      <li>Prem <strong>Importa</strong> i indica la ruta <code>/Library/Libpkcs11-dnie/share/ac_raiz_dnie.crt</code>.</li>
+      <li>L'assistent et demanarà que estableixis la confiança: marca <strong>les tres caselles</strong>, tal com indica el manual oficial.</li>
+    </ol>
+
+    <h2>«No és possible afegir el mòdul»: les quatre causes</h2>
+    <p>Aquest missatge vol dir una sola cosa: el Firefox ha trobat el fitxer però no l'ha pogut carregar com a mòdul criptogràfic. En un Mac gairebé sempre és una d'aquestes quatre.</p>
+    <ul>
+      <li><strong>Arquitectura equivocada.</strong> Des de la versió 84, el Firefox per a macOS és un binari universal i en un Mac amb Apple Silicon s'executa de manera nativa en arm64. Un procés arm64 no pot carregar una biblioteca compilada per a Intel: si vas instal·lar el mòdul sense el sufix <code>_arm</code> en un Mac M1 o posterior, l'error és exactament aquest. Desinstal·la i instal·la el correcte.</li>
+      <li><strong>La ruta no existeix.</strong> Comprova-ho abans de discutir amb el Firefox. Al Terminal:<br><code>ls -l /Library/Libpkcs11-dnie/lib/</code><br>Si no hi apareix <code>libpkcs11-dnie.so</code>, la instal·lació no es va completar i no hi ha res per carregar.</li>
+      <li><strong>Ja hi ha un mòdul amb aquest nom.</strong> El Firefox no admet dos mòduls amb el mateix nom. Si has intentat la instal·lació diverses vegades, mira la llista de Dispositius de seguretat, descarrega l'anterior i torna a carregar-lo.</li>
+      <li><strong>El lector no està connectat.</strong> Alguns mòduls fallen en inicialitzar-se si no troben cap lector. Connecta el lector —amb el DNIe a dins— i prova un altre cop. Si el Mac ni tan sols veu el lector, el problema és abans: mira la <a href="lector-dnie-mac.html">guia de lectors</a>.</li>
+    </ul>
+    <p>Si vols començar de zero, per desinstal·lar n'hi ha prou amb <strong>eliminar la carpeta <code>/Library/Libpkcs11-dnie</code></strong>, que és el que indica el manual oficial.</p>
+
+    <h2>Comprovar que ha funcionat</h2>
+    <p>A <strong>Dispositius de seguretat</strong> hauries de veure el mòdul amb una ranura per cada lector; amb el DNIe inserit, la ranura apareix ocupada. La prova de foc és entrar en una seu electrònica: en demanar-te el certificat, el Firefox hauria d'oferir-te els del DNIe i demanar-te el PIN.</p>
+    <p>Un detall que estalvia disgustos: el manual oficial recomana deixar a <strong>Certificats</strong> l'opció «Pregunta-m'ho cada vegada» per quan un servidor sol·liciti el teu certificat personal, en lloc de deixar que el Firefox en triï un automàticament. El DNIe porta dos certificats —un d'autenticació i un de signatura— i per identificar-te és el d'autenticació el que toca.</p>
+
+    <h2>El que no cal</h2>
+    <ul>
+      <li><strong>Controladors del lector.</strong> macOS inclou suport natiu per a lectors CCID des de la 10.15.</li>
+      <li><strong>Java.</strong> El mòdul PKCS#11 no en fa servir. El Java entra en joc amb l'AutoFirma, que és una altra cosa: ho explica la guia d'<a href="autofirma-mac.html">AutoFirma al Mac</a>.</li>
+      <li><strong>Perfils de configuració ni permisos especials.</strong> Si un tutorial et demana desactivar el SIP o instal·lar un perfil, desconfia.</li>
+    </ul>
+
+    <h2>Si prefereixes no instal·lar res</h2>
+    <p>Tot l'anterior és necessari <em>perquè</em> fas servir el Firefox. Al Safari, al Chrome i a l'Edge el DNIe funciona a través de la integració nativa de macOS, sense mòduls ni certificats arrel per importar. Aquesta és la via que cobreix <strong>DNIe Pro</strong> a la versió de la Mac App Store; el seu <a href="./#precio">preu i què és gratis</a> estan detallats a la portada. El mòdul PKCS#11 propi per al Firefox està previst a l'edició de descàrrega directa, que encara no s'ha publicat.</p>
+    <p>I si el que vols és signar un document, no identificar-te, el navegador no hi intervé en absolut: mira <a href="signar-pdf-dnie-mac.html">com signar un PDF amb el DNIe en un Mac</a>.</p>
+
+    <h2>Preguntes freqüents</h2>
+    <div class="faq">
+      <details>
+        <summary>Per què el DNIe funciona al Safari però no al Firefox?</summary>
+        <div class="answer">
+          <p>Perquè fan servir magatzems diferents. El Safari, el Chrome i l'Edge llegeixen els certificats de la targeta a través de CryptoTokenKit, la integració nativa de macOS, que no requereix instal·lar res. El Firefox té el seu propi magatzem i no fa servir aquesta integració: per veure el DNIe necessita que li carreguis un mòdul PKCS#11.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Quina ruta he de posar en carregar el mòdul?</summary>
+        <div class="answer">
+          <p>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so, que és on l'instal·lador oficial deixa la biblioteca a macOS. Compte: el mòdul de la FNMT és un altre de diferent i viu a /Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so; carregar el que no toca també produeix l'error.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Em surt «No és possible afegir el mòdul». Què vol dir?</summary>
+        <div class="answer">
+          <p>Que el Firefox ha trobat la ruta però no ha pogut carregar la biblioteca. Les causes habituals són quatre: haver instal·lat el mòdul de l'arquitectura equivocada (Intel en un Mac amb Apple Silicon o a l'inrevés), que la ruta no existeixi perquè la instal·lació no es va completar, tenir ja carregat un mòdul amb aquest mateix nom, o intentar carregar-lo sense el lector connectat.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Necessito instal·lar un controlador per al lector?</summary>
+        <div class="answer">
+          <p>No. Des de macOS 10.15, qualsevol lector USB de classe CCID funciona de sèrie a través de CryptoTokenKit, sense programari addicional. El mòdul PKCS#11 no és un controlador del lector: és la peça que ensenya el Firefox a parlar amb la targeta.</p>
+        </div>
+      </details>
+      <details>
+        <summary>DNIe per a Mac em serveix per al Firefox?</summary>
+        <div class="answer">
+          <p>La versió de la Mac App Store, no: cobreix el Safari, el Chrome i l'Edge a través de la integració nativa de macOS. El mòdul PKCS#11 propi per al Firefox va a l'edició de descàrrega directa, que encara no s'ha publicat. Mentrestant, per al Firefox la via és el mòdul oficial que explica aquesta guia.</p>
+        </div>
+      </details>
+    </div>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Producte no oficial.</strong> DNIe per a Mac no està afiliat ni avalat per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. Tot el tractament del DNIe té lloc al teu dispositiu; no es transmet cap dada personal.</p>
+      <ul class="foot-nav">
+        <li><a href="qui-som.html">Qui som</a></li>
+        <li><a href="privadesa.html">Política de privadesa</a></li>
+        <li><a href="condicions.html">Condicions d'ús</a></li>
+        <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
+        <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
+        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+        <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
+        <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
+        <li><a href="glossari.html">Glossari</a></li>
+        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+        <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+        <li><a href="../dnie-firefox-mac.html" hreflang="es" lang="es">Español</a></li>
+        <li><a href="../en/dnie-firefox-mac.html" hreflang="en" lang="en">English</a></li>
+        <li><a href="../eu/dnie-firefox-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+        <li><a href="../gl/dnie-firefox-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+        <li><a href="#" class="consent-reopen">Preferències de cookies</a></li>
+      </ul>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada per defecte</p>
+    </div>
+  </footer>
+    <!-- ── cookie / analytics consent ── -->
+    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
+      <div class="wrap consent-inner">
+        <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
+        <div class="consent-actions">
+          <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
+          <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
+        </div>
+      </div>
+    </div>
+    <script defer src="../assets/consent.js"></script>
+</body>
+</html>

@@ -299,6 +299,28 @@ a { color: inherit; }
 @media (max-width: 460px) { .langstrip { grid-template-columns: 1fr; } }
 
 /* ── pricing ── */
+/* The free tier is the headline, so it gets a full-width band above the two
+   paid plans rather than a third, equal-looking column. */
+.free-band {
+  margin-top: 44px; padding: clamp(26px, 3.6vw, 44px);
+  border: 1px solid var(--line); border-radius: 16px; background: var(--raise);
+}
+.free-band .price small { font-size: 0.33em; }   /* the qualifier is long — keep it at body scale */
+.free-list {
+  margin: 22px 0 0; padding: 0; list-style: none;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px clamp(20px, 3vw, 44px);
+}
+.free-list li {
+  position: relative; padding-left: 20px;
+  color: var(--ink-soft); font-size: 15px; line-height: 1.6;
+}
+.free-list li::before {
+  content: ""; position: absolute; left: 0; top: 0.62em;
+  width: 8px; height: 8px; border-radius: 50%; background: var(--gold);
+}
+@media (max-width: 700px) { .free-list { grid-template-columns: 1fr; } }
+.free-band + .plans { margin-top: 22px; }
+
 .plans {
   display: grid; grid-template-columns: 1fr 1fr;
   margin-top: 48px;

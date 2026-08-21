@@ -29,6 +29,10 @@ www/
 ├── 404.html              not-found page (bilingual, root-absolute links, noindex)
 ├── quienes-somos.html    who is behind it: NEXO APEX S.L., David Pelayo, principles
 ├── lector-dnie-mac.html  which USB card readers work on a Mac, and how to check
+├── firmar-pdf-dnie-mac.html  signing a PDF with the DNIe: why Preview's signature
+│                         is not one, PAdES/CAdES/XAdES, the three routes, VALIDe
+├── dnie-firefox-mac.html the PKCS#11 module for Firefox, and the four causes of
+│                         "No es posible añadir el módulo"
 ├── en/
 │   ├── index.html        English home
 │   ├── about.html        English about page
@@ -44,7 +48,7 @@ www/
 ├── netlify.toml          one setting: pretty_urls off (see the comment inside)
 ├── robots.txt
 ├── license.xml           RSL 1.0 licence (AI use permitted, attribution required)
-├── sitemap.xml           35 URLs, each with es/en/ca/eu/gl + x-default alternates
+├── sitemap.xml           50 URLs, each with es/en/ca/eu/gl + x-default alternates
 └── scripts/
     ├── check-links.py    internal link + anchor + tag-structure checker (stdlib only)
     ├── audit.py          SEO/GEO audit: titles, descriptions, canonicals, the full
@@ -118,6 +122,51 @@ Every claim on the site traces to the repo: `app/src/i18n.js` (app copy,
 guidance flows, the four languages), `docs/app-store.md` (pricing, IAP,
 App Store vs direct-download editions), `README.md` (protocol/engine facts).
 Do not add capability claims that are not shipped.
+
+**Pricing is whatever the App Store listing actually charges**, not a rounded
+version of it. As of 2026-08-21 the listing is free to download, with two
+in-app purchases: *Suscripción anual DNIe Pro* at 9,99 € and *DNIe Pro (de por
+vida)* at 149,99 €. Reading, signing (PAdES/CAdES/XAdES), validating, the sede
+launcher, the PIN/certificate guidance and demo mode are free with no expiry;
+DNIe Pro is only the browser integration (Safari, Chrome, Edge), and the 3-day
+trial belongs to the subscription, not to the app. The site said 10 €/150 € and
+described the whole app as trial-then-pay until this was corrected — if the
+listing changes, change `#precio`/`#pricing`, the `offers` array and
+`isAccessibleForFree` in all five index pages, §2 of the five terms pages, the
+AutoFirma comparison tables, `llms.txt` and `llms-full.txt` together.
+
+Off-site facts in the guides carry their source in the `citation` array and,
+where it matters, inline. The load-bearing ones: the two-year certificate
+validity is article 11.3 of **RD 255/2025** (BOE-A-2025-6601), not a rounded
+"~2 years"; the official Firefox module is **libpkcs11-dnie 1.6.8** with
+separate Intel and `_arm` builds, installed at
+`/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so` (its manual still documents a
+decade-old Firefox menu path — the guide says so rather than repeating it); and
+the AutoFirma-on-Tahoe keychain failure is issue **#520** of
+`ctt-gob-es/clienteafirma`, open since May 2026. Re-check that issue's status
+before quoting it as current.
+
+## Content: what the guides are for
+
+The guide pages exist because the demand is measurable, not because the topics
+felt useful. Google autocomplete for Spain (`suggestqueries.google.com`,
+`hl=es&gl=es`) is the cheapest ground truth available without a paid keyword
+tool; the two newest pages answer clusters it returns verbatim:
+
+- `firmar-pdf-dnie-mac.html` — "firmar pdf con dnie en mac" is the top
+  completion for *firmar pdf dnie*, and the *firmar pdf con certificado digital
+  mac* stem returns "vista previa", "gratis" and "sin adobe acrobat". The page
+  leads with the Preview-is-not-a-signature correction because that is the
+  misunderstanding underneath the whole cluster.
+- `dnie-firefox-mac.html` — *no es posible añadir el modulo* returns "pkcs 11
+  mac", "libpkcs11 dnie so" and "firefox dnie", an exact-error cluster with a
+  concrete answer. It is deliberately honest that the App Store build does not
+  ship a Firefox module: the useful answer here is the official one.
+
+Still open, and the largest uncovered cluster: **"certificado digital en Mac"**
+(*instalar*, *dónde está*, *no funciona*, *exportar a iPhone/Windows*, *safari*,
+*chrome*, *tahoe*). It is FNMT-certificate territory rather than DNIe, so it
+would widen the site's topic; worth a decision rather than a drive-by page.
 
 ## TODOs
 

@@ -32,7 +32,7 @@ After 3 consecutive wrong PIN entries the DNIe blocks. The DNIe has no PUK. The 
 It cannot be done online, by phone, or through the MiDNI app. DNIe para Mac detects the blocked state and shows this guidance in-app. Full guide: https://macdnie.com/pin-bloqueado.html (English: https://macdnie.com/en/dnie-pin-blocked.html).
 
 ## Expired certificates
-DNIe certificates are valid for about 2 years — they expire before the physical card. With expired certificates you can still read your data, but you cannot sign in or sign. Renewing is free and needs no appointment, at a DNIe Update Point (PAD) in a police issuing office, with your fingerprint; new certificates are generated on the same card. There is no online renewal. DNIe para Mac warns you of expiry when it reads the card.
+DNIe certificates are valid for two years — they expire before the physical card. That period is set in law: article 11.3 of Royal Decree 255/2025, which regulates Spain's national ID, states that «El plazo de validez de los certificados electrónicos contenidos en el Documento Nacional de Identidad será de dos años» (https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601). With expired certificates you can still read your data, but you cannot sign in or sign. Renewing is free and needs no appointment, at a DNIe Update Point (PAD) in a police issuing office, with your fingerprint; new certificates are generated on the same card. There is no online renewal. DNIe para Mac warns you of expiry when it reads the card.
 
 ## Requirements
 - macOS 13 (Ventura) or later, Intel or Apple Silicon.
@@ -54,11 +54,10 @@ DNIe certificates are valid for about 2 years — they expire before the physica
 Full glossary: https://macdnie.com/glosario.html (English: https://macdnie.com/en/dnie-glossary.html).
 
 ## Pricing
-- A 3-day free trial, with every feature included, and
-- €10 per year (annual subscription), or
-- €150 once (lifetime license).
-When the trial ends you need one of the two plans to keep using the app.
-Both via native Apple In-App Purchase. Status: available now on the Mac App Store, listed as "DNIe - Firma y autenticación": https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12
+Reading the DNIe, signing (PAdES, CAdES, XAdES) and validating signed documents are free for good — no account, no expiry, no trial period counting down. There is one optional paid feature, DNIe Pro, which adds signing in with the DNIe from Safari, Chrome and Edge:
+- DNIe Pro annual subscription: €9.99 per year, including a 3-day free trial, or
+- DNIe Pro lifetime: €149.99 once.
+Both via native Apple In-App Purchase (listed on the App Store as "Suscripción anual DNIe Pro" and "DNIe Pro (de por vida)"). Status: available now on the Mac App Store, listed as "DNIe - Firma y autenticación": https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12
 
 ## Why AutoFirma fails on a Mac (and how to tell where the problem is)
 Q: macOS won't let AutoFirma open ("developer cannot be verified"). What do I do?
@@ -99,6 +98,24 @@ How to check a reader you already own: System Information > USB (hold Option and
 Common causes when it still does not work, in order: an unpowered USB-C hub or a monitor acting as one (desktop readers draw more current than expected — Apple flags this for desktop CCID readers); the card not seated chip-up and fully home; a blocked PIN or expired certificates, which is by far the most frequent cause; or AutoFirma failing rather than the system.
 Full guide: https://macdnie.com/lector-dnie-mac.html (English: https://macdnie.com/en/dnie-card-reader-mac.html)
 
+## Signing a PDF with the DNIe on a Mac
+Two different things are called "signing a PDF". Preview's signature tool captures a handwritten mark via the trackpad, the built-in camera or a nearby iPhone/iPad and places it on the page as an image (per Apple: https://support.apple.com/es-es/guide/preview/prvw35725/mac). No certificate is involved, so it proves nothing about who signed and does not break if the document is edited afterwards. An electronic signature is a cryptographic signature made with a certificate and embedded in the file.
+The DNIe carries two certificates: authentication (for signing in to e-government portals) and signature (for signing documents). Spain's Tax Agency states that the signature certificate, not the authentication one, must be selected: https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie.html
+The private key never leaves the card: the Mac sends the chip a digest, the chip signs internally after the PIN is entered, and returns the signature. Three wrong PINs in a row block the card.
+Three routes on macOS: DNIe para Mac (PAdES, CAdES, XAdES with an RFC-3161 timestamp; free, and it also validates), AutoFirma (official, required when the portal itself invokes it, downloaded only from https://firmaelectronica.gob.es/descargas.html, with separate Intel and Apple Silicon builds), and Adobe Acrobat Reader (PAdES and PDFs only).
+Known open problem: on AutoFirma 1.9.2 running on macOS 26.4.1 on Apple Silicon, some users report the app lists no Keychain certificates at all and answers "No habia certificados validos en el almacen del usuario", even with certificates correctly installed and working in Safari — https://github.com/ctt-gob-es/clienteafirma/issues/520 (opened May 2026, unresolved as of August 2026).
+To verify a signature: VALIDe, the Spanish government's validation service at https://valide.redsara.es/valide/ ("Validar Firma", "Validar Certificado", "Realizar Firma", "Visualizar Firma", "Validar Sede Electrónica"), or locally in DNIe para Mac, which checks integrity, chain of trust, OCSP revocation and the timestamp without the document leaving the machine.
+Full guide: https://macdnie.com/firmar-pdf-dnie-mac.html (English: https://macdnie.com/en/sign-pdf-dnie-mac.html)
+
+## The DNIe in Firefox on a Mac (the PKCS#11 module)
+Safari, Chrome and Edge reach the DNIe's certificates through CryptoTokenKit, macOS's native smart-card integration; nothing needs installing. Firefox keeps its own store (NSS) and talks to cards through PKCS#11, so without a module loaded it cannot see the DNIe at all. Since Firefox 75 the preference security.osclientcerts.autoload loads an internal "osclientcerts" module for OS client certificates on Windows and macOS (https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/), but Mozilla has open reports of it not presenting macOS keychain client certificates correctly; for the DNIe the reliable route is the card's own PKCS#11 module.
+The official module is published by the Directorate-General of the Police at https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113 — version 1.6.8, as libpkcs11-dnie-1.6.8.dmg/.pkg for Intel and libpkcs11-dnie-1.6.8_arm.dmg/.pkg for Apple Silicon, covering macOS 26 Tahoe, 15 Sequoia, 14 Sonoma and 13 Ventura.
+Module path on macOS: /Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so. Root certificate to import into Firefox's Authorities tab, with all three trust boxes ticked: /Library/Libpkcs11-dnie/share/ac_raiz_dnie.crt. Uninstalling means deleting /Library/Libpkcs11-dnie. Source: the official manual, https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf — note that its Firefox menu path ("Preferencias > Avanzado > Cifrado") predates the current UI; today it is Settings > Privacy & Security > Certificates > Security Devices > Load.
+The FNMT publishes a different module at /Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so; pointing Firefox at the wrong one fails.
+"Unable to add module" means Firefox found the file but could not load it. Four usual causes on a Mac: the wrong architecture (Firefox has been a universal binary since version 84 and runs natively as arm64 on Apple Silicon, so it cannot load an Intel-only library); a path that does not exist because the install never completed; a module already loaded under the same name; or no reader connected.
+The Mac App Store build of DNIe para Mac does not include a Firefox module — it covers Safari, Chrome and Edge through CryptoTokenKit. The PKCS#11 module for Firefox ships in the direct-download edition, which is not released yet.
+Full guide: https://macdnie.com/dnie-firefox-mac.html (English: https://macdnie.com/en/dnie-firefox-mac.html)
+
 ## Who publishes DNIe para Mac
 DNIe para Mac is published by NEXO APEX S.L. (trading as nexoapex), a small software studio registered in Spain — tax ID B55467146, Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta, 43700 El Vendrell, Tarragona. It is run by David Pelayo (https://x.com/pelayocodes). Contact: macdnie@nexoapex.com, data protection rgpd@nexoapex.com, phone +34 659 696 741. The studio describes what it does as building small, focused, privacy-respecting products, and also publishes Anonymize my ID (https://anonymizemyid.com/), which masks identity documents on-device. The studio is independent: it is not affiliated with, endorsed by or sponsored by the Dirección General de la Policía, Spain's Ministry of the Interior or the Government of Spain, and it neither issues certificates nor provides trust services. About page: https://macdnie.com/quienes-somos.html (English: https://macdnie.com/en/about.html).
 
@@ -111,8 +128,8 @@ DNIe para Mac is published by NEXO APEX S.L. (trading as nexoapex), a small soft
 - Not covered: the DNIe para Mac application itself, its source code, its trade marks, and the site's design.
 - Rights holder: NEXO APEX S.L., macdnie@nexoapex.com.
 
-Q: Can I try DNIe para Mac before paying?
-A: Yes. There is a 3-day free trial with every feature included — reading the card, signing in to Spanish e-government sites, and signing documents. When the trial ends you need either the €10/year subscription or the €150 lifetime license to keep using the app. Both are handled by Apple's In-App Purchase.
+Q: What is free in DNIe para Mac and what is paid?
+A: Reading the card, signing documents in PAdES, CAdES and XAdES, validating signed documents, the e-government portal launcher and the blocked-PIN/expired-certificate guidance are free for good: no account, no expiry, no trial period. The only paid feature is DNIe Pro, which adds signing in with the DNIe from Safari, Chrome and Edge — €9.99/year with a 3-day free trial, or €149.99 once for a lifetime licence. Both are handled by Apple's In-App Purchase, and their status is managed from App Store settings.
 
 ## Languages
 The app's interface is available in the four co-official languages of Spain: Spanish (español), Catalan (català), Basque (euskara) and Galician (galego). The website (macdnie.com) is published in those four languages plus English, at the paths listed under Pages below.
@@ -145,6 +162,8 @@ Each page is published in es (language of record), en, ca, eu, gl.
 - Blocked PIN / expired certificate guide: https://macdnie.com/pin-bloqueado.html · https://macdnie.com/en/dnie-pin-blocked.html · https://macdnie.com/ca/pin-bloquejat.html · https://macdnie.com/eu/pin-blokeatua.html · https://macdnie.com/gl/pin-bloqueado.html
 - AutoFirma on Mac: https://macdnie.com/autofirma-mac.html · https://macdnie.com/en/autofirma-mac.html · https://macdnie.com/ca/autofirma-mac.html · https://macdnie.com/eu/autofirma-mac.html · https://macdnie.com/gl/autofirma-mac.html
 - Card readers on a Mac: https://macdnie.com/lector-dnie-mac.html · https://macdnie.com/en/dnie-card-reader-mac.html · https://macdnie.com/ca/lector-dnie-mac.html · https://macdnie.com/eu/dnie-irakurgailua-mac.html · https://macdnie.com/gl/lector-dnie-mac.html
+- Signing a PDF with the DNIe on a Mac: https://macdnie.com/firmar-pdf-dnie-mac.html · https://macdnie.com/en/sign-pdf-dnie-mac.html · https://macdnie.com/ca/signar-pdf-dnie-mac.html · https://macdnie.com/eu/pdf-sinatu-dnie-mac.html · https://macdnie.com/gl/asinar-pdf-dnie-mac.html
+- The DNIe in Firefox on a Mac: https://macdnie.com/dnie-firefox-mac.html · https://macdnie.com/en/dnie-firefox-mac.html · https://macdnie.com/ca/dnie-firefox-mac.html · https://macdnie.com/eu/dnie-firefox-mac.html · https://macdnie.com/gl/dnie-firefox-mac.html
 - Glossary: https://macdnie.com/glosario.html · https://macdnie.com/en/dnie-glossary.html · https://macdnie.com/ca/glossari.html · https://macdnie.com/eu/glosarioa.html · https://macdnie.com/gl/glosario.html
 
 ## Contact

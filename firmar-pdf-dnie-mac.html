@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Firmar un PDF con el DNIe en un Mac: guía completa</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="La firma de Vista Previa no es una firma electrónica. Cómo firmar de verdad un PDF con el DNIe en macOS, en PAdES y con sello de tiempo, y cómo comprobarla.">
+  <link rel="canonical" href="https://macdnie.com/firmar-pdf-dnie-mac.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/sign-pdf-dnie-mac.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/signar-pdf-dnie-mac.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/pdf-sinatu-dnie-mac.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/asinar-pdf-dnie-mac.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/firmar-pdf-dnie-mac.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/firmar-pdf-dnie-mac.html">
+  <meta property="og:site_name" content="DNIe para Mac">
+  <meta property="og:title" content="Cómo firmar un PDF con el DNIe en un Mac">
+  <meta property="og:description" content="Vista Previa dibuja; el DNIe firma. Las tres vías reales para firmar un PDF con el DNIe en macOS, paso a paso, y cómo verificar el resultado.">
+  <meta property="og:image" content="https://macdnie.com/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="eu_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://macdnie.com/og.png">
+  <meta name="twitter:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/#website",
+      "url": "https://macdnie.com/",
+      "name": "DNIe para Mac",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/firmar-pdf-dnie-mac.html#webpage",
+      "url": "https://macdnie.com/firmar-pdf-dnie-mac.html",
+      "name": "Firmar un PDF con el DNIe en un Mac: guía completa",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://macdnie.com/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "Diferencia entre la firma dibujada de Vista Previa y una firma electrónica con el certificado de firma del DNIe. Las tres vías en macOS —DNIe para Mac, AutoFirma y Adobe Acrobat Reader—, el formato PAdES, el sello de tiempo y cómo validar la firma en VALIDe.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "macOS",
+          "sameAs": "https://en.wikipedia.org/wiki/MacOS"
+        },
+        {
+          "@type": "Thing",
+          "name": "Electronic signature",
+          "sameAs": "https://en.wikipedia.org/wiki/Electronic_signature"
+        },
+        {
+          "@type": "Thing",
+          "name": "PDF",
+          "sameAs": "https://en.wikipedia.org/wiki/PDF"
+        },
+        {
+          "@type": "Thing",
+          "name": "Public key certificate",
+          "sameAs": "https://en.wikipedia.org/wiki/Public_key_certificate"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/preview/prvw35725/mac"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/descargas.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://valide.redsara.es/valide/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie.html"
+        }
+      ],
+      "datePublished": "2026-08-21",
+      "dateModified": "2026-08-21",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://macdnie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Firmar un PDF con el DNIe en un Mac",
+          "item": "https://macdnie.com/firmar-pdf-dnie-mac.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://macdnie.com/firmar-pdf-dnie-mac.html#howto",
+      "name": "Firmar un PDF con el DNIe en un Mac usando DNIe para Mac",
+      "inLanguage": "es",
+      "description": "Firmar un PDF con el certificado de firma del DNIe en macOS, en formato PAdES y con sello de tiempo.",
+      "totalTime": "PT3M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Conecta el lector e inserta el DNIe",
+          "text": "Conecta el lector USB de contacto e inserta el DNIe con el chip hacia arriba. macOS reconoce cualquier lector CCID sin instalar nada."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Abre la app y arrastra el PDF",
+          "text": "Abre DNIe para Mac y arrastra el PDF que quieres firmar."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Elige el formato de firma",
+          "text": "Elige PAdES si quieres que el archivo siga siendo un PDF que cualquiera pueda abrir, y decide si la firma se ve en el documento o solo va incrustada."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Introduce el PIN",
+          "text": "Introduce el PIN cuando la app lo pida. El chip firma; la clave nunca sale de la tarjeta."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Guarda el resultado y valídalo",
+          "text": "Guarda el resultado. La app le añade el sello de tiempo RFC-3161 y puedes validar el archivo ahí mismo, en local."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/firmar-pdf-dnie-mac.html#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo firmar un PDF con el DNIe desde Vista Previa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La función de firma de Vista Previa captura tu rúbrica con el trackpad, la cámara o el iPhone y la coloca como una imagen encima del PDF. No interviene ningún certificado, así que no acredita quién firmó ni detecta si el documento se modifica después. Para una firma electrónica con el DNIe necesitas DNIe para Mac, AutoFirma o Adobe Acrobat Reader."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué certificado del DNIe hay que usar para firmar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El certificado de FIRMA. El DNIe lleva dos: uno de autenticación, para identificarte en las sedes electrónicas, y uno de firma, para firmar documentos. La propia Agencia Tributaria advierte de que hay que seleccionar el de firma y no el de autenticación; elegir el equivocado es una de las causas más frecuentes de error."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hace falta Internet para firmar con el DNIe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para la firma en sí, no: la operación criptográfica ocurre dentro del chip de la tarjeta. Sí hace falta conexión para dos cosas opcionales pero recomendables: comprobar que el certificado no está revocado (OCSP) y añadir un sello de tiempo RFC-3161, que acredita la fecha y la hora de la firma."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto valen los certificados de mi DNIe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dos años. El Real Decreto 255/2025, que regula el DNI, lo fija en su artículo 11.3: «El plazo de validez de los certificados electrónicos contenidos en el Documento Nacional de Identidad será de dos años». Se renuevan gratis y sin cita en un Punto de Actualización del DNIe; no existe renovación por Internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo compruebo que un PDF está bien firmado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Súbelo a VALIDe (valide.redsara.es), el servicio de la Administración General del Estado, y usa «Validar Firma». Te dirá si la firma es íntegra, qué certificado la generó y si estaba vigente. DNIe para Mac hace esa misma validación en local, sin subir el documento a ningún sitio."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe para Mac, inicio">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe</span> para Mac</b>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a class="nav-link" href="./#funciones">Funciones</a>
+      <a class="nav-link" href="./#precio">Precio</a>
+      <a class="nav-link" href="./#faq">Preguntas</a>
+      <details class="lang-menu">
+        <summary aria-label="Cambiar idioma">ES</summary>
+        <div class="lang-menu-list">
+          <a href="en/sign-pdf-dnie-mac.html" hreflang="en" lang="en">English</a>
+          <a href="ca/signar-pdf-dnie-mac.html" hreflang="ca" lang="ca">Català</a>
+          <a href="eu/pdf-sinatu-dnie-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="gl/asinar-pdf-dnie-mac.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#descargar">Descargar</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="wrap prose">
+    <p class="eyebrow">Ayuda</p>
+    <h1>Cómo firmar un PDF con el DNIe en un Mac</h1>
+    <p class="updated">Guía actualizada: 21 de agosto de 2026 · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">En español llamamos «firmar un PDF» a dos cosas que no se parecen en nada. Una es <strong>dibujar tu rúbrica</strong> encima del documento, que es lo que hace Vista Previa. La otra es <strong>firmarlo electrónicamente</strong> con el certificado de tu DNIe, que es lo que piden los organismos públicos. Esta guía explica la diferencia y las tres formas reales de hacer la segunda en un Mac.</p>
+
+    <h2>La firma de Vista Previa no es una firma electrónica</h2>
+    <p>Vista Previa incluye una herramienta de firma en la barra de marcado, y funciona muy bien para lo que es. Apple documenta que puedes crear la firma de tres maneras: escribiéndola <strong>en el trackpad con el dedo</strong>, sosteniendo <strong>un papel firmado delante de la cámara</strong>, o firmando <strong>en un iPhone o iPad cercano</strong>. En los tres casos el resultado es el mismo: una imagen de tu rúbrica que se coloca sobre el PDF.</p>
+    <p>Esa imagen no lleva ningún certificado detrás. No acredita quién la puso, no queda vinculada al contenido del documento y no se rompe si alguien edita el PDF después. Sirve para devolver un formulario a una gestoría o para un contrato entre particulares que se conforme con eso. No sirve cuando la administración pide una firma electrónica: ahí el documento tiene que llevar dentro una firma criptográfica hecha con tu certificado.</p>
+
+    <h2>Qué ocurre de verdad cuando firmas con el DNIe</h2>
+    <p>Tu DNIe guarda dos certificados distintos en el chip. El de <strong>autenticación</strong> sirve para identificarte en una sede electrónica; el de <strong>firma</strong> sirve para firmar documentos. La Agencia Tributaria lo señala expresamente en sus comprobaciones técnicas: hay que seleccionar el de firma y no el de autenticación. Confundirlos es una de las causas más habituales de «no me deja firmar».</p>
+    <p>Cuando firmas, la clave privada <strong>no sale de la tarjeta en ningún momento</strong>. El Mac le envía al chip el resumen del documento, el chip lo firma internamente después de que introduzcas el PIN, y devuelve la firma. Por eso hace falta el lector físico y por eso tres PIN incorrectos seguidos bloquean la tarjeta.</p>
+    <p>Esa firma se empaqueta en uno de los tres formatos europeos estándar, que puedes consultar en el <a href="glosario.html">glosario</a>: <a href="glosario.html#pades">PAdES</a> si firmas un PDF y quieres que siga siendo un PDF normal, <a href="glosario.html#cades">CAdES</a> para cualquier tipo de archivo, y <a href="glosario.html#xades">XAdES</a> para documentos XML. Encima se le puede añadir un <strong>sello de tiempo</strong> RFC-3161, que acredita la fecha y la hora ante un tercero: sin él, la fecha de la firma es solo la del reloj de tu Mac.</p>
+    <p>Y hay un plazo que conviene tener presente: los certificados del DNIe <strong>caducan a los dos años</strong>. No es una costumbre, es norma — el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Real Decreto 255/2025</a>, que regula el DNI, lo fija en su artículo 11.3. Con los certificados caducados puedes seguir leyendo tus datos, pero no firmar. Se renuevan gratis y sin cita en un Punto de Actualización del DNIe: lo cuenta la guía de <a href="pin-bloqueado.html">PIN bloqueado o certificados caducados</a>.</p>
+
+    <h2>Las tres formas de firmar un PDF con el DNIe en un Mac</h2>
+    <div class="compare-wrap">
+      <table class="compare">
+        <tr><th></th><th scope="col">DNIe para Mac</th><th scope="col">AutoFirma</th><th scope="col">Adobe Acrobat Reader</th></tr>
+        <tr><th scope="row">Editor</th><td>nexoapex (no oficial)</td><td>Gobierno de España</td><td>Adobe</td></tr>
+        <tr><th scope="row">Coste de firmar</th><td>Gratis</td><td>Gratis</td><td>Gratis (Reader)</td></tr>
+        <tr><th scope="row">Necesita Java</th><td>No</td><td>Lo trae incluido</td><td>No</td></tr>
+        <tr><th scope="row">Formatos</th><td>PAdES, CAdES, XAdES</td><td>PAdES, CAdES, XAdES</td><td>PAdES</td></tr>
+        <tr><th scope="row">Sello de tiempo</th><td>Sí, RFC-3161</td><td>Configurable</td><td>Configurable</td></tr>
+        <tr><th scope="row">Cuándo es la opción</th><td>Firmar tú un documento y validarlo</td><td>Cuando es la sede quien invoca la firma</td><td>Ya lo tienes instalado y solo firmas PDF</td></tr>
+      </table>
+    </div>
+    <p class="plans-foot">Las filas de AutoFirma y de Acrobat Reader resumen su función pública; para el resto de sus características consulta las fuentes oficiales, <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a> y la documentación de Adobe.</p>
+
+    <h2>Con DNIe para Mac, paso a paso</h2>
+    <ol>
+      <li>Conecta el lector USB de contacto e inserta el DNIe con el chip hacia arriba. macOS reconoce cualquier lector <strong>CCID</strong> sin instalar nada; si dudas del tuyo, mira la guía de <a href="lector-dnie-mac.html">lectores de DNIe</a>.</li>
+      <li>Abre la app y arrastra el PDF que quieres firmar.</li>
+      <li>Elige <strong>PAdES</strong> si quieres que el archivo siga siendo un PDF que cualquiera pueda abrir, y decide si la firma se ve en el documento o solo va incrustada.</li>
+      <li>Introduce el PIN cuando la app lo pida. El chip firma; la clave nunca sale de la tarjeta.</li>
+      <li>Guarda el resultado. La app le añade el sello de tiempo RFC-3161 y puedes validar el archivo ahí mismo, en local.</li>
+    </ol>
+    <p>Firmar y validar son <strong>gratis y sin caducidad</strong> en DNIe para Mac: no hay periodo de prueba sobre esas funciones. Puedes ver <a href="./#como-funciona">cómo funciona</a> o <a href="./#descargar">llevártelo al Mac</a>.</p>
+
+    <h2>Con AutoFirma</h2>
+    <p>AutoFirma es la aplicación oficial del Gobierno de España, y en muchos trámites no es opcional: es la propia sede electrónica la que la invoca desde el navegador. Descárgala solo desde <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">firmaelectronica.gob.es</a>, que publica versiones distintas para Mac con procesador Intel y para Apple Silicon — instalar la que no toca es una fuente clásica de problemas.</p>
+    <p>Para firmar un PDF por tu cuenta: abre AutoFirma, elige el archivo, selecciona el formato de firma, escoge el <strong>certificado de firma</strong> del DNIe en el diálogo y escribe el PIN.</p>
+    <p>Si AutoFirma no llega a mostrarte el certificado, casi nunca es culpa del DNIe. Las doce causas habituales —Gatekeeper, el lector, Java, Rosetta, el error SAF_45— están desglosadas en la guía de <a href="autofirma-mac.html">AutoFirma en Mac</a>. Hay además un problema abierto y conocido en las versiones más recientes de macOS: en <strong>AutoFirma 1.9.2 sobre macOS 26.4.1 en Apple Silicon</strong> hay usuarios a los que la aplicación no lista ningún certificado del llavero y responde «No habia certificados validos en el almacen del usuario», aunque los certificados estén perfectamente instalados y funcionen en Safari. Está documentado en el <a href="https://github.com/ctt-gob-es/clienteafirma/issues/520" rel="noopener">issue 520 del repositorio oficial de AutoFirma</a>, abierto en mayo de 2026 y sin resolver al cierre de esta guía.</p>
+
+    <h2>Con Adobe Acrobat Reader</h2>
+    <p>Acrobat Reader firma PDF con certificado, y es la vía que mucha gente ya tiene a mano. Necesita que el certificado sea visible para la aplicación: los del DNIe llegan a través del subsistema de tarjetas de macOS o de un módulo PKCS#11 — el mismo tipo de módulo que hace falta para <a href="dnie-firefox-mac.html">usar el DNIe en Firefox</a>. Al firmar, elige «Firmar digitalmente», selecciona el certificado de firma del DNIe, dibuja el recuadro donde quieres que se vea la firma y escribe el PIN.</p>
+    <p>Ten en cuenta que Acrobat Reader firma en PAdES y solo PDF. Si el trámite te pide CAdES o XAdES, necesitas otra de las dos opciones anteriores.</p>
+
+    <h2>Cómo comprobar que la firma vale</h2>
+    <p>Que el PDF muestre una rúbrica no significa que la firma sea válida. Para comprobarlo de verdad tienes dos caminos.</p>
+    <ul>
+      <li><strong>VALIDe</strong>, el validador de la Administración General del Estado: en <a href="https://valide.redsara.es/valide/" rel="noopener">valide.redsara.es</a>, la opción «Validar Firma» te dice si la firma es íntegra, con qué certificado se hizo y si estaba vigente. El mismo servicio ofrece «Validar Certificado», «Realizar Firma», «Visualizar Firma» y «Validar Sede Electrónica».</li>
+      <li><strong>En local</strong>, con DNIe para Mac: la validación comprueba integridad, cadena de confianza, revocación por OCSP y sello de tiempo sin que el documento salga de tu equipo. Es la diferencia relevante si lo que vas a validar es una nómina, una escritura o un contrato.</li>
+    </ul>
+
+    <h2>Errores frecuentes al firmar</h2>
+    <ul>
+      <li><strong>«El certificado no aparece».</strong> Comprueba primero que has elegido el de firma y no el de autenticación, y después que no estén caducados: dos años pasan rápido.</li>
+      <li><strong>«El PIN no me lo acepta».</strong> Tres intentos fallidos bloquean la tarjeta, y el DNIe <em>no tiene PUK</em>: solo se desbloquea en persona, en un PAD. La guía de <a href="pin-bloqueado.html">PIN bloqueado</a> explica el trámite.</li>
+      <li><strong>El Mac no ve el lector.</strong> Suele ser un hub USB-C sin alimentación propia. Revisa la <a href="lector-dnie-mac.html">guía de lectores</a>.</li>
+      <li><strong>Firmaste con el certificado equivocado.</strong> La firma existe, pero el organismo la rechaza. Vuelve a firmar el original con el certificado de firma.</li>
+      <li><strong>La fecha de la firma no cuadra.</strong> Sin sello de tiempo, la fecha es la del reloj de tu Mac. Activa el sellado si el trámite tiene plazo.</li>
+    </ul>
+
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details>
+        <summary>¿Puedo firmar un PDF con el DNIe desde Vista Previa?</summary>
+        <div class="answer">
+          <p>No. La función de firma de Vista Previa captura tu rúbrica con el trackpad, la cámara o el iPhone y la coloca como una imagen encima del PDF. No interviene ningún certificado, así que no acredita quién firmó ni detecta si el documento se modifica después. Para una firma electrónica con el DNIe necesitas DNIe para Mac, AutoFirma o Adobe Acrobat Reader.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Qué certificado del DNIe hay que usar para firmar?</summary>
+        <div class="answer">
+          <p>El certificado de FIRMA. El DNIe lleva dos: uno de autenticación, para identificarte en las sedes electrónicas, y uno de firma, para firmar documentos. La propia Agencia Tributaria advierte de que hay que seleccionar el de firma y no el de autenticación; elegir el equivocado es una de las causas más frecuentes de error.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Hace falta Internet para firmar con el DNIe?</summary>
+        <div class="answer">
+          <p>Para la firma en sí, no: la operación criptográfica ocurre dentro del chip de la tarjeta. Sí hace falta conexión para dos cosas opcionales pero recomendables: comprobar que el certificado no está revocado (OCSP) y añadir un sello de tiempo RFC-3161, que acredita la fecha y la hora de la firma.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Cuánto valen los certificados de mi DNIe?</summary>
+        <div class="answer">
+          <p>Dos años. El Real Decreto 255/2025, que regula el DNI, lo fija en su artículo 11.3: «El plazo de validez de los certificados electrónicos contenidos en el Documento Nacional de Identidad será de dos años». Se renuevan gratis y sin cita en un Punto de Actualización del DNIe; no existe renovación por Internet.</p>
+        </div>
+      </details>
+      <details>
+        <summary>¿Cómo compruebo que un PDF está bien firmado?</summary>
+        <div class="answer">
+          <p>Súbelo a VALIDe (valide.redsara.es), el servicio de la Administración General del Estado, y usa «Validar Firma». Te dirá si la firma es íntegra, qué certificado la generó y si estaba vigente. DNIe para Mac hace esa misma validación en local, sin subir el documento a ningún sitio.</p>
+        </div>
+      </details>
+    </div>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Producto no oficial.</strong> DNIe para Mac no está afiliado ni respaldado por la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Documento Nacional de Identidad electrónico, expedido por la Dirección General de la Policía. Todo el tratamiento del DNIe ocurre en tu dispositivo; no se transmite ningún dato personal.</p>
+      <ul class="foot-nav">
+        <li><a href="quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="privacidad.html">Política de privacidad</a></li>
+        <li><a href="condiciones.html">Condiciones de uso</a></li>
+        <li><a href="pin-bloqueado.html">PIN bloqueado o caducado</a></li>
+        <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
+        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+        <li><a href="firmar-pdf-dnie-mac.html">Firmar un PDF</a></li>
+        <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+        <li><a href="glosario.html">Glosario</a></li>
+        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+        <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+        <li><a href="en/sign-pdf-dnie-mac.html" hreflang="en" lang="en">English</a></li>
+        <li><a href="ca/signar-pdf-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
+        <li><a href="eu/pdf-sinatu-dnie-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+        <li><a href="gl/asinar-pdf-dnie-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+        <li><a href="#" class="consent-reopen">Preferencias de cookies</a></li>
+      </ul>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada por defecto</p>
+    </div>
+  </footer>
+    <!-- ── cookie / analytics consent ── -->
+    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
+      <div class="wrap consent-inner">
+        <p>Esta web usa <strong>Google Analytics</strong>, pero solo con tu permiso: hasta que lo des, no se carga ningún recurso de Google ni se guarda ninguna cookie de analítica. Puedes cambiar de opinión cuando quieras. Más información en la <a href="privacidad.html#analitica">política de privacidad</a>.</p>
+        <div class="consent-actions">
+          <button type="button" id="consent-reject" class="btn btn-ghost">Rechazar</button>
+          <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
+        </div>
+      </div>
+    </div>
+    <script defer src="assets/consent.js"></script>
+</body>
+</html>

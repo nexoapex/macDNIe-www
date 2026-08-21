@@ -134,7 +134,7 @@
           "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
         }
       ],
-      "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome, Edge and Firefox, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
+      "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome and Edge, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
       "citation": [
         {
           "@type": "WebPage",
@@ -154,7 +154,7 @@
         }
       ],
       "datePublished": "2026-07-13",
-      "dateModified": "2026-07-28",
+      "dateModified": "2026-08-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -180,10 +180,11 @@
         "gl"
       ],
       "softwareVersion": "1.0",
-      "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome, Edge and Firefox, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
+      "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome and Edge, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
       "featureList": [
         "Reads DNIe personal data and photo",
-        "Sign-in to e-government sites from Safari, Chrome, Edge and Firefox",
+        "Reading, signing and validation free, with no account and no expiry",
+        "Sign-in to e-government sites from Safari, Chrome and Edge (DNIe Pro)",
         "PAdES, CAdES and XAdES document signing with RFC-3161 timestamp",
         "Signed-document validation",
         "Interoperable with AutoFirma",
@@ -203,8 +204,19 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "Annual subscription",
-          "price": "10.00",
+          "name": "DNIe for Mac — reading, signing and validation",
+          "description": "Reading the DNIe, PAdES, CAdES and XAdES signing with a timestamp, and validation of signed documents. Free, no account, no expiry.",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?l=en-GB&mt=12",
+          "category": "free"
+        },
+        {
+          "@type": "Offer",
+          "name": "DNIe Pro annual subscription",
+          "description": "DNIe Pro adds signing in with the DNIe from Safari, Chrome and Edge. Annual subscription with a 3-day free trial, through Apple's native In-App Purchase.",
+          "price": "9.99",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?l=en-GB&mt=12",
@@ -212,31 +224,18 @@
         },
         {
           "@type": "Offer",
-          "name": "Lifetime license",
-          "price": "150.00",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?l=en-GB&mt=12"
-        },
-        {
-          "@type": "Offer",
-          "name": "3-day free trial",
-          "description": "3-day free trial with every feature, via native Apple In-App Purchase. Once it ends, the annual subscription or the lifetime license is required to keep using the app.",
-          "price": "0.00",
+          "name": "DNIe Pro (lifetime)",
+          "description": "The same DNIe Pro feature as a single payment, with no renewals, through Apple's native In-App Purchase.",
+          "price": "149.99",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?l=en-GB&mt=12",
-          "eligibleDuration": {
-            "@type": "QuantitativeValue",
-            "value": 3,
-            "unitCode": "DAY"
-          },
-          "category": "free trial"
+          "category": "one-time purchase"
         }
       ],
       "datePublished": "2026-07-13",
-      "dateModified": "2026-07-28",
-      "isAccessibleForFree": false
+      "dateModified": "2026-08-21",
+      "isAccessibleForFree": true
     },
     {
       "@type": "FAQPage",
@@ -264,7 +263,7 @@
           "name": "My certificates have expired. Is the card useless now?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The card still works. DNIe certificates expire about every 2 years, before the physical document. With them expired you can still read your data but not sign in or sign. Renewing is free and needs no appointment at a DNIe Update Point (PAD); there is no online renewal."
+            "text": "The card still works. DNIe certificates expire every two years, before the physical document. With them expired you can still read your data but not sign in or sign. Renewing is free and needs no appointment at a DNIe Update Point (PAD); there is no online renewal."
           }
         },
         {
@@ -293,10 +292,10 @@
         },
         {
           "@type": "Question",
-          "name": "Can I try it before paying?",
+          "name": "What is free and what is paid?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. DNIe for Mac includes a 3-day free trial with every feature: you can read your card, sign in to a government portal and sign a document before deciding. The trial is handled through your Apple account, just like the purchases (In-App Purchase). When it ends you need the annual subscription (€10/year) or the lifetime license (€150) to keep using the app; you can check and change your purchases and subscriptions from your App Store settings."
+            "text": "Reading the DNIe, signing in PAdES, CAdES and XAdES, and validating signed documents are free for good: no account, no expiry and no trial period. The only paid feature is DNIe Pro, which adds signing in with the DNIe inside Safari, Chrome and Edge; it costs €9.99 a year with a 3-day free trial, or €149.99 as a one-off lifetime payment. Everything is bought through Apple's In-App Purchase, and the status of purchases and subscriptions is checked and changed from your App Store settings."
           }
         }
       ]
@@ -358,7 +357,7 @@
           <a class="btn btn-ghost" href="#how-it-works">How it works</a>
         </div>
         <a class="hero-ask" href="https://t.me/macDNIe" rel="noopener" aria-label="Telegram community"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Questions? Ask in our channel</span></a>
-        <p class="hero-note">3-day free trial · macOS 13+ · USB smart-card reader · español, català, euskara, galego</p>
+        <p class="hero-note">Reading and signing, free · macOS 13+ · USB smart-card reader · español, català, euskara, galego</p>
       </div>
 
       <div class="instrument">
@@ -457,22 +456,35 @@
     <!-- ── pricing ── -->
     <section class="wrap section" id="pricing">
       <p class="eyebrow">Pricing</p>
-      <h2>Three days free. Then pricing you can actually parse.</h2>
-      <p class="section-intro">Try it before you pay: <strong>3 days free</strong>, the whole app, with your own DNIe. After that, two ways to own DNIe for Mac, no strange fine print. Native Apple In-App Purchase: no web checkout, no card numbers in forms.</p>
+      <h2>Reading and signing with your DNIe: free, for good.</h2>
+      <p class="section-intro">The essentials cost nothing and never expire: read your card, sign your documents and validate the ones you receive without paying, without an account and without a clock running. Exactly one feature is paid — <strong>DNIe&nbsp;Pro</strong>, your DNIe inside the browser — and it is optional. Native Apple In-App Purchase: no web checkout, no card numbers in forms.</p>
+
+      <div class="free-band">
+        <p class="plan-name">Free, for good</p>
+        <p class="price">€0<small>&nbsp;no account, no expiry</small></p>
+        <ul class="free-list">
+          <li>Read your personal data and your photo from the chip, protected by your PIN.</li>
+          <li>Sign PDFs (PAdES, with a visible signature and a timestamp), CAdES and XAdES.</li>
+          <li>Validate any signed PDF: integrity, chain of trust, revocation (OCSP) and timestamp.</li>
+          <li>Launcher for e-government portals: Tax Agency, Social Security, Carpeta Ciudadana, DGT, SEPE, Catastro and more.</li>
+          <li>Warnings and step-by-step guidance for a blocked PIN or expired certificates.</li>
+          <li>Demo mode, to try the app with no card and no reader.</li>
+        </ul>
+      </div>
 
       <div class="plans">
         <div class="plan">
-          <p class="plan-name">Annual subscription</p>
-          <p class="price">€10<small>/year</small></p>
-          <p>Every feature, every update. Renews automatically; cancel any time from your App&nbsp;Store settings.</p>
+          <p class="plan-name">DNIe Pro · annual subscription</p>
+          <p class="price">€9.99<small>/year</small></p>
+          <p>Your DNIe inside Safari, Chrome and Edge, to sign in to Spain's e-government sites. Includes a 3-day free trial; renews automatically and you cancel it whenever you like from your App&nbsp;Store settings.</p>
         </div>
         <div class="plan">
-          <p class="plan-name">Lifetime license</p>
-          <p class="price">€150<small>&nbsp;once</small></p>
-          <p>One payment and DNIe for Mac is yours for good, with every feature. No renewals, no surprises.</p>
+          <p class="plan-name">DNIe Pro · lifetime</p>
+          <p class="price">€149.99<small>&nbsp;once</small></p>
+          <p>The same feature as a single payment: DNIe&nbsp;Pro is unlocked permanently for your Apple account. No renewals.</p>
         </div>
       </div>
-      <p class="plans-foot">The free trial lasts 3&nbsp;days and includes every feature; once it is over you need one of the two plans to keep using the app. The annual subscription renews automatically unless you cancel it at least 24&nbsp;hours before the end of the period; manage it from your App&nbsp;Store settings. "Restore Purchases" is always available in the app. Details in the <a href="terms.html">terms of use</a>.</p>
+      <p class="plans-foot">Reading, signing and validating stay free even if you never buy DNIe&nbsp;Pro — there is no trial period counting down on them. The annual subscription includes a 3-day free trial and renews automatically unless you cancel it at least 24&nbsp;hours before the end of the period; manage it from your App&nbsp;Store settings. "Restore Purchases" is always available in the app. Details in the <a href="terms.html">terms of use</a>.</p>
     </section>
 
     <!-- ── FAQ ── -->
@@ -505,7 +517,7 @@
         <details>
           <summary>My certificates have expired. Is the card useless now?</summary>
           <div class="answer">
-            <p>The card still works: DNIe certificates expire roughly every 2 years, before the physical document does. With expired certificates you can still read your data, but no portal will let you log in or sign.</p>
+            <p>The card still works: DNIe certificates expire every two years, before the physical document does. With expired certificates you can still read your data, but no portal will let you log in or sign.</p>
             <p>Renewing them is free and needs no appointment: at a DNIe update kiosk (PAD) in any issuing office (police station), your fingerprint generates fresh certificates onto the same card. There is no online renewal. DNIe for Mac warns you about expiry when it reads the card. Details at <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>. If the physical document itself has expired, book an appointment at <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a>. Full guide: <a href="dnie-pin-blocked.html">blocked or expired PIN</a>.</p>
           </div>
         </details>
@@ -538,10 +550,10 @@
         </details>
 
         <details>
-          <summary>Can I try it before paying?</summary>
+          <summary>What is free and what is paid?</summary>
           <div class="answer">
-            <p>Yes. DNIe for Mac includes a <strong>3-day free trial</strong> with every feature: time enough to read your card, sign in to a government portal and sign a document with your own reader before you decide.</p>
-            <p>The trial is handled through your Apple account, just like the purchases (In-App Purchase). When it ends you need one of the two plans —<a href="#pricing">annual subscription or lifetime license</a>— to keep using the app; you can check and change the status of your purchases and subscriptions at any time from your App&nbsp;Store settings.</p>
+            <p>Reading your DNIe, <strong>signing</strong> in PAdES, CAdES and XAdES and <strong>validating</strong> signed documents are free for good: no account, no expiry, no trial period counting down.</p>
+            <p>The only paid feature is <strong>DNIe&nbsp;Pro</strong>, which adds signing in with the DNIe inside Safari, Chrome and Edge: <a href="#pricing">€9.99 a year with a 3-day free trial, or €149.99 once</a>. It is bought through Apple's In-App Purchase; you can check and change the status of your purchases and subscriptions at any time from your App&nbsp;Store settings.</p>
           </div>
         </details>
       </div>
@@ -570,7 +582,7 @@
         </a>
       </div>
       <p class="direct">On Firefox? Alongside the App&nbsp;Store edition there will be a <strong>direct download</strong> (Developer&nbsp;ID signed and notarized) that additionally bundles the PKCS#11 module for Firefox.</p>
-      <p class="store-note" id="download-note">Now available on the Mac App Store, listed there as “DNIe - Firma y autenticación” · 3-day free trial · macOS 13 or later and a USB card reader. Questions before you install? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20for%20Mac">Email us</a>.</p>
+      <p class="store-note" id="download-note">Now available on the Mac App Store, listed there as “DNIe - Firma y autenticación” · free to read, sign and validate · macOS 13 or later and a USB card reader. Questions before you install? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20for%20Mac">Email us</a>.</p>
     </section>
   </main>
 
@@ -584,6 +596,8 @@
         <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
         <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
         <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
         <li><a href="dnie-glossary.html">Glossary</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
