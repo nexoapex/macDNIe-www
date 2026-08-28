@@ -14,7 +14,7 @@
 - No telemetry in the app. This website uses optional, consent-gated Google Analytics — off until you accept it in the cookie banner.
 - Detects the DNIe generation (1.0 to 4.0) and gives in-app guidance for a blocked PIN or expired certificates.
 - The DNIe has no PUK: a blocked PIN can only be reset in person at a police DNIe Update Point (PAD) with a fingerprint, with no appointment. Certificates are valid for two years — article 11.3 of Royal Decree 255/2025 (https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601) — and are renewed the same way, for free; there is no online renewal.
-- Pricing: reading the card, signing (PAdES, CAdES, XAdES) and validating signed documents are free for good — no account, no expiry, no trial period. One optional paid feature, DNIe Pro, adds signing in with the DNIe from Safari, Chrome and Edge: €9.99/year with a 3-day free trial, or €149.99 once for a lifetime licence. Both via native Apple In-App Purchase.
+- Pricing: reading the card, signing (PAdES, CAdES, XAdES) and validating signed documents are free for good — no account, no expiry, no trial period. One optional paid feature, DNIe Pro, adds signing in with the DNIe from Safari, Chrome and Edge: €9.99/year with a 3-day free trial, or €44.99 once for a lifetime licence. Both via native Apple In-App Purchase.
 - Status: available now on the Mac App Store as "DNIe - Firma y autenticación": https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12
 
 ## Pages

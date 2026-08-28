@@ -124,12 +124,13 @@ App Store vs direct-download editions), `README.md` (protocol/engine facts).
 Do not add capability claims that are not shipped.
 
 **Pricing is whatever the App Store listing actually charges**, not a rounded
-version of it. As of 2026-08-21 the listing is free to download, with two
+version of it. As of 2026-08-28 the listing is free to download, with two
 in-app purchases: *Suscripción anual DNIe Pro* at 9,99 € and *DNIe Pro (de por
-vida)* at 149,99 €. Reading, signing (PAdES/CAdES/XAdES), validating, the sede
-launcher, the PIN/certificate guidance and demo mode are free with no expiry;
-DNIe Pro is only the browser integration (Safari, Chrome, Edge), and the 3-day
-trial belongs to the subscription, not to the app. The site said 10 €/150 € and
+vida)* at 44,99 € — the lifetime tier was 149,99 € until that date. Reading,
+signing (PAdES/CAdES/XAdES), validating, the sede launcher, the
+PIN/certificate guidance and demo mode are free with no expiry; DNIe Pro is
+only the browser integration (Safari, Chrome, Edge), and the 3-day trial
+belongs to the subscription, not to the app. The site said 10 €/150 € and
 described the whole app as trial-then-pay until this was corrected — if the
 listing changes, change `#precio`/`#pricing`, the `offers` array and
 `isAccessibleForFree` in all five index pages, §2 of the five terms pages, the

@@ -56,7 +56,7 @@ Full glossary: https://macdnie.com/glosario.html (English: https://macdnie.com/e
 ## Pricing
 Reading the DNIe, signing (PAdES, CAdES, XAdES) and validating signed documents are free for good — no account, no expiry, no trial period counting down. There is one optional paid feature, DNIe Pro, which adds signing in with the DNIe from Safari, Chrome and Edge:
 - DNIe Pro annual subscription: €9.99 per year, including a 3-day free trial, or
-- DNIe Pro lifetime: €149.99 once.
+- DNIe Pro lifetime: €44.99 once.
 Both via native Apple In-App Purchase (listed on the App Store as "Suscripción anual DNIe Pro" and "DNIe Pro (de por vida)"). Status: available now on the Mac App Store, listed as "DNIe - Firma y autenticación": https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12
 
 ## Why AutoFirma fails on a Mac (and how to tell where the problem is)
@@ -129,7 +129,7 @@ DNIe para Mac is published by NEXO APEX S.L. (trading as nexoapex), a small soft
 - Rights holder: NEXO APEX S.L., macdnie@nexoapex.com.
 
 Q: What is free in DNIe para Mac and what is paid?
-A: Reading the card, signing documents in PAdES, CAdES and XAdES, validating signed documents, the e-government portal launcher and the blocked-PIN/expired-certificate guidance are free for good: no account, no expiry, no trial period. The only paid feature is DNIe Pro, which adds signing in with the DNIe from Safari, Chrome and Edge — €9.99/year with a 3-day free trial, or €149.99 once for a lifetime licence. Both are handled by Apple's In-App Purchase, and their status is managed from App Store settings.
+A: Reading the card, signing documents in PAdES, CAdES and XAdES, validating signed documents, the e-government portal launcher and the blocked-PIN/expired-certificate guidance are free for good: no account, no expiry, no trial period. The only paid feature is DNIe Pro, which adds signing in with the DNIe from Safari, Chrome and Edge — €9.99/year with a 3-day free trial, or €44.99 once for a lifetime licence. Both are handled by Apple's In-App Purchase, and their status is managed from App Store settings.
 
 ## Languages
 The app's interface is available in the four co-official languages of Spain: Spanish (español), Catalan (català), Basque (euskara) and Galician (galego). The website (macdnie.com) is published in those four languages plus English, at the paths listed under Pages below.
