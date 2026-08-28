@@ -196,3 +196,4 @@ would widen the site's topic; worth a decision rather than a drive-by page.
   `app/src/main.js` accordingly (app-side change, outside `www/`).
 - **og.png** exists (generated); if the tagline changes, edit
   `assets/og-source.svg` and re-render.
+
