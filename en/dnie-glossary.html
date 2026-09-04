@@ -227,7 +227,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/en/dnie-glossary.html#pkcs11",
           "name": "PKCS#11",
-          "description": "A cryptographic standard defining a common interface for applications — such as browsers — to access smart cards and cryptographic tokens. Firefox on macOS needs it to recognize a smart card's certificates, which is why DNIe for Mac ships its own PKCS#11 module in the direct-download edition."
+          "description": "A cryptographic standard defining a common interface for applications — such as browsers — to access smart cards and cryptographic tokens. Firefox uses it to talk to a card directly; on macOS it also reaches the DNIe's certificates through the system store, with no module to load."
         },
         {
           "@type": "DefinedTerm",
@@ -257,7 +257,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/en/dnie-glossary.html#cryptotokenkit",
           "name": "CryptoTokenKit",
-          "description": "A macOS framework that lets Safari, Chrome and Edge natively recognize a smart card's certificates, surfacing them directly in the browser's own sign-in dialog."
+          "description": "A macOS framework that lets browsers natively recognize a smart card's certificates, surfacing them directly in the browser's own sign-in dialog."
         },
         {
           "@type": "DefinedTerm",
@@ -352,7 +352,7 @@
     <p><em>Online Certificate Status Protocol.</em> A protocol for checking in real time whether a digital certificate has been revoked, by querying only the identifier of that certificate.</p>
 
     <h2 id="pkcs11">PKCS#11</h2>
-    <p>A cryptographic standard defining a common interface for applications — such as browsers — to access smart cards and cryptographic tokens. Firefox on macOS needs it to recognize a card's certificates, which is why DNIe for Mac ships its own PKCS#11 module in the direct-download edition. More in the <a href="autofirma-mac.html">AutoFirma on Mac</a> guide.</p>
+    <p>A cryptographic standard defining a common interface for applications — such as browsers — to access smart cards and cryptographic tokens. Firefox uses it to talk to a card directly; on macOS it also reaches the DNIe's certificates through the system store, with no module to load. More in the <a href="dnie-firefox-mac.html">DNIe in Firefox</a> guide.</p>
 
     <h2 id="pkcs15">PKCS#15</h2>
     <p>A standard defining how certificates, keys and data are organized and stored inside a smart card's chip, such as the DNIe's, so any compatible reader can interpret them uniformly.</p>
@@ -367,7 +367,7 @@
     <p><em>Chip/Smart Card Interface Device.</em> A standard USB device class for smart-card readers, recognized natively by macOS with no extra drivers needed. Practical guide: <a href="dnie-card-reader-mac.html">which DNIe card readers work on a Mac</a>.</p>
 
     <h2 id="cryptotokenkit">CryptoTokenKit</h2>
-    <p>A macOS framework that lets Safari, Chrome and Edge natively recognize a smart card's certificates, surfacing them directly in the browser's own sign-in dialog.</p>
+    <p>A macOS framework that lets browsers natively recognize a smart card's certificates, surfacing them directly in the browser's own sign-in dialog.</p>
 
     <h2 id="pad">PAD (DNIe Update Point)</h2>
     <p>A self-service kiosk, installed inside DNIe issuing offices (police stations), for unblocking a PIN or renewing expired certificates via fingerprint verification. Free, with no appointment needed. Full detail in <a href="dnie-pin-blocked.html">blocked or expired PIN</a>.</p>

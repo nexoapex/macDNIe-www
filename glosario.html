@@ -257,7 +257,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/glosario.html#cryptotokenkit",
           "name": "CryptoTokenKit",
-          "description": "Framework de macOS que permite a Safari, Chrome y Edge reconocer de forma nativa los certificados de una tarjeta inteligente, mostrándolos en el propio diálogo del navegador."
+          "description": "Framework de macOS que permite a los navegadores reconocer de forma nativa los certificados de una tarjeta inteligente, mostrándolos en el propio diálogo del navegador."
         },
         {
           "@type": "DefinedTerm",
@@ -352,7 +352,7 @@
     <p><em>Online Certificate Status Protocol.</em> Protocolo para comprobar en tiempo real si un certificado digital ha sido revocado, consultando solo el identificador del certificado en cuestión.</p>
 
     <h2 id="pkcs11">PKCS#11</h2>
-    <p>Estándar criptográfico que define una interfaz común para que aplicaciones —como los navegadores— accedan a tarjetas inteligentes y tokens criptográficos. Firefox en macOS lo necesita para reconocer los certificados de una tarjeta como el DNIe; por eso DNIe para Mac incluye su propio módulo PKCS#11 en la versión de descarga directa. Más en la guía de <a href="autofirma-mac.html">AutoFirma en Mac</a>.</p>
+    <p>Estándar criptográfico que define una interfaz común para que aplicaciones —como los navegadores— accedan a tarjetas inteligentes y tokens criptográficos. Firefox lo usa para hablar directamente con una tarjeta; en macOS, además, llega a los certificados del DNIe a través del almacén del sistema, sin cargar ningún módulo. Más en la guía del <a href="dnie-firefox-mac.html">DNIe en Firefox</a>.</p>
 
     <h2 id="pkcs15">PKCS#15</h2>
     <p>Estándar que define cómo se organizan y almacenan certificados, claves y datos dentro del chip de una tarjeta inteligente como el DNIe, para que cualquier lector compatible sepa interpretarlos de forma uniforme.</p>
@@ -367,7 +367,7 @@
     <p><em>Chip/Smart Card Interface Device.</em> Clase estándar de dispositivo USB para lectores de tarjetas inteligentes, reconocida de forma nativa por macOS sin necesidad de instalar controladores adicionales. Guía práctica: <a href="lector-dnie-mac.html">qué lector de DNIe vale en un Mac</a>.</p>
 
     <h2 id="cryptotokenkit">CryptoTokenKit</h2>
-    <p>Framework de macOS que permite a Safari, Chrome y Edge reconocer de forma nativa los certificados de una tarjeta inteligente, mostrándolos directamente en el diálogo de identificación del propio navegador.</p>
+    <p>Framework de macOS que permite a los navegadores reconocer de forma nativa los certificados de una tarjeta inteligente, mostrándolos directamente en el diálogo de identificación del propio navegador.</p>
 
     <h2 id="pad">PAD (Punto de Actualización del DNIe)</h2>
     <p>Quiosco de autoservicio, instalado en las Oficinas de Expedición del DNIe (comisarías), para desbloquear el PIN o renovar certificados caducados verificando la identidad con huella dactilar. Gratuito y sin cita previa. Detalle completo en <a href="pin-bloqueado.html">PIN bloqueado o caducado</a>.</p>

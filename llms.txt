@@ -4,17 +4,17 @@
 
 ## What DNIe para Mac does
 - Reads the DNIe's personal data and photo, entirely on-device.
-- Signs you in to Spanish e-government sites (sedes electrónicas) from Safari, Chrome and Edge (this is the DNIe Pro feature, the app's only paid one).
+- Signs you in to Spanish e-government sites (sedes electrónicas) from Safari, Chrome, Edge and Firefox (this is the DNIe Pro feature, the app's only paid one).
 - Signs documents in PAdES (PDF), CAdES and XAdES formats, with an RFC-3161 timestamp; also validates already-signed documents.
 - Interoperable with AutoFirma: it complements AutoFirma and does not replace it by force.
-- Sign-in uses macOS's native integration (CryptoTokenKit) in Safari, Chrome and Edge. Firefox does not use that integration; DNIe para Mac's own PKCS#11 module for Firefox ships in the direct-download edition, which is not released yet — the App Store build does not include it.
+- Sign-in uses macOS's native integration (CryptoTokenKit): DNIe para Mac publishes the DNIe into the macOS keychain, so the certificate appears in the browser's own dialog. That covers Safari, Chrome, Edge and Firefox alike — current Firefox on macOS loads the system's client certificates by default (security.osclientcerts.autoload, on by default, verified in Firefox 155), so nothing has to be installed into Firefox. Firefox cannot read the card itself without a PKCS#11 module, which is what the official libpkcs11-dnie is for when the app is not in use.
 
 ## Key facts
 - Requires macOS 13 or later (Intel or Apple Silicon) and a USB contact card reader (CCID). DNIe 3.0/4.0 add NFC but are used through the reader.
 - No telemetry in the app. This website uses optional, consent-gated Google Analytics — off until you accept it in the cookie banner.
 - Detects the DNIe generation (1.0 to 4.0) and gives in-app guidance for a blocked PIN or expired certificates.
 - The DNIe has no PUK: a blocked PIN can only be reset in person at a police DNIe Update Point (PAD) with a fingerprint, with no appointment. Certificates are valid for two years — article 11.3 of Royal Decree 255/2025 (https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601) — and are renewed the same way, for free; there is no online renewal.
-- Pricing: reading the card, signing (PAdES, CAdES, XAdES) and validating signed documents are free for good — no account, no expiry, no trial period. One optional paid feature, DNIe Pro, adds signing in with the DNIe from Safari, Chrome and Edge: €9.99/year with a 3-day free trial, or €44.99 once for a lifetime licence. Both via native Apple In-App Purchase.
+- Pricing: reading the card, signing (PAdES, CAdES, XAdES) and validating signed documents are free for good — no account, no expiry, no trial period. One optional paid feature, DNIe Pro, adds signing in with the DNIe from Safari, Chrome, Edge and Firefox: €9.99/year with a 3-day free trial, or €44.99 once for a lifetime licence. Both via native Apple In-App Purchase.
 - Status: available now on the Mac App Store as "DNIe - Firma y autenticación": https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12
 
 ## Pages

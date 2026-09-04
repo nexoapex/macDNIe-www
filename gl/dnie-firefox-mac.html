@@ -271,7 +271,7 @@
           "name": "DNIe para Mac sérveme para Firefox?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A versión da Mac App Store, non: cobre Safari, Chrome e Edge a través da integración nativa de macOS. O módulo PKCS#11 propio para Firefox vai na edición de descarga directa, que aínda non está publicada. Mentres tanto, para Firefox a vía é o módulo oficial que explica esta guía."
+            "text": "Si. DNIe para Mac publica o teu DNIe no chaveiro de macOS e Firefox, nas súas versións actuais, le de serie os certificados de cliente do sistema: o certificado aparece no seu diálogo sen instalar ningún módulo. Publicar esa identidade é a función DNIe Pro. Se non usas a app, a vía para Firefox é o módulo oficial que explica esta guía."
           }
         }
       ]
@@ -327,7 +327,7 @@
     <h2>Por que Firefox precisa un módulo á parte</h2>
     <p>Safari, Chrome e Edge acceden aos certificados do DNIe a través de <strong>CryptoTokenKit</strong>, o subsistema de tarxetas intelixentes de macOS. Apple documenta que o sistema recoñece de forma nativa calquera lector USB de clase CCID, sen software adicional: por iso neses navegadores o certificado aparece só, no diálogo do propio navegador.</p>
     <p>Firefox non participa diso. Mantén o seu propio almacén (NSS) e fala coas tarxetas polo estándar <strong>PKCS#11</strong>, que é unha interface xenérica para dispositivos criptográficos. Sen un módulo PKCS#11 cargado, Firefox literalmente non ten forma de ver o teu DNIe.</p>
-    <p>Hai unha excepción parcial que convén coñecer: desde Firefox 75 existe unha preferencia, <code>security.osclientcerts.autoload</code>, que carga un módulo interno chamado <em>osclientcerts</em> para ler certificados de cliente do sistema en Windows e macOS. Está pensada sobre todo para certificados importados no chaveiro, e Mozilla ten informes abertos de que en macOS non sempre os presenta correctamente. Para o DNIe, a vía fiable segue sendo o módulo PKCS#11 da tarxeta.</p>
+    <p>Hai un matiz que o cambia todo se usas unha app que publique o DNIe no chaveiro: desde Firefox 75 existe unha preferencia, <code>security.osclientcerts.autoload</code>, que carga un módulo interno chamado <em>osclientcerts</em> para ler os certificados de cliente do sistema en Windows e macOS. Nas versións actuais de Firefox para macOS vén activada de serie —comprobado en Firefox 155—, e é a razón pola que unha identidade publicada no chaveiro, como a que publica DNIe para Mac, aparece en Firefox sen instalar nada. O que <em>non</em> fai é ler a tarxeta pola súa conta: sen unha app que a publique, Firefox precisa o módulo PKCS#11 da tarxeta.</p>
 
     <h2>Que módulo instalar (e cal non)</h2>
     <p>O módulo oficial do DNIe publícao a Dirección General de la Policía na <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">área de descargas de dnielectronico.es</a>. A día de hoxe a versión é a <strong>1.6.8</strong> e ofrécese en catro ficheiros:</p>
@@ -381,7 +381,7 @@
     </ul>
 
     <h2>Se prefires non instalar nada</h2>
-    <p>Todo o anterior é necesario <em>porque</em> usas Firefox. En Safari, Chrome e Edge o DNIe funciona a través da integración nativa de macOS, sen módulos nin certificados raíz que importar. Esa é a vía que cobre <strong>DNIe Pro</strong> na versión da Mac App Store; o seu <a href="./#precio">prezo e que é gratis</a> están detallados na portada. O módulo PKCS#11 propio para Firefox está previsto na edición de descarga directa, que aínda non está publicada.</p>
+    <p>Todo o anterior é necesario <em>porque</em> Firefox non ten de onde ler a tarxeta. Con <strong>DNIe Pro</strong>, DNIe para Mac publica o teu DNIe no chaveiro de macOS e Firefox leo de aí, igual que Safari, Chrome ou Edge, sen módulos nin certificados raíz que importar. O seu <a href="./#precio">prezo e que é gratis</a> están detallados na portada.</p>
     <p>E se o que queres é asinar un documento, non identificarte, o navegador non intervén en absoluto: mira <a href="asinar-pdf-dnie-mac.html">como asinar un PDF co DNIe nun Mac</a>.</p>
 
     <h2>Preguntas frecuentes</h2>
@@ -413,7 +413,7 @@
       <details>
         <summary>DNIe para Mac sérveme para Firefox?</summary>
         <div class="answer">
-          <p>A versión da Mac App Store, non: cobre Safari, Chrome e Edge a través da integración nativa de macOS. O módulo PKCS#11 propio para Firefox vai na edición de descarga directa, que aínda non está publicada. Mentres tanto, para Firefox a vía é o módulo oficial que explica esta guía.</p>
+          <p>Si. DNIe para Mac publica o teu DNIe no chaveiro de macOS e Firefox, nas súas versións actuais, le de serie os certificados de cliente do sistema: o certificado aparece no seu diálogo sen instalar ningún módulo. Publicar esa identidade é a función DNIe Pro. Se non usas a app, a vía para Firefox é o módulo oficial que explica esta guía.</p>
         </div>
       </details>
     </div>

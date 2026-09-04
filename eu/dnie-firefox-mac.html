@@ -271,7 +271,7 @@
           "name": "DNIe Mac-erako aplikazioak Firefoxerako balio dit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mac App Storeko bertsioak ez: Safari, Chrome eta Edge estaltzen ditu macOSen jatorrizko integrazioaren bidez. Firefoxerako berezko PKCS#11 modulua deskarga zuzeneko edizioan doa, oraindik argitaratu gabe dagoena. Bitartean, Firefoxerako bidea gida honek azaltzen duen modulu ofiziala da."
+            "text": "Bai. DNIe Mac-erako aplikazioak zure DNIea macOS-en giltzarrapoan argitaratzen du eta Firefoxek, egungo bertsioetan, sistemako bezero-ziurtagiriak lehenespenez irakurtzen ditu: ziurtagiria bere elkarrizketa-koadroan agertzen da, modulurik instalatu gabe. Identitate hori argitaratzea DNIe Pro funtzioa da. Aplikazioa erabiltzen ez baduzu, Firefoxerako bidea gida honek azaltzen duen modulu ofiziala da."
           }
         }
       ]
@@ -327,7 +327,7 @@
     <h2>Zergatik behar du Firefoxek modulu bereizi bat</h2>
     <p>Safarik, Chromek eta Edgek DNIearen ziurtagirietara <strong>CryptoTokenKit</strong> bidez sartzen dira, macOSen txartel adimendunen azpisistema. Applek dokumentatzen du sistemak CCID klaseko edozein USB irakurgailu jatorriz ezagutzen duela, software gehigarririk gabe: horregatik agertzen da ziurtagiria bakarrik nabigatzaile horietan, nabigatzailearen beraren elkarrizketa-koadroan.</p>
     <p>Firefoxek ez du horretan parte hartzen. Bere biltegi propioa mantentzen du (NSS) eta txartelekin <strong>PKCS#11</strong> estandarraren bidez hitz egiten du, gailu kriptografikoetarako interfaze generikoa dena. PKCS#11 moduluik kargatu gabe, Firefoxek ez du zure DNIea ikusteko modurik.</p>
-    <p>Bada ezagutzea komeni den salbuespen partzial bat: Firefox 75etik aurrera <code>security.osclientcerts.autoload</code> hobespena dago, <em>osclientcerts</em> izeneko barne-modulu bat kargatzen duena sistemako bezero-ziurtagiriak irakurtzeko Windowsen eta macOSen. Batez ere giltzarrapoan inportatutako ziurtagirietarako pentsatuta dago, eta Mozillak txosten irekiak ditu macOSen ez dituela beti behar bezala aurkezten. DNIerako, bide fidagarria txartelaren PKCS#11 modulua da oraindik.</p>
+    <p>Bada dena aldatzen duen xehetasun bat DNIea giltzarrapoan argitaratzen duen app bat erabiltzen baduzu: Firefox 75etik aurrera <code>security.osclientcerts.autoload</code> hobespena dago, <em>osclientcerts</em> izeneko barne-modulu bat kargatzen duena sistemako bezero-ziurtagiriak irakurtzeko Windowsen eta macOSen. macOSerako Firefoxen egungo bertsioetan lehenespenez aktibatuta dator —Firefox 155ean egiaztatuta—, eta horixe da giltzarrapoan argitaratutako identitate bat, DNIe Mac-erako aplikazioak argitaratzen duena adibidez, Firefoxen ezer instalatu gabe agertzearen arrazoia. <em>Ez</em> duena egiten txartela bere kabuz irakurtzea da: hura argitaratzen duen apprik gabe, Firefoxek txartelaren PKCS#11 modulua behar du.</p>
 
     <h2>Zein modulu instalatu (eta zein ez)</h2>
     <p>DNIearen modulu ofiziala Poliziaren Zuzendaritza Nagusiak argitaratzen du <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">dnielectronico.es guneko deskarga-eremuan</a>. Gaur egun bertsioa <strong>1.6.8</strong> da eta lau fitxategitan eskaintzen da:</p>
@@ -381,7 +381,7 @@
     </ul>
 
     <h2>Ezer instalatu nahi ez baduzu</h2>
-    <p>Aurreko guztia beharrezkoa da Firefox erabiltzen duzulako. Safarin, Chromen eta Edgen DNIeak macOSen jatorrizko integrazioaren bidez funtzionatzen du, modulurik eta inportatu beharreko erro-ziurtagiririk gabe. Hori da <strong>DNIe Prok</strong> estaltzen duen bidea Mac App Storeko bertsioan; bere <a href="./#precio">prezioa eta zer den doan</a> azalean zehaztuta daude. Firefoxerako berezko PKCS#11 modulua deskarga zuzeneko edizioan dago aurreikusita, oraindik argitaratu gabe dagoena.</p>
+    <p>Aurreko guztia beharrezkoa da Firefoxek txartela nondik irakurri ez duelako. <strong>DNIe Prorekin</strong>, DNIe Mac-erako aplikazioak zure DNIea macOS-en giltzarrapoan argitaratzen du eta Firefoxek handik irakurtzen du, Safarik, Chromek edo Edgek bezala, modulurik eta inportatu beharreko erro-ziurtagiririk gabe. Bere <a href="./#precio">prezioa eta zer den doan</a> azalean zehaztuta daude.</p>
     <p>Eta nahi duzuna dokumentu bat sinatzea bada, ez identifikatzea, nabigatzaileak ez du batere parte hartzen: ikusi <a href="pdf-sinatu-dnie-mac.html">nola sinatu PDF bat DNIearekin Mac batean</a>.</p>
 
     <h2>Ohiko galderak</h2>
@@ -413,7 +413,7 @@
       <details>
         <summary>DNIe Mac-erako aplikazioak Firefoxerako balio dit?</summary>
         <div class="answer">
-          <p>Mac App Storeko bertsioak ez: Safari, Chrome eta Edge estaltzen ditu macOSen jatorrizko integrazioaren bidez. Firefoxerako berezko PKCS#11 modulua deskarga zuzeneko edizioan doa, oraindik argitaratu gabe dagoena. Bitartean, Firefoxerako bidea gida honek azaltzen duen modulu ofiziala da.</p>
+          <p>Bai. DNIe Mac-erako aplikazioak zure DNIea macOS-en giltzarrapoan argitaratzen du eta Firefoxek, egungo bertsioetan, sistemako bezero-ziurtagiriak lehenespenez irakurtzen ditu: ziurtagiria bere elkarrizketa-koadroan agertzen da, modulurik instalatu gabe. Identitate hori argitaratzea DNIe Pro funtzioa da. Aplikazioa erabiltzen ez baduzu, Firefoxerako bidea gida honek azaltzen duen modulu ofiziala da.</p>
         </div>
       </details>
     </div>

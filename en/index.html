@@ -134,7 +134,7 @@
           "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
         }
       ],
-      "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome and Edge, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
+      "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome, Edge and Firefox, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
       "citation": [
         {
           "@type": "WebPage",
@@ -180,15 +180,14 @@
         "gl"
       ],
       "softwareVersion": "1.0.1",
-      "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome and Edge, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
+      "description": "Unofficial Spanish DNIe reader and signer for macOS: reads your data and photo, signs you in to e-government sites from Safari, Chrome, Edge and Firefox, and signs PAdES, CAdES and XAdES documents with a timestamp. All processing happens on your device.",
       "featureList": [
         "Reads DNIe personal data and photo",
         "Reading, signing and validation free, with no account and no expiry",
-        "Sign-in to e-government sites from Safari, Chrome and Edge (DNIe Pro)",
+        "Sign-in to e-government sites from Safari, Chrome, Edge and Firefox (DNIe Pro)",
         "PAdES, CAdES and XAdES document signing with RFC-3161 timestamp",
         "Signed-document validation",
         "Interoperable with AutoFirma",
-        "PKCS#11 module for Firefox (in the direct-download edition, coming soon)",
         "Guidance for blocked PIN or expired certificates",
         "100% on-device processing, no telemetry",
         "Interface in Spanish, Catalan, Basque and Galician"
@@ -215,7 +214,7 @@
         {
           "@type": "Offer",
           "name": "DNIe Pro annual subscription",
-          "description": "DNIe Pro adds signing in with the DNIe from Safari, Chrome and Edge. Annual subscription with a 3-day free trial, through Apple's native In-App Purchase.",
+          "description": "DNIe Pro adds signing in with the DNIe from Safari, Chrome, Edge and Firefox. Annual subscription with a 3-day free trial, through Apple's native In-App Purchase.",
           "price": "9.99",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
@@ -279,7 +278,7 @@
           "name": "What about AutoFirma? And Firefox?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sites that require AutoFirma keep working: DNIe for Mac is interoperable with it. In Safari, Chrome and Edge sign-in uses macOS's native integration (CryptoTokenKit); Firefox doesn't use it, so DNIe for Mac includes its own PKCS#11 module, in the direct-download edition (coming soon), so you can sign in from Firefox too."
+            "text": "Sites that require AutoFirma keep working: DNIe for Mac is interoperable with it. Sign-in uses macOS's native integration (CryptoTokenKit), so your DNIe certificate appears in the browser's own dialog: in Safari, Chrome, Edge and in Firefox too, which on macOS reads the system's client certificates out of the box."
           }
         },
         {
@@ -295,7 +294,7 @@
           "name": "What is free and what is paid?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Reading the DNIe, signing in PAdES, CAdES and XAdES, and validating signed documents are free for good: no account, no expiry and no trial period. The only paid feature is DNIe Pro, which adds signing in with the DNIe inside Safari, Chrome and Edge; it costs €9.99 a year with a 3-day free trial, or €44.99 as a one-off lifetime payment. Everything is bought through Apple's In-App Purchase, and the status of purchases and subscriptions is checked and changed from your App Store settings."
+            "text": "Reading the DNIe, signing in PAdES, CAdES and XAdES, and validating signed documents are free for good: no account, no expiry and no trial period. The only paid feature is DNIe Pro, which adds signing in with the DNIe inside Safari, Chrome, Edge and Firefox; it costs €9.99 a year with a 3-day free trial, or €44.99 as a one-off lifetime payment. Everything is bought through Apple's In-App Purchase, and the status of purchases and subscriptions is checked and changed from your App Store settings."
           }
         }
       ]
@@ -400,7 +399,7 @@
         <article class="journey">
           <p class="verb">Sign in</p>
           <h3>Every portal, every browser</h3>
-          <p>Log in with your DNIe to the Tax Agency, Social Security or the DGT from Safari, Chrome and Edge — native macOS integration via CryptoTokenKit — or from Firefox, with the PKCS#11 module of the direct-download edition (coming soon). Portals that require AutoFirma keep working too: DNIe for Mac is interoperable with it.</p>
+          <p>Log in with your DNIe to the Tax Agency, Social Security or the DGT from Safari, Chrome, Edge and Firefox: the certificate shows up in the browser's own dialog, through macOS's native integration (CryptoTokenKit). Portals that require AutoFirma keep working too: DNIe for Mac is interoperable with it.</p>
           <span class="spec">SAFARI · CHROME · EDGE · FIREFOX · AUTOFIRMA</span>
         </article>
         <article class="journey">
@@ -476,7 +475,7 @@
         <div class="plan">
           <p class="plan-name">DNIe Pro · annual subscription</p>
           <p class="price">€9.99<small>/year</small></p>
-          <p>Your DNIe inside Safari, Chrome and Edge, to sign in to Spain's e-government sites. Includes a 3-day free trial; renews automatically and you cancel it whenever you like from your App&nbsp;Store settings.</p>
+          <p>Your DNIe inside Safari, Chrome, Edge and Firefox, to sign in to Spain's e-government sites. Includes a 3-day free trial; renews automatically and you cancel it whenever you like from your App&nbsp;Store settings.</p>
         </div>
         <div class="plan">
           <p class="plan-name">DNIe Pro · lifetime</p>
@@ -537,7 +536,7 @@
           <summary>What about AutoFirma? And Firefox?</summary>
           <div class="answer">
             <p>Portals that require <a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> keep working: DNIe for Mac is interoperable with it rather than forcibly replacing it.</p>
-            <p>In Safari, Chrome and Edge, sign-in goes through macOS's native integration (CryptoTokenKit): your DNIe certificate shows up in the browser's own dialog. Firefox doesn't use that integration, so DNIe for Mac ships its own PKCS#11 module — included in the direct-download edition (coming soon) — so you can sign in from Firefox too. Full comparison: <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
+            <p>Sign-in goes through macOS's native integration (CryptoTokenKit): your DNIe certificate shows up in the browser's own dialog, in Safari, Chrome, Edge and in Firefox too, which on macOS reads the system's client certificates out of the box. Full comparison: <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
           </div>
         </details>
 
@@ -553,7 +552,7 @@
           <summary>What is free and what is paid?</summary>
           <div class="answer">
             <p>Reading your DNIe, <strong>signing</strong> in PAdES, CAdES and XAdES and <strong>validating</strong> signed documents are free for good: no account, no expiry, no trial period counting down.</p>
-            <p>The only paid feature is <strong>DNIe&nbsp;Pro</strong>, which adds signing in with the DNIe inside Safari, Chrome and Edge: <a href="#pricing">€9.99 a year with a 3-day free trial, or €44.99 once</a>. It is bought through Apple's In-App Purchase; you can check and change the status of your purchases and subscriptions at any time from your App&nbsp;Store settings.</p>
+            <p>The only paid feature is <strong>DNIe&nbsp;Pro</strong>, which adds signing in with the DNIe inside Safari, Chrome, Edge and Firefox: <a href="#pricing">€9.99 a year with a 3-day free trial, or €44.99 once</a>. It is bought through Apple's In-App Purchase; you can check and change the status of your purchases and subscriptions at any time from your App&nbsp;Store settings.</p>
           </div>
         </details>
       </div>
@@ -581,7 +580,6 @@
           <span class="two-line"><small>Download on the</small> Mac App Store</span>
         </a>
       </div>
-      <p class="direct">On Firefox? Alongside the App&nbsp;Store edition there will be a <strong>direct download</strong> (Developer&nbsp;ID signed and notarized) that additionally bundles the PKCS#11 module for Firefox.</p>
       <p class="store-note" id="download-note">Now available on the Mac App Store, listed there as “DNIe - Firma y autenticación” · free to read, sign and validate · macOS 13 or later and a USB card reader. Questions before you install? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20for%20Mac">Email us</a>.</p>
     </section>
   </main>

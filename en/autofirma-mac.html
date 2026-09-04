@@ -288,7 +288,7 @@
           "name": "Can I sign in to the Tax Agency or Social Security without AutoFirma?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In Safari, Chrome and Edge, yes: DNIe for Mac uses macOS's native integration (CryptoTokenKit) so your DNIe certificate shows up directly in the browser's own dialog. In Firefox, which lacks that integration, DNIe for Mac includes its own PKCS#11 module in the direct-download edition."
+            "text": "Yes: DNIe for Mac uses macOS's native integration (CryptoTokenKit) so your DNIe certificate shows up directly in the browser's own dialog, in Safari, Chrome, Edge and in Firefox too, which on macOS reads the system's client certificates out of the box."
           }
         },
         {
@@ -296,7 +296,7 @@
           "name": "Does DNIe for Mac work in Firefox, where AutoFirma can be trickier?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Firefox doesn't use macOS's native integration, so DNIe for Mac ships its own PKCS#11 module — in the direct-download edition — so you can sign in from Firefox just like the other browsers."
+            "text": "Yes. On macOS, Firefox reads the system's client certificates out of the box, so the DNIe that DNIe for Mac publishes shows up there too, with no module to install."
           }
         }
       ]
@@ -405,7 +405,7 @@
       <table class="compare">
         <tr><th scope="col">Situation</th><th scope="col">What you use</th></tr>
         <tr><td>Signing in to a government site from Safari, Chrome or Edge</td><td>DNIe for Mac (native CryptoTokenKit integration) or AutoFirma, whichever the site asks for</td></tr>
-        <tr><td>Signing in to a government site from Firefox</td><td>DNIe for Mac, via its PKCS#11 module (direct-download edition)</td></tr>
+        <tr><td>Signing in to a government site from Firefox</td><td>DNIe for Mac, just like in the other browsers</td></tr>
         <tr><td>Signing a submission the site itself invokes on the spot</td><td>AutoFirma — the site calls it directly; DNIe for Mac doesn't step in there</td></tr>
         <tr><td>Signing a PDF or other document on your own (PAdES, CAdES, XAdES)</td><td>DNIe for Mac, without going through any government site</td></tr>
         <tr><td>Validating an already-signed document</td><td>DNIe for Mac</td></tr>
@@ -429,7 +429,7 @@
     <p>Not for DNIe for Mac: it's a native macOS application, with no Java, no system configuration and no profiles. You only need macOS 13 or later (Intel or Apple Silicon), a USB contact card reader, your DNIe and your PIN.</p>
 
     <h2>What about Firefox?</h2>
-    <p>Firefox doesn't use the native macOS integration (CryptoTokenKit) that Safari, Chrome and Edge rely on. That's why DNIe for Mac ships its own <a href="dnie-glossary.html#pkcs11">PKCS#11 module</a>, available in the direct-download edition (coming soon), so your DNIe certificate shows up in Firefox too.</p>
+    <p>Firefox does not talk to the card through the native macOS integration, but it does read the system's client certificates, and current versions have that on by default. So the DNIe that DNIe for Mac publishes shows up in Firefox too, with no <a href="dnie-glossary.html#pkcs11">PKCS#11 module</a> to load. If it does not appear on your Mac, the <a href="dnie-firefox-mac.html">DNIe in Firefox guide</a> covers the official-module route.</p>
 
     <p>More on <a href="./#features">what DNIe for Mac does</a> or how to <a href="./#download">get it</a>. If you're looking for help with a blocked PIN or an expired certificate, see the <a href="dnie-pin-blocked.html">blocked or expired PIN</a> guide.</p>
 
@@ -509,13 +509,13 @@
       <details>
         <summary>Can I sign in to the Tax Agency or Social Security without AutoFirma?</summary>
         <div class="answer">
-          <p>In Safari, Chrome and Edge, yes: DNIe for Mac uses macOS's native integration (CryptoTokenKit) so your certificate shows up in the browser's own dialog. In Firefox, DNIe for Mac adds its own PKCS#11 module in the direct-download edition.</p>
+          <p>Yes: DNIe for Mac uses macOS's native integration (CryptoTokenKit) so your certificate shows up in the browser's own dialog, in Safari, Chrome, Edge and in Firefox too, which on macOS reads the system's client certificates out of the box.</p>
         </div>
       </details>
       <details>
         <summary>Does DNIe for Mac work in Firefox, where AutoFirma can be trickier?</summary>
         <div class="answer">
-          <p>Yes. Firefox doesn't use macOS's native integration, so DNIe for Mac includes its own PKCS#11 module — in the direct-download edition — so you can sign in from Firefox like any other browser.</p>
+          <p>Yes. On macOS, Firefox reads the system's client certificates out of the box, so the DNIe that DNIe for Mac publishes shows up there too, with no module to install.</p>
         </div>
       </details>
     </div>

@@ -288,7 +288,7 @@
           "name": "Agencia Tributarian edo Seguridad Socialen identifikatu naiteke AutoFirma gabe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Safari, Chrome eta Edgen, bai: DNIe Mac-erako aplikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit), zure DNIearen ziurtagiria nabigatzailearen elkarrizketa-koadroan zuzenean ager dadin. Integrazio hori ez duen Firefoxen, DNIe Mac-erako aplikazioak bere PKCS#11 modulua dakar deskarga zuzeneko bertsioan."
+            "text": "Bai: DNIe Mac-erako aplikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit), zure DNIearen ziurtagiria nabigatzailearen elkarrizketa-koadroan zuzenean ager dadin, Safarin, Chromen, Edgen eta baita Firefoxen ere, macOS-en sistemako bezero-ziurtagiriak lehenespenez irakurtzen baititu."
           }
         },
         {
@@ -296,7 +296,7 @@
           "name": "DNIe Mac-erako aplikazioak Firefoxen funtzionatzen du, AutoFirma zailago izan daitekeen tokian?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bai. Firefoxek ez du macOS-en jatorrizko integrazioa erabiltzen, beraz DNIe Mac-erako aplikazioak berezko PKCS#11 modulu bat dakar —deskarga zuzeneko bertsioan— Firefoxetik ere gainerako nabigatzaileetan bezala identifikatzeko."
+            "text": "Bai. macOS-en, Firefoxek sistemako bezero-ziurtagiriak lehenespenez irakurtzen ditu, beraz DNIe Mac-erako aplikazioak argitaratzen duen DNIea han ere agertzen da, modulurik instalatu gabe."
           }
         }
       ]
@@ -405,7 +405,7 @@
       <table class="compare">
         <tr><th scope="col">Egoera</th><th scope="col">Zer erabiltzen duzun</th></tr>
         <tr><td>Egoitza batean Safari, Chrome edo Edgetik identifikatzea</td><td>DNIe Mac-erako aplikazioa (jatorrizko CryptoTokenKit integrazioa) edo AutoFirma, egoitzak eskatzen duenaren arabera</td></tr>
-        <tr><td>Egoitza batean Firefoxetik identifikatzea</td><td>DNIe Mac-erako aplikazioa, bere PKCS#11 moduluarekin (deskarga zuzeneko bertsioa)</td></tr>
+        <tr><td>Egoitza batean Firefoxetik identifikatzea</td><td>DNIe Mac-erako aplikazioa, gainerako nabigatzaileetan bezala</td></tr>
         <tr><td>Egoitzak berak unean deitzen duen izapide bat sinatzea</td><td>AutoFirma — egoitzak zuzenean deitzen dio, DNIe Mac-erako aplikazioak ez du hor parte hartzen</td></tr>
         <tr><td>PDF bat edo beste dokumentu bat zeure kabuz sinatzea (PAdES, CAdES, XAdES)</td><td>DNIe Mac-erako aplikazioa, inongo egoitzatik pasa gabe</td></tr>
         <tr><td>Jada sinatutako dokumentu bat balidatzea</td><td>DNIe Mac-erako aplikazioa</td></tr>
@@ -429,7 +429,7 @@
     <p>DNIe Mac-erako aplikazioaren kasuan, ez: macOS-en jatorrizko aplikazioa da, Javarik gabe, sistemaren konfiguraziorik eta profilik gabe. macOS 13 edo berriagoa (Intel edo Apple Silicon), USB kontaktu-txartelen irakurgailu bat, zure DNIea eta zure PINa baino ez dituzu behar.</p>
 
     <h2>Eta Firefoxen?</h2>
-    <p>Firefoxek ez du Safari, Chrome eta Edgek baliatzen duten macOS-en jatorrizko integrazioa erabiltzen (CryptoTokenKit). Horregatik DNIe Mac-erako aplikazioak bere <a href="glosarioa.html#pkcs11">PKCS#11 modulua</a> dakar, deskarga zuzeneko bertsioan eskuragarri (laster), zure DNIearen ziurtagiria Firefoxen ere ager dadin.</p>
+    <p>Firefoxek ez du txartelarekin macOS-en jatorrizko integrazioaren bidez hitz egiten, baina bai irakurtzen dituela sistemako bezero-ziurtagiriak, eta egungo bertsioetan lehenespenez aktibatuta dator. Horregatik agertzen da DNIe Mac-erako aplikazioak argitaratzen duen DNIea Firefoxen ere, <a href="glosarioa.html#pkcs11">PKCS#11 modulurik</a> kargatu gabe. Zure ekipoan agertuko ez balitz, <a href="dnie-firefox-mac.html">DNIea Firefoxen gidak</a> modulu ofizialaren bidea azaltzen du.</p>
 
     <p>Gehiago <a href="./#funciones">DNIe Mac-erako aplikazioak zer egiten duen</a> buruz, edo nola <a href="./#descargar">eskuratu</a> buruz. PIN blokeatu batekin edo iraungitako ziurtagiri batekin laguntza bila ari bazara, ikus <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a> gida.</p>
 
@@ -509,13 +509,13 @@
       <details>
         <summary>Agencia Tributarian edo Seguridad Socialen identifikatu naiteke AutoFirma gabe?</summary>
         <div class="answer">
-          <p>Safari, Chrome eta Edgen, bai: DNIe Mac-erako aplikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit), zure ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan ager dadin. Firefoxen, DNIe Mac-erako aplikazioak bere PKCS#11 modulua gehitzen du deskarga zuzeneko bertsioan.</p>
+          <p>Bai: DNIe Mac-erako aplikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit), zure ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan ager dadin, Safarin, Chromen, Edgen eta baita Firefoxen ere, macOS-en sistemako bezero-ziurtagiriak lehenespenez irakurtzen baititu.</p>
         </div>
       </details>
       <details>
         <summary>DNIe Mac-erako aplikazioak Firefoxen funtzionatzen du, AutoFirma zailago izan daitekeen tokian?</summary>
         <div class="answer">
-          <p>Bai. Firefoxek ez du macOS-en jatorrizko integrazioa erabiltzen, beraz DNIe Mac-erako aplikazioak berezko PKCS#11 modulu bat dakar —deskarga zuzeneko bertsioan— Firefoxetik ere gainerako nabigatzaileetan bezala identifikatzeko.</p>
+          <p>Bai. macOS-en, Firefoxek sistemako bezero-ziurtagiriak lehenespenez irakurtzen ditu, beraz DNIe Mac-erako aplikazioak argitaratzen duen DNIea han ere agertzen da, modulurik instalatu gabe.</p>
         </div>
       </details>
     </div>

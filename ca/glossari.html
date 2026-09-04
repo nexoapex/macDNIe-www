@@ -259,7 +259,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/ca/glossari.html#cryptotokenkit",
           "name": "CryptoTokenKit",
-          "description": "Framework de macOS que permet a Safari, Chrome i Edge reconèixer de manera nativa els certificats d'una targeta intel·ligent, mostrant-los al mateix diàleg del navegador."
+          "description": "Framework de macOS que permet als navegadors reconèixer de manera nativa els certificats d'una targeta intel·ligent, mostrant-los al mateix diàleg del navegador."
         },
         {
           "@type": "DefinedTerm",
@@ -354,7 +354,7 @@
     <p><em>Online Certificate Status Protocol.</em> Protocol per comprovar en temps real si un certificat digital ha estat revocat, consultant només l'identificador del certificat en qüestió.</p>
 
     <h2 id="pkcs11">PKCS#11</h2>
-    <p>Estàndard criptogràfic que defineix una interfície comuna perquè les aplicacions —com els navegadors— accedeixin a targetes intel·ligents i tokens criptogràfics. Firefox a macOS el necessita per reconèixer els certificats d'una targeta com el DNIe; per això DNIe per a Mac inclou el seu propi mòdul PKCS#11 a la versió de descàrrega directa. Més informació a la guia d'<a href="autofirma-mac.html">AutoFirma al Mac</a>.</p>
+    <p>Estàndard criptogràfic que defineix una interfície comuna perquè les aplicacions —com els navegadors— accedeixin a targetes intel·ligents i tokens criptogràfics. El Firefox el fa servir per parlar directament amb una targeta; a macOS, a més, arriba als certificats del DNIe a través del magatzem del sistema, sense carregar cap mòdul. Més informació a la guia del <a href="dnie-firefox-mac.html">DNIe al Firefox</a>.</p>
 
     <h2 id="pkcs15">PKCS#15</h2>
     <p>Estàndard que defineix com s'organitzen i s'emmagatzemen certificats, claus i dades dins del xip d'una targeta intel·ligent com el DNIe, perquè qualsevol lector compatible els sàpiga interpretar de manera uniforme.</p>
@@ -369,7 +369,7 @@
     <p><em>Chip/Smart Card Interface Device.</em> Classe estàndard de dispositiu USB per a lectors de targetes intel·ligents, reconeguda de manera nativa per macOS sense necessitat d'instal·lar controladors addicionals. Guia pràctica: <a href="lector-dnie-mac.html">quin lector de DNIe val en un Mac</a>.</p>
 
     <h2 id="cryptotokenkit">CryptoTokenKit</h2>
-    <p>Framework de macOS que permet a Safari, Chrome i Edge reconèixer de manera nativa els certificats d'una targeta intel·ligent, mostrant-los directament al diàleg d'identificació del mateix navegador.</p>
+    <p>Framework de macOS que permet als navegadors reconèixer de manera nativa els certificats d'una targeta intel·ligent, mostrant-los directament al diàleg d'identificació del mateix navegador.</p>
 
     <h2 id="pad">PAD (Punt d'Actualització del DNIe)</h2>
     <p>Quiosc d'autoservei, instal·lat a les Oficinas de Expedición del DNIe (comissaries), per desbloquejar el PIN o renovar certificats caducats verificant la identitat amb empremta dactilar. Gratuït i sense cita prèvia. Detall complet a <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>.</p>

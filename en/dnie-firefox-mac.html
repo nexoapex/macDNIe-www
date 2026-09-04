@@ -271,7 +271,7 @@
           "name": "Does DNIe for Mac cover Firefox?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Mac App Store build does not: it covers Safari, Chrome and Edge through macOS's native integration. Its own PKCS#11 module for Firefox ships in the direct-download edition, which is not released yet. In the meantime, the route for Firefox is the official module this guide describes."
+            "text": "Yes. DNIe for Mac publishes your DNIe into the macOS keychain, and current Firefox reads the system's client certificates out of the box, so the certificate appears in its dialog with no module to install. Publishing that identity is the DNIe Pro feature. If you don't use the app, the route for Firefox is the official module this guide describes."
           }
         }
       ]
@@ -327,7 +327,7 @@
     <h2>Why Firefox needs a separate module</h2>
     <p>Safari, Chrome and Edge reach the DNIe's certificates through <strong>CryptoTokenKit</strong>, macOS's smart-card subsystem. Apple documents that the system natively recognises any USB CCID-class reader with no extra software: that is why, in those browsers, the certificate simply appears in the browser's own dialog.</p>
     <p>Firefox takes no part in that. It keeps its own store (NSS) and talks to cards through the <strong>PKCS#11</strong> standard, a generic interface for cryptographic devices. Without a PKCS#11 module loaded, Firefox has literally no way to see your DNIe.</p>
-    <p>There is a partial exception worth knowing about: since Firefox 75 there is a preference, <code>security.osclientcerts.autoload</code>, which loads an internal module called <em>osclientcerts</em> to read the system's client certificates on Windows and macOS. It is aimed mainly at certificates imported into the keychain, and Mozilla has open reports that on macOS it does not always present them correctly. For the DNIe, the reliable route is still the card's PKCS#11 module.</p>
+    <p>There is a detail that changes everything if you use an app that publishes the DNIe into the keychain: since Firefox 75 there is a preference, <code>security.osclientcerts.autoload</code>, which loads an internal module called <em>osclientcerts</em> to read the system's client certificates on Windows and macOS. In current Firefox on macOS it is on by default, verified in Firefox 155, and it is why an identity published into the keychain, such as the one DNIe for Mac publishes, shows up in Firefox with nothing to install. What it does <em>not</em> do is read the card by itself: with no app publishing it, Firefox needs the card's PKCS#11 module.</p>
 
     <h2>Which module to install (and which not)</h2>
     <p>The official DNIe module is published by Spain's Directorate-General of the Police in the <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">downloads area of dnielectronico.es</a>. As of today the version is <strong>1.6.8</strong>, offered as four files:</p>
@@ -381,7 +381,7 @@
     </ul>
 
     <h2>If you would rather install nothing</h2>
-    <p>All of the above is necessary <em>because</em> you use Firefox. In Safari, Chrome and Edge the DNIe works through macOS's native integration, with no modules and no root certificates to import. That is the route <strong>DNIe Pro</strong> covers in the Mac App Store build; the <a href="./#pricing">pricing and what is free</a> are set out on the home page. Its own PKCS#11 module for Firefox is planned for the direct-download edition, which is not out yet.</p>
+    <p>All of the above is necessary <em>because</em> Firefox has nowhere to read the card from. With <strong>DNIe Pro</strong>, DNIe for Mac publishes your DNIe into the macOS keychain and Firefox reads it from there, just like Safari, Chrome or Edge, with no modules and no root certificates to import. The <a href="./#pricing">pricing and what is free</a> are set out on the home page.</p>
     <p>And if what you want is to sign a document rather than sign in, the browser plays no part at all: see <a href="sign-pdf-dnie-mac.html">how to sign a PDF with the DNIe on a Mac</a>.</p>
 
     <h2>Frequently asked questions</h2>
@@ -413,7 +413,7 @@
       <details>
         <summary>Does DNIe for Mac cover Firefox?</summary>
         <div class="answer">
-          <p>The Mac App Store build does not: it covers Safari, Chrome and Edge through macOS's native integration. Its own PKCS#11 module for Firefox ships in the direct-download edition, which is not released yet. In the meantime, the route for Firefox is the official module this guide describes.</p>
+          <p>Yes. DNIe for Mac publishes your DNIe into the macOS keychain, and current Firefox reads the system's client certificates out of the box, so the certificate appears in its dialog with no module to install. Publishing that identity is the DNIe Pro feature. If you don't use the app, the route for Firefox is the official module this guide describes.</p>
         </div>
       </details>
     </div>

@@ -283,7 +283,7 @@
           "name": "Puc identificar-me a l'Agencia Tributaria o la Seguridad Social sense AutoFirma?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Safari, Chrome i Edge, sí: DNIe per a Mac utilitza la integració nativa de macOS (CryptoTokenKit) perquè el certificat del teu DNIe aparegui directament al diàleg del navegador. A Firefox, que no té aquesta integració, DNIe per a Mac inclou un mòdul PKCS#11 propi a la versió de descàrrega directa."
+            "text": "Sí: DNIe per a Mac utilitza la integració nativa de macOS (CryptoTokenKit) perquè el certificat del teu DNIe aparegui directament al diàleg del navegador, a Safari, Chrome, Edge i també al Firefox, que a macOS llegeix de sèrie els certificats de client del sistema."
           }
         },
         {
@@ -291,7 +291,7 @@
           "name": "DNIe per a Mac funciona a Firefox, on l'AutoFirma es pot complicar més?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Firefox no fa servir la integració nativa de macOS, així que DNIe per a Mac inclou un mòdul PKCS#11 propi —a la versió de descàrrega directa— per identificar-te des de Firefox igual que a la resta de navegadors."
+            "text": "Sí. A macOS, el Firefox llegeix de sèrie els certificats de client del sistema, així que el DNIe que publica DNIe per a Mac hi apareix també, sense instal·lar cap mòdul."
           }
         }
       ]
@@ -400,7 +400,7 @@
       <table class="compare">
         <tr><th scope="col">Situació</th><th scope="col">Què fas servir</th></tr>
         <tr><td>Identificar-te en una seu des de Safari, Chrome o Edge</td><td>DNIe per a Mac (integració nativa CryptoTokenKit) o AutoFirma, segons el que demani la seu</td></tr>
-        <tr><td>Identificar-te en una seu des de Firefox</td><td>DNIe per a Mac, amb el seu mòdul PKCS#11 (versió de descàrrega directa)</td></tr>
+        <tr><td>Identificar-te en una seu des de Firefox</td><td>DNIe per a Mac, igual que a la resta de navegadors</td></tr>
         <tr><td>Signar un tràmit que la mateixa seu invoca al moment</td><td>AutoFirma — la seu la crida directament, DNIe per a Mac no hi intervé</td></tr>
         <tr><td>Signar un PDF o un altre document pel teu compte (PAdES, CAdES, XAdES)</td><td>DNIe per a Mac, sense passar per cap seu</td></tr>
         <tr><td>Validar un document ja signat</td><td>DNIe per a Mac</td></tr>
@@ -424,7 +424,7 @@
     <p>Per a DNIe per a Mac, no: és una aplicació nativa de macOS, sense Java, sense configuracions de sistema ni perfils. Només necessites macOS 13 o posterior (Intel o Apple Silicon), un lector de targetes USB de contacte, el teu DNIe i el teu PIN.</p>
 
     <h2>I a Firefox?</h2>
-    <p>Firefox no fa servir la integració nativa de macOS (CryptoTokenKit) que sí que aprofiten Safari, Chrome i Edge. Per això DNIe per a Mac inclou el seu propi <a href="glossari.html#pkcs11">mòdul PKCS#11</a>, disponible a la versió de descàrrega directa (properament), perquè el certificat del teu DNIe també aparegui a Firefox.</p>
+    <p>El Firefox no parla amb la targeta a través de la integració nativa de macOS, però sí que llegeix els certificats de client del sistema, i a les versions actuals ve activat de sèrie. Per això el DNIe que publica DNIe per a Mac apareix també al Firefox, sense carregar cap <a href="glossari.html#pkcs11">mòdul PKCS#11</a>. Si al teu equip no hi aparegués, la <a href="dnie-firefox-mac.html">guia del DNIe al Firefox</a> explica la via del mòdul oficial.</p>
 
     <p>Més sobre <a href="./#funciones">què fa DNIe per a Mac</a> o com <a href="./#descargar">aconseguir-lo</a>. Si el que busques és ajuda amb un PIN bloquejat o un certificat caducat, consulta la guia de <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>.</p>
 
@@ -504,13 +504,13 @@
       <details>
         <summary>Puc identificar-me a l'Agencia Tributaria o la Seguridad Social sense AutoFirma?</summary>
         <div class="answer">
-          <p>A Safari, Chrome i Edge, sí: DNIe per a Mac utilitza la integració nativa de macOS (CryptoTokenKit) perquè el teu certificat aparegui al mateix diàleg del navegador. A Firefox, DNIe per a Mac hi afegeix el seu mòdul PKCS#11 propi a la versió de descàrrega directa.</p>
+          <p>Sí: DNIe per a Mac utilitza la integració nativa de macOS (CryptoTokenKit) perquè el teu certificat aparegui al mateix diàleg del navegador, a Safari, Chrome, Edge i també al Firefox, que a macOS llegeix de sèrie els certificats de client del sistema.</p>
         </div>
       </details>
       <details>
         <summary>DNIe per a Mac funciona a Firefox, on l'AutoFirma es pot complicar més?</summary>
         <div class="answer">
-          <p>Sí. Firefox no fa servir la integració nativa de macOS, així que DNIe per a Mac inclou un mòdul PKCS#11 propi —a la versió de descàrrega directa— per identificar-te des de Firefox igual que a la resta de navegadors.</p>
+          <p>Sí. A macOS, el Firefox llegeix de sèrie els certificats de client del sistema, així que el DNIe que publica DNIe per a Mac hi apareix també, sense instal·lar cap mòdul.</p>
         </div>
       </details>
     </div>

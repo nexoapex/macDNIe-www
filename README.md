@@ -120,8 +120,20 @@ the terms page in each language (anchor `#rsl-ia`); keep the two in sync.
 
 Every claim on the site traces to the repo: `app/src/i18n.js` (app copy,
 guidance flows, the four languages), `docs/app-store.md` (pricing, IAP,
-App Store vs direct-download editions), `README.md` (protocol/engine facts).
+browser integration), `README.md` (protocol/engine facts).
 Do not add capability claims that are not shipped.
+
+**Browsers.** DNIe Pro publishes the DNIe into the macOS keychain through
+CryptoTokenKit, so the certificate appears in the browser's own sign-in dialog.
+That covers Safari, Chrome, Edge **and Firefox**: current Firefox on macOS loads
+the system's client certificates by default
+(`security.osclientcerts.autoload`, default true, verified in Firefox 155 on
+2026-09-04), so nothing is installed into Firefox. Firefox still cannot read the
+*card* by itself, which is why `dnie-firefox-mac.html` keeps its contrast
+between the keychain browsers and Firefox, and why the official
+`libpkcs11-dnie` module remains the documented route for people not using the
+app. Do not re-introduce claims about a separate download or a bundled PKCS#11
+module: no such package is published.
 
 **Pricing is whatever the App Store listing actually charges**, not a rounded
 version of it. As of 2026-08-28 the listing is free to download, with two
@@ -178,8 +190,7 @@ would widen the site's topic; worth a decision rather than a drive-by page.
   (the `/en/` page adds `l=en-GB` so the listing renders in English). The
   buttons use the site's own type-based styling, not Apple's badge artwork —
   swap in the official badge if/when it is worth hosting locally (the CSP
-  forbids remote images). Also add the direct-download `.zip` link when
-  `scripts/package-devid.sh` artifacts are hosted.
+  forbids remote images).
 - **Real app screenshots + a short demo video**: the site has no `<img>` at all,
   only inline SVG and the OG card. The `SoftwareApplication.screenshot` property
   was removed rather than keep pointing at `og.png` (a marketing card, not a UI
