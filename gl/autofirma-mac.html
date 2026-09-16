@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,13 +87,14 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://macdnie.com/gl/#website",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/gl/",
       "name": "DNIe para Mac",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -147,10 +149,86 @@
         {
           "@type": "WebPage",
           "url": "https://firmaelectronica.gob.es/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/descargas.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/content/dam/firmaelectronica/ciudadanos/descargas/pdf/AF-manual-instalacion-usuarios-ES%20v1-9.pdf"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://developer.apple.com/news/?id=saqachfa"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/mac-help/mh40616/mac"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://developer.chrome.com/release-notes/147"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-core-jse-keystores/src/main/resources/certdialogmessages/certdialogmessages_es_ES.properties"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/protocol/ProtocolInvocationLauncherErrorManager.java"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/523"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/551"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/488"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/524"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/512"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/413"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/462"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/520"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/548"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -184,10 +262,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "AutoFirma precisa Rosetta 2 nun Mac con Apple Silicon?",
+          "name": "AutoFirma precisa Rosetta 2 nun Mac con Apple Silicon (M1 a M5 ou MacBook Neo)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon; segundo cal instales, macOS pode pedirche Rosetta 2 para executar compoñentes compilados para Intel. Se a app non chega a abrirse, instálao desde o Terminal con «softwareupdate --install-rosetta» e téntao de novo. DNIe para Mac é unha app universal: en Apple Silicon funciona de forma nativa e non precisa Rosetta."
+            "text": "AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon; segundo cal instales, macOS pode pedirche Rosetta 2 para executar compoñentes compilados para Intel. Se a app non chega a abrirse, instálao desde o Terminal con «softwareupdate --install-rosetta» e téntao de novo. Tras actualizar a macOS 27, Rosetta non se restaura automaticamente: volve executar ese comando ou, mellor, instala a versión de AutoFirma para procesadores M1 e seguintes. DNIe para Mac funciona de forma nativa en Apple Silicon e non precisa Rosetta."
           }
         },
         {
@@ -203,7 +281,7 @@
           "name": "macOS non me deixa abrir AutoFirma. Que fago?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Abre a app co botón dereito e escolle Abrir, ou vai a Configuración do Sistema → Privacidade e seguridade e preme «Abrir igualmente» no aviso que aparece xusto despois do intento. Descarga AutoFirma sempre desde o seu web oficial."
+            "text": "É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Desde macOS 15 Sequoia, intenta abrila unha vez, vai a Axustes do Sistema → Privacidade e seguridade, preme «Abrir igualmente» no apartado Seguridade e introduce o teu contrasinal; o botón aparece durante unha hora, máis ou menos, despois do intento. En macOS 13 e 14 tamén funciona Control-clic (ou botón dereito) sobre a app no Finder → Abrir. Descarga AutoFirma sempre desde a súa web oficial."
           }
         },
         {
@@ -219,7 +297,15 @@
           "name": "O navegador di «No se pudo contactar con AutoFirma». Que significa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A sede abre unha ligazón afirma://, AutoFirma arranca e levanta un servidor local, e o navegador conéctase a el por wss://127.0.0.1 cun certificado SSL que o instalador xera no teu Mac. Se ese certificado non está no chaveiro ou non é de confianza, o navegador corta a conexión. Proba primeiro «Herramientas → Restaurar instalación» dentro de AutoFirma; se non se completa, instala a man AutoFirma_ROOT.cer e autofirma.cer desde ~/Library/Application Support/AutoFirma e márcaos como sempre de confianza no chaveiro do sistema. Non busques un porto fixo como o 8080: AutoFirma usa portos dinámicos."
+            "text": "A sede abre unha ligazón afirma://, AutoFirma arranca e levanta un servidor local, e o navegador conéctase a el por wss://127.0.0.1 cun certificado SSL que o instalador xera no teu Mac. Se ese certificado non está no chaveiro ou non é de confianza, o navegador corta a conexión. Proba primeiro «Herramientas → Restaurar instalación» dentro de AutoFirma; se non se completa, instala a man AutoFirma_ROOT.cer e autofirma.cer desde ~/Library/Application Support/AutoFirma e márcaos como sempre de confianza no chaveiro do sistema. Non busques un porto fixo como o 8080: AutoFirma usa portos dinámicos. En Chrome e Edge, desde a versión 147, comproba tamén que non ignoraches nin rexeitaches o aviso co que o navegador pide permiso para conectarse ás aplicacións do teu dispositivo ou á túa rede local."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AutoFirma pídeme o contrasinal para usar o chaveiro «Sistema». É normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si. Ao instalarse, AutoFirma xera un certificado para comunicarse de forma segura co navegador e dáo de alta como de confianza no almacén do sistema; segundo o seu manual de instalación oficial, para iso fai falta o contrasinal dun administrador. No chaveiro «Sistema» verás «AutoFirma ROOT» e «127.0.0.1». Se faltan, «Herramientas → Restaurar instalación» volve instalalos."
           }
         },
         {
@@ -235,7 +321,15 @@
           "name": "AutoFirma deixou de abrirse despois de reiniciar o Mac. Por que?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Se instalaches a versión nova enriba dunha anterior, o instalador pode mesturar as dúas no mesmo cartafol de /Applications e deixar ficheiros vellos que rompen a sinatura de código; macOS detéctao ao reiniciar e bloquea a aplicación. Compróbao con «codesign -vv /Applications/AutoFirma.app»: se responde «a sealed resource is missing or invalid», borra a app, baleira o Lixo e reinstala desde o web oficial."
+            "text": "Se instalaches a versión nova enriba dunha anterior, o instalador pode mesturar as dúas no mesmo cartafol de /Applications e deixar ficheiros vellos que rompen a sinatura de código; macOS detéctao ao reiniciar e bloquea a aplicación. Compróbao con «codesign -vv /Applications/AutoFirma.app»: se responde «a sealed resource is missing or invalid», borra a app, baleira o Lixo e reinstala desde a web oficial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como desinstalo AutoFirma no Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arrastra AutoFirma desde o cartafol Aplicacións ao Lixo e baléirao. O manual oficial recomenda ademais abrir Acceso a Chaveiros, seleccionar o chaveiro «Sistema» e borrar os certificados «AutoFirma ROOT» e «127.0.0.1». Se vas reinstalar, faino despois de baleirar o Lixo: instalar enriba dunha versión anterior pode mesturar as dúas, como explicamos máis arriba."
           }
         },
         {
@@ -251,23 +345,23 @@
           "name": "É certo que AutoFirma 1.9 podía danar o chaveiro do Mac?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "En macOS 26.4 e 26.4.1, instalar ou restaurar AutoFirma 1.9 ou 1.9.1 podía deixar inaccesible o chaveiro de inicio de sesión; o antigo queda en ~/Library/Keychains con «rename» engadido ao nome. Corrixiuse en AutoFirma 1.9.2 e en macOS 26.5. Os certificados do DNIe non se perden por iso: están no chip da tarxeta, non no chaveiro."
+            "text": "En macOS Tahoe 26.4 e 26.4.1, instalar ou restaurar AutoFirma 1.9 ou 1.9.1 podía deixar inaccesible o chaveiro de inicio de sesión; o antigo queda en ~/Library/Keychains con «rename» engadido ao nome. Corrixiuse en AutoFirma 1.9.2 e en macOS 26.5. Os certificados do DNIe non se perden por iso: están no chip da tarxeta, non no chaveiro."
           }
         },
         {
           "@type": "Question",
-          "name": "O meu certificado está no chaveiro pero AutoFirma non o mostra. Que probo?",
+          "name": "AutoFirma di «No se han encontrado certificados válidos en el almacén» no meu Mac. Que fago?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "En AutoFirma 1.8.3 e 1.8.4, marcar o certificado como sempre de confianza fai que a aplicación deixe de velo: devólveo á confianza por omisión na lapela de confianza do chaveiro. Para descartar o certificado en si, «security find-identity -v» no Terminal lista só os que conservan a súa chave privada e poden asinar. Isto afecta a certificados de software; os do DNIe están na tarxeta."
+            "text": "Depende do certificado. Co DNIe, comproba en Herramientas → Preferencias → General que está marcada a opción «Habilitar JMulticard para el uso de tarjetas de la FNMT y DNIe», que o lector le a tarxeta e que os certificados do DNIe non caducaron. Cun certificado de software no chaveiro, «security find-identity -v» no Terminal debe listalo coa súa chave privada; en AutoFirma 1.8.3 e 1.8.4, déixao coa confianza por omisión e non como sempre de confianza. Cando a sinatura a lanza unha sede, o mesmo fallo chega como erro SAF_19. En macOS Tahoe con AutoFirma 1.9.2 hai ademais dúas incidencias abertas a 16 de setembro de 2026 (a 520 e a 548) nas que a lista sae baleira aínda que o certificado estea ben instalado."
           }
         },
         {
           "@type": "Question",
-          "name": "DNIe para Mac substitúe a AutoFirma?",
+          "name": "Hai unha alternativa a AutoFirma en Mac?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Non. DNIe para Mac é interoperable con AutoFirma, non a substitúe á forza. As sedes electrónicas que invocan AutoFirma directamente para asinar seguen precisándoa; DNIe para Mac non interfire con ela e pode convivir instalada no mesmo Mac."
+            "text": "Para asinar os teus propios documentos, si: DNIe para Mac asina co DNIe en PAdES, CAdES e XAdES, de balde e sen Java. Os trámites nos que a sede invoca AutoFirma seguen precisándoa. As dúas poden estar instaladas no mesmo Mac."
           }
         },
         {
@@ -275,7 +369,7 @@
           "name": "Preciso instalar Java para usar DNIe para Mac?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Non. DNIe para Mac é unha aplicación nativa de macOS: non require Java, configuracións de sistema nin perfís. Só precisas macOS 13 ou posterior, un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN."
+            "text": "Non. DNIe para Mac é unha aplicación nativa de macOS: non require Java, configuracións de sistema nin perfís. Só un Mac con macOS 13+, un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN."
           }
         },
         {
@@ -283,7 +377,7 @@
           "name": "Podo identificarme na Agencia Tributaria ou na Seguridad Social sen AutoFirma?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Si: DNIe para Mac usa a integración nativa de macOS (CryptoTokenKit) para que o teu certificado do DNIe apareza directamente no diálogo do navegador, en Safari, Chrome, Edge e tamén en Firefox, que en macOS le de serie os certificados de cliente do sistema."
+            "text": "Si. Identificarte non require AutoFirma, só que o navegador vexa o teu certificado. Con DNIe Pro (9,99 €/ano ou 44,99 € de por vida), DNIe para Mac publica o certificado do teu DNIe no chaveiro de macOS e aparece no diálogo de Safari, Chrome, Edge e Firefox. Sen a app, a vía oficial é Firefox co módulo PKCS#11 do DNIe. Contámoscho paso a paso na guía do DNIe en Safari e Chrome."
           }
         },
         {
@@ -291,7 +385,7 @@
           "name": "DNIe para Mac funciona en Firefox, onde AutoFirma pode complicarse máis?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Si. En macOS, Firefox le de serie os certificados de cliente do sistema, así que o DNIe que publica DNIe para Mac aparece tamén alí, sen instalar ningún módulo."
+            "text": "Si. En macOS, Firefox le de serie os certificados de cliente do sistema, así que o DNIe que publica DNIe para Mac aparece tamén alí, sen instalar ningún módulo. É a función DNIe Pro."
           }
         }
       ]
@@ -340,18 +434,20 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Axuda</p>
     <h1>AutoFirma en Mac: por que falla e onde encaixa DNIe para Mac</h1>
-    <p class="updated">Guía actualizada: 28 de xullo de 2026 · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-09-16">16 de setembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">AutoFirma é a aplicación oficial de sinatura electrónica do Gobierno de España, e moitas sedes electrónicas invócana directamente para asinar. DNIe para Mac non a substitúe á forza: é interoperable con ela, e ademais cobre pola súa conta a identificación no navegador e a sinatura de documentos soltos, sen saír do teu Mac. Se chegaches buscando por que AutoFirma non che funciona, vai directo aos <a href="#problemas">fallos máis comúns en macOS</a>.</p>
+    <p class="lead">Cando AutoFirma non funciona nun Mac, os fallos habituais repártense en cinco grupos: macOS non deixa abrila ou non arranca (Gatekeeper, Apple Silicon, unha instalación mesturada), o Mac ou AutoFirma non ven o lector, AutoFirma non ve o certificado («No se han encontrado certificados válidos en el almacén»), o navegador non consegue conectar con ela («No se pudo contactar con AutoFirma», SAF_45), ou o certificado do DNIe caducou ou o PIN está bloqueado. Máis abaixo, <a href="#problemas">como distinguir cada caso</a>.</p>
+
+    <p>AutoFirma é a aplicación oficial de sinatura electrónica do Goberno de España, e moitas sedes electrónicas invócana directamente para asinar. DNIe para Mac non a substitúe á forza: é interoperable con ela, e ademais cobre pola súa conta a identificación no navegador, con DNIe&nbsp;Pro, e a sinatura de documentos soltos, sen saír do teu Mac.</p>
 
     <h2>Que é AutoFirma?</h2>
-    <p><a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> é o cliente de sinatura electrónica que distribúe gratuitamente o Gobierno de España. Moitas sedes electrónicas (Agencia Tributaria, Seguridad Social, DGT e outras) invócana desde o navegador cando precisan que asines un trámite no momento. DNIe para Mac non é AutoFirma nin un substituto oficial: é unha aplicación independente de nexoapex que le o teu DNIe, identifícate e asina documentos pola súa conta.</p>
+    <p><a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> é o cliente de sinatura electrónica que distribúe gratuitamente o Goberno de España. Moitas sedes electrónicas (Agencia Tributaria, Seguridad Social, DGT e outras) invócana desde o navegador cando precisan que asines un trámite no momento. DNIe para Mac non é AutoFirma nin un substituto oficial: é unha aplicación independente de nexoapex que le o teu DNIe, te identifica e asina documentos pola súa conta.</p>
 
     <h2 id="problemas">AutoFirma non funciona no teu Mac: os fallos máis comúns</h2>
-    <p>Estes son os motivos polos que AutoFirma adoita fallar en macOS e como saber se o problema está en AutoFirma, no teu lector de tarxetas ou no propio DNIe. Para os fallos de AutoFirma en si, a fonte autorizada é o seu <a href="https://firmaelectronica.gob.es/" rel="noopener">web oficial</a>; aquí axudámoste a localizar onde está o problema.</p>
+    <p>Estes son os motivos polos que AutoFirma adoita fallar en macOS e como saber se o problema está en AutoFirma, no teu lector de tarxetas ou no propio DNIe. Para os fallos de AutoFirma en si, a fonte autorizada é a súa <a href="https://firmaelectronica.gob.es/" rel="noopener">web oficial</a>; aquí axudámoste a localizar onde está o problema.</p>
 
-    <h3>macOS non deixa abrir AutoFirma («non se pode comprobar o desenvolvedor»)</h3>
-    <p>É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Abre a app co botón dereito e escolle <em>Abrir</em>, ou vai a <em>Configuración do Sistema → Privacidade e seguridade</em> e preme <em>Abrir igualmente</em> no aviso que aparece xusto despois do intento. Descarga AutoFirma sempre desde o web oficial do Goberno, nunca dun repositorio de terceiros.</p>
+    <h3>macOS non deixa abrir AutoFirma (desenvolvedor non identificado ou software malicioso)</h3>
+    <p>É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Desde macOS 15 Sequoia, <a href="https://developer.apple.com/news/?id=saqachfa" rel="noopener">Apple xa non permite saltar o bloqueo</a> abrindo a app con Control-clic (ou co botón dereito) → <em>Abrir</em>. Intenta abrila unha vez, vai a <em>Axustes do Sistema → Privacidade e seguridade</em>, baixa ata <em>Seguridade</em> e preme <em>Abrir igualmente</em>: o botón aparece durante unha hora, máis ou menos, despois do intento. Introduce o teu contrasinal de inicio de sesión e macOS gardará AutoFirma como excepción; a partir de entón ábrese con dobre clic, como explica o <a href="https://support.apple.com/es-es/guide/mac-help/mh40616/mac" rel="noopener">Manual de uso do Mac</a>. En macOS 13 Ventura e 14 Sonoma tamén serve facer Control-clic (ou botón dereito) sobre a app no Finder, escoller <em>Abrir</em> e confirmar. Descarga AutoFirma sempre desde a web oficial do Goberno, nunca dun repositorio de terceiros.</p>
 
     <h3>AutoFirma non mostra o certificado do DNIe</h3>
     <p>É o fallo máis habitual no Mac, e hai tres capas que descartar por orde: que macOS recoñeza o lector, que a tarxeta se lea, e que o almacén de certificados que usa AutoFirma vexa o DNIe. Para separar as dúas primeiras da terceira: se DNIe para Mac le a túa tarxeta e amosa os teus datos e o estado dos teus certificados, o lector e o DNIe funcionan, e o que queda é configuración de AutoFirma. Se tampouco os ve, o problema está antes: lector ou tarxeta.</p>
@@ -361,48 +457,54 @@
 
     <h3>macOS ve o lector pero AutoFirma di que non hai ningún</h3>
     <p>Convén separalo do caso anterior: o lector está ben e macOS recoñéceo, pero o contorno Java que AutoFirma leva dentro non chega ata el e a aplicación anota «No se detectaron lectores de tarjetas en el sistema» ou un erro de tarxeta non presente. Que macOS o vexa compróbase no Terminal con <code>system_profiler SPSmartCardsDataType</code>: o teu lector debe aparecer baixo <em>Readers</em>.</p>
-    <p>Se aparece aí e AutoFirma segue sen velo, o fallo non está no lector nin na tarxeta, e non hai axuste do hardware que o arranxe: é cousa de AutoFirma e a súa solución correspóndelle a <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a>. DNIe para Mac non pasa por Java: fala co lector a través de CryptoTokenKit, a capa de tarxetas intelixentes de macOS.</p>
+    <p>Se aparece aí e AutoFirma segue sen velo, o fallo non está no lector nin na tarxeta, e non hai axuste do hardware que o arranxe: é cousa de AutoFirma e a súa solución correspóndelle a <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a>. Está documentado na <a href="https://github.com/ctt-gob-es/clienteafirma/issues/523" rel="noopener">incidencia 523</a> do repositorio oficial de AutoFirma. DNIe para Mac non pasa por Java: fala co lector a través de CryptoTokenKit, a capa de tarxetas intelixentes de macOS.</p>
 
     <h3>AutoFirma dá un erro de Java</h3>
-    <p>As versións actuais de AutoFirma para macOS traen o seu propio contorno de execución de Java, así que reinstalar a versión vixente desde o web oficial adoita resolver os erros herdados dunha instalación antiga que dependía do Java do sistema. DNIe para Mac non usa Java en absoluto: é unha aplicación nativa de macOS.</p>
+    <p>As versións actuais de AutoFirma para macOS traen o seu propio contorno de execución de Java, así que reinstalar a versión vixente desde a web oficial adoita resolver os erros herdados dunha instalación antiga que dependía do Java do sistema. DNIe para Mac non usa Java en absoluto: é unha aplicación nativa de macOS.</p>
 
-    <h3>AutoFirma non abre nun Mac con Apple Silicon (M1, M2, M3)</h3>
-    <p>AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon. Segundo cal instales, macOS pode pedirche <strong>Rosetta 2</strong> para executar compoñentes compilados para Intel; se a app non chega a abrirse, instálao desde o Terminal con <code>softwareupdate --install-rosetta</code> e téntao de novo. DNIe para Mac é unha app universal: en Apple Silicon funciona de forma nativa e non precisa Rosetta.</p>
+    <h3>AutoFirma non abre nun Mac con Apple Silicon (M1, M2, M3, M4, M5 ou MacBook Neo)</h3>
+    <p>AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon. Segundo cal instales, macOS pode pedirche <strong>Rosetta 2</strong> para executar compoñentes compilados para Intel; se a app non chega a abrirse, instálao desde o Terminal con <code>softwareupdate --install-rosetta</code> e téntao de novo. Apple avisa nas <a href="https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes" rel="noopener">notas da versión de macOS 27</a> de que a actualización non restaura Rosetta aínda que xa estivese no teu Mac. Se AutoFirma deixa de abrirse despois de actualizar, volve executar ese comando ou, mellor, instala a versión de AutoFirma para Apple Silicon (na <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">web oficial</a>, «para MacOS procesadores M1 y siguientes»). Nesas mesmas notas advirte de que o software para Intel deixará de ser compatible con macOS 28, agás os xogos antigos. DNIe para Mac funciona de forma nativa en Apple Silicon e non precisa Rosetta.</p>
 
     <h3>O navegador abre AutoFirma pero despois di que non pode contactar con ela</h3>
     <p>É o fallo máis repetido despois do do certificado. A sede abre unha ligazón <code>afirma://</code>, AutoFirma arranca en segundo plano e levanta un pequeno servidor local; o navegador ten que conectarse a el por <code>wss://127.0.0.1</code> cun certificado SSL que o instalador de AutoFirma xera no teu Mac e engade ao chaveiro. Se ese certificado non está ou non é de confianza, o navegador corta a conexión e verás «No se pudo contactar con AutoFirma» aínda que a aplicación estea aberta.</p>
-    <p>O que lle funciona á maioría é a función de reparación da propia aplicación: <em>Herramientas → Restaurar instalación</em>. Se non chega a completarse, instala os certificados a man: abre <code>~/Library/Application Support/AutoFirma</code>, fai dobre clic en <code>AutoFirma_ROOT.cer</code> e en <code>autofirma.cer</code>, e no chaveiro do sistema (<em>Acceso a Chaveiros</em>, Keychain Access) marca os dous como sempre de confianza; o segundo aparece como «127.0.0.1» ou como «localhost», segundo a instalación. Non busques un porto fixo como o 8080: AutoFirma abre portos dinámicos e é normal que cambien en cada intento.</p>
+    <p>O que lle funciona á maioría é a función de reparación da propia aplicación: <em>Herramientas → Restaurar instalación</em>. Se non chega a completarse, instala os certificados a man: abre <code>~/Library/Application Support/AutoFirma</code>, fai dobre clic en <code>AutoFirma_ROOT.cer</code> e en <code>autofirma.cer</code>, e no chaveiro do sistema (<em>Acceso a Chaveiros</em>, Keychain Access) marca os dous como sempre de confianza; o segundo aparece como «127.0.0.1» ou como «localhost», segundo a instalación. Non busques un porto fixo como o 8080: AutoFirma abre portos dinámicos e é normal que cambien en cada intento. En macOS Tahoe hai ademais unha incidencia, a <a href="https://github.com/ctt-gob-es/clienteafirma/issues/551" rel="noopener">551</a>, aberta o 31 de xullo de 2026 e sen pechar a 16 de setembro: un usuario de AutoFirma 1.9.2 en macOS 26.5, nun Mac con Apple Silicon, informa de que AutoFirma non chega a abrir o seu servizo de comunicación local. Un colaborador do proxecto suxeriulle restaurar a instalación, aceptar o aviso de permiso do navegador e actualizar a macOS Tahoe 26.6.</p>
+    <p>En Chrome e Edge hai outra causa. Para o navegador, unha páxina que se conecta a <code>127.0.0.1</code> (o teu propio Mac) está a acceder á rede local, e iso precisa o teu permiso. Desde a versión 147, publicada en abril de 2026, <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome</a> e <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge</a> tamén o piden para as conexións WebSocket, que son a vía principal de AutoFirma. Non é unha xanela que bloquee a páxina, senón un aviso pequeno que, segundo ese mesmo colaborador de AutoFirma, adoita saír arriba á esquerda. Pide acceso a outras aplicacións e servizos do teu dispositivo ou, nalgunhas versións, aos dispositivos da túa rede local; o texto exacto cambia segundo a versión e o navegador. Se o ignoras ou o rexeitas, a sede non pode comunicarse con AutoFirma e mostra un erro de conexión, como «No se pudo contactar con AutoFirma», aínda que o certificado estea ben. Acéptao e repite o trámite; se xa o rexeitaches, revisa os permisos dese sitio web nos axustes do navegador.</p>
 
     <h3>AutoFirma dá o erro SAF_45 («non se puido abrir un socket»)</h3>
-    <p>É o mesmo escenario visto desde AutoFirma: a aplicación arranca, pero non consegue levantar o servidor local porque non pode ler o almacén co que cifra esa conexión. En macOS viuse que o instalador deixa o cartafol <code>~/Library/Application Support/AutoFirma</code> con <code>root</code> como propietario, de xeito que o teu usuario non o pode abrir.</p>
+    <p>É o mesmo escenario visto desde AutoFirma: a aplicación arranca, pero non consegue levantar o servidor local porque non pode ler o almacén co que cifra esa conexión. En macOS viuse que o instalador deixa o cartafol <code>~/Library/Application Support/AutoFirma</code> con <code>root</code> como propietario, de xeito que o teu usuario non o pode abrir. Está documentado na <a href="https://github.com/ctt-gob-es/clienteafirma/issues/488" rel="noopener">incidencia 488</a> do repositorio oficial de AutoFirma.</p>
     <p>Compróbao no Terminal con <code>ls -ld ~/Library/Application\ Support/AutoFirma</code>. Se o propietario é <code>root</code>, devólveo ao teu usuario con <code>sudo chown -R "$(whoami):staff" ~/Library/Application\ Support/AutoFirma</code> e repite o trámite. O rexistro da aplicación, en <code>~/.afirma/AUTOFIRMA.afirma.log.xml</code>, anota xusto antes do SAF_45 que non puido abrir o socket.</p>
 
     <h3>AutoFirma deixa de abrirse despois de reiniciar o Mac</h3>
-    <p>Ocorre cando instalas unha versión nova enriba doutra anterior. O disco de macOS non distingue maiúsculas de minúsculas, así que <code>AutoFirma.app</code> e <code>Autofirma.app</code> son o mesmo cartafol e o instalador pode mesturar as dúas versións, deixando dentro ficheiros vellos que non encaixan coa sinatura de código nova. Ata que reinicias funciona; despois macOS rexéitaa e di que non se pode abrir.</p>
-    <p>Compróbase no Terminal con <code>codesign -vv /Applications/AutoFirma.app</code>: se responde «a sealed resource is missing or invalid», o paquete está mesturado. A solución é arrastrar a aplicación ao Lixo, baleiralo e volver instalar desde o web oficial, sen conservar a instalación anterior.</p>
+    <p>Ocorre cando instalas unha versión nova enriba doutra anterior. O disco de macOS non distingue maiúsculas de minúsculas, así que <code>AutoFirma.app</code> e <code>Autofirma.app</code> son o mesmo cartafol e o instalador pode mesturar as dúas versións, deixando dentro ficheiros vellos que non encaixan coa sinatura de código nova. Ata que reinicias funciona; despois macOS rexéitaa e di que non se pode abrir. Está documentado na <a href="https://github.com/ctt-gob-es/clienteafirma/issues/524" rel="noopener">incidencia 524</a> do repositorio oficial de AutoFirma.</p>
+    <p>Compróbase no Terminal con <code>codesign -vv /Applications/AutoFirma.app</code>: se responde «a sealed resource is missing or invalid», o paquete está mesturado. A solución é arrastrar a aplicación ao Lixo, baleiralo e volver instalar desde a web oficial, sen conservar a instalación anterior.</p>
 
     <h3>AutoFirma 1.9 e 1.9.1 podían deixar inaccesible o chaveiro de inicio de sesión</h3>
-    <p>En macOS 26.4 e 26.4.1, instalar ou restaurar esas versións podía deixar inservible o chaveiro de inicio de sesión: o sistema comeza a pedir o seu contrasinal e a rexeitalo, e tras reiniciar aparece un chaveiro novo e baleiro. O antigo segue en <code>~/Library/Keychains</code> con «rename» engadido ao nome, pero xa non se abre. Corrixiuse en AutoFirma 1.9.2 e en macOS 26.5, así que instala a 1.9.2 ou posterior e non as anteriores.</p>
+    <p>En macOS Tahoe 26.4 e 26.4.1, instalar ou restaurar esas versións podía deixar inservible o chaveiro de inicio de sesión: o sistema comeza a pedir o seu contrasinal e a rexeitalo, e tras reiniciar aparece un chaveiro novo e baleiro. O antigo segue en <code>~/Library/Keychains</code> con «rename» engadido ao nome, pero xa non se abre. Está documentado na <a href="https://github.com/ctt-gob-es/clienteafirma/issues/512" rel="noopener">incidencia 512</a> do repositorio oficial de AutoFirma, onde o seu equipo explica que o fallo non se produce en macOS 26.5 e que AutoFirma 1.9.2 deixa de usar a operación que o provocaba. Ollo ao descargala: a 16 de setembro de 2026, a <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">páxina de descargas oficial</a> mostra a 1.9.1 como versión principal para Mac, e a 1.9.2 aparece máis abaixo, despois de «Versiones anteriores», baixo o seu propio rótulo «Tahoe 26.4 /26.4.1». Se segues en macOS 26.4 ou 26.4.1, instala esa 1.9.2 ou, mellor, actualiza macOS.</p>
     <p>O que se perde son os contrasinais gardados e os certificados de software que houbese nese chaveiro; se tes Time Machine, restaurar <code>~/Library/Keychains/login.keychain-db</code> desde unha copia anterior adoita recuperalos. Os certificados do DNIe non están aí: viven no chip da tarxeta, así que un chaveiro danado non os leva e volven estar dispoñibles en canto conectas o lector coa tarxeta dentro.</p>
 
-    <h3>O certificado está no chaveiro, pero AutoFirma non o lista</h3>
-    <p>Isto afecta aos certificados de software instalados no chaveiro —os do DNIe están na tarxeta, non aí—. En AutoFirma 1.8.3 e 1.8.4 comprobouse que marcar o certificado como sempre de confianza fai que o Java que acompaña esas versións deixe de velo; devolvelo á confianza por omisión na lapela de confianza do chaveiro faino reaparecer.</p>
-    <p>Para saber se o problema está no certificado ou en AutoFirma, executa <code>security find-identity -v</code> no Terminal: lista só os certificados que conservan a súa chave privada e que, polo tanto, poden asinar. Se o teu non sae aí, non asinará en ningunha aplicación. DNIe para Mac non xestiona certificados de software como os da FNMT: traballa cos do DNIe, que están na tarxeta.</p>
+    <h3 id="saf19">AutoFirma di «No se han encontrado certificados válidos en el almacén» (erro SAF_19)</h3>
+    <p>É o aviso de AutoFirma cando a súa lista de certificados sae baleira: «No se han encontrado certificados válidos en el almacén. Inserte una tarjeta inteligente en el lector y pulse Recargar, o cargue un almacén externo». Ou non atopa ningún certificado no almacén que usa, ou ningún serve para esa sinatura, porque caducou ou porque a sede pediu só un tipo concreto de certificado. No seu rexistro aparece como «No habia certificados validos en el almacen del usuario» e, cando a sinatura a lanza unha sede, esta recibe o código SAF_19 («No hay ningun certificado válido en su almacén»), segundo as <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-core-jse-keystores/src/main/resources/certdialogmessages/certdialogmessages_es_ES.properties" rel="noopener">mensaxes</a> e o <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/protocol/ProtocolInvocationLauncherErrorManager.java" rel="noopener">xestor de erros</a> do código de AutoFirma. Nun Mac, o primeiro é saber se asinas co DNIe ou cun certificado instalado no chaveiro.</p>
+    <ul>
+      <li><strong>Co DNIe.</strong> AutoFirma usa o chaveiro de Apple como almacén, pero o DNIe non depende del: leo co seu propio controlador Java, JMulticard, activado de serie. Comproba en <em>Herramientas → Preferencias → General</em> que segue marcada a opción «Habilitar JMulticard para el uso de tarjetas de la FNMT y DNIe». Segundo o seu <a href="https://firmaelectronica.gob.es/content/dam/firmaelectronica/ciudadanos/descargas/pdf/AF-manual-instalacion-usuarios-ES%20v1-9.pdf" rel="noopener">manual de instalación</a>, se se desactiva, AutoFirma precisa o controlador oficial da tarxeta instalado no sistema, e o cambio aplícase a próxima vez que abras a aplicación. Se está marcada, descarta por orde o lector, a tarxeta e a caducidade dos certificados (duran dous anos, segundo o <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Real Decreto 255/2025</a>), como explican os demais apartados desta guía.</li>
+      <li><strong>Cun certificado de software, como o da FNMT.</strong> Para saber se o problema está no certificado ou en AutoFirma, executa <code>security find-identity -v</code> no Terminal: lista só os certificados que conservan a súa chave privada e que, polo tanto, poden asinar. Se o teu non sae aí, non asinará en ningunha aplicación. En AutoFirma 1.8.3 e 1.8.4 comprobouse que marcar o certificado como sempre de confianza en <em>Acceso a Chaveiros</em> fai que o Java que acompaña esas versións deixe de velo; devolvelo á confianza por omisión, na lapela de confianza, faino reaparecer. Confírmao o equipo de AutoFirma na <a href="https://github.com/ctt-gob-es/clienteafirma/issues/413" rel="noopener">incidencia 413</a> do seu repositorio oficial, e outros usuarios descríbeno na <a href="https://github.com/ctt-gob-es/clienteafirma/issues/462" rel="noopener">462</a>.</li>
+      <li><strong>En macOS Tahoe con AutoFirma 1.9.2.</strong> Hai dúas incidencias abertas no repositorio oficial con este mesmo síntoma, a <a href="https://github.com/ctt-gob-es/clienteafirma/issues/520" rel="noopener">520</a> (macOS 26.4.1) e a <a href="https://github.com/ctt-gob-es/clienteafirma/issues/548" rel="noopener">548</a> (macOS 26.5.2, Mac con M4), as dúas en Mac con Apple Silicon: certificados de software instalados no chaveiro coa súa chave privada non aparecen en AutoFirma (na 520, eses mesmos certificados funcionan nos navegadores). Na 548, un colaborador do proxecto pediu actualizar á última versión de macOS Tahoe, e quen abriu a incidencia respondeu que o fallo seguía despois de actualizar. A 16 de setembro de 2026 as dúas seguen abertas.</li>
+    </ul>
+    <p>DNIe para Mac non xestiona certificados de software como os da FNMT: traballa cos do DNIe, que están na tarxeta.</p>
 
     <h3>O certificado do DNIe caducou ou o PIN está bloqueado</h3>
     <p>Entón non é AutoFirma: ningunha aplicación pode asinar cun certificado caducado nin co PIN bloqueado, e o DNIe non ten PUK. As dúas cousas resólvense en persoa, de balde e sen cita previa, nun Punto de Actualización do DNIe (PAD). Contámosche o paso a paso na guía de <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
 
-    <h2>DNIe para Mac substitúe a AutoFirma?</h2>
-    <p><strong>Non.</strong> As sedes que invocan AutoFirma directamente para asinar un trámite seguen precisándoa: iso non cambia. O que di DNIe para Mac é que é <strong>interoperable</strong> con AutoFirma — non interfire con ela e podes ter as dúas instaladas no mesmo Mac —, e que ademais resolve pola súa conta dúas cousas que non sempre requiren AutoFirma: identificarte nun navegador e asinar un documento que non forma parte dun trámite de sede.</p>
+    <h2>DNIe para Mac é unha alternativa a AutoFirma?</h2>
+    <p><strong>Para asinar os teus propios documentos e validar sinaturas, si:</strong> DNIe para Mac asina en PAdES, CAdES e XAdES, de balde e sen Java. <strong>Para os trámites nos que a sede invoca AutoFirma, non:</strong> aí a sede chámaa directamente para asinar, e iso non cambia. As dúas poden estar instaladas no mesmo Mac, e AutoFirma segue lendo o DNIe pola súa conta, con JMulticard. Para identificarte nunha sede tampouco fai falta AutoFirma: con DNIe&nbsp;Pro, o teu certificado aparece no propio diálogo do navegador, como explica a guía do <a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a>.</p>
 
     <h2>Cando usas cada unha</h2>
     <div class="compare-wrap">
       <table class="compare">
         <tr><th scope="col">Situación</th><th scope="col">Que usas</th></tr>
-        <tr><td>Identificarte nunha sede desde Safari, Chrome ou Edge</td><td>DNIe para Mac (integración nativa CryptoTokenKit) ou AutoFirma, segundo o que pida a sede</td></tr>
-        <tr><td>Identificarte nunha sede desde Firefox</td><td>DNIe para Mac, igual que nos demais navegadores</td></tr>
+        <tr><td>Identificarte nunha sede desde Safari, Chrome ou Edge</td><td>DNIe para Mac con DNIe Pro (integración nativa CryptoTokenKit) ou AutoFirma, segundo o que pida a sede</td></tr>
+        <tr><td>Identificarte nunha sede desde Firefox</td><td>DNIe para Mac con DNIe Pro, ou o módulo oficial PKCS#11</td></tr>
         <tr><td>Asinar un trámite que a propia sede invoca no momento</td><td>AutoFirma — a sede chámaa directamente, DNIe para Mac non intervén aí</td></tr>
-        <tr><td>Asinar un PDF ou outro documento pola túa conta (PAdES, CAdES, XAdES)</td><td>DNIe para Mac, sen pasar por ningunha sede</td></tr>
+        <tr><td>Asinar un PDF ou outro documento pola túa conta (PAdES, CAdES, XAdES)</td><td>DNIe para Mac, sen pasar por ningunha sede — <a href="asinar-pdf-dnie-mac.html">como asinar un PDF co DNIe</a></td></tr>
         <tr><td>Validar un documento xa asinado</td><td>DNIe para Mac</td></tr>
       </table>
     </div>
@@ -411,7 +513,7 @@
     <div class="compare-wrap">
       <table class="compare">
         <tr><th></th><th scope="col">AutoFirma</th><th scope="col">DNIe para Mac</th></tr>
-        <tr><th scope="row">Editor</th><td>Gobierno de España</td><td>nexoapex (produto non oficial)</td></tr>
+        <tr><th scope="row">Editor</th><td>Goberno de España</td><td>nexoapex (produto non oficial)</td></tr>
         <tr><th scope="row">Prezo</th><td>Gratuíta</td><td>Gratis para ler, asinar e validar; DNIe&nbsp;Pro (DNIe no navegador) 9,99&nbsp;€/ano ou 44,99&nbsp;€ de por vida</td></tr>
         <tr><th scope="row">Que fai</th><td>Sinatura electrónica invocada por sedes electrónicas</td><td>Le o DNIe, identifica no navegador e asina documentos con PAdES/CAdES/XAdES</td></tr>
         <tr><th scope="row">Formatos de sinatura</th><td>PAdES, CAdES, XAdES</td><td>PAdES, CAdES, XAdES, con selo de tempo RFC-3161</td></tr>
@@ -421,7 +523,7 @@
     <p class="plans-foot">A fila de AutoFirma resume a súa función pública e o seu custo; para o resto das súas características, consulta a fonte oficial en <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a>.</p>
 
     <h2>Preciso instalar Java para todo isto?</h2>
-    <p>Para DNIe para Mac, non: é unha aplicación nativa de macOS, sen Java, sen configuracións de sistema nin perfís. Só precisas macOS 13 ou posterior (Intel ou Apple Silicon), un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN.</p>
+    <p>Para DNIe para Mac, non: é unha aplicación nativa de macOS, sen Java, sen configuracións de sistema nin perfís. Só precisas macOS 13 ou posterior, un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN. Se partes de cero, a guía para <a href="instalar-dnie-mac.html">instalar o DNIe nun Mac</a> explica as dúas vías, a oficial e a da app.</p>
 
     <h2>E en Firefox?</h2>
     <p>Firefox non fala coa tarxeta a través da integración nativa de macOS, pero si le os certificados de cliente do sistema, e nas versións actuais vén activado de serie. Por iso o DNIe que publica DNIe para Mac aparece tamén en Firefox, sen cargar ningún <a href="glosario.html#pkcs11">módulo PKCS#11</a>. Se no teu equipo non aparecese, a <a href="dnie-firefox-mac.html">guía do DNIe en Firefox</a> explica a vía do módulo oficial.</p>
@@ -430,9 +532,9 @@
 
     <div class="faq">
       <details>
-        <summary>AutoFirma precisa Rosetta 2 nun Mac con Apple Silicon?</summary>
+        <summary>AutoFirma precisa Rosetta 2 nun Mac con Apple Silicon (M1 a M5 ou MacBook Neo)?</summary>
         <div class="answer">
-          <p>AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon; segundo cal instales, macOS pode pedirche Rosetta 2 para executar compoñentes compilados para Intel. Se a app non chega a abrirse, instálao desde o Terminal con «softwareupdate --install-rosetta» e téntao de novo. DNIe para Mac é unha app universal: en Apple Silicon funciona de forma nativa e non precisa Rosetta.</p>
+          <p>AutoFirma distribúese en dúas versións para Mac, unha para Intel e outra para Apple Silicon; segundo cal instales, macOS pode pedirche Rosetta 2 para executar compoñentes compilados para Intel. Se a app non chega a abrirse, instálao desde o Terminal con «softwareupdate --install-rosetta» e téntao de novo. Tras actualizar a macOS 27, Rosetta non se restaura automaticamente: volve executar ese comando ou, mellor, instala a versión de AutoFirma para procesadores M1 e seguintes. DNIe para Mac funciona de forma nativa en Apple Silicon e non precisa Rosetta.</p>
         </div>
       </details>
       <details>
@@ -444,7 +546,7 @@
       <details>
         <summary>macOS non me deixa abrir AutoFirma. Que fago?</summary>
         <div class="answer">
-          <p>É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Abre a app co botón dereito e escolle Abrir, ou vai a Configuración do Sistema → Privacidade e seguridade e preme «Abrir igualmente» no aviso que aparece xusto despois do intento. Descarga AutoFirma sempre desde o seu web oficial.</p>
+          <p>É Gatekeeper, o control de aplicacións de macOS, non un fallo do programa. Desde macOS 15 Sequoia, intenta abrila unha vez, vai a Axustes do Sistema → Privacidade e seguridade, preme «Abrir igualmente» no apartado Seguridade e introduce o teu contrasinal; o botón aparece durante unha hora, máis ou menos, despois do intento. En macOS 13 e 14 tamén funciona Control-clic (ou botón dereito) sobre a app no Finder → Abrir. Descarga AutoFirma sempre desde a súa web oficial.</p>
         </div>
       </details>
       <details>
@@ -456,7 +558,13 @@
       <details>
         <summary>O navegador di «No se pudo contactar con AutoFirma». Que significa?</summary>
         <div class="answer">
-          <p>A sede abre unha ligazón afirma://, AutoFirma arranca e levanta un servidor local, e o navegador conéctase a el por wss://127.0.0.1 cun certificado SSL que o instalador xera no teu Mac. Se ese certificado non está no chaveiro ou non é de confianza, o navegador corta a conexión. Proba primeiro «Herramientas → Restaurar instalación» dentro de AutoFirma; se non se completa, instala a man AutoFirma_ROOT.cer e autofirma.cer desde ~/Library/Application Support/AutoFirma e márcaos como sempre de confianza no chaveiro do sistema. Non busques un porto fixo como o 8080: AutoFirma usa portos dinámicos.</p>
+          <p>A sede abre unha ligazón afirma://, AutoFirma arranca e levanta un servidor local, e o navegador conéctase a el por wss://127.0.0.1 cun certificado SSL que o instalador xera no teu Mac. Se ese certificado non está no chaveiro ou non é de confianza, o navegador corta a conexión. Proba primeiro «Herramientas → Restaurar instalación» dentro de AutoFirma; se non se completa, instala a man AutoFirma_ROOT.cer e autofirma.cer desde ~/Library/Application Support/AutoFirma e márcaos como sempre de confianza no chaveiro do sistema. Non busques un porto fixo como o 8080: AutoFirma usa portos dinámicos. En Chrome e Edge, desde a versión 147, comproba tamén que non ignoraches nin rexeitaches o aviso co que o navegador pide permiso para conectarse ás aplicacións do teu dispositivo ou á túa rede local.</p>
+        </div>
+      </details>
+      <details>
+        <summary>AutoFirma pídeme o contrasinal para usar o chaveiro «Sistema». É normal?</summary>
+        <div class="answer">
+          <p>Si. Ao instalarse, AutoFirma xera un certificado para comunicarse de forma segura co navegador e dáo de alta como de confianza no almacén do sistema; segundo o seu manual de instalación oficial, para iso fai falta o contrasinal dun administrador. No chaveiro «Sistema» verás «AutoFirma ROOT» e «127.0.0.1». Se faltan, «Herramientas → Restaurar instalación» volve instalalos.</p>
         </div>
       </details>
       <details>
@@ -468,7 +576,13 @@
       <details>
         <summary>AutoFirma deixou de abrirse despois de reiniciar o Mac. Por que?</summary>
         <div class="answer">
-          <p>Se instalaches a versión nova enriba dunha anterior, o instalador pode mesturar as dúas no mesmo cartafol de /Applications e deixar ficheiros vellos que rompen a sinatura de código; macOS detéctao ao reiniciar e bloquea a aplicación. Compróbao con «codesign -vv /Applications/AutoFirma.app»: se responde «a sealed resource is missing or invalid», borra a app, baleira o Lixo e reinstala desde o web oficial.</p>
+          <p>Se instalaches a versión nova enriba dunha anterior, o instalador pode mesturar as dúas no mesmo cartafol de /Applications e deixar ficheiros vellos que rompen a sinatura de código; macOS detéctao ao reiniciar e bloquea a aplicación. Compróbao con «codesign -vv /Applications/AutoFirma.app»: se responde «a sealed resource is missing or invalid», borra a app, baleira o Lixo e reinstala desde a web oficial.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Como desinstalo AutoFirma no Mac?</summary>
+        <div class="answer">
+          <p>Arrastra AutoFirma desde o cartafol Aplicacións ao Lixo e baléirao. O manual oficial recomenda ademais abrir Acceso a Chaveiros, seleccionar o chaveiro «Sistema» e borrar os certificados «AutoFirma ROOT» e «127.0.0.1». Se vas reinstalar, faino despois de baleirar o Lixo: instalar enriba dunha versión anterior pode mesturar as dúas, como explicamos máis arriba.</p>
         </div>
       </details>
       <details>
@@ -480,19 +594,19 @@
       <details>
         <summary>É certo que AutoFirma 1.9 podía danar o chaveiro do Mac?</summary>
         <div class="answer">
-          <p>En macOS 26.4 e 26.4.1, instalar ou restaurar AutoFirma 1.9 ou 1.9.1 podía deixar inaccesible o chaveiro de inicio de sesión; o antigo queda en ~/Library/Keychains con «rename» engadido ao nome. Corrixiuse en AutoFirma 1.9.2 e en macOS 26.5. Os certificados do DNIe non se perden por iso: están no chip da tarxeta, non no chaveiro.</p>
+          <p>En macOS Tahoe 26.4 e 26.4.1, instalar ou restaurar AutoFirma 1.9 ou 1.9.1 podía deixar inaccesible o chaveiro de inicio de sesión; o antigo queda en ~/Library/Keychains con «rename» engadido ao nome. Corrixiuse en AutoFirma 1.9.2 e en macOS 26.5. Os certificados do DNIe non se perden por iso: están no chip da tarxeta, non no chaveiro.</p>
         </div>
       </details>
       <details>
-        <summary>O meu certificado está no chaveiro pero AutoFirma non o mostra. Que probo?</summary>
+        <summary>AutoFirma di «No se han encontrado certificados válidos en el almacén» no meu Mac. Que fago?</summary>
         <div class="answer">
-          <p>En AutoFirma 1.8.3 e 1.8.4, marcar o certificado como sempre de confianza fai que a aplicación deixe de velo: devólveo á confianza por omisión na lapela de confianza do chaveiro. Para descartar o certificado en si, «security find-identity -v» no Terminal lista só os que conservan a súa chave privada e poden asinar. Isto afecta a certificados de software; os do DNIe están na tarxeta.</p>
+          <p>Depende do certificado. Co DNIe, comproba en Herramientas → Preferencias → General que está marcada a opción «Habilitar JMulticard para el uso de tarjetas de la FNMT y DNIe», que o lector le a tarxeta e que os certificados do DNIe non caducaron. Cun certificado de software no chaveiro, «security find-identity -v» no Terminal debe listalo coa súa chave privada; en AutoFirma 1.8.3 e 1.8.4, déixao coa confianza por omisión e non como sempre de confianza. Cando a sinatura a lanza unha sede, o mesmo fallo chega como erro SAF_19. En macOS Tahoe con AutoFirma 1.9.2 hai ademais dúas incidencias abertas a 16 de setembro de 2026 (a 520 e a 548) nas que a lista sae baleira aínda que o certificado estea ben instalado.</p>
         </div>
       </details>
       <details>
-        <summary>DNIe para Mac substitúe a AutoFirma?</summary>
+        <summary>Hai unha alternativa a AutoFirma en Mac?</summary>
         <div class="answer">
-          <p>Non. É interoperable con ela, non a substitúe á forza. As sedes que invocan AutoFirma directamente para asinar seguen precisándoa; DNIe para Mac non interfire e pode convivir no mesmo Mac.</p>
+          <p>Para asinar os teus propios documentos, si: DNIe para Mac asina co DNIe en PAdES, CAdES e XAdES, de balde e sen Java. Os trámites nos que a sede invoca AutoFirma seguen precisándoa. As dúas poden estar instaladas no mesmo Mac.</p>
         </div>
       </details>
       <details>
@@ -504,13 +618,13 @@
       <details>
         <summary>Podo identificarme na Agencia Tributaria ou na Seguridad Social sen AutoFirma?</summary>
         <div class="answer">
-          <p>Si: DNIe para Mac usa a integración nativa de macOS (CryptoTokenKit) para que o teu certificado apareza no propio diálogo do navegador, en Safari, Chrome, Edge e tamén en Firefox, que en macOS le de serie os certificados de cliente do sistema.</p>
+          <p>Si. Identificarte non require AutoFirma, só que o navegador vexa o teu certificado. Con DNIe Pro (9,99&nbsp;€/ano ou 44,99&nbsp;€ de por vida), DNIe para Mac publica o certificado do teu DNIe no chaveiro de macOS e aparece no diálogo de Safari, Chrome, Edge e Firefox. Sen a app, a vía oficial é Firefox co módulo PKCS#11 do DNIe. Contámoscho paso a paso na guía do <a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a>.</p>
         </div>
       </details>
       <details>
         <summary>DNIe para Mac funciona en Firefox, onde AutoFirma pode complicarse máis?</summary>
         <div class="answer">
-          <p>Si. En macOS, Firefox le de serie os certificados de cliente do sistema, así que o DNIe que publica DNIe para Mac aparece tamén alí, sen instalar ningún módulo.</p>
+          <p>Si. En macOS, Firefox le de serie os certificados de cliente do sistema, así que o DNIe que publica DNIe para Mac aparece tamén alí, sen instalar ningún módulo. É a función DNIe Pro.</p>
         </div>
       </details>
     </div>
@@ -523,11 +637,13 @@
         <li><a href="quen-somos.html">Quen somos</a></li>
         <li><a href="privacidade.html">Política de privacidade</a></li>
         <li><a href="condicions.html">Condicións de uso</a></li>
+        <li><a href="instalar-dnie-mac.html">Instalar o DNIe en Mac</a></li>
         <li><a href="pin-bloqueado.html">PIN bloqueado ou caducado</a></li>
         <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
         <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
         <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF</a></li>
         <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a></li>
         <li><a href="glosario.html">Glosario</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Canle de Telegram</a></li>

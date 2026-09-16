@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DNIe in Safari, Chrome and Edge on a Mac: how to use it</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="Safari, Chrome and Edge can't see the Spanish DNIe on a Mac by themselves. Why, how to make the certificate appear, and what to do if a portal rejects it.">
+  <link rel="canonical" href="https://macdnie.com/en/dnie-safari-chrome-mac.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-safari-chrome-mac.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-safari-chrome-mac.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/dnie-safari-chrome-mac.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/dnie-safari-chrome-mac.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/dnie-safari-chrome-mac.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/dnie-safari-chrome-mac.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/en/dnie-safari-chrome-mac.html">
+  <meta property="og:site_name" content="DNIe for Mac">
+  <meta property="og:title" content="The DNIe in Safari, Chrome and Edge on a Mac">
+  <meta property="og:description" content="macOS has no built-in support for the DNIe, and the official module is for Firefox. What it takes for the certificate to appear in Safari, Chrome and Edge.">
+  <meta property="og:image" content="https://macdnie.com/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DNIe for Mac — Spanish DNIe reader and signer for macOS">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="eu_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://macdnie.com/og.png">
+  <meta name="twitter:image:alt" content="DNIe for Mac — Spanish DNIe reader and signer for macOS">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "alternateName": "Nexo Apex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/en/#website",
+      "url": "https://macdnie.com/en/",
+      "name": "DNIe for Mac",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/en/dnie-safari-chrome-mac.html#webpage",
+      "url": "https://macdnie.com/en/dnie-safari-chrome-mac.html",
+      "name": "DNIe in Safari, Chrome and Edge on a Mac: how to use it",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://macdnie.com/en/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "Why Safari, Chrome and Edge don't see the DNIe on a Mac: they take certificates from the macOS keychain, macOS has native support for PIV cards and the DNIe isn't one, and the Police's official software is a PKCS#11 module for Firefox. How to use it with DNIe for Mac and DNIe Pro, which certificate to choose, what to check if the browser doesn't ask for it, and what the \"Error de conexión con DNI electrónico en Mac OS X\" and the Spanish Tax Agency's 403 error mean.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "macOS",
+          "sameAs": "https://en.wikipedia.org/wiki/MacOS"
+        },
+        {
+          "@type": "Thing",
+          "name": "Safari",
+          "sameAs": "https://en.wikipedia.org/wiki/Safari_(web_browser)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Google Chrome",
+          "sameAs": "https://en.wikipedia.org/wiki/Google_Chrome"
+        },
+        {
+          "@type": "Thing",
+          "name": "Microsoft Edge",
+          "sameAs": "https://en.wikipedia.org/wiki/Microsoft_Edge"
+        },
+        {
+          "@type": "Thing",
+          "name": "Public key certificate",
+          "sameAs": "https://en.wikipedia.org/wiki/Public_key_certificate"
+        },
+        {
+          "@type": "Thing",
+          "name": "Smart card",
+          "sameAs": "https://en.wikipedia.org/wiki/Smart_card"
+        },
+        {
+          "@type": "Thing",
+          "name": "Keychain (software)",
+          "sameAs": "https://en.wikipedia.org/wiki/Keychain_(software)"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/deployment/depd0b888248/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/deployment/depc47f60521/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://developer.apple.com/documentation/cryptotokenkit/using-cryptographic-assets-stored-on-a-smart-card"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_2100"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1110"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_430"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/error-conexion-dni-electronico-mac-x.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/eror-403-error-conexion-ssl-pagina/error-conexion-safari-mac-os-certificado.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/eror-403-error-conexion-ssl-pagina/error-conexion-google-chrome-mac-certificado.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/ssl_client_auth_cache.h"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/mozilla-firefox/firefox/blob/release/security/manager/ssl/osclientcerts/src/backend_macos.rs"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/content/dam/firmaelectronica/ciudadanos/descargas/pdf/AF-manual-instalacion-usuarios-ES%20v1-9.pdf"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://developer.chrome.com/release-notes/147"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
+        }
+      ],
+      "datePublished": "2026-09-16",
+      "dateModified": "2026-09-16",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://macdnie.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "The DNIe in Safari, Chrome and Edge on a Mac",
+          "item": "https://macdnie.com/en/dnie-safari-chrome-mac.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://macdnie.com/en/dnie-safari-chrome-mac.html#howto",
+      "name": "How to use the DNIe in Safari, Chrome and Edge with DNIe for Mac",
+      "inLanguage": "en",
+      "description": "Publishing the DNIe into the macOS keychain with DNIe Pro to sign in to Spanish e-government portals from Safari, Chrome and Edge.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect the reader and insert the DNIe",
+          "text": "Any CCID-class USB contact reader will do; if you're unsure about yours, see which DNIe card reader works on a Mac."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Install DNIe for Mac",
+          "text": "On the Mac App Store it's listed as \"DNIe - Firma y autenticación\"."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Activate DNIe Pro",
+          "text": "In \"Tu DNIe en el navegador\" (Your DNIe in the browser), click \"Desbloquear\" (Unlock) and choose \"Suscripción anual\" (Annual subscription), which starts with 3 free days, or \"Licencia de por vida\" (Lifetime license). If you've already bought it, click \"Restaurar compras\" (Restore purchases)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Connect the DNIe with your PIN",
+          "text": "Click \"Conectar\" (Connect) and enter the PIN. Inserting the card isn't enough: the app only publishes the DNIe into the keychain after this step, and the \"Tu DNIe en el navegador\" box confirms it."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Go to the e-government portal",
+          "text": "From Safari, Chrome or Edge, or with the app's \"Sedes\" (Portals) button, choose the sign-in option for the DNIe or an electronic certificate."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Choose your certificate",
+          "text": "The dialog is the browser's own and may show both of the DNIe's certificates. If DNIe for Mac asks for your PIN, enter it."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Keep the app open and the card inserted",
+          "text": "If you remove the DNIe or click \"Desconectar\" (Disconnect), the certificate disappears until you repeat step 4."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/en/dnie-safari-chrome-mac.html#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I use the DNIe in Safari on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with an app that publishes it into the macOS keychain, such as DNIe for Mac with DNIe Pro. Safari takes certificates from there, and macOS has no built-in support for the DNIe. The Police's official software is a PKCS#11 module for Firefox."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install the DNIe in Chrome on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a Mac, Chrome looks for certificates in the macOS keychain, so what you install is not a module for Chrome but an app that publishes the DNIe there. With DNIe for Mac, activate DNIe Pro, click \"Conectar\" (Connect) and enter the PIN; the certificate will appear in Chrome's dialog. Without an app, the official route is Firefox with the PKCS#11 module."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't Chrome recognize the DNIe certificate on my Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the DNIe isn't in the keychain, which is where Chrome looks for certificates on macOS. With DNIe Pro, check that the \"Tu DNIe en el navegador\" (Your DNIe in the browser) box confirms it is active and connected, and that the certificates are valid. If you canceled the dialog, quit Chrome with Cmd+Q and open it again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to use the DNIe in the browser with DNIe for Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DNIe Pro costs €9.99 a year with a 3-day trial, or €44.99 once (Mac App Store prices in Spain as of 16 September 2026). Reading the DNIe and signing and validating documents is free and doesn't expire. The official route in Firefox, with the Police's PKCS#11 module, is free too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I have an FNMT certificate, not the DNIe. Does this guide apply to me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not entirely. A software certificate, such as the FNMT one, lives on the Mac itself: to use it with Safari, the Tax Agency says \"el certificado electrónico debe estar instalado en el Acceso a Llaveros\" (the electronic certificate must be installed in Keychain Access). DNIe for Mac doesn't manage software certificates, only the DNIe's."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe for Mac, home">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe</span> for Mac</b>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link" href="./#features">Features</a>
+      <a class="nav-link" href="./#pricing">Pricing</a>
+      <a class="nav-link" href="./#faq">FAQ</a>
+      <details class="lang-menu">
+        <summary aria-label="Change language">EN</summary>
+        <div class="lang-menu-list">
+          <a href="../dnie-safari-chrome-mac.html" hreflang="es" lang="es">Español</a>
+          <a href="../ca/dnie-safari-chrome-mac.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../eu/dnie-safari-chrome-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="../gl/dnie-safari-chrome-mac.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#download">Download</a>
+    </nav>
+  </header>
+
+  <main id="content" class="wrap prose">
+    <p class="eyebrow">Help</p>
+    <h1>The DNIe in Safari, Chrome and Edge on a Mac</h1>
+    <p class="updated">Guide updated: <time datetime="2026-09-16">16 September 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">Yes, the DNIe (Spain's electronic national ID card) works in Safari, Chrome and Edge on a Mac, but not on its own: those browsers take certificates from the macOS keychain, and the DNIe only gets there if an app publishes it, such as DNIe for Mac with DNIe Pro. The official, free route is Firefox with the PKCS#11 module.</p>
+
+    <h2 id="por-que">Why don't Safari, Chrome and Edge see the DNIe?</h2>
+    <p>Because they don't talk to the card: they take certificates from the macOS keychain, and macOS includes nothing that brings the DNIe there. Smart cards reach the keychain through <a href="dnie-glossary.html#cryptotokenkit">CryptoTokenKit</a>, which, <a href="https://developer.apple.com/documentation/cryptotokenkit/using-cryptographic-assets-stored-on-a-smart-card" rel="noopener">according to Apple's documentation</a>, presents their certificates to apps as keychain items.</p>
+    <p>What macOS supports out of the box is summed up in <a href="https://support.apple.com/es-es/guide/deployment/depd0b888248/web" rel="noopener">Apple's deployment guide</a>: "Apple offers native support for personal identity verification (PIV) smart cards, USB CCID class-compliant readers, and hard tokens that support the PIV standard." That's why the Mac recognizes the reader without drivers. But the DNIe isn't a PIV card: <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_2100" rel="noopener">according to the Police</a>, the authentication it uses to open its encrypted channel is based on the European specification <a href="dnie-glossary.html#cwa14890">CWA 14890</a>.</p>
+    <p>The Police state that on macOS the electronic ID is used <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1110" rel="noopener">"a través de un módulo criptográfico denominado PKCS#11"</a> (through a cryptographic module called PKCS#11), and their libpkcs11-dnie 1.6.8 package includes no CryptoTokenKit extension. Of the common browsers, Firefox is the one that lets you load a <a href="dnie-glossary.html#pkcs11">PKCS#11 module</a>.</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <tr><th></th><th scope="col">Where it gets certificates from</th><th scope="col">With the official software</th><th scope="col">With DNIe Pro</th></tr>
+        <tr><th scope="row">Safari</th><td>macOS keychain</td><td>Doesn't see the DNIe</td><td>Yes</td></tr>
+        <tr><th scope="row">Chrome</th><td>macOS keychain</td><td>Doesn't see the DNIe</td><td>Yes</td></tr>
+        <tr><th scope="row">Edge</th><td>macOS keychain (Chromium-based)</td><td>Doesn't see the DNIe</td><td>Yes</td></tr>
+        <tr><th scope="row">Firefox</th><td>Its own store and, by default, the keychain too</td><td>Yes, by loading the PKCS#11 module</td><td>Yes, with no module</td></tr>
+      </table>
+    </div>
+    <p class="plans-foot">Sources: <a href="https://support.apple.com/es-es/guide/deployment/depc47f60521/web" rel="noopener">Apple</a> (Safari), the <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">Chromium 153 source code</a> (Chrome) and <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener">Mozilla</a> (Firefox), as of 16 September 2026. For Edge we found no Microsoft documentation covering macOS; it is based on Chromium.</p>
+    <p>To use the DNIe in Safari, Chrome or Edge, an app has to publish it into the keychain. DNIe Pro does that, and other apps on the Mac App Store advertise the same; the official, free route is still Firefox. For a browser-by-browser summary, see <a href="install-dnie-mac.html#navegadores">how to install the DNIe on a Mac</a>.</p>
+
+    <h2 id="paso-a-paso">How to use the DNIe in Safari, Chrome and Edge with DNIe for Mac</h2>
+    <p>DNIe Pro, the only paid feature of DNIe for Mac, publishes the DNIe into the keychain so that Safari, Chrome and Edge can see it. The app needs macOS 13 or later and a USB contact card reader.</p>
+    <ol>
+      <li><strong>Connect the reader and insert the DNIe.</strong> Any CCID-class USB contact reader will do; if you're unsure about yours, see <a href="dnie-card-reader-mac.html">which DNIe card reader works on a Mac</a>.</li>
+      <li><strong>Install DNIe for Mac.</strong> On the <a href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">Mac App Store</a> it's listed as "DNIe - Firma y autenticación".</li>
+      <li><strong>Activate DNIe Pro.</strong> In "Tu DNIe en el navegador" (Your DNIe in the browser), click "Desbloquear" (Unlock) and choose "Suscripción anual" (Annual subscription), which starts with 3 free days, or "Licencia de por vida" (Lifetime license). If you've already bought it, click "Restaurar compras" (Restore purchases).</li>
+      <li><strong>Connect the DNIe with your PIN.</strong> Click "Conectar" (Connect) and enter the PIN. Inserting the card isn't enough: the app only publishes the DNIe into the keychain after this step, and the "Tu DNIe en el navegador" box confirms it.</li>
+      <li><strong>Go to the e-government portal.</strong> From Safari, Chrome or Edge, or with the app's "Sedes" (Portals) button, choose the sign-in option for the DNIe or an electronic certificate.</li>
+      <li><strong>Choose your certificate.</strong> The dialog is the browser's own and may show both of the DNIe's certificates. If DNIe for Mac asks for your PIN, enter it.</li>
+      <li><strong>Keep the app open and the card inserted.</strong> If you remove the DNIe or click "Desconectar" (Disconnect), the certificate disappears until you repeat step 4.</li>
+    </ol>
+    <p>DNIe Pro costs €9.99 a year with a 3-day trial, or €44.99 once (<a href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">Mac App Store</a> prices in Spain as of 16 September 2026). The subscription renews automatically unless you cancel it at least 24 hours before the end of the period. Reading, signing and validating are free and don't expire: <a href="./#pricing">pricing and free features</a>.</p>
+
+    <h2 id="que-certificado">Which certificate to choose: authentication or signing?</h2>
+    <p>The authentication certificate is the one meant for signing in to a portal, but Spain's Tax Agency (Agencia Tributaria) asks for the signing one in its help page for Mac. If the portal rejects the one you picked, close the browser and try the other.</p>
+    <p>The DNIe carries two certificates in your name, and the Police add "(AUTENTICACIÓN)" or "(FIRMA)" at the end of their names to "facilitar al ciudadano el reconocimiento del tipo de certificado" (make it easier for citizens to recognize the type of certificate), according to their <a href="https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf" rel="noopener">Declaración de Prácticas y Políticas de Certificación</a> (Certification Practice and Policy Statement). <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_430" rel="noopener">On dnielectronico.es</a>, the Police explain that the authentication certificate "tiene como finalidad garantizar electrónicamente la identidad del ciudadano al realizar una transacción telemática" (is meant to guarantee the citizen's identity electronically when carrying out an online transaction), and that the signing one is for "firmar trámites o documentos" (signing procedures or documents).</p>
+    <p>The <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/error-conexion-dni-electronico-mac-x.html" rel="noopener">Tax Agency's help page</a> puts it this way: "Si es DNIe se debe seleccionar el certificado de 'firma' no el de 'autenticación'" (with a DNIe, select the 'signing' certificate, not the 'authentication' one). With the signing certificate, DNIe for Mac asks for your PIN every time.</p>
+
+    <h2 id="safari-no-pide">Safari doesn't ask for the certificate or the DNIe doesn't appear</h2>
+    <p>Safari can only offer you the DNIe while it's in the keychain. If Safari doesn't ask for the certificate or the DNIe isn't in the list, go through these checks in order.</p>
+    <ul>
+      <li><strong>The app reads the card.</strong> If it stays on "Esperando un DNIe…" (Waiting for a DNIe…), the fault is in the reader or the card: <a href="dnie-card-reader-mac.html">card reader guide</a>.</li>
+      <li><strong>DNIe Pro is active and connected.</strong> If the app says "Función Pro · úsalo en todos los navegadores" (Pro feature · use it in every browser), DNIe Pro hasn't been activated yet; if it says "Eres usuario Pro · conecta el DNIe para usarlo en todos los navegadores" (You're a Pro user · connect the DNIe to use it in every browser), you still need to click "Conectar".</li>
+      <li><strong>The app is still open and the DNIe still inserted.</strong> When you remove the card or click "Desconectar", the app takes the DNIe out of the keychain.</li>
+      <li><strong>The certificates are still valid.</strong> They expire after two years, under article 11.3 of <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Royal Decree 255/2025</a>. DNIe for Mac marks each one as "Vigente" (valid), "Caducado" (expired) or "Revocado" (revoked); to show "Vigente" or "Revocado" it needs an internet connection. More in <a href="dnie-card-reader-mac.html#comprobar-dnie">how to check that the DNIe works</a>.</li>
+      <li><strong>The PIN isn't blocked.</strong> If it is, the app tells you. You unblock it in person, no appointment needed: <a href="dnie-pin-blocked.html">blocked or expired PIN</a>.</li>
+      <li><strong>Start from scratch.</strong> Quit Safari with Cmd+Q and open it again, as the Tax Agency asks: "Reinicia la sesión abierta del navegador" (restart the open browser session).</li>
+    </ul>
+
+    <h2 id="chrome-edge">Chrome or Edge doesn't recognize the DNIe certificate</h2>
+    <p>Chrome looks for client certificates among the identities in the macOS keychain, according to <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">its source code</a>, and Edge is based on Chromium. The <a href="#safari-no-pide">Safari checklist</a> applies to both, with two caveats.</p>
+    <ul>
+      <li><strong>Chrome remembers what you chose.</strong> Chromium <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/ssl_client_auth_cache.h" rel="noopener">keeps the choice you made in the dialog for each server</a>, including a choice not to send any certificate. If you canceled or picked the wrong one, quit the browser with Cmd+Q and open it again.</li>
+      <li><strong>AutoFirma needs one more permission.</strong> Since version 147, Chrome and Edge ask for permission for the WebSocket connection the portal uses to talk to AutoFirma: see <a href="#autofirma">when the portal asks for AutoFirma</a>.</li>
+    </ul>
+
+    <h2 id="error-conexion-mac">"Error de conexión con DNI electrónico en Mac OS X" and error 403 at the Tax Agency</h2>
+    <p>For the Tax Agency, both are usually identification errors: the browser doesn't detect or doesn't recognize your certificate, or the right one isn't selected. For the DNIe, its help pages point you to Firefox because they describe the official software; with DNIe Pro, Safari, Chrome and Edge see the DNIe too.</p>
+    <p>The help pages for error 403 with <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/eror-403-error-conexion-ssl-pagina/error-conexion-safari-mac-os-certificado.html" rel="noopener">Safari</a> and with <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/eror-403-error-conexion-ssl-pagina/error-conexion-google-chrome-mac-certificado.html" rel="noopener">Chrome</a> on a Mac, updated on 4 November 2025, say that "se trata generalmente de un error de identificación" (it is generally an identification error) and, for the DNIe, refer you to the Mac OS X help page and to Firefox: "El navegador compatible en Mac con el DNI electrónico es Mozilla Firefox" (the browser compatible with the electronic ID on a Mac is Mozilla Firefox), says the Safari one.</p>
+    <p>The help page <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/error-conexion-dni-electronico-mac-x.html" rel="noopener">"Error de conexión con DNI electrónico en Mac OS X"</a> (connection error with the electronic ID on Mac OS X), updated on 7 May 2026, explains: "Se trata de un error de identificación, debido a que el DNIe no está correctamente instalado o el navegador no lo reconoce" (it is an identification error, because the DNIe is not correctly installed or the browser does not recognize it). It asks you to restart the browser session, choose the signing certificate and check that it is valid. It also says that "los certificados caducan a los 60 meses" (the certificates expire after 60 months), but article 11.3 of Royal Decree 255/2025 sets two years.</p>
+
+    <h2 id="firefox">What about the DNIe in Firefox?</h2>
+    <p>The DNIe that DNIe Pro publishes also appears in Firefox, with nothing to install. Firefox has its own certificate store, but on macOS it also <a href="https://github.com/mozilla-firefox/firefox/blob/release/security/manager/ssl/osclientcerts/src/backend_macos.rs" rel="noopener">reads the identities in the keychain</a> through the <code>security.osclientcerts.autoload</code> preference, which as of 16 September 2026 is <a href="https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml" rel="noopener">on by default</a> in Firefox 156. All it takes is for that preference to stay <code>true</code> in <code>about:config</code>.</p>
+    <p>Without the app, Firefox is the official, free route, with the Police's PKCS#11 module. Which version to download, how to load it and what its errors mean: <a href="dnie-firefox-mac.html">the DNIe in Firefox on a Mac</a>.</p>
+
+    <h2 id="autofirma">When the portal asks for AutoFirma</h2>
+    <p>Signing in and signing a submission are two different things. To sign in, the browser only needs to see your certificate, but to sign, many portals call AutoFirma, which doesn't use the certificate DNIe Pro publishes into the keychain. According to its <a href="https://firmaelectronica.gob.es/content/dam/firmaelectronica/ciudadanos/descargas/pdf/AF-manual-instalacion-usuarios-ES%20v1-9.pdf" rel="noopener">installation manual</a>, it reads the DNIe with JMulticard, its Java driver, which is enabled by default.</p>
+    <p>DNIe for Mac and AutoFirma can both be installed on the same Mac, but those submissions still need AutoFirma. Its usual failures, such as <a href="autofirma-mac.html#saf19">"No se han encontrado certificados válidos en el almacén"</a> (no valid certificates were found in the store), are covered in <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
+    <p>The portal talks to AutoFirma over a WebSocket connection to 127.0.0.1, which is your own Mac, and since <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome 147</a> (7 April 2026) and <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge 147</a> (9 April 2026) that connection needs your permission. If you ignore or deny the prompt, the portal can't communicate with AutoFirma. How to recognize it and what to do: <a href="autofirma-mac.html#problemas">AutoFirma isn't working on your Mac</a>.</p>
+    <p>To sign your own documents you need neither a browser nor AutoFirma: <a href="sign-pdf-dnie-mac.html">signing a PDF with the DNIe</a> is free with DNIe for Mac. You can see <a href="./#how-it-works">how the app works</a> or <a href="./#download">download DNIe for Mac</a>.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Can I use the DNIe in Safari on a Mac?</summary>
+        <div class="answer">
+          <p>Yes, with an app that publishes it into the macOS keychain, such as DNIe for Mac with DNIe Pro. Safari takes certificates from there, and macOS has no built-in support for the DNIe. The Police's official software is a PKCS#11 module for Firefox.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I install the DNIe in Chrome on a Mac?</summary>
+        <div class="answer">
+          <p>On a Mac, Chrome looks for certificates in the macOS keychain, so what you install is not a module for Chrome but an app that publishes the DNIe there. With DNIe for Mac, activate DNIe Pro, click "Conectar" (Connect) and enter the PIN; the certificate will appear in Chrome's dialog. Without an app, the official route is Firefox with the PKCS#11 module.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Why doesn't Chrome recognize the DNIe certificate on my Mac?</summary>
+        <div class="answer">
+          <p>Because the DNIe isn't in the keychain, which is where Chrome looks for certificates on macOS. With DNIe Pro, check that the "Tu DNIe en el navegador" (Your DNIe in the browser) box confirms it is active and connected, and that the certificates are valid. If you canceled the dialog, quit Chrome with Cmd+Q and open it again.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How much does it cost to use the DNIe in the browser with DNIe for Mac?</summary>
+        <div class="answer">
+          <p>DNIe Pro costs €9.99 a year with a 3-day trial, or €44.99 once (Mac App Store prices in Spain as of 16 September 2026). Reading the DNIe and signing and validating documents is free and doesn't expire. The official route in Firefox, with the Police's PKCS#11 module, is free too.</p>
+        </div>
+      </details>
+      <details>
+        <summary>I have an FNMT certificate, not the DNIe. Does this guide apply to me?</summary>
+        <div class="answer">
+          <p>Not entirely. A software certificate, such as the FNMT one, lives on the Mac itself: to use it with Safari, the Tax Agency says "el certificado electrónico debe estar instalado en el Acceso a Llaveros" (the electronic certificate must be installed in Keychain Access). DNIe for Mac doesn't manage software certificates, only the DNIe's.</p>
+        </div>
+      </details>
+    </div>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
+      <ul class="foot-nav">
+        <li><a href="about.html">About us</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+        <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+        <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
+        <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+        <li><a href="dnie-glossary.html">Glossary</a></li>
+        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+        <li><a href="../dnie-safari-chrome-mac.html" hreflang="es" lang="es">Español</a></li>
+        <li><a href="../ca/dnie-safari-chrome-mac.html" hreflang="ca" lang="ca">Català</a></li>
+        <li><a href="../eu/dnie-safari-chrome-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+        <li><a href="../gl/dnie-safari-chrome-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
+      </ul>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
+    </div>
+  </footer>
+    <!-- ── cookie / analytics consent ── -->
+    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+      <div class="wrap consent-inner">
+        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
+        <div class="consent-actions">
+          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+        </div>
+      </div>
+    </div>
+    <script defer src="../assets/consent.js"></script>
+</body>
+</html>

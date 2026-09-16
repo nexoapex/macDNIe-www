@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to install the DNIe on a Mac: official route or app</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="You don't install the DNIe, only the software that reads it. What you need, the official Firefox route, the app for Safari and Chrome, AutoFirma and Tahoe.">
+  <link rel="canonical" href="https://macdnie.com/en/install-dnie-mac.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/instalar-dnie-mac.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/install-dnie-mac.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/installar-dnie-mac.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/dnie-instalatu-mac.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/instalar-dnie-mac.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/instalar-dnie-mac.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/en/install-dnie-mac.html">
+  <meta property="og:site_name" content="DNIe for Mac">
+  <meta property="og:title" content="How to install and use the DNIe on a Mac">
+  <meta property="og:description" content="What you need, the two routes (the Police's official module for Firefox or an app for Safari, Chrome and Edge), when you need AutoFirma and what to check if it fails.">
+  <meta property="og:image" content="https://macdnie.com/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DNIe for Mac — Spanish DNIe reader and signer for macOS">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="eu_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://macdnie.com/og.png">
+  <meta name="twitter:image:alt" content="DNIe for Mac — Spanish DNIe reader and signer for macOS">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "alternateName": "Nexo Apex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/en/#website",
+      "url": "https://macdnie.com/en/",
+      "name": "DNIe for Mac",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/en/install-dnie-mac.html#webpage",
+      "url": "https://macdnie.com/en/install-dnie-mac.html",
+      "name": "How to install the DNIe on a Mac: official route or app",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://macdnie.com/en/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "The DNIe is not installed on the Mac: its private keys never leave the chip, and what you install is the software that reads it. What you need (a USB contact reader, valid certificates and the PIN), the Police's official route for Firefox (the PKCS#11 module libpkcs11-dnie 1.6.8), DNIe for Mac from the Mac App Store with DNIe Pro for Safari, Chrome, Edge and Firefox, when you need AutoFirma, macOS Tahoe and macOS 27, and where to start if the DNIe does not work.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "macOS",
+          "sameAs": "https://en.wikipedia.org/wiki/MacOS"
+        },
+        {
+          "@type": "Thing",
+          "name": "Smart card",
+          "sameAs": "https://en.wikipedia.org/wiki/Smart_card"
+        },
+        {
+          "@type": "Thing",
+          "name": "Card reader",
+          "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
+        },
+        {
+          "@type": "Thing",
+          "name": "PKCS 11",
+          "sameAs": "https://en.wikipedia.org/wiki/PKCS_11"
+        },
+        {
+          "@type": "Thing",
+          "name": "Public key certificate",
+          "sameAs": "https://en.wikipedia.org/wiki/Public_key_certificate"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1010"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/deployment/depd0b888248/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1046"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1110"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/eror-403-error-conexion-ssl-pagina/error-conexion-safari-mac-os-certificado.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/content/dam/firmaelectronica/ciudadanos/descargas/pdf/AF-manual-instalacion-usuarios-ES%20v1-9.pdf"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/descargas.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/100100"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/520"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/548"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/issues/551"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/118428"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PDFs/ComprobacionBloqueoPIN.pdf"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/116943"
+        }
+      ],
+      "datePublished": "2026-09-16",
+      "dateModified": "2026-09-16",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://macdnie.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Install the DNIe on a Mac",
+          "item": "https://macdnie.com/en/install-dnie-mac.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://macdnie.com/en/install-dnie-mac.html#howto",
+      "name": "Install and use the DNIe on a Mac with DNIe for Mac",
+      "inLanguage": "en",
+      "description": "Install DNIe for Mac from the Mac App Store, read the DNIe and sign with it, and turn on DNIe Pro to sign in with it in Safari, Chrome, Edge and Firefox.",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect the reader and insert the DNIe",
+          "text": "Connect the reader and insert the DNIe with the chip facing up."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Download the app from the Mac App Store",
+          "text": "Download \"DNIe - Firma y autenticación\" for free from the Mac App Store and open it."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Let the app read the certificates",
+          "text": "The app detects the card, reads your certificates without asking for the PIN and marks each one as \"Vigente\" (valid), \"Caducado\" (expired) or \"Revocado\" (revoked); for \"Vigente\" and \"Revocado\" it needs an internet connection."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Connect the DNIe with your PIN",
+          "text": "Click \"Conectar\" (Connect) and enter your PIN. That turns on \"Mostrar datos\" (Show data), with your personal details and photo, and \"Firmar documento\" (Sign document)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Turn on DNIe Pro for the browser",
+          "text": "To sign in from the browser, click \"Desbloquear\" (Unlock) under \"Tu DNIe en el navegador\" (Your DNIe in the browser) and choose the annual subscription or the lifetime license. With DNIe Pro active, including during the trial, your certificate appears in the browser's dialog in Safari, Chrome, Edge and Firefox."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/en/install-dnie-mac.html#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to install the DNIe certificate on my Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The certificates are on the chip, and according to the Police the private keys \"no se pueden extraer nunca de la tarjeta\" (can never be extracted from the card). What you install is the software that reads it. On the official route, the only thing you import, into Firefox, is the Police's root certificate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What software do I need to use the DNIe on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To sign in from Firefox, the official PKCS#11 module, free. From Safari, Chrome or Edge, an app that publishes the DNIe into the keychain, such as DNIe for Mac with DNIe Pro. To read your data, DNIe for Mac, free; to sign a PDF of your own, DNIe for Mac or AutoFirma, both free. If an e-government site asks for the signature, AutoFirma."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there DNIe drivers for Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The reader needs none if it is CCID: macOS natively supports USB readers that conform to CCID. What the Police publish for Mac is not a driver but a PKCS#11 module, libpkcs11-dnie, which lets Firefox read the card."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the DNIe work in Safari and Chrome on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not on its own. Safari and Chrome take certificates from the macOS keychain, and the official DNIe software does not put them there. It works if an app publishes the DNIe into the keychain, such as DNIe for Mac with DNIe Pro. The guide to the DNIe in Safari, Chrome and Edge explains how."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the DNIe work on macOS Tahoe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. As of 16 September 2026, the Police's downloads page lists macOS 26 Tahoe for the libpkcs11-dnie 1.6.8 module, and DNIe for Mac requires macOS 13 or later. The open AutoFirma 1.9.2 issues on Tahoe are covered in the AutoFirma on Mac guide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the DNIe on a Mac without a reader?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The Mac has no NFC reader that apps can use, so you need a USB contact reader. DNIeRemote, the Police app that turns an Android phone with NFC into a reader for the DNIe 3.0, only publishes its desktop component for Windows and Linux as of 16 September 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I uninstall the DNIe software from my Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Official module: delete the /Library/Libpkcs11-dnie folder, as its installation manual says, and in Firefox, open \"Manage security devices\", select the module and click \"Unload\". DNIe for Mac: drag the app to the Trash; if you have the annual subscription and don't want it to renew, cancel it in the App Store, from your name > Account Settings > Subscriptions."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe for Mac, home">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe</span> for Mac</b>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link" href="./#features">Features</a>
+      <a class="nav-link" href="./#pricing">Pricing</a>
+      <a class="nav-link" href="./#faq">FAQ</a>
+      <details class="lang-menu">
+        <summary aria-label="Change language">EN</summary>
+        <div class="lang-menu-list">
+          <a href="../instalar-dnie-mac.html" hreflang="es" lang="es">Español</a>
+          <a href="../ca/installar-dnie-mac.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../eu/dnie-instalatu-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="../gl/instalar-dnie-mac.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#download">Download</a>
+    </nav>
+  </header>
+
+  <main id="content" class="wrap prose">
+    <p class="eyebrow">Help</p>
+    <h1>How to install and use the DNIe (Spanish electronic ID) on a Mac</h1>
+    <p class="updated">Guide updated: <time datetime="2026-09-16">16 September 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">Installing the DNIe (Spain's electronic ID card) on a Mac means installing the software that reads it: its private keys never leave the chip. There are two routes: the Police's official module, free but for Firefox only, or an app such as DNIe for Mac, which reads and signs for free and, with DNIe Pro, lets you sign in with the DNIe in Safari, Chrome, Edge and Firefox.</p>
+    <ul>
+      <li><strong>You only use Firefox:</strong> the <a href="#via-oficial">official route</a>, set up by hand.</li>
+      <li><strong>You use Safari, Chrome or Edge:</strong> an app that publishes the DNIe into the macOS keychain, such as <a href="#via-app">DNIe for Mac with DNIe Pro</a>.</li>
+      <li><strong>You want to read your data or sign a PDF of your own:</strong> DNIe for Mac, free (AutoFirma also works for signing). If an e-government site asks for the signature, <a href="#autofirma">AutoFirma</a>.</li>
+    </ul>
+
+    <h2 id="no-se-instala">Do you have to install the DNIe or its certificate on the Mac?</h2>
+    <p>No. The certificates are on the card. According to the <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1010" rel="noopener">Police's page on DNIe security</a>, the keys are generated inside the card, and the private keys, the ones that sign, "no se pueden extraer nunca de la tarjeta" (can never be extracted from the card). That is why the DNIe has to be in the reader every time you sign in or sign: the chip carries out the operation after you enter the PIN.</p>
+    <p>What you install is the software that talks to the card, and each program looks for your certificate in a different place: Firefox can load a <a href="dnie-glossary.html#pkcs11">PKCS#11 module</a>, Safari and Chrome take it from the macOS keychain, and AutoFirma reads the card on its own.</p>
+
+    <h2 id="que-necesitas">What do you need before you start?</h2>
+    <ul>
+      <li><strong>A USB contact reader.</strong> macOS <a href="https://support.apple.com/es-es/guide/deployment/depd0b888248/web" rel="noopener">natively supports USB readers that conform to CCID</a>, with no drivers. It has to be a contact reader, with a slot for the chip: the Mac has no NFC reader that apps can use (<a href="dnie-card-reader-mac.html">which reader to choose</a>).</li>
+      <li><strong>Valid certificates.</strong> They expire after two years (article 11.3 of <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Royal Decree 255/2025</a>). If they have expired or been revoked, the card can still be read, but they cannot be used to sign in or to sign. They are renewed <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1046" rel="noopener">free and without an appointment</a>, in person, at a <a href="dnie-glossary.html#pad">DNIe Update Point</a> (PAD).</li>
+      <li><strong>The PIN.</strong> The original one came in a sealed envelope. <a href="https://www.dnielectronico.es/PDFs/ComprobacionBloqueoPIN.pdf" rel="noopener">Three wrong PINs in a row block it</a>, there is no PUK, and the PIN <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">cannot be changed over the internet</a>: it is sorted out at a PAD, as the <a href="dnie-pin-blocked.html">blocked or expired PIN</a> guide explains.</li>
+      <li><strong>Knowing which Mac you have.</strong> Apple menu &gt; About This Mac shows the macOS version and, <a href="https://support.apple.com/es-es/116943" rel="noopener">according to Apple</a>, a "Chip" or "Processor" line. If it shows an Apple chip, choose the Apple Silicon downloads; if it shows an Intel processor, the Intel ones.</li>
+    </ul>
+
+    <h2 id="via-oficial">The official route: the Police's PKCS#11 module, Firefox only</h2>
+    <p>The official DNIe software for Mac is <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1110" rel="noopener">a PKCS#11 module</a> from the Police, libpkcs11-dnie. The package includes nothing that publishes the DNIe into the macOS keychain, and its instructions only explain how to load it into Firefox. Spain's Tax Agency (Agencia Tributaria) sums it up: "<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/eror-403-error-conexion-ssl-pagina/error-conexion-safari-mac-os-certificado.html" rel="noopener">El navegador compatible en Mac con el DNI electrónico es Mozilla Firefox</a>" (the browser compatible with the DNIe on a Mac is Mozilla Firefox).</p>
+    <p>As of 16 September 2026, the <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">downloads area of dnielectronico.es</a> offers version 1.6.8 for Intel (no suffix) and for Apple Silicon (with <code>_arm</code>), each as a .dmg and as a .pkg. The steps, in short:</p>
+    <ol>
+      <li>Download and install the package for your Mac. The module ends up at <code>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so</code>.</li>
+      <li>In Firefox, go to Settings &gt; Privacy and security &gt; Certificates, click "Manage security devices" and then "Load", and enter that path.</li>
+      <li>Import the root certificate that the installer leaves behind into Firefox, and tick the trust boxes.</li>
+      <li>Quit Firefox, insert the DNIe and open Firefox again, as the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Tax Agency</a> instructs.</li>
+    </ol>
+    <p>It is free, but you set it up by hand. The root certificate, the "No es posible añadir el módulo" ("Unable to add module") error and how to remove the module: <a href="dnie-firefox-mac.html">the DNIe in Firefox on a Mac</a>.</p>
+
+    <h2 id="via-app">The app route: DNIe for Mac, from the Mac App Store</h2>
+    <p>DNIe for Mac is an unofficial app by nexoapex, with no Java and no modules to configure. On the Mac App Store it is listed as <a href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">"DNIe - Firma y autenticación"</a> and it requires macOS 13 or later.</p>
+    <ol>
+      <li>Connect the reader and insert the DNIe with the chip facing up.</li>
+      <li>Download "DNIe - Firma y autenticación" for free from the <a href="./#download">Mac App Store</a> and open it.</li>
+      <li>The app detects the card, reads your certificates without asking for the PIN and marks each one as "Vigente" (valid), "Caducado" (expired) or "Revocado" (revoked); for "Vigente" and "Revocado" it needs an internet connection.</li>
+      <li>Click "Conectar" (Connect) and enter your PIN. That turns on "Mostrar datos" (Show data), with your personal details and photo, and "Firmar documento" (Sign document).</li>
+      <li>To sign in from the browser, click "Desbloquear" (Unlock) under "Tu DNIe en el navegador" (Your DNIe in the browser) and choose the annual subscription or the lifetime license. With DNIe Pro active, including during the trial, your certificate appears in the browser's dialog in Safari, Chrome, Edge and Firefox.</li>
+    </ol>
+    <p>With DNIe Pro, inserting the card is not enough: the app only publishes the DNIe into the keychain once you have connected it with your PIN. Keep the app open while you sign in; when you remove the card, the certificate stops appearing.</p>
+    <p>Free and with no expiry: reading your data, PAdES, CAdES and XAdES signing, validation of signed PDFs, your certificates' status and the e-government site launcher. <strong>DNIe Pro</strong>, browser sign-in, is the only paid feature: €9.99 a year with a 3-day trial, or €44.99 once (Mac App Store <a href="./#pricing">prices</a> in Spain as of 16 September 2026). The subscription renews automatically unless you cancel it at least 24 hours before the end of the period.</p>
+
+    <h2 id="navegadores">Which browsers does each route work in?</h2>
+    <div class="compare-wrap">
+      <table class="compare">
+        <tr><th></th><th scope="col">Official route (PKCS#11 module)</th><th scope="col">DNIe for Mac with DNIe Pro</th></tr>
+        <tr><th scope="row">Safari</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Chrome</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Edge</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Firefox</th><td>Yes, loading the module by hand</td><td>Yes, without loading any module</td></tr>
+        <tr><th scope="row">What you install</th><td>libpkcs11-dnie 1.6.8 and the root certificate in Firefox</td><td>The app, from the Mac App Store</td></tr>
+        <tr><th scope="row">Cost</th><td>Free</td><td>€9.99 a year with a 3-day trial, or €44.99 once</td></tr>
+      </table>
+    </div>
+    <p class="plans-foot">Firefox sees the DNIe that DNIe Pro publishes thanks to the <code>security.osclientcerts.autoload</code> preference, which has existed <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener">since Firefox 75</a> and, as of 16 September 2026, is <a href="https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml" rel="noopener">on by default</a> in Firefox 156 and in the ESR 140 and 153 releases; if you turn it off, Firefox stops seeing the DNIe.</p>
+    <p>For more detail, see the guides to the <a href="dnie-safari-chrome-mac.html">DNIe in Safari, Chrome and Edge</a> and to the <a href="dnie-firefox-mac.html">DNIe in Firefox</a>.</p>
+
+    <h2 id="autofirma">Do you need AutoFirma on a Mac?</h2>
+    <p>You need it when an e-government site asks for the signature: many of them open AutoFirma from the browser so you can sign the submission. It is the Government of Spain's signing application and it does not depend on the Firefox module or on DNIe for Mac: according to its <a href="https://firmaelectronica.gob.es/content/dam/firmaelectronica/ciudadanos/descargas/pdf/AF-manual-instalacion-usuarios-ES%20v1-9.pdf" rel="noopener">installation manual</a>, it reads the DNIe with its own Java library, JMulticard, which is enabled by default.</p>
+    <ul>
+      <li>Download it only from <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">firmaelectronica.gob.es</a>, which publishes one version for x64 processors and another "para MacOS procesadores M1 y siguientes" (for M1 processors and later).</li>
+      <li>When you install it, it asks for an administrator's password, because it adds trusted certificates to the system store and to Firefox.</li>
+      <li>It can be installed on the same Mac as DNIe for Mac, and it does not use the DNIe that DNIe Pro publishes into the keychain.</li>
+    </ul>
+    <p>To sign a PDF of your own, with no e-government site involved: <a href="sign-pdf-dnie-mac.html">how to sign a PDF with the DNIe on a Mac</a>. If AutoFirma fails: <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
+
+    <h2 id="macos">The DNIe on macOS Tahoe, macOS 27 and Apple Silicon Macs</h2>
+    <p>macOS 27 Golden Gate came out on <a href="https://support.apple.com/es-es/100100" rel="noopener">14 September 2026</a> and only installs on Macs with Apple Silicon, MacBook Neo included. As of 16 September 2026:</p>
+    <ul>
+      <li><strong>Official module.</strong> Its downloads page lists macOS 26 Tahoe, 15 Sequoia, 14 Sonoma and 13 Ventura, and does not mention macOS 27 yet.</li>
+      <li><strong>DNIe for Mac.</strong> Its Mac App Store listing says "Requiere macOS 13.0 o posterior" (requires macOS 13.0 or later).</li>
+      <li><strong>Rosetta.</strong> According to the <a href="https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes" rel="noopener">macOS 27 release notes</a>, if you had Rosetta installed, it is not restored automatically when you upgrade. That affects software built for Intel, such as AutoFirma for x64: on an Apple Silicon Mac, install the "para MacOS procesadores M1 y siguientes" version.</li>
+      <li><strong>AutoFirma on Tahoe.</strong> Issues with AutoFirma 1.9.2 on Tahoe are still open: it does not list the software certificates installed in the keychain (issues <a href="https://github.com/ctt-gob-es/clienteafirma/issues/520" rel="noopener">520</a> and <a href="https://github.com/ctt-gob-es/clienteafirma/issues/548" rel="noopener">548</a>) or, according to one user, never manages to open its local service for talking to the browser (<a href="https://github.com/ctt-gob-es/clienteafirma/issues/551" rel="noopener">issue 551</a>). Details in <a href="autofirma-mac.html">AutoFirma on Mac</a>.</li>
+    </ul>
+
+    <h2 id="no-funciona">The DNIe doesn't work on your Mac: where to start</h2>
+    <ul>
+      <li><strong>The Mac doesn't see the reader, or it appears and disappears.</strong> Try a port on the Mac itself or a powered hub, and follow the <a href="dnie-card-reader-mac.html">DNIe card reader guide</a>.</li>
+      <li><strong>The reader works, but you don't know whether the DNIe does.</strong> Read <a href="dnie-card-reader-mac.html#comprobar-dnie">how to check that the DNIe works</a>.</li>
+      <li><strong>Blocked PIN, or expired or revoked certificates.</strong> It can't be fixed online: <a href="dnie-pin-blocked.html">blocked or expired PIN</a>.</li>
+      <li><strong>Firefox says "No es posible añadir el módulo" ("Unable to add module") or "Falló el inicio de sesión" ("Failed to Login").</strong> <a href="dnie-firefox-mac.html">The DNIe in Firefox on a Mac</a>.</li>
+      <li><strong>Safari, Chrome or Edge doesn't show the certificate.</strong> With DNIe Pro, check that the app is open and the card is connected with your PIN. If it still doesn't appear: <a href="dnie-safari-chrome-mac.html#safari-no-pide">Safari doesn't ask for the certificate</a> or <a href="dnie-safari-chrome-mac.html#chrome-edge">Chrome or Edge doesn't recognize it</a>.</li>
+      <li><strong>The Tax Agency gives a connection error or a 403 error with the DNIe.</strong> See <a href="dnie-safari-chrome-mac.html#error-conexion-mac">what its help pages for Mac say</a>.</li>
+      <li><strong>AutoFirma says "No se han encontrado certificados válidos en el almacén" (no valid certificates were found in the store).</strong> <a href="autofirma-mac.html#saf19">What it means and what to check</a>.</li>
+      <li><strong>"No se pudo contactar con AutoFirma" (AutoFirma could not be contacted), or macOS won't let you open it.</strong> <a href="autofirma-mac.html#problemas">AutoFirma problems on macOS</a>.</li>
+    </ul>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Do I need to install the DNIe certificate on my Mac?</summary>
+        <div class="answer">
+          <p>No. The certificates are on the chip, and according to the Police the private keys "no se pueden extraer nunca de la tarjeta" (can never be extracted from the card). What you install is the software that reads it. On the official route, the only thing you import, into Firefox, is the Police's root certificate.</p>
+        </div>
+      </details>
+      <details>
+        <summary>What software do I need to use the DNIe on a Mac?</summary>
+        <div class="answer">
+          <p>To sign in from Firefox, the official PKCS#11 module, free. From Safari, Chrome or Edge, an app that publishes the DNIe into the keychain, such as DNIe for Mac with DNIe Pro. To read your data, DNIe for Mac, free; to sign a PDF of your own, DNIe for Mac or AutoFirma, both free. If an e-government site asks for the signature, AutoFirma.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Are there DNIe drivers for Mac?</summary>
+        <div class="answer">
+          <p>The reader needs none if it is CCID: macOS natively supports USB readers that conform to CCID. What the Police publish for Mac is not a driver but a PKCS#11 module, libpkcs11-dnie, which lets Firefox read the card.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Does the DNIe work in Safari and Chrome on a Mac?</summary>
+        <div class="answer">
+          <p>Not on its own. Safari and Chrome take certificates from the macOS keychain, and the official DNIe software does not put them there. It works if an app publishes the DNIe into the keychain, such as DNIe for Mac with DNIe Pro. The guide to the <a href="dnie-safari-chrome-mac.html">DNIe in Safari, Chrome and Edge</a> explains how.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Does the DNIe work on macOS Tahoe?</summary>
+        <div class="answer">
+          <p>Yes. As of 16 September 2026, the Police's downloads page lists macOS 26 Tahoe for the libpkcs11-dnie 1.6.8 module, and DNIe for Mac requires macOS 13 or later. The open AutoFirma 1.9.2 issues on Tahoe are covered in the <a href="autofirma-mac.html">AutoFirma on Mac</a> guide.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Can I use the DNIe on a Mac without a reader?</summary>
+        <div class="answer">
+          <p>No. The Mac has no NFC reader that apps can use, so you need a USB contact reader. DNIeRemote, the Police app that turns an Android phone with NFC into a reader for the DNIe 3.0, <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">only publishes its desktop component for Windows and Linux</a> as of 16 September 2026.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I uninstall the DNIe software from my Mac?</summary>
+        <div class="answer">
+          <p>Official module: delete the <code>/Library/Libpkcs11-dnie</code> folder, as its <a href="https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf" rel="noopener">installation manual</a> says, and in Firefox, open "Manage security devices", select the module and click "Unload". DNIe for Mac: drag the app to the Trash; if you have the annual subscription and don't want it to renew, <a href="https://support.apple.com/es-es/118428" rel="noopener">cancel it in the App Store</a>, from your name &gt; Account Settings &gt; Subscriptions.</p>
+        </div>
+      </details>
+    </div>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
+      <ul class="foot-nav">
+        <li><a href="about.html">About us</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+        <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+        <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
+        <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+        <li><a href="dnie-glossary.html">Glossary</a></li>
+        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+        <li><a href="../instalar-dnie-mac.html" hreflang="es" lang="es">Español</a></li>
+        <li><a href="../ca/installar-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
+        <li><a href="../eu/dnie-instalatu-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+        <li><a href="../gl/instalar-dnie-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
+      </ul>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
+    </div>
+  </footer>
+    <!-- ── cookie / analytics consent ── -->
+    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+      <div class="wrap consent-inner">
+        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
+        <div class="consent-actions">
+          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+        </div>
+      </div>
+    </div>
+    <script defer src="../assets/consent.js"></script>
+</body>
+</html>

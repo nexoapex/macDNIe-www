@@ -6,7 +6,7 @@
   <title>DNIea Firefoxen Mac batean: PKCS#11 modulua</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="«Ezin da modulua gehitu»: zergatik huts egiten du DNIeak Firefoxen macOSen, zein PKCS#11 modulu instalatu prozesadorearen arabera eta nola kargatu ondo.">
+  <meta name="description" content="«No es posible añadir el módulo»: zergatik ez dabil DNIea Firefoxen macOS-en, zein PKCS#11 modulu instalatu prozesadorearen arabera eta nola kargatu ondo.">
   <link rel="canonical" href="https://macdnie.com/eu/dnie-firefox-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-firefox-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-firefox-mac.html">
@@ -16,14 +16,14 @@
   <link rel="alternate" hreflang="x-default" href="https://macdnie.com/dnie-firefox-mac.html">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/dnie-firefox-mac.html">
-  <meta property="og:site_name" content="DNIe para Mac">
+  <meta property="og:site_name" content="DNIe Mac-erako">
   <meta property="og:title" content="DNIea Firefoxen Mac batean, moduluaren errorerik gabe">
-  <meta property="og:description" content="Firefoxek ez du macOSen giltzarrapoa erabiltzen: bere PKCS#11 modulua behar du. Zein instalatu, non dagoen eta zergatik agertzen den «Ezin da modulua gehitu».">
+  <meta property="og:description" content="Firefoxek ez du DNIea bere kabuz irakurtzen: PKCS#11 modulu bat behar du. Zein instalatu, non dagoen eta zergatik agertzen den «No es posible añadir el módulo».">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta property="og:image:alt" content="DNIe Mac-erako — DNIe irakurgailu eta sinatzailea macOS-erako">
   <meta property="og:locale" content="eu_ES">
   <meta property="og:locale:alternate" content="es_ES">
   <meta property="og:locale:alternate" content="en_US">
@@ -31,7 +31,7 @@
   <meta property="og:locale:alternate" content="gl_ES">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://macdnie.com/og.png">
-  <meta name="twitter:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta name="twitter:image:alt" content="DNIe Mac-erako — DNIe irakurgailu eta sinatzailea macOS-erako">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,14 +87,15 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "https://macdnie.com/#website",
-      "url": "https://macdnie.com/",
-      "name": "DNIe para Mac",
+      "@id": "https://macdnie.com/eu/#website",
+      "url": "https://macdnie.com/eu/",
+      "name": "DNIe Mac-erako",
       "publisher": {
         "@id": "https://macdnie.com/#org"
       }
@@ -105,7 +107,7 @@
       "name": "DNIea Firefoxen Mac batean: PKCS#11 modulua",
       "inLanguage": "eu",
       "isPartOf": {
-        "@id": "https://macdnie.com/#website"
+        "@id": "https://macdnie.com/eu/#website"
       },
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -115,7 +117,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Firefoxek ez du CryptoTokenKit erabiltzen, beraz DNIea PKCS#11 modulu baten bidez baino ez da bertan agertzen. Zein modulu instalatu macOSen prozesadorearen arabera, bere bide zehatza, erro-ziurtagiria nola inportatu eta «Ezin da modulua gehitu» errorearen arrazoiak.",
+      "description": "Firefoxek ez du DNIea bere kabuz irakurtzen: PKCS#11 modulu ofiziala behar du, edo DNIea macOS-en giltza-sortan argitaratzen duen aplikazio bat. Zein modulu instalatu prozesadorearen arabera, bere bide zehatza, erro-ziurtagiria nola inportatu eta «No es posible añadir el módulo» errorearen arrazoiak.",
       "about": [
         {
           "@type": "Thing",
@@ -159,10 +161,22 @@
         {
           "@type": "WebPage",
           "url": "https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/fallo-inicio-sesion.html"
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-08-21",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -194,38 +208,56 @@
       "@id": "https://macdnie.com/eu/dnie-firefox-mac.html#howto",
       "name": "Nola kargatu DNIearen PKCS#11 modulua Firefoxen Mac batean",
       "inLanguage": "eu",
-      "description": "DNIearen modulu kriptografiko ofiziala instalatzea eta Firefoxen kargatzea macOSen.",
+      "description": "DNIearen modulu kriptografiko ofiziala instalatzea eta Firefoxen kargatzea macOS-en.",
       "totalTime": "PT10M",
       "step": [
         {
           "@type": "HowToStep",
           "position": 1,
           "name": "Deskargatu zure arkitekturako modulua",
-          "text": "dnielectronico.es guneko deskarga-eremuan bi bertsio daude: arrunta Intel duten Macentzat eta _arm markatua Apple Siliconentzat. Dagokiona ez instalatzea da modulua gehitzean gertatzen den errorearen arrazoi nagusia."
+          "text": "Deskargatu zure Macari dagokion fitxategia. Zein duzun ez badakizu: Apple menua > Mac honi buruz; txipa «Apple» hitzarekin hasten bada, _arm bertsioa behar duzu."
         },
         {
           "@type": "HowToStep",
           "position": 2,
           "name": "Instalatu paketea",
-          "text": "Ireki .dmg fitxategia eta egin klik bikoitza instalatzailean, edo instalatu .pkg. Fitxategiak /Library/Libpkcs11-dnie karpetan geratzen dira."
+          "text": "Ireki .dmg eta egin klik bikoitza instalatzailearen ikonoan (edo instalatu .pkg) eta jarraitu morroiari. Dena /Library/Libpkcs11-dnie barruan geratzen da."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Ireki Segurtasun-gailuak Firefoxen",
-          "text": "Joan Firefox > Ezarpenak > Pribatutasuna eta segurtasuna atalera, jaitsi Ziurtagiriak arte eta sakatu «Segurtasun-gailuak»."
+          "name": "Ireki Gailu kudeatzailea Firefoxen",
+          "text": "Firefoxen, joan Ezarpenak > Pribatutasuna eta segurtasuna atalera, jaitsi Ziurtagiriak arte eta sakatu Kudeatu segurtasun-gailuak."
         },
         {
           "@type": "HowToStep",
           "position": 4,
           "name": "Kargatu modulua",
-          "text": "Sakatu «Kargatu», jarri izen bat (adibidez «DNIe P11 modulua») eta adierazi /Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so bidea."
+          "text": "Sakatu Kargatu, jarri moduluari izen bat (eskuliburu ofizialak «DNIE Módulo P11» proposatzen du) eta adierazi bidea: /Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so"
         },
         {
           "@type": "HowToStep",
           "position": 5,
+          "name": "Egiaztatu modulua zerrendan agertzen dela",
+          "text": "Onartu. Dena ondo joan bada, modulua zerrendan agertzen da, konektatutako irakurgailu bakoitzeko erreten batekin."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Ireki ziurtagiri-autoritateak",
+          "text": "Ezarpenak > Pribatutasuna eta segurtasuna > Ziurtagiriak atalean, sakatu Kudeatu ziurtagiriak eta joan Autoritateak fitxara."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
           "name": "Inportatu erro-ziurtagiria",
-          "text": "Ziurtagiriak > Ikusi ziurtagiriak > Agintariak atalean, sakatu «Inportatu» eta aukeratu /Library/Libpkcs11-dnie/share/ac_raiz_dnie.crt. Markatu hiru konfiantza-laukiak."
+          "text": "Sakatu Inportatu eta adierazi /Library/Libpkcs11-dnie/AC RAIZ DNIE 2.crt bidea (fitxategi-hautatzailean: Macintosh HD > Biblioteca > Libpkcs11-dnie)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Markatu konfiantza-laukiak",
+          "text": "Morroiak konfiantza ezartzeko eskatuko dizu: markatu eskaintzen dizkizun lauki guztiak, instalatzaile ofizialak irekitzen duen laguntza-orriak adierazten duen bezala."
         }
       ]
     },
@@ -239,7 +271,15 @@
           "name": "Zergatik funtzionatzen du DNIeak Safarin baina ez Firefoxen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Biltegi desberdinak erabiltzen dituztelako. Safarik, Chromek eta Edgek txartelaren ziurtagiriak CryptoTokenKit bidez irakurtzen dituzte, macOSen jatorrizko integrazioa, ezer instalatzea eskatzen ez duena. Firefoxek bere biltegi propioa du eta ez du integrazio hori erabiltzen: DNIea ikusteko PKCS#11 modulu bat kargatzea behar du."
+            "text": "Txartelera bide desberdinetatik iristen direlako. Safarik, Chromek eta Edgek DNIea ikusteko, CryptoTokenKit luzapen batek macOS-en giltza-sortan argitaratu behar du: sistemak CCID irakurgailua ezagutzen du, baina ez dakar DNIerako euskarririk, DNIea ez baita PIV txartela. Firefoxek bere biltegi propioa du: txartela PKCS#11 modulu ofizialarekin irakur dezake edo, egungo bertsioetan, beste aplikazio batek giltza-sortan argitaratutako identitatea erabil dezake (security.osclientcerts.autoload hobespena)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zergatik funtzionatzen du DNIeak Firefoxen baina ez Safarin ez Chromen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Poliziak Macerako argitaratzen duen software ofiziala PKCS#11 modulu bat delako, eta ohiko nabigatzaileen artean Firefox delako mota horretako moduluak kargatzen uzten duena: jarraibide ofizialek Firefoxen nola egin baino ez dute azaltzen. Safarik, Chromek eta Edgek macOS-en giltza-sortan bilatzen dituzte ziurtagiriak, eta DNIea aplikazio batek CryptoTokenKit bidez argitaratzen duenean baino ez da han agertzen, DNIe Mac-erako aplikazioak DNIe Prorekin egiten duen bezala. Kasu horretan Firefoxen ere agertzen da, egungo bertsioetan sistemako bezero-ziurtagiriak lehenespenez irakurtzen baititu. Urratsez urrats azaltzen dugu DNIea Safarin, Chromen eta Edgen gidan."
           }
         },
         {
@@ -247,15 +287,15 @@
           "name": "Zein bide jarri behar dut modulua kargatzean?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so, hor uzten baitu instalatzaile ofizialak liburutegia macOSen. Kontuz: FNMTren modulua beste bat da eta /Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so bidean dago; okerra kargatzeak ere errorea sortzen du."
+            "text": "/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so, hor uzten baitu instalatzaile ofizialak liburutegia macOS-en. Kontuz: FNMTren modulua beste bat da eta /Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so bidean dago; okerra kargatzeak ere errorea sortzen du."
           }
         },
         {
           "@type": "Question",
-          "name": "«Ezin da modulua gehitu» agertzen zait. Zer esan nahi du?",
+          "name": "«No es posible añadir el módulo» agertzen zait. Zer esan nahi du?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Firefoxek bidea aurkitu duela baina ezin izan duela liburutegia kargatu. Ohiko arrazoiak lau dira: arkitektura okerreko modulua instalatzea (Intel Apple Silicon duen Mac batean edo alderantziz), bidea ez existitzea instalazioa osatu ez zelako, izen bereko modulu bat jada kargatuta edukitzea, edo irakurgailua konektatu gabe kargatzen saiatzea."
+            "text": "Firefoxek bidea aurkitu duela baina ezin izan duela liburutegia kargatu. Ohiko arrazoiak lau dira: arkitektura okerreko modulua instalatzea (Intel Apple Silicon duen Mac batean edo alderantziz), bidea ez existitzea instalazioa osatu ez zelako, izen bereko modulu bat jada kargatuta edukitzea, edo DNIea sartuta dagoela kargatzen saiatzea (Agencia Tributariak txartelik gabe berriro kargatzeko esaten du)."
           }
         },
         {
@@ -271,7 +311,7 @@
           "name": "DNIe Mac-erako aplikazioak Firefoxerako balio dit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bai. DNIe Mac-erako aplikazioak zure DNIea macOS-en giltzarrapoan argitaratzen du eta Firefoxek, egungo bertsioetan, sistemako bezero-ziurtagiriak lehenespenez irakurtzen ditu: ziurtagiria bere elkarrizketa-koadroan agertzen da, modulurik instalatu gabe. Identitate hori argitaratzea DNIe Pro funtzioa da. Aplikazioa erabiltzen ez baduzu, Firefoxerako bidea gida honek azaltzen duen modulu ofiziala da."
+            "text": "Bai. DNIe Mac-erako aplikazioak zure DNIea macOS-en giltza-sortan argitaratzen du eta Firefoxek, egungo bertsioetan, sistemako bezero-ziurtagiriak lehenespenez irakurtzen ditu: ziurtagiria bere elkarrizketa-koadroan agertzen da, modulurik instalatu gabe. Identitate hori argitaratzea DNIe Pro funtzioa da. Aplikazioa erabiltzen ez baduzu, Firefoxerako bidea gida honek azaltzen duen modulu ofiziala da."
           }
         }
       ]
@@ -320,17 +360,17 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Laguntza</p>
     <h1>DNIea Firefoxen Mac batean: PKCS#11 modulua</h1>
-    <p class="updated">Gida eguneratua: 2026ko abuztuaren 21a · <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Gida eguneratua: <time datetime="2026-09-16">2026ko irailaren 16a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">Zure DNIeak Safarin funtzionatzen badu baina Firefoxek existituko ez balitz bezala jokatzen badu, ez da ezer hautsi: Firefoxek <strong>ez du macOSen ziurtagiri-biltegia erabiltzen</strong>. Berea du, eta txartela ikus dezan PKCS#11 modulu bat kargatu behar zaio. Gida honek azaltzen du zein, non dagoen eta zergatik agertzen den «Ezin da modulua gehitu» errorea.</p>
+    <p class="lead">Firefoxek zure DNIea existituko ez balitz bezala jokatzen badu, ez da ezer hautsi: Firefoxek bere ziurtagiri-biltegia du eta, txartela bere kabuz irakurtzeko, PKCS#11 modulu bat behar du. Gida honek azaltzen du zein, non dagoen eta zergatik agertzen den «No es posible añadir el módulo» errorea.</p>
 
     <h2>Zergatik behar du Firefoxek modulu bereizi bat</h2>
-    <p>Safarik, Chromek eta Edgek DNIearen ziurtagirietara <strong>CryptoTokenKit</strong> bidez sartzen dira, macOSen txartel adimendunen azpisistema. Applek dokumentatzen du sistemak CCID klaseko edozein USB irakurgailu jatorriz ezagutzen duela, software gehigarririk gabe: horregatik agertzen da ziurtagiria bakarrik nabigatzaile horietan, nabigatzailearen beraren elkarrizketa-koadroan.</p>
-    <p>Firefoxek ez du horretan parte hartzen. Bere biltegi propioa mantentzen du (NSS) eta txartelekin <strong>PKCS#11</strong> estandarraren bidez hitz egiten du, gailu kriptografikoetarako interfaze generikoa dena. PKCS#11 moduluik kargatu gabe, Firefoxek ez du zure DNIea ikusteko modurik.</p>
-    <p>Bada dena aldatzen duen xehetasun bat DNIea giltzarrapoan argitaratzen duen app bat erabiltzen baduzu: Firefox 75etik aurrera <code>security.osclientcerts.autoload</code> hobespena dago, <em>osclientcerts</em> izeneko barne-modulu bat kargatzen duena sistemako bezero-ziurtagiriak irakurtzeko Windowsen eta macOSen. macOSerako Firefoxen egungo bertsioetan lehenespenez aktibatuta dator —Firefox 155ean egiaztatuta—, eta horixe da giltzarrapoan argitaratutako identitate bat, DNIe Mac-erako aplikazioak argitaratzen duena adibidez, Firefoxen ezer instalatu gabe agertzearen arrazoia. <em>Ez</em> duena egiten txartela bere kabuz irakurtzea da: hura argitaratzen duen apprik gabe, Firefoxek txartelaren PKCS#11 modulua behar du.</p>
+    <p>Safarik, Chromek eta Edgek macOS-en giltza-sorta erabiltzen dute, eta txartel adimendunak <strong>CryptoTokenKit</strong> bidez iristen dira hara. Applek dokumentatzen du macOS-ek <a href="https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web" rel="noopener">CCID klaseko USB irakurgailuak eta PIV txartelak berez ezagutzen dituela</a>, baina DNIea ez da PIV txartela: bere ziurtagiria nabigatzaile horien elkarrizketa-koadroan ager dadin, giltza-sortan argitaratuko duen CryptoTokenKit luzapen bat behar da, DNIe Prok DNIe Mac-erako aplikazioan aktibatzen duena bezalakoa.</p>
+    <p>Firefoxek ez du horretan parte hartzen. Bere biltegi propioa mantentzen du (NSS) eta txartelekin <strong>PKCS#11</strong> estandarraren bidez hitz egiten du, gailu kriptografikoetarako interfaze generikoa dena. PKCS#11 modulurik kargatu gabe, Firefoxek ez du zure DNIea ikusteko modurik.</p>
+    <p>Bada dena aldatzen duen xehetasun bat DNIea giltza-sortan argitaratzen duen aplikazio bat erabiltzen baduzu: Firefox 75etik aurrera <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener"><code>security.osclientcerts.autoload</code></a> hobespena dago, <em>osclientcerts</em> izeneko barne-modulu bat kargatzen duena sistemako bezero-ziurtagiriak irakurtzeko Windowsen eta macOS-en. macOS-erako Firefoxen egungo bertsioetan lehenespenez aktibatuta dator (Firefox 155ean egiaztatu genuen eta, 2026ko irailaren 16an, horrela jarraitzen du <a href="https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml" rel="noopener">Firefox 156ren kodean</a> eta ESR 140 eta 153 bertsioenean), eta horixe da giltza-sortan argitaratutako identitate bat, DNIe Mac-erako aplikazioak argitaratzen duena adibidez, Firefoxen ezer instalatu gabe agertzearen arrazoia. <em>Ez</em> duena egiten txartela bere kabuz irakurtzea da: hura argitaratzen duen aplikaziorik gabe, Firefoxek txartelaren PKCS#11 modulua behar du.</p>
 
     <h2>Zein modulu instalatu (eta zein ez)</h2>
-    <p>DNIearen modulu ofiziala Poliziaren Zuzendaritza Nagusiak argitaratzen du <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">dnielectronico.es guneko deskarga-eremuan</a>. Gaur egun bertsioa <strong>1.6.8</strong> da eta lau fitxategitan eskaintzen da:</p>
+    <p>DNIearen modulu ofiziala Poliziaren Zuzendaritza Nagusiak argitaratzen du <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">dnielectronico.es guneko deskarga-eremuan</a>. 2026ko irailaren 16an, bertsioa <strong>1.6.8</strong> da eta lau fitxategitan eskaintzen da:</p>
     <div class="compare-wrap">
       <table class="compare">
         <tr><th scope="col">Mac</th><th scope="col">Fitxategiak</th></tr>
@@ -338,50 +378,51 @@
         <tr><td>Apple Silicon (ARM)</td><td><code>libpkcs11-dnie-1.6.8_arm.dmg</code> · <code>libpkcs11-dnie-1.6.8_arm.pkg</code></td></tr>
       </table>
     </div>
-    <p>Orriak berak adierazten du biek <strong>macOS 26 Tahoe, 15 Sequoia, 14 Sonoma eta 13 Ventura</strong> estaltzen dituztela. Hemen gaizki aukeratzea da errore ohikoena, eta beherago azaltzen dugu.</p>
+    <p>Orriak berak adierazten du biek <strong>macOS 26 Tahoe, 15 Sequoia, 14 Sonoma eta 13 Ventura</strong> estaltzen dituztela. Oraindik ez du aipatzen macOS 27, Applek 2026ko irailaren 14an argitaratu zuena. Hemen gaizki aukeratzea da errore ohikoena, eta beherago azaltzen dugu.</p>
     <p>Eta nahasmen klasiko bat: FNMTek <em>beste</em> modulu bat argitaratzen du, bere txartelerako eta DNIerako, <code>/Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so</code> bidean instalatzen dena. Ez da fitxategi bera, ezta bide bera ere. Tutorial bat jarraitzen baduzu eta bidea instalatuta duzunarekin bat ez badator, Firefoxek ez du ezer kargatuko.</p>
 
     <h2>Instalatzea eta Firefoxen kargatzea</h2>
     <ol>
       <li>Deskargatu zure Macari dagokion fitxategia. Zein duzun ez badakizu: Apple menua &gt; Mac honi buruz; txipa «Apple» hitzarekin hasten bada, <code>_arm</code> bertsioa behar duzu.</li>
       <li>Ireki <code>.dmg</code> eta egin klik bikoitza instalatzailearen ikonoan (edo instalatu <code>.pkg</code>) eta jarraitu morroiari. Dena <code>/Library/Libpkcs11-dnie</code> barruan geratzen da.</li>
-      <li>Firefoxen, joan <strong>Ezarpenak &gt; Pribatutasuna eta segurtasuna</strong> atalera, jaitsi <strong>Ziurtagiriak</strong> arte eta sakatu <strong>Segurtasun-gailuak</strong>.</li>
-      <li>Sakatu <strong>Kargatu</strong>, jarri moduluari izen bat —eskuliburu ofizialak «DNIe Módulo P11» proposatzen du— eta adierazi bidea:<br><code>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so</code></li>
+      <li>Firefoxen, joan <strong>Ezarpenak &gt; Pribatutasuna eta segurtasuna</strong> atalera, jaitsi <strong>Ziurtagiriak</strong> arte eta sakatu <strong>Kudeatu segurtasun-gailuak</strong>.</li>
+      <li>Sakatu <strong>Kargatu</strong>, jarri moduluari izen bat (<a href="https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf" rel="noopener">eskuliburu ofizialak</a> «DNIE Módulo P11» proposatzen du) eta adierazi bidea:<br><code>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so</code></li>
       <li>Onartu. Dena ondo joan bada, modulua zerrendan agertzen da, konektatutako irakurgailu bakoitzeko erreten batekin.</li>
     </ol>
-    <p>Eskuliburu ofizialak menua «Preferencias &gt; Avanzado &gt; Cifrado &gt; Dispositivos de seguridad» gisa deskribatzen du: hamarkada bat baino gehiago duen Firefox baten bidea da — dokumentua Mac OS X Mountain Lion eta Mavericks-erako idatzita dago. Gaurko kokapena 3. urratsekoa da; gainerako prozedura berdin-berdina da.</p>
+    <p>Eskuliburu ofizialak menua «Preferencias &gt; Avanzado &gt; Cifrado &gt; Dispositivos de seguridad» gisa deskribatzen du: hamarkada bat baino gehiago duen Firefox baten bidea da — dokumentua Mac OS X Mountain Lion eta Mavericks-erako idatzita dago. Gaurko kokapena 3. urratsekoa da; gainerakoan, modulua lehen bezala kargatzen da.</p>
 
     <h2>Erro-ziurtagiria inportatzea</h2>
-    <p>Modulua kargatuta, Firefoxek zure ziurtagiriak ikusten ditu jada, baina oraindik baliteke nork jaulki dituen ez fidatzea. Instalatzaileak DNIearen erro-ziurtagiria moduluaren ondoan uzten du:</p>
+    <p>Modulua kargatuta, Firefoxek zure ziurtagiriak ikusten ditu jada, baina oraindik baliteke nork jaulki dituen ez fidatzea. 1.6.8 instalatzaileak DNIearen erro-ziurtagiria moduluaren ondoan uzten du, baina ez eskuliburu ofizialak eta Agencia Tributariaren gidak aipatzen duten bidean:</p>
     <ol>
-      <li><strong>Ezarpenak &gt; Pribatutasuna eta segurtasuna &gt; Ziurtagiriak</strong> atalean, sakatu <strong>Ikusi ziurtagiriak</strong> eta joan <strong>Agintariak</strong> fitxara.</li>
-      <li>Sakatu <strong>Inportatu</strong> eta adierazi <code>/Library/Libpkcs11-dnie/share/ac_raiz_dnie.crt</code> bidea.</li>
-      <li>Morroiak konfiantza ezartzeko eskatuko dizu: markatu <strong>hiru laukiak</strong>, eskuliburu ofizialak adierazten duen bezala.</li>
+      <li><strong>Ezarpenak &gt; Pribatutasuna eta segurtasuna &gt; Ziurtagiriak</strong> atalean, sakatu <strong>Kudeatu ziurtagiriak</strong> eta joan <strong>Autoritateak</strong> fitxara.</li>
+      <li>Sakatu <strong>Inportatu</strong> eta adierazi <code>/Library/Libpkcs11-dnie/AC RAIZ DNIE 2.crt</code> bidea (fitxategi-hautatzailean: Macintosh HD &gt; Biblioteca &gt; Libpkcs11-dnie).</li>
+      <li>Morroiak konfiantza ezartzeko eskatuko dizu: markatu eskaintzen dizkizun <strong>lauki guztiak</strong>, instalatzaile ofizialak irekitzen duen laguntza-orriak adierazten duen bezala.</li>
     </ol>
 
-    <h2>«Ezin da modulua gehitu»: lau arrazoiak</h2>
-    <p>Mezu horrek gauza bakarra esan nahi du: Firefoxek fitxategia aurkitu du baina ezin izan du modulu kriptografiko gisa kargatu. Mac batean ia beti lau hauetako bat da.</p>
+    <h2>«No es posible añadir el módulo»: lau arrazoiak</h2>
+    <p>Mezu horrek (Firefox euskaraz baduzu, «Ezin da modulua gehitu») gauza bakarra esan nahi du: Firefoxek fitxategia aurkitu du baina ezin izan du modulu kriptografiko gisa kargatu. Mac batean ia beti lau hauetako bat da.</p>
     <ul>
-      <li><strong>Arkitektura okerra.</strong> 84. bertsiotik aurrera, macOSerako Firefox binario unibertsala da eta Apple Silicon duen Mac batean arm64 moduan exekutatzen da jatorriz. arm64 prozesu batek ezin du Intelerako konpilatutako liburutegi bat kargatu: modulua <code>_arm</code> atzizkirik gabe instalatu baduzu M1 edo berriagoa den Mac batean, errorea hori bera da. Desinstalatu eta instalatu zuzena.</li>
-      <li><strong>Bidea ez da existitzen.</strong> Egiaztatu Firefoxekin eztabaidatu aurretik. Terminalean:<br><code>ls -l /Library/Libpkcs11-dnie/lib/</code><br><code>libpkcs11-dnie.so</code> agertzen ez bada, instalazioa ez zen osatu eta ez dago ezer kargatzeko.</li>
-      <li><strong>Izen horrekin modulu bat dago jada.</strong> Firefoxek ez ditu onartzen izen bereko bi modulu. Instalazioa hainbat aldiz saiatu baduzu, begiratu Segurtasun-gailuen zerrenda, deskargatu aurrekoa eta kargatu berriro.</li>
-      <li><strong>Irakurgailua ez dago konektatuta.</strong> Modulu batzuek huts egiten dute hasieratzean irakurgailurik aurkitzen ez badute. Konektatu irakurgailua —DNIea barruan duela— eta saiatu berriro. Macek irakurgailua ere ikusten ez badu, arazoa lehenago dago: ikusi <a href="dnie-irakurgailua-mac.html">irakurgailuen gida</a>.</li>
+      <li><strong>Arkitektura okerra.</strong> 84. bertsiotik aurrera, macOS-erako Firefox binario unibertsala da eta Apple Silicon duen Mac batean arm64 moduan exekutatzen da jatorriz. arm64 prozesu batek ezin du Intelerako konpilatutako liburutegi bat kargatu: modulua <code>_arm</code> atzizkirik gabe instalatu baduzu M1 edo berriagoa den Mac batean, errorea hori bera da. Desinstalatu eta instalatu zuzena.</li>
+      <li><strong>Bidea ez da existitzen.</strong> Egiaztatu Firefoxekin eztabaidatu aurretik. Terminalean:<br><code>ls -l /Library/Libpkcs11-dnie/lib/</code><br><code>libpkcs11-dnie.so</code> agertzen ez bada, instalazioa ez zen osatu eta ez dago ezer kargatzeko.<br><a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Agencia Tributariaren gida</a> jarraitzen baduzu, <code>/Library/Libpkcs11-dnietif/lib/libpkcs11-dnietif.so</code> ere ikusiko duzu: 1.6.8 pakete ofizialak ez du bide hori instalatzen, <code>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so</code> baizik.</li>
+      <li><strong>Izen horrekin modulu bat dago jada.</strong> Firefoxek ez ditu onartzen izen bereko bi modulu. Instalazioa hainbat aldiz saiatu baduzu, begiratu Gailu kudeatzailearen zerrenda, kendu aurrekoa «Hustu» botoiarekin eta kargatu berriro.</li>
+      <li><strong>DNIea irakurgailuan zegoen modulua kargatzean.</strong> Errore honetarako, <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Agencia Tributariak</a> Firefoxetik irtetea, DNIea ateratzea eta txartela sartu gabe berriro kargatzea adierazten du. Modulua kargatuta dagoenean, itxi Firefox, sartu DNIea, ireki berriro Firefox eta sakatu «Hasi saioa» Gailu kudeatzailean. Macek irakurgailua ere ikusten ez badu, arazoa lehenago dago: ikusi <a href="dnie-irakurgailua-mac.html">irakurgailuen gida</a>.</li>
     </ul>
     <p>Hutsetik hasi nahi baduzu, desinstalatzeko nahikoa da <strong><code>/Library/Libpkcs11-dnie</code> karpeta ezabatzea</strong>, eskuliburu ofizialak adierazten duen bezala.</p>
 
     <h2>Funtzionatu duela egiaztatzea</h2>
-    <p><strong>Segurtasun-gailuak</strong> atalean modulua ikusi beharko zenuke, irakurgailu bakoitzeko erreten batekin; DNIea sartuta, erretena beteta agertzen da. Benetako proba egoitza elektroniko batean sartzea da: ziurtagiria eskatzean, Firefoxek DNIearenak eskaini beharko lizkizuke eta PINa eskatu.</p>
+    <p><strong>Gailu kudeatzailean</strong> modulua ikusi beharko zenuke, irakurgailu bakoitzeko erreten batekin; DNIea sartuta, erretena beteta agertzen da. Benetako proba egoitza elektroniko batean sartzea da: ziurtagiria eskatzean, Firefoxek DNIearenak eskaini beharko lizkizuke eta PINa eskatu.</p>
     <p>Atsekabeak aurrezten dituen xehetasun bat: eskuliburu ofizialak <strong>Ziurtagiriak</strong> atalean «Galdetu beti» aukera uztea gomendatzen du zerbitzari batek zure ziurtagiri pertsonala eskatzen duenerako, Firefoxek automatikoki bat aukera dezan utzi beharrean. DNIeak bi ziurtagiri ditu —bat autentifikaziorako eta bestea sinadurarako— eta identifikatzeko autentifikaziokoa da dagokiona.</p>
+    <p>DNIearekin saioa hastean, PINa sartu ondoren, Firefoxek «Falló el inicio de sesión» erantzuten badu (Firefox euskaraz baduzu, «Huts egin du saioa hastean»), <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/fallo-inicio-sesion.html" rel="noopener">Agencia Tributariak</a> lau arrazoi jasotzen ditu: zure DNIearen bertsioarekin bateragarria ez den sistema eragile bat, azken bertsioa ez den edo Gailu kudeatzailetik ondo estekatuta ez dagoen modulu bat, DNIe 3.0rekin arazoak ematen dituzten irakurgailuen zerrendako irakurgailu bat, edo <a href="pin-blokeatua.html">PIN blokeatua</a>. Gailu kudeatzailean DNIearen ordez «Unnamed Slot», irakurgailuaren fabrikatzailea edo modeloa agertzen bada, itxi Firefox, konektatu berriro txartela (ahal baduzu, aldatu irakurgailua beste USB ataka batera) eta ireki Firefox berriro.</p>
 
     <h2>Zer ez den beharrezkoa</h2>
     <ul>
-      <li><strong>Irakurgailuaren kontrolatzaileak.</strong> macOSek CCID irakurgailuen jatorrizko euskarria du 10.15etik.</li>
-      <li><strong>Java.</strong> PKCS#11 moduluak ez du erabiltzen. Java AutoFirmarekin sartzen da jokoan, beste gauza bat dena: <a href="autofirma-mac.html">AutoFirma Macen</a> gidak azaltzen du.</li>
+      <li><strong>Irakurgailuaren kontrolatzaileak.</strong> macOS-ek CCID irakurgailuen jatorrizko euskarria du 10.15etik.</li>
+      <li><strong>Java.</strong> PKCS#11 moduluak ez du erabiltzen. Java AutoFirmarekin sartzen da jokoan, eta hori beste kontu bat da: <a href="autofirma-mac.html">AutoFirma Macen</a> gidak azaltzen du.</li>
       <li><strong>Konfigurazio-profilak edo baimen bereziak.</strong> Tutorial batek SIP desaktibatzeko edo profil bat instalatzeko eskatzen badizu, mesfida zaitez.</li>
     </ul>
 
     <h2>Ezer instalatu nahi ez baduzu</h2>
-    <p>Aurreko guztia beharrezkoa da Firefoxek txartela nondik irakurri ez duelako. <strong>DNIe Prorekin</strong>, DNIe Mac-erako aplikazioak zure DNIea macOS-en giltzarrapoan argitaratzen du eta Firefoxek handik irakurtzen du, Safarik, Chromek edo Edgek bezala, modulurik eta inportatu beharreko erro-ziurtagiririk gabe. Bere <a href="./#precio">prezioa eta zer den doan</a> azalean zehaztuta daude.</p>
+    <p>Aurreko guztia beharrezkoa da Firefoxek txartela nondik irakurri ez duelako. <strong>DNIe Prorekin</strong>, DNIe Mac-erako aplikazioak zure DNIea macOS-en giltza-sortan argitaratzen du eta Firefoxek handik irakurtzen du, Safarik, Chromek edo Edgek bezala, modulurik eta inportatu beharreko erro-ziurtagiririk gabe. Nola aktibatu, urratsez urrats: <a href="dnie-safari-chrome-mac.html#paso-a-paso">DNIea Safarin, Chromen eta Edgen</a> gida. Bere <a href="./#precio">prezioa eta zer den doan</a> azalean zehaztuta daude. Bide honen eta modulu ofizialaren artean zalantza baduzu, <a href="dnie-instalatu-mac.html">nola instalatu DNIea Mac batean</a> gidan alderatzen ditugu.</p>
     <p>Eta nahi duzuna dokumentu bat sinatzea bada, ez identifikatzea, nabigatzaileak ez du batere parte hartzen: ikusi <a href="pdf-sinatu-dnie-mac.html">nola sinatu PDF bat DNIearekin Mac batean</a>.</p>
 
     <h2>Ohiko galderak</h2>
@@ -389,19 +430,25 @@
       <details>
         <summary>Zergatik funtzionatzen du DNIeak Safarin baina ez Firefoxen?</summary>
         <div class="answer">
-          <p>Biltegi desberdinak erabiltzen dituztelako. Safarik, Chromek eta Edgek txartelaren ziurtagiriak CryptoTokenKit bidez irakurtzen dituzte, macOSen jatorrizko integrazioa, ezer instalatzea eskatzen ez duena. Firefoxek bere biltegi propioa du eta ez du integrazio hori erabiltzen: DNIea ikusteko PKCS#11 modulu bat kargatzea behar du.</p>
+          <p>Txartelera bide desberdinetatik iristen direlako. Safarik, Chromek eta Edgek DNIea ikusteko, CryptoTokenKit luzapen batek macOS-en giltza-sortan argitaratu behar du: sistemak CCID irakurgailua ezagutzen du, baina ez dakar DNIerako euskarririk, DNIea ez baita PIV txartela. Firefoxek bere biltegi propioa du: txartela PKCS#11 modulu ofizialarekin irakur dezake edo, egungo bertsioetan, beste aplikazio batek giltza-sortan argitaratutako identitatea erabil dezake (security.osclientcerts.autoload hobespena).</p>
+        </div>
+      </details>
+      <details>
+        <summary>Zergatik funtzionatzen du DNIeak Firefoxen baina ez Safarin ez Chromen?</summary>
+        <div class="answer">
+          <p>Poliziak Macerako argitaratzen duen software ofiziala PKCS#11 modulu bat delako, eta ohiko nabigatzaileen artean Firefox delako mota horretako moduluak kargatzen uzten duena: jarraibide ofizialek Firefoxen nola egin baino ez dute azaltzen. Safarik, Chromek eta Edgek macOS-en giltza-sortan bilatzen dituzte ziurtagiriak, eta DNIea aplikazio batek CryptoTokenKit bidez argitaratzen duenean baino ez da han agertzen, DNIe Mac-erako aplikazioak DNIe Prorekin egiten duen bezala. Kasu horretan Firefoxen ere agertzen da, egungo bertsioetan sistemako bezero-ziurtagiriak lehenespenez irakurtzen baititu. Urratsez urrats azaltzen dugu <a href="dnie-safari-chrome-mac.html">DNIea Safarin, Chromen eta Edgen</a> gidan.</p>
         </div>
       </details>
       <details>
         <summary>Zein bide jarri behar dut modulua kargatzean?</summary>
         <div class="answer">
-          <p>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so, hor uzten baitu instalatzaile ofizialak liburutegia macOSen. Kontuz: FNMTren modulua beste bat da eta /Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so bidean dago; okerra kargatzeak ere errorea sortzen du.</p>
+          <p>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so, hor uzten baitu instalatzaile ofizialak liburutegia macOS-en. Kontuz: FNMTren modulua beste bat da eta /Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so bidean dago; okerra kargatzeak ere errorea sortzen du.</p>
         </div>
       </details>
       <details>
-        <summary>«Ezin da modulua gehitu» agertzen zait. Zer esan nahi du?</summary>
+        <summary>«No es posible añadir el módulo» agertzen zait. Zer esan nahi du?</summary>
         <div class="answer">
-          <p>Firefoxek bidea aurkitu duela baina ezin izan duela liburutegia kargatu. Ohiko arrazoiak lau dira: arkitektura okerreko modulua instalatzea (Intel Apple Silicon duen Mac batean edo alderantziz), bidea ez existitzea instalazioa osatu ez zelako, izen bereko modulu bat jada kargatuta edukitzea, edo irakurgailua konektatu gabe kargatzen saiatzea.</p>
+          <p>Firefoxek bidea aurkitu duela baina ezin izan duela liburutegia kargatu. Ohiko arrazoiak lau dira: arkitektura okerreko modulua instalatzea (Intel Apple Silicon duen Mac batean edo alderantziz), bidea ez existitzea instalazioa osatu ez zelako, izen bereko modulu bat jada kargatuta edukitzea, edo DNIea sartuta dagoela kargatzen saiatzea (Agencia Tributariak txartelik gabe berriro kargatzeko esaten du).</p>
         </div>
       </details>
       <details>
@@ -413,7 +460,7 @@
       <details>
         <summary>DNIe Mac-erako aplikazioak Firefoxerako balio dit?</summary>
         <div class="answer">
-          <p>Bai. DNIe Mac-erako aplikazioak zure DNIea macOS-en giltzarrapoan argitaratzen du eta Firefoxek, egungo bertsioetan, sistemako bezero-ziurtagiriak lehenespenez irakurtzen ditu: ziurtagiria bere elkarrizketa-koadroan agertzen da, modulurik instalatu gabe. Identitate hori argitaratzea DNIe Pro funtzioa da. Aplikazioa erabiltzen ez baduzu, Firefoxerako bidea gida honek azaltzen duen modulu ofiziala da.</p>
+          <p>Bai. DNIe Mac-erako aplikazioak zure DNIea macOS-en giltza-sortan argitaratzen du eta Firefoxek, egungo bertsioetan, sistemako bezero-ziurtagiriak lehenespenez irakurtzen ditu: ziurtagiria bere elkarrizketa-koadroan agertzen da, modulurik instalatu gabe. Identitate hori argitaratzea DNIe Pro funtzioa da. Aplikazioa erabiltzen ez baduzu, Firefoxerako bidea gida honek azaltzen duen modulu ofiziala da.</p>
         </div>
       </details>
     </div>
@@ -427,11 +474,13 @@
         <li><a href="nor-gara.html">Nor gara</a></li>
         <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
         <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
         <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
         <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
         <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
         <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
         <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
         <li><a href="glosarioa.html">Glosarioa</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>

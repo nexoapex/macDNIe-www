@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,13 +87,14 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://macdnie.com/gl/#website",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/gl/",
       "name": "DNIe para Mac",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -149,7 +151,8 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-08-21"
+      "dateModified": "2026-09-16",
+      "license": "https://macdnie.com/license.xml"
     },
     {
       "@type": "BreadcrumbList",
@@ -173,9 +176,6 @@
       "@id": "https://macdnie.com/gl/glosario.html#glossary",
       "name": "Glosario do DNIe e a sinatura electrónica",
       "inLanguage": "gl",
-      "datePublished": "2026-07-20",
-      "dateModified": "2026-08-21",
-      "license": "https://macdnie.com/license.xml",
       "hasDefinedTerm": [
         {
           "@type": "DefinedTerm",
@@ -259,13 +259,13 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/gl/glosario.html#cryptotokenkit",
           "name": "CryptoTokenKit",
-          "description": "Framework de macOS que permite aos navegadores recoñecer de forma nativa os certificados dunha tarxeta intelixente, mostrándoos no propio diálogo do navegador."
+          "description": "Framework de macOS para tarxetas intelixentes e tokens criptográficos. Unha extensión de CryptoTokenKit publica os certificados dunha tarxeta no chaveiro, e así aparecen no diálogo de identificación dos navegadores. macOS inclúe de serie o soporte das tarxetas PIV; o DNIe non é PIV e precisa a súa propia extensión."
         },
         {
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/gl/glosario.html#pad",
           "name": "PAD (Punto de Actualización do DNIe)",
-          "description": "Quiosco de autoservizo nas Oficinas de Expedición del DNIe (comisarías) para desbloquear o PIN ou renovar certificados caducados, verificando a identidade con pegada dactilar, sen cita previa."
+          "description": "Quiosco de autoservizo nas Oficinas de Expedición do DNIe (comisarías) para desbloquear o PIN ou renovar certificados caducados, verificando a identidade con pegada dactilar, sen cita previa."
         },
         {
           "@type": "DefinedTerm",
@@ -277,7 +277,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/gl/glosario.html#autofirma",
           "name": "AutoFirma",
-          "description": "Aplicación oficial de sinatura electrónica distribuída gratuitamente polo Gobierno de España, que moitas sedes electrónicas invocan directamente desde o navegador para asinar un trámite."
+          "description": "Aplicación oficial de sinatura electrónica distribuída gratuitamente polo Goberno de España, que moitas sedes electrónicas invocan directamente desde o navegador para asinar un trámite."
         }
       ]
     }
@@ -325,7 +325,7 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Referencia</p>
     <h1>Glosario do DNIe e a sinatura electrónica</h1>
-    <p class="updated">Actualizado: 28 de xullo de 2026 · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Actualizado: <time datetime="2026-09-16">16 de setembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Os termos técnicos que aparecen ao ler, identificarte ou asinar co DNIe, explicados nunha frase cada un: formatos de sinatura, estándares de tarxeta intelixente e conceptos propios da Administración española.</p>
 
@@ -339,7 +339,7 @@
     <p>O PIN é o código que desbloquea o chip do DNIe para lelo, identificarte ou asinar con el. A diferenza dunha tarxeta SIM, <strong>o DNIe non ten PUK</strong>: se o PIN se bloquea tras 3 intentos fallidos, a única forma de fixar un novo é en persoa, nun PAD. Guía completa: <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
 
     <h2 id="pades">PAdES</h2>
-    <p><em>PDF Advanced Electronic Signatures.</em> Estándar europeo (ETSI EN 319 142) para asinar electronicamente arquivos PDF conservando o seu formato orixinal.</p>
+    <p><em>PDF Advanced Electronic Signatures.</em> Estándar europeo (ETSI EN 319 142) para asinar electronicamente arquivos PDF conservando o seu formato orixinal. Como facelo: <a href="asinar-pdf-dnie-mac.html">asinar un PDF co DNIe nun Mac</a>.</p>
 
     <h2 id="cades">CAdES</h2>
     <p><em>CMS Advanced Electronic Signatures.</em> Estándar europeo (ETSI EN 319 122) para asinar electronicamente calquera tipo de arquivo, non só PDF, empaquetando a sinatura xunto ao documento orixinal.</p>
@@ -354,7 +354,7 @@
     <p><em>Online Certificate Status Protocol.</em> Protocolo para comprobar en tempo real se un certificado dixital foi revogado, consultando só o identificador do certificado en cuestión.</p>
 
     <h2 id="pkcs11">PKCS#11</h2>
-    <p>Estándar criptográfico que define unha interface común para que aplicacións —como os navegadores— accedan a tarxetas intelixentes e tokens criptográficos. Firefox úsao para falar directamente cunha tarxeta; en macOS, ademais, chega aos certificados do DNIe a través do almacén do sistema, sen cargar ningún módulo. Máis na guía do <a href="dnie-firefox-mac.html">DNIe en Firefox</a>.</p>
+    <p>Estándar criptográfico que define unha interface común para que aplicacións —como os navegadores— accedan a tarxetas intelixentes e tokens criptográficos. Firefox úsao para falar directamente cunha tarxeta; en macOS tamén pode usar, sen cargar ningún módulo, unha identidade que outra aplicación publicase no chaveiro do sistema. Máis na guía do <a href="dnie-firefox-mac.html">DNIe en Firefox</a>.</p>
 
     <h2 id="pkcs15">PKCS#15</h2>
     <p>Estándar que define como se organizan e almacenan certificados, claves e datos dentro do chip dunha tarxeta intelixente como o DNIe, para que calquera lector compatible saiba interpretalos de forma uniforme.</p>
@@ -369,16 +369,16 @@
     <p><em>Chip/Smart Card Interface Device.</em> Clase estándar de dispositivo USB para lectores de tarxetas intelixentes, recoñecida de forma nativa por macOS sen necesidade de instalar controladores adicionais. Guía práctica: <a href="lector-dnie-mac.html">que lector de DNIe vale nun Mac</a>.</p>
 
     <h2 id="cryptotokenkit">CryptoTokenKit</h2>
-    <p>Framework de macOS que permite aos navegadores recoñecer de forma nativa os certificados dunha tarxeta intelixente, amosándoos directamente no diálogo de identificación do propio navegador.</p>
+    <p>Framework de macOS para tarxetas intelixentes e tokens criptográficos. Unha extensión de CryptoTokenKit publica os certificados dunha tarxeta no chaveiro, e así aparecen no diálogo de identificación dos navegadores. macOS inclúe de serie o soporte das tarxetas PIV; o DNIe non é PIV e precisa a súa propia extensión.</p>
 
     <h2 id="pad">PAD (Punto de Actualización do DNIe)</h2>
-    <p>Quiosco de autoservizo, instalado nas Oficinas de Expedición del DNIe (comisarías), para desbloquear o PIN ou renovar certificados caducados verificando a identidade con pegada dactilar. Gratuíto e sen cita previa. Detalle completo en <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
+    <p>Quiosco de autoservizo, instalado nas Oficinas de Expedición do DNIe (comisarías), para desbloquear o PIN ou renovar certificados caducados verificando a identidade con pegada dactilar. Gratuíto e sen cita previa. Detalle completo en <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
 
     <h2 id="sede">Sede electrónica</h2>
     <p>Enderezo de Internet dun organismo público —Agencia Tributaria, Seguridad Social, DGT e outros— a través do cal poden realizarse trámites administrativos con validez legal, case sempre esixindo identificación con certificado dixital.</p>
 
     <h2 id="autofirma">AutoFirma</h2>
-    <p>Aplicación oficial de sinatura electrónica, distribuída gratuitamente polo Gobierno de España, que moitas sedes electrónicas invocan directamente desde o navegador para asinar un trámite no momento. Comparativa completa: <a href="autofirma-mac.html">AutoFirma en Mac</a>.</p>
+    <p>Aplicación oficial de sinatura electrónica, distribuída gratuitamente polo Goberno de España, que moitas sedes electrónicas invocan directamente desde o navegador para asinar un trámite no momento. Comparativa completa: <a href="autofirma-mac.html">AutoFirma en Mac</a>.</p>
 
     <p>Fáltache un termo? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20para%20Mac%20—%20glosario">Escríbenos</a> e engadímolo.</p>
   </main>
@@ -390,11 +390,13 @@
         <li><a href="quen-somos.html">Quen somos</a></li>
         <li><a href="privacidade.html">Política de privacidade</a></li>
         <li><a href="condicions.html">Condicións de uso</a></li>
+        <li><a href="instalar-dnie-mac.html">Instalar o DNIe en Mac</a></li>
         <li><a href="pin-bloqueado.html">PIN bloqueado ou caducado</a></li>
         <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
         <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
         <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF</a></li>
         <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a></li>
         <li><a href="glosario.html">Glosario</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Canle de Telegram</a></li>

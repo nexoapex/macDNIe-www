@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,13 +87,14 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://macdnie.com/en/#website",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/en/",
       "name": "DNIe for Mac",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -149,7 +151,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-08-21",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -227,7 +229,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/en/dnie-glossary.html#pkcs11",
           "name": "PKCS#11",
-          "description": "A cryptographic standard defining a common interface for applications — such as browsers — to access smart cards and cryptographic tokens. Firefox uses it to talk to a card directly; on macOS it also reaches the DNIe's certificates through the system store, with no module to load."
+          "description": "A cryptographic standard defining a common interface for applications — such as browsers — to access smart cards and cryptographic tokens. Firefox uses it to talk to a card directly; on macOS it can also use, with no module to load, an identity that another application has published into the system keychain."
         },
         {
           "@type": "DefinedTerm",
@@ -257,7 +259,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/en/dnie-glossary.html#cryptotokenkit",
           "name": "CryptoTokenKit",
-          "description": "A macOS framework that lets browsers natively recognize a smart card's certificates, surfacing them directly in the browser's own sign-in dialog."
+          "description": "A macOS framework for smart cards and cryptographic tokens. A CryptoTokenKit extension publishes a card's certificates into the keychain, which is how they appear in browsers' sign-in dialogs. macOS supports PIV cards out of the box; the DNIe is not PIV and needs its own extension."
         },
         {
           "@type": "DefinedTerm",
@@ -323,7 +325,7 @@
   <main id="content" class="wrap prose">
     <p class="eyebrow">Reference</p>
     <h1>DNIe and e-signature glossary</h1>
-    <p class="updated">Updated: 28 July 2026 · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Updated: <time datetime="2026-09-16">16 September 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">The technical terms that come up when reading, signing in or signing with the DNIe, explained in a sentence or two each: signature formats, smart-card standards, and concepts specific to Spain's public administration.</p>
 
@@ -337,7 +339,7 @@
     <p>The PIN is the code that unlocks the DNIe chip for reading, signing in or signing. Unlike a SIM card, <strong>the DNIe has no PUK</strong>: if the PIN is blocked after 3 failed attempts, the only way to set a new one is in person, at a PAD. Full guide: <a href="dnie-pin-blocked.html">blocked or expired PIN</a>.</p>
 
     <h2 id="pades">PAdES</h2>
-    <p><em>PDF Advanced Electronic Signatures.</em> A European standard (ETSI EN 319 142) for electronically signing PDF files while preserving their original format.</p>
+    <p><em>PDF Advanced Electronic Signatures.</em> A European standard (ETSI EN 319 142) for electronically signing PDF files while preserving their original format. How to do it: <a href="sign-pdf-dnie-mac.html">sign a PDF with the DNIe on a Mac</a>.</p>
 
     <h2 id="cades">CAdES</h2>
     <p><em>CMS Advanced Electronic Signatures.</em> A European standard (ETSI EN 319 122) for electronically signing any file type, not just PDF, packaging the signature alongside the original document.</p>
@@ -352,7 +354,7 @@
     <p><em>Online Certificate Status Protocol.</em> A protocol for checking in real time whether a digital certificate has been revoked, by querying only the identifier of that certificate.</p>
 
     <h2 id="pkcs11">PKCS#11</h2>
-    <p>A cryptographic standard defining a common interface for applications — such as browsers — to access smart cards and cryptographic tokens. Firefox uses it to talk to a card directly; on macOS it also reaches the DNIe's certificates through the system store, with no module to load. More in the <a href="dnie-firefox-mac.html">DNIe in Firefox</a> guide.</p>
+    <p>A cryptographic standard defining a common interface for applications — such as browsers — to access smart cards and cryptographic tokens. Firefox uses it to talk to a card directly; on macOS it can also use, with no module to load, an identity that another application has published into the system keychain. More in the <a href="dnie-firefox-mac.html">DNIe in Firefox</a> guide.</p>
 
     <h2 id="pkcs15">PKCS#15</h2>
     <p>A standard defining how certificates, keys and data are organized and stored inside a smart card's chip, such as the DNIe's, so any compatible reader can interpret them uniformly.</p>
@@ -367,7 +369,7 @@
     <p><em>Chip/Smart Card Interface Device.</em> A standard USB device class for smart-card readers, recognized natively by macOS with no extra drivers needed. Practical guide: <a href="dnie-card-reader-mac.html">which DNIe card readers work on a Mac</a>.</p>
 
     <h2 id="cryptotokenkit">CryptoTokenKit</h2>
-    <p>A macOS framework that lets browsers natively recognize a smart card's certificates, surfacing them directly in the browser's own sign-in dialog.</p>
+    <p>A macOS framework for smart cards and cryptographic tokens. A CryptoTokenKit extension publishes a card's certificates into the keychain, which is how they appear in browsers' sign-in dialogs. macOS supports PIV cards out of the box; the DNIe is not PIV and needs its own extension.</p>
 
     <h2 id="pad">PAD (DNIe Update Point)</h2>
     <p>A self-service kiosk, installed inside DNIe issuing offices (police stations), for unblocking a PIN or renewing expired certificates via fingerprint verification. Free, with no appointment needed. Full detail in <a href="dnie-pin-blocked.html">blocked or expired PIN</a>.</p>
@@ -378,7 +380,7 @@
     <h2 id="autofirma">AutoFirma</h2>
     <p>The official e-signature application, distributed free of charge by the Government of Spain, which many e-government sites invoke directly from the browser to sign a submission on the spot. Full comparison: <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
 
-    <p>Missing a term? <a href="mailto:macdnie@nexoapex.com?subject=DNIe for Mac%20—%20glossary">Write to us</a> and we'll add it.</p>
+    <p>Missing a term? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20for%20Mac%20—%20glossary">Write to us</a> and we'll add it.</p>
   </main>
 
   <footer class="site-foot">
@@ -388,11 +390,13 @@
         <li><a href="about.html">About us</a></li>
         <li><a href="privacy.html">Privacy policy</a></li>
         <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
         <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
         <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
         <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
         <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
         <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
         <li><a href="dnie-glossary.html">Glossary</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>

@@ -6,7 +6,7 @@
   <title>Lector de DNIe per a Mac: quin comprar i com comprovar-ho</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="macOS porta el driver de sèrie: qualsevol lector USB de classe CCID serveix per al DNIe, sense instal·lar res. Com comprovar-ho abans de comprar.">
+  <meta name="description" content="Qualsevol lector USB de contacte de classe CCID, també USB-C, llegeix el DNIe en un Mac sense drivers. Com triar-lo, comprovar-lo i què fer si no funciona.">
   <link rel="canonical" href="https://macdnie.com/ca/lector-dnie-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-card-reader-mac.html">
@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,13 +87,14 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://macdnie.com/ca/#website",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/ca/",
       "name": "DNIe per a Mac",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -142,10 +144,30 @@
         {
           "@type": "WebPage",
           "url": "https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_320"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://valide.redsara.es/valide/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/verificar-estado"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015"
         }
       ],
       "datePublished": "2026-08-01",
-      "dateModified": "2026-08-21",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -195,6 +217,14 @@
         },
         {
           "@type": "Question",
+          "name": "Serveix un lector USB-C per al DNIe en un Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, si és de contacte i de classe CCID: el connector no canvia res per a macOS. Un lector USB-C es connecta directament als Mac que només tenen USB-C. Un lector USB-A també serveix amb un adaptador directe, millor que no pas a través d'un hub sense alimentació pròpia, que pot fer que el lector aparegui i desaparegui."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Puc llegir el DNIe al Mac per NFC, sense lector?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -203,10 +233,26 @@
         },
         {
           "@type": "Question",
+          "name": "Puc fer servir el mòbil com a lector del DNIe en un Mac, amb DNIeRemote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Amb l'aplicació oficial, no. DNIeRemote, de la Policia, converteix un mòbil Android amb NFC en lector del DNIe 3.0 connectat a l'ordinador, però a 16 de setembre de 2026 només publica l'aplicació d'escriptori per a Windows i Linux (dnielectronico.es). I el Mac no té cap lector NFC que puguin fer servir les aplicacions, així que a macOS la via és un lector USB de contacte."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "El lector apareix a Informació del Sistema però no funciona. Està trencat?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Gairebé segur que no: si apareix a USB, el Mac veu el maquinari. Comprova que la targeta estigui inserida amb el xip cap amunt i fins al fons, i després descarta que el PIN estigui bloquejat o els certificats caducats, que és la causa més freqüent de molt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Com sé si el meu DNIe funciona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La via oficial és consultar l'estat del certificat a VALIDe o al «Verificar estado» de la FNMT. El de la FNMT et demana que t'identifiquis amb el DNIe des del navegador, així que en un Mac necessita el Firefox amb el mòdul oficial o una app que publiqui el DNIe al clauer, com DNIe Pro. DNIe per a Mac ho mostra gratis en llegir la targeta: marca cada certificat com a «Vigent», «Caducat» o «Revocat», i per saber si continua vigent o està revocat necessita connexió a Internet. Els certificats caduquen als dos anys i es renoven gratis en un Punt d'Actualització del DNIe (PAD)."
           }
         }
       ]
@@ -255,9 +301,9 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Ajuda</p>
     <h1>Lector de DNIe per a Mac: quin serveix i quin no</h1>
-    <p class="updated">Guia actualitzada: 1 d'agost de 2026 · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guia actualitzada: <time datetime="2026-09-16">16 de setembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">El DNIe és una targeta de contacte: per llegir-la en un Mac cal un lector físic. La bona notícia és que <strong>macOS porta el driver de sèrie</strong>. Des de macOS 10.15, qualsevol lector USB que compleixi la classe <strong>CCID</strong> funciona sense instal·lar absolutament res — i gairebé tots els lectors de DNIe que es venen a Espanya la compleixen.</p>
+    <p class="lead">El DNIe (DNI electrònic) és una targeta de contacte: per llegir-la en un Mac cal un lector físic. La bona notícia és que <strong>macOS porta el driver de sèrie</strong>. Des de macOS 10.15, qualsevol lector USB que compleixi la classe <strong>CCID</strong> funciona sense instal·lar absolutament res — i gairebé tots els lectors de DNIe que es venen a Espanya la compleixen.</p>
 
     <h2>Què vol dir «compatible amb Mac» de debò</h2>
     <p>L'etiqueta de la caixa poques vegades ajuda: molts lectors perfectament vàlids només esmenten Windows, i alguns que anuncien «compatible amb Mac» només hi afegeixen un instal·lador que no necessites. El que realment importa és una sola cosa: que el lector sigui <strong>CCID</strong> («Chip Card Interface Device»), la classe estàndard d'USB per a lectors de targetes intel·ligents.</p>
@@ -272,7 +318,7 @@
     </ul>
     <p>No cal gastar gaire. Un lector de contacte bàsic compleix exactament igual que un de car; el que pagues de més sol ser format (encastable, amb teclat) o certificacions que l'ús domèstic no necessita.</p>
 
-    <h2>Comprovar si el Mac ja veu el teu lector</h2>
+    <h2>El Mac no detecta el lector de DNIe: com comprovar-ho</h2>
     <p>Abans de donar per perdut un lector que ja tens, comprova si el sistema el detecta. Amb el lector connectat:</p>
     <ol>
       <li>Obre <strong>Informació del Sistema</strong> (mantén premuda la tecla <kbd>⌥</kbd> i tria <em>Menú Apple &gt; Informació del Sistema</em>).</li>
@@ -282,18 +328,24 @@
     <p>Si prefereixes el Terminal, <code>system_profiler SPUSBDataType</code> imprimeix el mateix. <strong>Que hi aparegui vol dir que el Mac veu el maquinari</strong>. Si apareix el lector però cap aplicació no troba la targeta, el problema és més amunt — i gairebé sempre és la targeta, no el lector: mira-t'ho a <a href="pin-bloquejat.html">PIN bloquejat o certificat caducat</a>.</p>
 
     <h2>Alimentació: l'errada tonta més freqüent</h2>
-    <p>Els lectors de sobretaula consumeixen més del que sembla. Connectat a un hub USB-C sense alimentació pròpia — o a un monitor que fa de hub — un lector pot aparèixer i desaparèixer, o no arribar a inicialitzar-se. Apple adverteix d'aquest mateix punt per als lectors CCID de sobretaula. Abans de concloure que el lector està trencat, <strong>prova'l en un port del mateix Mac</strong>, o en un hub amb alimentació.</p>
+    <p>Els lectors de sobretaula consumeixen més del que sembla. Connectat a un hub USB-C sense alimentació pròpia — o a un monitor que fa de hub — un lector pot aparèixer i desaparèixer, o no arribar a inicialitzar-se. Apple adverteix del mateix per als lectors CCID de sobretaula connectats a un iPhone o un iPad. Abans de concloure que el lector està trencat, <strong>prova'l en un port del mateix Mac</strong>, o en un hub amb alimentació.</p>
 
     <h2>I l'NFC? El DNIe 3.0 i 4.0 en tenen, però el Mac no</h2>
     <p>Les versions recents del DNIe incorporen una interfície sense contacte (NFC), que és el que permet llegir-lo acostant-lo a un mòbil. En un Mac això no és una alternativa: <strong>els Mac no tenen lector NFC accessible per a les aplicacions</strong>, de manera que la via per contacte — la targeta inserida en un lector — és l'única disponible. Que el teu DNIe sigui 3.0 o 4.0 no canvia quin lector necessites.</p>
+    <p>Tampoc no serveix DNIeRemote, l'aplicació de la Policia que converteix un mòbil Android amb NFC en lector del DNIe 3.0: a 16 de setembre de 2026 només publica l'aplicació d'escriptori per a Windows i Linux, no per a Mac (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">dnielectronico.es</a>).</p>
 
-    <h2>El Mac veu el lector, però l'aplicació no</h2>
+    <h2>El lector funciona, però no llegeix el DNIe</h2>
     <p>És la situació més confusa, i gairebé mai no és culpa del lector. Per ordre de probabilitat:</p>
     <ul>
       <li><strong>La targeta no està ben inserida</strong> — el xip ha d'entrar mirant cap amunt i arribar fins al fons.</li>
       <li><strong>El PIN està bloquejat o els certificats han caducat</strong>: la targeta es llegeix, però no serveix per identificar-se ni signar. És, de bon tros, la causa més habitual — el detall és a <a href="pin-bloquejat.html">aquesta guia</a>.</li>
       <li><strong>És l'AutoFirma qui falla, no el sistema.</strong> L'AutoFirma té una llista llarga d'errades pròpies a macOS, i unes quantes s'assemblen molt a «no hi ha lector»: les recorrem una a una a <a href="autofirma-mac.html">AutoFirma al Mac</a>.</li>
     </ul>
+
+    <h2 id="comprobar-dnie">Comprovar que el DNIe funciona, no només el lector</h2>
+    <p>Que el Mac vegi el lector no demostra que la targeta serveixi per identificar-te. La Policia remet a dos serveis oficials, <a href="https://valide.redsara.es/valide/" rel="noopener">VALIDe</a> i el <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/verificar-estado" rel="noopener">«Verificar estado» de la FNMT</a>, que responen si el teu certificat està actiu o revocat (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_320" rel="noopener">dnielectronico.es</a>).</p>
+    <p>El de la FNMT et demana que t'identifiquis amb el certificat del DNIe des del navegador, així que en un Mac necessita el Firefox amb el mòdul oficial o una app que publiqui el DNIe al clauer de macOS, com DNIe Pro, l'opció de pagament de DNIe per a Mac. Si tot està bé, l'estat que apareix és «Válido y no revocado», segons l'<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Agencia Tributaria</a>. VALIDe, en canvi, llegeix el certificat a través de l'AutoFirma o d'un fitxer amb el certificat.</p>
+    <p>Sense passar pel navegador, DNIe per a Mac llegeix la targeta gratis i marca cada certificat com a «Vigent», «Caducat» o «Revocat»; per saber si continua vigent o està revocat consulta el servei OCSP, així que necessita connexió a Internet. Si els certificats estan caducats o revocats, o el PIN està bloquejat, segueix la guia de <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>.</p>
 
     <h2>Què mirar en comprar, resumit</h2>
     <table>
@@ -307,8 +359,9 @@
       </tbody>
     </table>
 
-    <h2>On encaixa DNIe para Mac</h2>
-    <p>DNIe para Mac parla amb el lector a través del subsistema de targetes del mateix macOS, així que <strong>si el sistema veu el lector, l'app també</strong>. No instal·la drivers ni demana permisos especials, i quan alguna cosa falla et diu què és —targeta mal inserida, PIN bloquejat, certificat caducat— en lloc d'un error genèric. Pots veure <a href="./#com-funciona">com funciona</a> o <a href="./#descarregar">endur-te'l al Mac</a>.</p>
+    <h2>On encaixa DNIe per a Mac</h2>
+    <p>DNIe per a Mac parla amb el lector a través del subsistema de targetes del mateix macOS, així que <strong>si el sistema veu el lector, l'app també</strong>. No instal·la drivers ni demana permisos especials, i quan alguna cosa falla et diu què és —targeta mal inserida, PIN bloquejat, certificat caducat— en lloc d'un error genèric. Pots veure <a href="./#como-funciona">com funciona</a> o <a href="./#descargar">endur-te'l al Mac</a>.</p>
+    <p>El lector només és el primer pas. Què més necessites segons el navegador que facis servir, i quan cal l'AutoFirma, ho explica la guia per <a href="installar-dnie-mac.html">instal·lar el DNIe en un Mac</a>. Amb el lector a punt, també pots <a href="signar-pdf-dnie-mac.html">signar un PDF amb el DNIe</a> o, si fas servir el Firefox sense l'app, <a href="dnie-firefox-mac.html">carregar el mòdul del DNIe al Firefox</a>.</p>
 
     <div class="faq">
       <details>
@@ -324,15 +377,33 @@
         </div>
       </details>
       <details>
+        <summary>Serveix un lector USB-C per al DNIe en un Mac?</summary>
+        <div class="answer">
+          <p>Sí, si és de contacte i de classe CCID: el connector no canvia res per a macOS. Un lector USB-C es connecta directament als Mac que només tenen USB-C. Un lector USB-A també serveix amb un adaptador directe, millor que no pas a través d'un hub sense alimentació pròpia, que pot fer que el lector aparegui i desaparegui.</p>
+        </div>
+      </details>
+      <details>
         <summary>Puc llegir el DNIe al Mac per NFC, sense lector?</summary>
         <div class="answer">
           <p>No. Encara que el DNIe 3.0 i 4.0 tenen interfície NFC, els Mac no exposen cap lector NFC a les aplicacions. A macOS l'única via és un lector de contacte per USB.</p>
         </div>
       </details>
       <details>
+        <summary>Puc fer servir el mòbil com a lector del DNIe en un Mac, amb DNIeRemote?</summary>
+        <div class="answer">
+          <p>Amb l'aplicació oficial, no. DNIeRemote, de la Policia, converteix un mòbil Android amb NFC en lector del DNIe 3.0 connectat a l'ordinador, però a 16 de setembre de 2026 només publica l'aplicació d'escriptori per a Windows i Linux (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">dnielectronico.es</a>). I el Mac no té cap lector NFC que puguin fer servir les aplicacions, així que a macOS la via és un lector USB de contacte.</p>
+        </div>
+      </details>
+      <details>
         <summary>El lector apareix a Informació del Sistema però no funciona. Està trencat?</summary>
         <div class="answer">
           <p>Gairebé segur que no: si apareix a USB, el Mac veu el maquinari. Comprova que la targeta estigui inserida amb el xip cap amunt i fins al fons, i després descarta que el PIN estigui bloquejat o els certificats caducats, que és la causa més freqüent de molt.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Com sé si el meu DNIe funciona?</summary>
+        <div class="answer">
+          <p>La via oficial és consultar l'estat del certificat a VALIDe o al «Verificar estado» de la FNMT. El de la FNMT et demana que t'identifiquis amb el DNIe des del navegador, així que en un Mac necessita el Firefox amb el mòdul oficial o una app que publiqui el DNIe al clauer, com DNIe Pro. DNIe per a Mac ho mostra gratis en llegir la targeta: marca cada certificat com a «Vigent», «Caducat» o «Revocat», i per saber si continua vigent o està revocat necessita connexió a Internet. Els certificats caduquen als dos anys i es renoven gratis en un Punt d'Actualització del DNIe (PAD).</p>
         </div>
       </details>
     </div>
@@ -345,11 +416,13 @@
         <li><a href="qui-som.html">Qui som</a></li>
         <li><a href="privadesa.html">Política de privadesa</a></li>
         <li><a href="condicions.html">Condicions d'ús</a></li>
+        <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
         <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
         <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
         <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
         <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
         <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
         <li><a href="glossari.html">Glossari</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>

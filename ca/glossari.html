@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,13 +87,14 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://macdnie.com/ca/#website",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/ca/",
       "name": "DNIe per a Mac",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -149,7 +151,8 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-08-21"
+      "dateModified": "2026-09-16",
+      "license": "https://macdnie.com/license.xml"
     },
     {
       "@type": "BreadcrumbList",
@@ -173,9 +176,6 @@
       "@id": "https://macdnie.com/ca/glossari.html#glossary",
       "name": "Glossari del DNIe i la signatura electrònica",
       "inLanguage": "ca",
-      "datePublished": "2026-07-20",
-      "dateModified": "2026-08-21",
-      "license": "https://macdnie.com/license.xml",
       "hasDefinedTerm": [
         {
           "@type": "DefinedTerm",
@@ -259,7 +259,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/ca/glossari.html#cryptotokenkit",
           "name": "CryptoTokenKit",
-          "description": "Framework de macOS que permet als navegadors reconèixer de manera nativa els certificats d'una targeta intel·ligent, mostrant-los al mateix diàleg del navegador."
+          "description": "Framework de macOS per a targetes intel·ligents i tokens criptogràfics. Una extensió de CryptoTokenKit publica els certificats d'una targeta al clauer, i així apareixen al diàleg d'identificació dels navegadors. macOS inclou de sèrie la compatibilitat amb les targetes PIV; el DNIe no és PIV i necessita la seva pròpia extensió."
         },
         {
           "@type": "DefinedTerm",
@@ -325,7 +325,7 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Referència</p>
     <h1>Glossari del DNIe i la signatura electrònica</h1>
-    <p class="updated">Actualitzat: 28 de juliol de 2026 · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Actualitzat: <time datetime="2026-09-16">16 de setembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Els termes tècnics que apareixen en llegir, identificar-te o signar amb el DNIe, explicats en una frase cadascun: formats de signatura, estàndards de targeta intel·ligent i conceptes propis de l'Administració espanyola.</p>
 
@@ -339,7 +339,7 @@
     <p>El PIN és el codi que desbloqueja el xip del DNIe per llegir-lo, identificar-te o signar-hi. A diferència d'una targeta SIM, <strong>el DNIe no té PUK</strong>: si el PIN es bloqueja després de 3 intents fallits, l'única manera de fixar-ne un de nou és en persona, en un PAD. Guia completa: <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>.</p>
 
     <h2 id="pades">PAdES</h2>
-    <p><em>PDF Advanced Electronic Signatures.</em> Estàndard europeu (ETSI EN 319 142) per signar electrònicament fitxers PDF conservant-ne el format original.</p>
+    <p><em>PDF Advanced Electronic Signatures.</em> Estàndard europeu (ETSI EN 319 142) per signar electrònicament fitxers PDF conservant-ne el format original. Com fer-ho: <a href="signar-pdf-dnie-mac.html">signar un PDF amb el DNIe en un Mac</a>.</p>
 
     <h2 id="cades">CAdES</h2>
     <p><em>CMS Advanced Electronic Signatures.</em> Estàndard europeu (ETSI EN 319 122) per signar electrònicament qualsevol tipus de fitxer, no només PDF, empaquetant la signatura juntament amb el document original.</p>
@@ -354,7 +354,7 @@
     <p><em>Online Certificate Status Protocol.</em> Protocol per comprovar en temps real si un certificat digital ha estat revocat, consultant només l'identificador del certificat en qüestió.</p>
 
     <h2 id="pkcs11">PKCS#11</h2>
-    <p>Estàndard criptogràfic que defineix una interfície comuna perquè les aplicacions —com els navegadors— accedeixin a targetes intel·ligents i tokens criptogràfics. El Firefox el fa servir per parlar directament amb una targeta; a macOS, a més, arriba als certificats del DNIe a través del magatzem del sistema, sense carregar cap mòdul. Més informació a la guia del <a href="dnie-firefox-mac.html">DNIe al Firefox</a>.</p>
+    <p>Estàndard criptogràfic que defineix una interfície comuna perquè les aplicacions —com els navegadors— accedeixin a targetes intel·ligents i tokens criptogràfics. El Firefox el fa servir per parlar directament amb una targeta; a macOS també pot fer servir, sense carregar cap mòdul, una identitat que una altra aplicació hagi publicat al clauer del sistema. Més informació a la guia del <a href="dnie-firefox-mac.html">DNIe al Firefox</a>.</p>
 
     <h2 id="pkcs15">PKCS#15</h2>
     <p>Estàndard que defineix com s'organitzen i s'emmagatzemen certificats, claus i dades dins del xip d'una targeta intel·ligent com el DNIe, perquè qualsevol lector compatible els sàpiga interpretar de manera uniforme.</p>
@@ -369,7 +369,7 @@
     <p><em>Chip/Smart Card Interface Device.</em> Classe estàndard de dispositiu USB per a lectors de targetes intel·ligents, reconeguda de manera nativa per macOS sense necessitat d'instal·lar controladors addicionals. Guia pràctica: <a href="lector-dnie-mac.html">quin lector de DNIe val en un Mac</a>.</p>
 
     <h2 id="cryptotokenkit">CryptoTokenKit</h2>
-    <p>Framework de macOS que permet als navegadors reconèixer de manera nativa els certificats d'una targeta intel·ligent, mostrant-los directament al diàleg d'identificació del mateix navegador.</p>
+    <p>Framework de macOS per a targetes intel·ligents i tokens criptogràfics. Una extensió de CryptoTokenKit publica els certificats d'una targeta al clauer, i així apareixen al diàleg d'identificació dels navegadors. macOS inclou de sèrie la compatibilitat amb les targetes PIV; el DNIe no és PIV i necessita la seva pròpia extensió.</p>
 
     <h2 id="pad">PAD (Punt d'Actualització del DNIe)</h2>
     <p>Quiosc d'autoservei, instal·lat a les Oficinas de Expedición del DNIe (comissaries), per desbloquejar el PIN o renovar certificats caducats verificant la identitat amb empremta dactilar. Gratuït i sense cita prèvia. Detall complet a <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>.</p>
@@ -390,11 +390,13 @@
         <li><a href="qui-som.html">Qui som</a></li>
         <li><a href="privadesa.html">Política de privadesa</a></li>
         <li><a href="condicions.html">Condicions d'ús</a></li>
+        <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
         <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
         <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
         <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
         <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
         <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
         <li><a href="glossari.html">Glossari</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>

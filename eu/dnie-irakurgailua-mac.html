@@ -6,7 +6,7 @@
   <title>DNIe irakurgailua Mac-erako: zein erosi eta nola egiaztatu</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="macOS-ek kontrolatzailea barne dakar: CCID klaseko edozein USB irakurgailuk balio du DNIerako, ezer instalatu gabe. Nola egiaztatu erosi aurretik.">
+  <meta name="description" content="CCID klaseko edozein USB kontaktu-irakurgailuk, USB-C barne, irakurtzen du DNIea Macen kontrolatzailerik gabe. Nola aukeratu, egiaztatu eta zer egin ez badabil.">
   <link rel="canonical" href="https://macdnie.com/eu/dnie-irakurgailua-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-card-reader-mac.html">
@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,13 +87,14 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://macdnie.com/eu/#website",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/eu/",
       "name": "DNIe Mac-erako",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -124,11 +126,6 @@
         },
         {
           "@type": "Thing",
-          "name": "Smart card",
-          "sameAs": "https://en.wikipedia.org/wiki/Smart_card"
-        },
-        {
-          "@type": "Thing",
           "name": "macOS",
           "sameAs": "https://en.wikipedia.org/wiki/MacOS"
         },
@@ -147,10 +144,30 @@
         {
           "@type": "WebPage",
           "url": "https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_320"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://valide.redsara.es/valide/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/verificar-estado"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015"
         }
       ],
       "datePublished": "2026-08-01",
-      "dateModified": "2026-08-21",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -195,15 +212,31 @@
           "name": "Edozein txartel-irakurgailuk balio du DNIerako?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kontaktuzkoa den, ISO 7816 betetzen duen eta CCID klasekoa den edozeinek. Ez dute balio memoria-txartelen irakurgailuek (SD, microSD), zerikusirik ez dutenak, ezta kontakturik gabekoak baino ez direnek ere, Mac-en DNIea kontaktu bidez erabiltzen baita."
+            "text": "Kontaktuzkoa den, ISO 7816 betetzen duen eta CCID klasekoa den edozeinek. Ez dute balio memoria-txartelen irakurgailuek (SD, microSD), zerikusirik ez dutenak, ezta kontakturik gabekoak baino ez direnek ere, Macen DNIea kontaktu bidez erabiltzen baita."
           }
         },
         {
           "@type": "Question",
-          "name": "DNIea Mac-en NFC bidez irakur dezaket, irakurgailurik gabe?",
+          "name": "USB-C irakurgailu batek balio du DNIerako Mac batean?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ez. DNIe 3.0 eta 4.0k NFC interfazea duten arren, Mac-ek ez diete NFC irakurgailurik eskaintzen aplikazioei. macOS-en bide bakarra USB bidezko kontaktu-irakurgailu bat da."
+            "text": "Bai, kontaktuzkoa eta CCID klasekoa bada: konektoreak ez du ezer aldatzen macOS-entzat. USB-C irakurgailu bat zuzenean konektatzen da USB-C bakarrik duten Macetara. USB-A irakurgailu batek ere balio du egokigailu zuzen batekin, eta hori hobe da elikadura propiorik gabeko hub bat baino, hub horrek irakurgailua agertu eta desagertu egitea eragin baitezake."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "DNIea Macen NFC bidez irakur dezaket, irakurgailurik gabe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ez. DNIe 3.0 eta 4.0k NFC interfazea duten arren, Macek ez diete NFC irakurgailurik eskaintzen aplikazioei. macOS-en bide bakarra USB bidezko kontaktu-irakurgailu bat da."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mugikorra DNIearen irakurgailu gisa erabil dezaket Mac batean, DNIeRemoterekin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aplikazio ofizialarekin, ez. Poliziaren DNIeRemote aplikazioak NFC duen Android mugikor bat ordenagailura konektatutako DNIe 3.0rako irakurgailu bihurtzen du, baina 2026ko irailaren 16an Windows eta Linuxerako mahaigaineko aplikazioa baino ez du argitaratzen (dnielectronico.es). Eta Macek ez du aplikazioek erabil dezaketen NFC irakurgailurik, beraz macOS-en bidea USB kontaktu-irakurgailu bat da."
           }
         },
         {
@@ -211,7 +244,15 @@
           "name": "Irakurgailua Sistemaren Informazioan agertzen da baina ez du funtzionatzen. Hondatuta dago?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ia ziur ezetz: USB atalean agertzen bada, Mac-ek hardwarea ikusten du. Egiaztatu txartela txipa gora begira eta barreneraino sartuta dagoela, eta gero baztertu PINa blokeatuta edo ziurtagiriak iraungita egotea, alde handiz arrazoirik ohikoena baita."
+            "text": "Ia ziur ezetz: USB atalean agertzen bada, Macek hardwarea ikusten du. Egiaztatu txartela txipa gora begira eta barreneraino sartuta dagoela, eta gero baztertu PINa blokeatuta edo ziurtagiriak iraungita egotea, alde handiz arrazoirik ohikoena baita."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nola jakin nire DNIeak funtzionatzen duen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bide ofiziala ziurtagiriaren egoera VALIDen edo FNMTren «Verificar estado» zerbitzuan kontsultatzea da. FNMTrenak DNIearekin identifikatzeko eskatzen dizu nabigatzailetik; beraz, Mac batean modulu ofiziala duen Firefox behar du, edo DNIea giltza-sortan argitaratzen duen aplikazio bat, hala nola DNIe Pro. DNIe Mac-erako aplikazioak doan erakusten du txartela irakurtzean: ziurtagiri bakoitza «Indarrean», «Iraungita» edo «Errebokatuta» gisa markatzen du, eta indarrean jarraitzen duen edo errebokatuta dagoen jakiteko Interneteko konexioa behar du. Ziurtagiriak bi urteren buruan iraungitzen dira, eta doan berritzen dira DNIeren Eguneratze Puntu (PAD) batean."
           }
         }
       ]
@@ -259,13 +300,13 @@
 
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Laguntza</p>
-    <h1>DNIe irakurgailuak Mac-en: zeintzuk balio duten</h1>
-    <p class="updated">Gida eguneratua: 2026ko abuztuaren 1a · <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <h1>DNIe irakurgailuak Macen: zeintzuk balio duten</h1>
+    <p class="updated">Gida eguneratua: <time datetime="2026-09-16">2026ko irailaren 16a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">DNIea kontaktuzko txartela da: Mac batean irakurtzeko irakurgailu fisiko bat behar da. Berri ona da <strong>macOS-ek kontrolatzailea barne dakarrela</strong>. macOS 10.15etik aurrera, <strong>CCID</strong> klasea betetzen duen edozein USB irakurgailuk funtzionatzen du ezer instalatu gabe — eta Espainian saltzen diren DNIe irakurgailu ia guztiek betetzen dute.</p>
+    <p class="lead">DNIea (NAN elektronikoa) kontaktuzko txartela da: Mac batean irakurtzeko irakurgailu fisiko bat behar da. Berri ona da <strong>macOS-ek kontrolatzailea barne dakarrela</strong>. macOS 10.15etik aurrera, <strong>CCID</strong> klasea betetzen duen edozein USB irakurgailuk funtzionatzen du ezer instalatu gabe — eta Espainian saltzen diren DNIe irakurgailu ia guztiek betetzen dute.</p>
 
-    <h2>Zer esan nahi du benetan «Mac-ekin bateragarria» izateak</h2>
-    <p>Kutxako etiketak gutxitan laguntzen du: guztiz baliagarriak diren irakurgailu askok Windows baino ez dute aipatzen, eta «Mac-ekin bateragarria» iragartzen duten batzuek behar ez duzun instalatzaile bat baino ez dute gehitzen. Benetan garrantzitsua gauza bakarra da: irakurgailua <strong>CCID</strong> izatea («Chip Card Interface Device»), txartel adimendunen irakurgailuentzako USB klase estandarra.</p>
+    <h2>Zer esan nahi du benetan «Macekin bateragarria» izateak</h2>
+    <p>Kutxako etiketak gutxitan laguntzen du: guztiz baliagarriak diren irakurgailu askok Windows baino ez dute aipatzen, eta «Macekin bateragarria» iragartzen duten batzuek behar ez duzun instalatzaile bat baino ez dute gehitzen. Benetan garrantzitsua gauza bakarra da: irakurgailua <strong>CCID</strong> izatea («Chip Card Interface Device»), txartel adimendunen irakurgailuentzako USB klase estandarra.</p>
     <p>Applek dokumentatzen du macOS-ek <a href="https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web" rel="noopener">CCID klaseko USB irakurgailuentzako euskarri natiboa</a> daukala CryptoTokenKit bidez, software gehigarririk gabe. Hau da: irakurgailua CCID bada, konektatu eta sistemak ezagutzen du jada. Fabrikatzaileak macOS-erako kontrolatzaile bat instalatzeko eskatzen badizu, ia beti bere utilitatea eskaini nahi dizulako da, ez irakurgailuak behar duelako.</p>
 
     <h2>Nola jakin irakurgailu bat CCID den erosi aurretik</h2>
@@ -277,28 +318,34 @@
     </ul>
     <p>Ez da asko gastatu behar. Oinarrizko kontaktu-irakurgailu batek garestia den batek bezain ondo betetzen du; gehiago ordaintzen duzuna formatua (kapsulatua, teklatuduna) edo etxeko erabilerak behar ez dituen ziurtagiriak izan ohi dira.</p>
 
-    <h2>Egiaztatu Mac-ek zure irakurgailua ikusten duen</h2>
+    <h2>Macek ez du DNIe irakurgailua detektatzen: nola egiaztatu</h2>
     <p>Dagoeneko duzun irakurgailu bat galdutzat eman aurretik, egiaztatu sistemak detektatzen duen. Irakurgailua konektatuta:</p>
     <ol>
       <li>Ireki <strong>Sistemaren Informazioa</strong> (eutsi <kbd>⌥</kbd> teklari eta aukeratu <em>Apple menua &gt; Sistemaren Informazioa</em>).</li>
       <li>Joan <strong>USB</strong> atalera alboko barran.</li>
       <li>Bilatu zure irakurgailua gailuen zerrendan.</li>
     </ol>
-    <p>Terminala nahiago baduzu, <code>system_profiler SPUSBDataType</code> aginduak gauza bera inprimatzen du. <strong>Han agertzeak esan nahi du Mac-ek hardwarea ikusten duela</strong>. Irakurgailua agertzen bada baina aplikaziorik ez badu txartela aurkitzen, arazoa goragokoa da — eta ia beti txartela da, ez irakurgailua: begiratu <a href="pin-blokeatua.html">PINa blokeatuta edo ziurtagiria iraungita</a>.</p>
+    <p>Terminala nahiago baduzu, <code>system_profiler SPUSBDataType</code> aginduak gauza bera inprimatzen du. <strong>Han agertzeak esan nahi du Macek hardwarea ikusten duela</strong>. Irakurgailua agertzen bada baina aplikazio batek ere ez badu txartela aurkitzen, arazoa goragokoa da — eta ia beti txartela da, ez irakurgailua: begiratu <a href="pin-blokeatua.html">PINa blokeatuta edo ziurtagiria iraungita</a>.</p>
 
     <h2>Elikadura: akatsik ergelena eta ohikoena</h2>
-    <p>Mahaigaineko irakurgailuek dirudiena baino gehiago kontsumitzen dute. Elikadurarik gabeko USB-C hub batera konektatuta — edo hub gisa jokatzen duen monitore batera — irakurgailu bat agertu eta desagertu daiteke, edo ez da hasieratzera iristen. Applek puntu bera nabarmentzen du mahaigaineko CCID irakurgailuentzat. Irakurgailua hondatuta dagoela ondorioztatu aurretik, <strong>probatu Mac-aren beraren ataka batean</strong>, edo elikadura duen hub batean.</p>
+    <p>Mahaigaineko irakurgailuek dirudiena baino gehiago kontsumitzen dute. Elikadurarik gabeko USB-C hub batera konektatuta — edo hub gisa jokatzen duen monitore batera — irakurgailu bat agertu eta desagertu daiteke, edo ez da hasieratzera iristen. Applek gauza bera ohartarazten du iPhone edo iPad bati konektatutako mahaigaineko CCID irakurgailuei buruz. Irakurgailua hondatuta dagoela ondorioztatu aurretik, <strong>probatu Macaren beraren ataka batean</strong>, edo elikadura duen hub batean.</p>
 
-    <h2>Eta NFC? DNIe 3.0 eta 4.0k badute, baina Mac-ek ez</h2>
-    <p>DNIearen azken bertsioek kontakturik gabeko interfazea (NFC) daramate, eta horri esker irakur daiteke mugikor batera hurbilduta. Mac batean hori ez da aukera bat: <strong>Mac-ek ez dute aplikazioentzat eskuragarri dagoen NFC irakurgailurik</strong>, beraz kontaktu bidezko bidea — txartela irakurgailu batean sartuta — da eskuragarri dagoen bakarra. Zure DNIea 3.0 edo 4.0 izateak ez du aldatzen zein irakurgailu behar duzun.</p>
+    <h2>Eta NFC? DNIe 3.0 eta 4.0k badute, baina Macek ez</h2>
+    <p>DNIearen azken bertsioek kontakturik gabeko interfazea (NFC) daramate, eta horri esker irakur daiteke mugikor batera hurbilduta. Mac batean hori ez da aukera bat: <strong>Macek ez dute aplikazioentzat eskuragarri dagoen NFC irakurgailurik</strong>, beraz kontaktu bidezko bidea — txartela irakurgailu batean sartuta — da eskuragarri dagoen bakarra. Zure DNIea 3.0 edo 4.0 izateak ez du aldatzen zein irakurgailu behar duzun.</p>
+    <p>DNIeRemotek ere ez du balio. Poliziaren aplikazio horrek NFC duen Android mugikor bat DNIe 3.0rako irakurgailu bihurtzen du, baina 2026ko irailaren 16an Windows eta Linuxerako mahaigaineko aplikazioa baino ez du argitaratzen, ez Macerako (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">dnielectronico.es</a>).</p>
 
-    <h2>Mac-ek irakurgailua ikusten du, baina aplikazioak ez</h2>
+    <h2>Irakurgailuak funtzionatzen du, baina ez du DNIea irakurtzen</h2>
     <p>Egoerarik nahasgarriena da, eta ia inoiz ez da irakurgailuaren errua. Probabilitate ordenan:</p>
     <ul>
       <li><strong>Txartela ez dago ondo sartuta</strong> — txipak gora begira sartu behar du, eta barreneraino iritsi.</li>
       <li><strong>PINa blokeatuta dago edo ziurtagiriak iraungi dira</strong>: txartela irakurtzen da, baina ez du balio identifikatzeko ez sinatzeko. Alde handiz da arrazoirik ohikoena — xehetasunak <a href="pin-blokeatua.html">gida honetan</a>.</li>
-      <li><strong>AutoFirma ari da huts egiten, ez sistema.</strong> AutoFirmak bere akatsen zerrenda luzea du macOS-en, eta batzuk «ez dago irakurgailurik» itxura handia dute: banan-banan aztertzen ditugu <a href="autofirma-mac.html">AutoFirma Mac-en</a> orrian.</li>
+      <li><strong>AutoFirma ari da huts egiten, ez sistema.</strong> AutoFirmak bere akatsen zerrenda luzea du macOS-en, eta batzuek «ez dago irakurgailurik» mezuaren itxura handia dute: banan-banan aztertzen ditugu <a href="autofirma-mac.html">AutoFirma Macen</a> orrian.</li>
     </ul>
+
+    <h2 id="comprobar-dnie">Egiaztatu DNIeak funtzionatzen duela, ez irakurgailuak bakarrik</h2>
+    <p>Macek irakurgailua ikusteak ez du frogatzen txartelak zu identifikatzeko balio duenik. Poliziak bi zerbitzu ofizial adierazten ditu, <a href="https://valide.redsara.es/valide/" rel="noopener">VALIDe</a> eta <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/verificar-estado" rel="noopener">FNMTren «Verificar estado»</a>, eta biek erantzuten dute zure ziurtagiria aktibo edo errebokatuta dagoen (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_320" rel="noopener">dnielectronico.es</a>).</p>
+    <p>FNMTrenak DNIearen ziurtagiriarekin identifikatzeko eskatzen dizu nabigatzailetik; beraz, Mac batean modulu ofiziala duen Firefox behar du, edo DNIea macOS-en giltza-sortan argitaratzen duen aplikazio bat, hala nola DNIe Pro, DNIe Mac-erako aplikazioaren ordainpeko aukera. Dena ondo badago, agertzen den egoera «Válido y no revocado» da, <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Agencia Tributariaren</a> arabera. VALIDek, aldiz, AutoFirmaren bidez edo ziurtagiria duen fitxategi baten bidez irakurtzen du ziurtagiria.</p>
+    <p>Nabigatzailetik pasatu gabe, DNIe Mac-erako aplikazioak doan irakurtzen du txartela eta ziurtagiri bakoitza «Indarrean», «Iraungita» edo «Errebokatuta» gisa markatzen du; indarrean jarraitzen duen edo errebokatuta dagoen jakiteko OCSP zerbitzua kontsultatzen du, beraz Interneteko konexioa behar du. Ziurtagiriak iraungita edo errebokatuta badaude, edo PINa blokeatuta badago, jarraitu <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a> gida.</p>
 
     <h2>Zer begiratu erostean, laburbilduta</h2>
     <table>
@@ -306,14 +353,15 @@
       <tbody>
         <tr><td><strong>CCID klasea</strong></td><td>macOS-ek behar duen gauza bakarra: kontrolatzailea sisteman dago</td></tr>
         <tr><td><strong>ISO 7816, kontaktua</strong></td><td>DNIeak betetzen duen araua da</td></tr>
-        <tr><td><strong>Zure Mac-ek duen konektorea</strong></td><td>USB-A motak egokigailua beharko du Mac modernoetan</td></tr>
+        <tr><td><strong>Zure Macek duen konektorea</strong></td><td>USB-A motak egokigailua beharko du Mac modernoetan</td></tr>
         <tr><td>«macOS-ekin bateragarria» etiketa</td><td>Ez du ez batzen ez kentzen — CCID da erabakigarria</td></tr>
         <tr><td>Fabrikatzailearen derrigorrezko kontrolatzailea</td><td>Alarma seinalea: CCID batek ez du behar</td></tr>
       </tbody>
     </table>
 
-    <h2>Non kokatzen den DNIe para Mac</h2>
-    <p>DNIe para Mac-ek macOS-en beraren txartel-azpisistemaren bidez hitz egiten du irakurgailuarekin, beraz <strong>sistemak irakurgailua ikusten badu, aplikazioak ere bai</strong>. Ez du kontrolatzailerik instalatzen ez baimen berezirik eskatzen, eta zerbaitek huts egiten duenean zer den esaten dizu —txartela gaizki sartuta, PINa blokeatuta, ziurtagiria iraungita— errore generiko baten ordez. Ikus dezakezu <a href="./#nola-funtzionatzen-duen">nola funtzionatzen duen</a> edo <a href="./#deskargatu">nola eraman Mac-era</a>.</p>
+    <h2>Non kokatzen den DNIe Mac-erako</h2>
+    <p>DNIe Mac-erako aplikazioak macOS-en beraren txartel-azpisistemaren bidez hitz egiten du irakurgailuarekin, beraz <strong>sistemak irakurgailua ikusten badu, aplikazioak ere bai</strong>. Ez du kontrolatzailerik instalatzen ez baimen berezirik eskatzen, eta zerbaitek huts egiten duenean zer den esaten dizu —txartela gaizki sartuta, PINa blokeatuta, ziurtagiria iraungita— errore generiko baten ordez. Ikus dezakezu <a href="./#como-funciona">nola funtzionatzen duen</a> edo <a href="./#descargar">nola eraman Macera</a>.</p>
+    <p>Irakurgailua lehen urratsa baino ez da. Erabiltzen duzun nabigatzailearen arabera zer gehiago behar duzun, eta AutoFirma noiz behar den, <a href="dnie-instalatu-mac.html">DNIea Mac batean instalatzeko</a> gidak azaltzen du. Irakurgailua prest duzula, gainera, <a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin sina dezakezu</a> edo, Firefox aplikaziorik gabe erabiltzen baduzu, <a href="dnie-firefox-mac.html">DNIearen modulua Firefoxen karga dezakezu</a>.</p>
 
     <div class="faq">
       <details>
@@ -325,19 +373,37 @@
       <details>
         <summary>Edozein txartel-irakurgailuk balio du DNIerako?</summary>
         <div class="answer">
-          <p>Kontaktuzkoa den, ISO 7816 betetzen duen eta CCID klasekoa den edozeinek. Ez dute balio memoria-txartelen irakurgailuek (SD, microSD), zerikusirik ez dutenak, ezta kontakturik gabekoak baino ez direnek ere, Mac-en DNIea kontaktu bidez erabiltzen baita.</p>
+          <p>Kontaktuzkoa den, ISO 7816 betetzen duen eta CCID klasekoa den edozeinek. Ez dute balio memoria-txartelen irakurgailuek (SD, microSD), zerikusirik ez dutenak, ezta kontakturik gabekoak baino ez direnek ere, Macen DNIea kontaktu bidez erabiltzen baita.</p>
         </div>
       </details>
       <details>
-        <summary>DNIea Mac-en NFC bidez irakur dezaket, irakurgailurik gabe?</summary>
+        <summary>USB-C irakurgailu batek balio du DNIerako Mac batean?</summary>
         <div class="answer">
-          <p>Ez. DNIe 3.0 eta 4.0k NFC interfazea duten arren, Mac-ek ez diete NFC irakurgailurik eskaintzen aplikazioei. macOS-en bide bakarra USB bidezko kontaktu-irakurgailu bat da.</p>
+          <p>Bai, kontaktuzkoa eta CCID klasekoa bada: konektoreak ez du ezer aldatzen macOS-entzat. USB-C irakurgailu bat zuzenean konektatzen da USB-C bakarrik duten Macetara. USB-A irakurgailu batek ere balio du egokigailu zuzen batekin, eta hori hobe da elikadura propiorik gabeko hub bat baino, hub horrek irakurgailua agertu eta desagertu egitea eragin baitezake.</p>
+        </div>
+      </details>
+      <details>
+        <summary>DNIea Macen NFC bidez irakur dezaket, irakurgailurik gabe?</summary>
+        <div class="answer">
+          <p>Ez. DNIe 3.0 eta 4.0k NFC interfazea duten arren, Macek ez diete NFC irakurgailurik eskaintzen aplikazioei. macOS-en bide bakarra USB bidezko kontaktu-irakurgailu bat da.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Mugikorra DNIearen irakurgailu gisa erabil dezaket Mac batean, DNIeRemoterekin?</summary>
+        <div class="answer">
+          <p>Aplikazio ofizialarekin, ez. Poliziaren DNIeRemote aplikazioak NFC duen Android mugikor bat ordenagailura konektatutako DNIe 3.0rako irakurgailu bihurtzen du, baina 2026ko irailaren 16an Windows eta Linuxerako mahaigaineko aplikazioa baino ez du argitaratzen (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">dnielectronico.es</a>). Eta Macek ez du aplikazioek erabil dezaketen NFC irakurgailurik, beraz macOS-en bidea USB kontaktu-irakurgailu bat da.</p>
         </div>
       </details>
       <details>
         <summary>Irakurgailua Sistemaren Informazioan agertzen da baina ez du funtzionatzen. Hondatuta dago?</summary>
         <div class="answer">
-          <p>Ia ziur ezetz: USB atalean agertzen bada, Mac-ek hardwarea ikusten du. Egiaztatu txartela txipa gora begira eta barreneraino sartuta dagoela, eta gero baztertu PINa blokeatuta edo ziurtagiriak iraungita egotea, alde handiz arrazoirik ohikoena baita.</p>
+          <p>Ia ziur ezetz: USB atalean agertzen bada, Macek hardwarea ikusten du. Egiaztatu txartela txipa gora begira eta barreneraino sartuta dagoela, eta gero baztertu PINa blokeatuta edo ziurtagiriak iraungita egotea, alde handiz arrazoirik ohikoena baita.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Nola jakin nire DNIeak funtzionatzen duen?</summary>
+        <div class="answer">
+          <p>Bide ofiziala ziurtagiriaren egoera VALIDen edo FNMTren «Verificar estado» zerbitzuan kontsultatzea da. FNMTrenak DNIearekin identifikatzeko eskatzen dizu nabigatzailetik; beraz, Mac batean modulu ofiziala duen Firefox behar du, edo DNIea giltza-sortan argitaratzen duen aplikazio bat, hala nola DNIe Pro. DNIe Mac-erako aplikazioak doan erakusten du txartela irakurtzean: ziurtagiri bakoitza «Indarrean», «Iraungita» edo «Errebokatuta» gisa markatzen du, eta indarrean jarraitzen duen edo errebokatuta dagoen jakiteko Interneteko konexioa behar du. Ziurtagiriak bi urteren buruan iraungitzen dira, eta doan berritzen dira DNIeren Eguneratze Puntu (PAD) batean.</p>
         </div>
       </details>
     </div>
@@ -350,11 +416,13 @@
         <li><a href="nor-gara.html">Nor gara</a></li>
         <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
         <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
         <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
         <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
         <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
         <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
         <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
         <li><a href="glosarioa.html">Glosarioa</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>

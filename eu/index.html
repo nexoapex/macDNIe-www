@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe Mac-erako — Irakurri, identifikatu eta sinatu</title>
+  <title>DNIe Mac-erako — Identifikatu eta sinatu NAN elektronikoaz</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="DNIearen irakurgailu eta sinatzaile ez ofiziala Macerako: identifikatu egoitza elektronikoetan eta sinatu PAdES/CAdES/XAdES. AutoFirmarekin bateragarria.">
+  <meta name="description" content="NAN elektronikoaren (DNIe) irakurgailu eta sinatzaile ez-ofiziala Macerako: identifikatu egoitzetan eta sinatu PAdES/CAdES/XAdES. AutoFirmarekin bateragarria.">
   <link rel="canonical" href="https://macdnie.com/eu/">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="DNIe Mac-erako — Irakurri, identifikatu eta sinatu zure DNIearekin Macen">
+  <meta property="og:title" content="DNIe Mac-erako — Irakurri, identifikatu eta sinatu zure NAN elektronikoarekin">
   <meta property="og:description" content="DNIe irakurgailu eta sinatzaile ez-ofiziala macOS-erako. Nabigatzaile guztiak, denbora-zigiludun PAdES/CAdES/XAdES sinadura, eta daturik ere ez zure Macetik kanpo.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -49,6 +49,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -87,7 +88,8 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
@@ -103,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/#webpage",
       "url": "https://macdnie.com/eu/",
-      "name": "DNIe Mac-erako — Irakurri, identifikatu eta sinatu zure DNIearekin Macen",
+      "name": "DNIe Mac-erako — Irakurri, identifikatu eta sinatu zure NAN elektronikoarekin",
       "isPartOf": {
         "@id": "https://macdnie.com/eu/#website"
       },
@@ -154,7 +156,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -191,6 +193,20 @@
         "Gidak PIN blokeatuentzat edo iraungitako ziurtagirientzat",
         "%100 gailuan bertan prozesatua, telemetriarik gabe",
         "Interfazea gaztelaniaz, katalanez, euskaraz eta galizieraz"
+      ],
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "url": "https://macdnie.com/assets/captura-firmar.webp",
+          "width": 1024,
+          "height": 888
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://macdnie.com/assets/captura-sedes.webp",
+          "width": 1136,
+          "height": 1720
+        }
       ],
       "sameAs": [
         "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098"
@@ -232,7 +248,7 @@
           "category": "one-time purchase"
         }
       ],
-      "datePublished": "2026-07-13",
+      "datePublished": "2026-07-25",
       "dateModified": "2026-08-28",
       "isAccessibleForFree": true
     },
@@ -246,7 +262,15 @@
           "name": "Aplikazio ofiziala al da?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ez. DNIe Mac-erako aplikazioa nexoapex-en produktu independentea da, eta ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendekoa, ez dute babesten eta ez daude harekin lotuta. Zure DNIea eta bere ziurtagiriak ofizialak dira —Poliziak ematen ditu—, eta sinadurek Europako PAdES, CAdES eta XAdES estandarrak jarraitzen dituzte; DNIe Mac-erako aplikazioa zure Macen horiek erabiltzeko tresna baino ez da."
+            "text": "Ez, eta pantaila guztietan diogu. DNIe Mac-erako aplikazioa nexoapex-en produktu independentea da. Ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendekoa, eta ez dute babesten. Zer esan nahi du horrek praktikan? Zure DNIea eta bere ziurtagiriak ofizialak dira benetan — Poliziak ematen ditu —, eta sortzen dituzun sinadurek Europako estandarrak jarraitzen dituzte (PAdES, CAdES, XAdES), AutoFirmak erabiltzen dituen berberak. DNIe Mac-erako aplikazioa horiek zure Macen erabiltzeko tresna da, PDF-irakurgailu bat «BOEkoa» ez den bezala, BOE irekitzeagatik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nola instalatzen da DNIea Mac batean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DNIea bera ez da instalatzen: haren ziurtagirien gakoak txipean daude eta ez dira inoiz txarteletik ateratzen. Instalatzen dena hura irakurtzen duen softwarea da, eta bi bide daude. Poliziaren bide ofiziala: libpkcs11-dnie PKCS#11 modulua, Intel eta Apple Silicon duten Macentzako paketeekin (2026ko irailaren 16an, 1.6.8 bertsioa). Moduluaren jarraibideek Firefoxen nola kargatu baino ez dute azaltzen, eta eskuz egin behar da: DNIea Firefoxen Mac batean gidan kontatzen dizugu. DNIe Mac-erako: konektatu USB kontaktu-irakurgailu bat, instalatu aplikazioa Mac App Storetik eta sartu txartela. Irakurtzea, sinatzea eta balidatzea doakoa da; Safarin, Chromen, Edgen eta Firefoxen identifikatzea DNIe Pro da. Urratsez urrats: nola instalatu DNIea Mac batean."
           }
         },
         {
@@ -254,7 +278,7 @@
           "name": "Nire PINa blokeatuta dago. Zer egin dezaket?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "3 saiakera huts egin ondoren DNIea blokeatu egiten da, eta ez dago PUKrik: PIN berri bat ezartzeko modu bakarra aurrez aurrekoa da, eta ez duzu aldez aurretiko hitzordurik behar. Joan Oficina de Expedición del DNIe batera (komisaldegia), erabili PAD bat (DNIeren Eguneratze Puntua) eta identifikatu zaitez zure hatz-markarekin. Ezin da Internet bidez ez eta telefonoz ere desblokeatu."
+            "text": "3 saiakera huts egin ondoren DNIea blokeatu egiten da, eta ez dago PUKrik: PIN berri bat ezartzeko modu bakarra aurrez aurrekoa da. Berri ona: ez duzu aldez aurretiko hitzordurik behar. Joan Oficina de Expedición del DNIe batera (komisaldegia) zure txartelarekin. Erabili PAD bat (DNIeren Eguneratze Puntua): autozerbitzuko kioskoak dira. Identifikatu zaitez zure hatz-markarekin eta ezarri PIN berria. Ezin da Internet bidez ez eta telefonoz ere desblokeatu. DNIe Mac-erako aplikazioak blokeoa detektatzen du eta gida bera erakusten dizu aplikazioaren barruan. Informazio ofiziala dnielectronico.es-en. Gida osoa: PIN blokeatua edo iraungita."
           }
         },
         {
@@ -262,7 +286,7 @@
           "name": "Nire ziurtagiriak iraungi dira. Txartelak ez du balio jada?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Txartelak balio du. DNIeren ziurtagiriak bi urtean behin iraungitzen dira, dokumentu fisikoa baino lehen. Iraungita egonda ere zure datuak irakurtzen jarraitu dezakezu, baina ezin duzu identifikatu ez sinatu. Berritzea doakoa da eta ez da hitzordurik behar, DNIeren Eguneratze Puntu (PAD) batean."
+            "text": "Txartelak balio du bai: DNIeren ziurtagiriak bi urtean behin iraungitzen dira, dokumentu fisikoa baino lehen. Iraungita egonda ere zure datuak irakurtzen jarraitu ahal izango duzu, baina ez dizu inongo egoitzak utziko identifikatzen ez sinatzen. Berritzea doakoa da eta ez da hitzordurik behar: edozein Oficina de Expedicióneko (komisaldegia) PADean (DNIeren Eguneratze Puntua), zure PINarekin eta zure hatz-markarekin, ziurtagiri berriak sortzen dira txartel berean. Ez dago Interneteko berritzerik. DNIe Mac-erako aplikazioak iraungitzearen berri ematen dizu txartela irakurtzean. Xehetasunak dnielectronico.es-en. Dokumentu fisikoa bera iraungi bada, eskatu hitzordua citapreviadnie.es-en. Gida osoa: PIN blokeatua edo iraungita."
           }
         },
         {
@@ -270,7 +294,7 @@
           "name": "Nire DNIearekin funtzionatzen al du? (1.0etik 4.0ra bitarteko belaunaldiak)",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bai. DNIe Mac-erako aplikazioak kontaktu-txartelen irakurgailu batekin funtzionatzen du (USB, CCID motakoa) eta belaunaldia automatikoki detektatzen du. DNIe 1.0 eta 2.0 «kontaktu hutsekoak» dira; DNIe 3.0 eta 4.0k NFC gehitzen dute, baina DNIe Mac-erako aplikazioarekin irakurgailuaren bidez erabiltzen dira, gainerakoek bezala."
+            "text": "DNIe Mac-erako aplikazioak kontaktu-txartelen irakurgailu batekin funtzionatzen du (USB, CCID motakoa) eta automatikoki detektatzen du zure DNIearen belaunaldia. DNIe 1.0 eta 2.0: «kontaktu hutseko» txartelak dira — ez dute NFCrik, beraz irakurgailua da haien bide bakarra. DNIe Mac-erako aplikazioak identifikatu eta jakinarazten dizu. DNIe 3.0 eta 4.0: kontaktuaz gain, NFC ere badute (adibidez, MiDNI aplikazio ofizialak mugikorrean erabiltzen duen kontakturik gabeko txipa). DNIe Mac-erako aplikazioarekin irakurgailuaren bidez erabiltzen dira, gainerakoek bezala."
           }
         },
         {
@@ -278,7 +302,7 @@
           "name": "Eta AutoFirma? Eta Firefox?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AutoFirma eskatzen duten egoitzek funtzionatzen jarraitzen dute: DNIe Mac-erako aplikazioa harekin elkarreragingarria da. Identifikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit), beraz zure DNIearen ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan agertzen da: Safarin, Chromen, Edgen eta baita Firefoxen ere, macOS-en sistemako bezero-ziurtagiriak lehenespenez irakurtzen baititu."
+            "text": "Egoitza batek AutoFirma eskatzen badu, AutoFirma behar duzu; DNIe Mac-erako aplikazioa duen Mac berean instala dezakezu. AutoFirmak bere kabuz irakurtzen du DNIea, bere Java kontrolatzaile propioa erabiliz: JMulticard, lehenespenez aktibatuta dagoena. Identifikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit): zure DNIearen ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan agertzen da, Safarin, Chromen, Edgen eta baita Firefoxen ere, hark macOS-en sistemako bezero-ziurtagiriak lehenespenez irakurtzen baititu. Nabigatzaileko identifikazio hori ordainpeko funtzioa da, DNIe Pro. Konparaketa osoa: AutoFirma Macen. Firefoxen bide ofiziala nahiago baduzu, aplikaziorik gabe: DNIea Firefoxen Mac batean."
           }
         },
         {
@@ -286,7 +310,7 @@
           "name": "Zer behar dut hasteko?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "macOS 13 edo berriagoa duen Mac bat (Intel edo Apple Silicon), USB kontaktu-txartelen irakurgailu bat, zure DNIea eta zure PINa. Besterik ez: ez Javarik, ez sistemaren konfiguraziorik, ez profilik."
+            "text": "macOS 13 edo berriagoa duen Mac bat, USB kontaktu-txartelen irakurgailu bat, zure DNIea eta zure PINa. Besterik ez: ez Javarik, ez sistemaren konfiguraziorik, ez profil arrarorik. Irakurgailua CCID estandarrarekin bateragarria den edozein izan daiteke: macOS-ek driverrik instalatu gabe ezagutzen ditu. Ziurtatu kontaktuzkoa dela —txiparentzako artekarekin—, ez soilik NFC, eta zure Macek USB-C atakak baino ez baditu, hobe duzu egokigailu zuzen batekin konektatzea, elikadurarik gabeko hub baten bidez baino. Zureak balio duen zalantza baduzu: zein DNIe irakurgailuk balio duen Mac batean."
           }
         },
         {
@@ -294,7 +318,7 @@
           "name": "Zer da doan eta zer ordaintzen da?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "DNIea irakurtzea, PAdES, CAdES eta XAdESen sinatzea eta sinatutako dokumentuak balidatzea doan da betiko: konturik gabe, iraungitzerik gabe eta proba-aldirik gabe. Ordaintzeko funtzio bakarra DNIe Pro da, DNIearekin Safari, Chrome, Edge eta Firefoxren barruan identifikatzeko aukera gehitzen duena; 9,99 € urtean balio du, 3 eguneko doako probarekin, edo 44,99 € ordainketa bakarrean betiko. Dena Apple-ren In-App Purchase bidez erosten da, eta erosketen eta harpidetzen egoera App Storeko ezarpenetatik kontsultatzen eta aldatzen da."
+            "text": "Zure DNIea irakurtzea, PAdES, CAdES eta XAdESen sinatzea eta sinatutako dokumentuak balidatzea doan da betiko: konturik gabe, iraungitzerik gabe eta iraungitzen den proba-aldirik gabe. Ordaintzeko funtzio bakarra DNIe Pro da, DNIearekin Safari, Chrome, Edge eta Firefoxren barruan identifikatzeko aukera gehitzen duena: 9,99 € urtean, 3 eguneko doako probarekin, edo 44,99 € behin bakarrik. Apple-ren In-App Purchase bidez erosten da; zure erosketen eta harpidetzen egoera edonoiz kontsulta eta alda dezakezu App Storeko ezarpenetatik."
           }
         }
       ]
@@ -348,7 +372,7 @@
       <div>
         <p class="eyebrow">macOS-erako · DNIe irakurgailu eta sinatzailea · <span class="unofficial">produktu ez-ofiziala</span></p>
         <h1>Zure DNIea Macen: irakurri, identifikatu eta sinatu.</h1>
-        <p class="lede">DNIe Mac-erako aplikazioak zure txartela irakurtzen du, egoitza elektronikoetan identifikatzen zaitu eta zure dokumentuak Europako formatu estandarretan sinatzen ditu. Zure hizkuntzan, zure nabigatzaile guztietan — eta daturik ere ez da zure Macetik irteten.</p>
+        <p class="lede">DNIe Mac-erako aplikazioak zure NAN elektronikoa irakurtzen du, egoitza elektronikoetan identifikatzen zaitu eta zure dokumentuak Europako formatu estandarretan sinatzen ditu. Zure hizkuntzan, zure nabigatzaile guztietan — eta daturik ere ez da zure Macetik irteten.</p>
         <div class="cta-row">
           <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">
             <span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span>
@@ -398,16 +422,20 @@
         </article>
         <article class="journey">
           <p class="verb">Identifikatu</p>
-          <h3>Egoitza guztiak, nabigatzaile guztiak</h3>
-          <p>Sartu zure DNIearekin Agencia Tributarian, Seguridad Socialen edo DGTn, Safari, Chrome, Edge eta Firefox nabigatzaileetatik: ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan agertzen da, macOS-en jatorrizko integrazioaren bidez (CryptoTokenKit). Eta AutoFirma eskatzen duten egoitzek funtzionatzen jarraitzen dute: DNIe Mac-erako aplikazioa bateragarria da.</p>
+          <h3>Zure DNIea Safarin, Chromen, Edgen eta Firefoxen</h3>
+          <p>DNIe Prorekin, zure DNIea erabiliz sartzen zara Agencia Tributarian, Seguridad Socialen edo DGTn, Safari, Chrome, Edge eta Firefox nabigatzaileetatik: ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan agertzen da. Poliziak Macerako duen software ofiziala, aldiz, Firefoxerako pentsatuta dago. Urratsez urrats: <a href="dnie-safari-chrome-mac.html">DNIea Safarin, Chromen eta Edgen Mac batean</a>.</p>
           <span class="spec">SAFARI · CHROME · EDGE · FIREFOX · AUTOFIRMA</span>
         </article>
         <article class="journey">
           <p class="verb">Sinatu</p>
           <h3>Sinatu PDFak zure DNIearekin, Adobe gabe</h3>
-          <p>Sinatu PDFak eta beste edozein fitxategi PAdES, CAdES edo XAdES formatuan, ziurtagiri-kate osoarekin, RFC-3161 denbora-zigiluarekin eta, nahi izanez gero, zure logotipoa duen sinadura ikusgai batekin, lehen orrian, azkenean edo orri guztietan. Zuzenean aplikazioan.</p>
+          <p>Sinatu PDFak eta beste edozein fitxategi PAdES, CAdES edo XAdES formatuan, ziurtagiri-kate osoarekin, RFC-3161 denbora-zigiluarekin eta, nahi izanez gero, zure logotipoa duen sinadura ikusgai batekin, lehen orrian, azkenean edo orri guztietan. Zuzenean aplikazioan. Urratsez urrats, eta zergatik Aurrebistaren sinadura ez den sinadura elektronikoa: <a href="pdf-sinatu-dnie-mac.html">nola sinatu PDF bat DNIearekin Mac batean</a>.</p>
           <span class="spec">PAdES · CAdES · XAdES · RFC-3161</span>
         </article>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="../assets/captura-firmar.webp" width="1024" height="888" loading="lazy" decoding="async" alt="DNIe Mac-erako aplikazioa macOS-en: sinadura-aukerak, PDFko sinadura ikusgaiarekin eta denbora-zigiluarekin"><figcaption>Sinatu: sinadura ikusgaia eta denbora-zigilua</figcaption></figure>
+        <figure class="shot"><img src="../assets/captura-sedes.webp" width="1136" height="1720" loading="lazy" decoding="async" alt="DNIe Mac-erako aplikazioa: zure nabigatzailean irekitzen diren egoitza elektronikoen zerrenda, hala nola Agencia Tributaria, Seguridad Social edo DGT"><figcaption>Egoitza elektronikoak, klik batera</figcaption></figure>
       </div>
     </section>
 
@@ -483,7 +511,7 @@
           <p>Funtzio bera ordainketa bakar batekin: DNIe&nbsp;Pro betiko desblokeatuta geratzen da zure Apple konturako. Berritzerik gabe.</p>
         </div>
       </div>
-      <p class="plans-foot">Irakurtzea, sinatzea eta balidatzea doan izaten jarraituko dute DNIe&nbsp;Pro inoiz erosten ez baduzu ere: funtzio horien gainean ez dago iraungitzen den proba-alditik. Urteko harpidetzak 3&nbsp;eguneko doako proba dakar eta automatikoki berritzen da, aldia amaitu baino gutxienez 24&nbsp;ordu lehenago uzten ez baduzu; App&nbsp;Storeko ezarpenetatik kudeatzen da. «Erosketak leheneratu» aukera beti dago erabilgarri aplikazioan. Baldintzak <a href="erabilera-baldintzak.html">erabilera-baldintzetan</a>.</p>
+      <p class="plans-foot">Irakurtzea, sinatzea eta balidatzea doan izaten jarraituko dute DNIe&nbsp;Pro inoiz erosten ez baduzu ere: funtzio horien gainean ez dago iraungitzen den proba-alditik. Urteko harpidetzak 3&nbsp;eguneko doako proba dakar eta automatikoki berritzen da, aldia amaitu baino gutxienez 24&nbsp;ordu lehenago uzten ez baduzu; App&nbsp;Storeko ezarpenetatik kudeatzen da. «Berreskuratu erosketak» aukera beti dago erabilgarri aplikazioan. Baldintzak <a href="erabilera-baldintzak.html">erabilera-baldintzetan</a>.</p>
     </section>
 
     <!-- ── FAQ ── -->
@@ -501,13 +529,25 @@
         </details>
 
         <details>
+          <summary>Nola instalatzen da DNIea Mac batean?</summary>
+          <div class="answer">
+            <p>DNIea bera ez da instalatzen: haren ziurtagirien gakoak txipean daude eta ez dira inoiz txarteletik ateratzen. Instalatzen dena hura irakurtzen duen softwarea da, eta bi bide daude.</p>
+            <ul>
+              <li>Poliziaren bide ofiziala: libpkcs11-dnie PKCS#11 modulua, Intel eta Apple Silicon duten Macentzako paketeekin (2026ko irailaren 16an, 1.6.8 bertsioa). Moduluaren jarraibideek Firefoxen nola kargatu baino ez dute azaltzen, eta eskuz egin behar da: <a href="dnie-firefox-mac.html">DNIea Firefoxen Mac batean</a> gidan kontatzen dizugu.</li>
+              <li>DNIe Mac-erako: konektatu <a href="dnie-irakurgailua-mac.html">USB kontaktu-irakurgailu bat</a>, instalatu aplikazioa Mac App Storetik eta sartu txartela. Irakurtzea, sinatzea eta balidatzea doakoa da; Safarin, Chromen, Edgen eta Firefoxen identifikatzea DNIe Pro da.</li>
+            </ul>
+            <p>Urratsez urrats: <a href="dnie-instalatu-mac.html">nola instalatu DNIea Mac batean</a>.</p>
+          </div>
+        </details>
+
+        <details>
           <summary>Nire PINa blokeatuta dago. Zer egin dezaket?</summary>
           <div class="answer">
             <p>3 saiakera huts egin ondoren DNIea blokeatu egiten da, eta ez dago PUKrik: PIN berri bat ezartzeko modu bakarra aurrez aurrekoa da. Berri ona: ez duzu aldez aurretiko hitzordurik behar.</p>
             <ol>
               <li>Joan Oficina de Expedición del DNIe batera (komisaldegia) zure txartelarekin.</li>
               <li>Erabili PAD bat (DNIeren Eguneratze Puntua): autozerbitzuko kioskoak dira.</li>
-              <li>Identifikatu zaitez zure hatz-markarekin eta ezarri PIN berria. Doan.</li>
+              <li>Identifikatu zaitez zure hatz-markarekin eta ezarri PIN berria.</li>
             </ol>
             <p>Ezin da Internet bidez ez eta telefonoz ere desblokeatu. DNIe Mac-erako aplikazioak blokeoa detektatzen du eta gida bera erakusten dizu aplikazioaren barruan. Informazio ofiziala <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>-en. Gida osoa: <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a>.</p>
           </div>
@@ -517,7 +557,7 @@
           <summary>Nire ziurtagiriak iraungi dira. Txartelak ez du balio jada?</summary>
           <div class="answer">
             <p>Txartelak balio du bai: DNIeren ziurtagiriak bi urtean behin iraungitzen dira, dokumentu fisikoa baino lehen. Iraungita egonda ere zure datuak irakurtzen jarraitu ahal izango duzu, baina ez dizu inongo egoitzak utziko identifikatzen ez sinatzen.</p>
-            <p>Berritzea doakoa da eta ez da hitzordurik behar: edozein Oficina de Expedicióneko (komisaldegia) PADean (DNIeren Eguneratze Puntua), zure hatz-markarekin, ziurtagiri berriak sortzen dira txartel berean. Ez dago Interneteko berritzerik. DNIe Mac-erako aplikazioak iraungitzearen berri ematen dizu txartela irakurtzean. Xehetasunak <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>-en. Dokumentu fisikoa bera iraungi bada, eskatu hitzordua <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a>-en. Gida osoa: <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a>.</p>
+            <p>Berritzea doakoa da eta ez da hitzordurik behar: edozein Oficina de Expedicióneko (komisaldegia) PADean (DNIeren Eguneratze Puntua), zure PINarekin eta zure hatz-markarekin, ziurtagiri berriak sortzen dira txartel berean. Ez dago Interneteko berritzerik. DNIe Mac-erako aplikazioak iraungitzearen berri ematen dizu txartela irakurtzean. Xehetasunak <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>-en. Dokumentu fisikoa bera iraungi bada, eskatu hitzordua <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a>-en. Gida osoa: <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a>.</p>
           </div>
         </details>
 
@@ -535,16 +575,16 @@
         <details>
           <summary>Eta AutoFirma? Eta Firefox?</summary>
           <div class="answer">
-            <p><a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> eskatzen duten egoitzek funtzionatzen jarraitzen dute: DNIe Mac-erako aplikazioa harekin elkarreragingarria da, ez du behartuta ordezkatzen.</p>
-            <p>Identifikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit): zure DNIearen ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan agertzen da, Safarin, Chromen, Edgen eta baita Firefoxen ere, macOS-en sistemako bezero-ziurtagiriak lehenespenez irakurtzen baititu. Konparaketa osoa: <a href="autofirma-mac.html">AutoFirma Macen</a>.</p>
+            <p>Egoitza batek <a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> eskatzen badu, AutoFirma behar duzu; DNIe Mac-erako aplikazioa duen Mac berean instala dezakezu. AutoFirmak bere kabuz irakurtzen du DNIea, bere Java kontrolatzaile propioa erabiliz: JMulticard, lehenespenez aktibatuta dagoena.</p>
+            <p>Identifikazioak macOS-en jatorrizko integrazioa erabiltzen du (CryptoTokenKit): zure DNIearen ziurtagiria nabigatzailearen elkarrizketa-koadroan bertan agertzen da, Safarin, Chromen, Edgen eta baita Firefoxen ere, hark macOS-en sistemako bezero-ziurtagiriak lehenespenez irakurtzen baititu. Nabigatzaileko identifikazio hori ordainpeko funtzioa da, DNIe Pro. Konparaketa osoa: <a href="autofirma-mac.html">AutoFirma Macen</a>. Firefoxen bide ofiziala nahiago baduzu, aplikaziorik gabe: <a href="dnie-firefox-mac.html">DNIea Firefoxen Mac batean</a>.</p>
           </div>
         </details>
 
         <details>
           <summary>Zer behar dut hasteko?</summary>
           <div class="answer">
-            <p>macOS 13 edo berriagoa duen Mac bat (Intel edo Apple Silicon), USB kontaktu-txartelen irakurgailu bat, zure DNIea eta zure PINa. Besterik ez: ez Javarik, ez sistemaren konfigurazio arrarorik, ez profilik.</p>
-            <p>Irakurgailua <a href="glosarioa.html#ccid">CCID</a> estandarrarekin bateragarria den edozein izan daiteke: macOS-ek driverrik instalatu gabe ezagutzen ditu. Ziurtatu <strong>kontaktukoa</strong> dela —txiparentzako artekarekin—, ez soilik NFC, eta zure Macek USB-C atakak baino ez baditu, konektatu egokigailu zuzen batekin, elikadurarik gabeko hub baten bidez baino.</p>
+            <p>macOS 13 edo berriagoa duen Mac bat, USB kontaktu-txartelen irakurgailu bat, zure DNIea eta zure PINa. Besterik ez: ez Javarik, ez sistemaren konfiguraziorik, ez profil arrarorik.</p>
+            <p>Irakurgailua <a href="glosarioa.html#ccid">CCID</a> estandarrarekin bateragarria den edozein izan daiteke: macOS-ek driverrik instalatu gabe ezagutzen ditu. Ziurtatu <strong>kontaktuzkoa</strong> dela —txiparentzako artekarekin—, ez soilik NFC, eta zure Macek USB-C atakak baino ez baditu, hobe duzu egokigailu zuzen batekin konektatzea, elikadurarik gabeko hub baten bidez baino. Zureak balio duen zalantza baduzu: <a href="dnie-irakurgailua-mac.html">zein DNIe irakurgailuk balio duen Mac batean</a>.</p>
           </div>
         </details>
 
@@ -591,11 +631,13 @@
         <li><a href="nor-gara.html">Nor gara</a></li>
         <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
         <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
         <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
         <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
         <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
         <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
         <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
         <li><a href="glosarioa.html">Glosarioa</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>

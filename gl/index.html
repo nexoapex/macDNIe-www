@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe para Mac — Le, identifícate e asina co teu DNIe no Mac</title>
+  <title>DNIe para Mac — Identifícate e asina co teu DNI electrónico</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Lector e asinador non oficial do DNIe para Mac: identifícate nas sedes electrónicas e asina PAdES/CAdES/XAdES. Compatible con AutoFirma, sen telemetría.">
+  <meta name="description" content="Lector e asinador non oficial do DNI electrónico (DNIe) para Mac: identifícate nas sedes e asina PAdES/CAdES/XAdES. Compatible con AutoFirma, sen telemetría.">
   <link rel="canonical" href="https://macdnie.com/gl/">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/gl/">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="DNIe para Mac — Le, identifícate e asina co teu DNIe no Mac">
+  <meta property="og:title" content="DNIe para Mac — Le, identifícate e asina co teu DNI electrónico">
   <meta property="og:description" content="Lector e asinador non oficial do DNIe para macOS. Todos os navegadores, sinatura PAdES/CAdES/XAdES con selo de tempo, e nin un dato fóra do teu Mac.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -49,6 +49,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -87,7 +88,8 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
@@ -103,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/gl/#webpage",
       "url": "https://macdnie.com/gl/",
-      "name": "DNIe para Mac — Le, identifícate e asina co teu DNIe no Mac",
+      "name": "DNIe para Mac — Le, identifícate e asina co teu DNI electrónico",
       "isPartOf": {
         "@id": "https://macdnie.com/gl/#website"
       },
@@ -154,7 +156,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -191,6 +193,20 @@
         "Guías para PIN bloqueado ou certificados caducados",
         "Procesamento 100% no dispositivo, sen telemetría",
         "Interface en castelán, catalán, éuscaro e galego"
+      ],
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "url": "https://macdnie.com/assets/captura-firmar.webp",
+          "width": 1024,
+          "height": 888
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://macdnie.com/assets/captura-sedes.webp",
+          "width": 1136,
+          "height": 1720
+        }
       ],
       "sameAs": [
         "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098"
@@ -232,7 +248,7 @@
           "category": "one-time purchase"
         }
       ],
-      "datePublished": "2026-07-13",
+      "datePublished": "2026-07-25",
       "dateModified": "2026-08-28",
       "isAccessibleForFree": true
     },
@@ -246,7 +262,15 @@
           "name": "É unha aplicación oficial?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Non. DNIe para Mac é un produto independente de nexoapex, non afiliado nin respaldado pola Dirección General de la Policía, o Ministerio del Interior nin o Gobierno de España. O teu DNIe e os seus certificados si son oficiais —emíteos a Policía— e as sinaturas seguen os estándares europeos PAdES, CAdES e XAdES; DNIe para Mac é só a ferramenta coa que os usas no teu Mac."
+            "text": "Non, e dicímolo en cada pantalla. DNIe para Mac é un produto independente de nexoapex. Non está afiliado nin respaldado pola Dirección General de la Policía, o Ministerio del Interior nin o Gobierno de España. Que significa na práctica? O teu DNIe e os seus certificados si son oficiais — emíteos a Policía —, e as sinaturas que produces seguen os estándares europeos (PAdES, CAdES, XAdES), os mesmos que usa AutoFirma. DNIe para Mac é a ferramenta coa que os usas no teu Mac, igual que un lector de PDF non é «do BOE» por abrilo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como se instala o DNIe nun Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O DNIe en si non se instala: as claves dos seus certificados están no chip e nunca saen da tarxeta. O que se instala é o software que o le, e hai dúas vías. A oficial da Policía: o módulo PKCS#11 libpkcs11-dnie, con paquetes para Mac con Intel e con Apple Silicon (a 16 de setembro de 2026, a versión 1.6.8). As súas instrucións só explican como cargalo en Firefox, e hai que facelo a man: contámoscho na guía do DNIe en Firefox nun Mac. DNIe para Mac: conecta un lector USB de contacto, instala a app desde a Mac App Store e insire a tarxeta. Ler, asinar e validar é gratis; identificarte en Safari, Chrome, Edge e Firefox é DNIe Pro. Paso a paso: como instalar o DNIe nun Mac."
           }
         },
         {
@@ -254,7 +278,7 @@
           "name": "O meu PIN está bloqueado. Que fago?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tras 3 intentos fallidos o DNIe bloquéase e non existe PUK: a única forma de establecer un PIN novo é presencial, e non precisas cita previa. Acude a unha Oficina de Expedición del DNIe (comisaría), usa un Punto de Actualización do DNIe (PAD) e identifícate coa túa pegada dactilar. Non se pode desbloquear por Internet nin por teléfono."
+            "text": "Tras 3 intentos fallidos o DNIe bloquéase, e non existe PUK: a única forma de establecer un PIN novo é presencial. A boa noticia: non precisas cita previa. Acode a unha Oficina de Expedición do DNIe (comisaría) coa túa tarxeta. Usa un Punto de Actualización do DNIe (PAD): son quioscos de autoservizo. Identifícate coa túa pegada dactilar e establece o PIN novo. Non se pode desbloquear por Internet nin por teléfono. DNIe para Mac detecta o bloqueo e amósache esta mesma guía dentro da app. Información oficial en dnielectronico.es. Guía completa: PIN bloqueado ou caducado."
           }
         },
         {
@@ -262,15 +286,15 @@
           "name": "Os meus certificados caducaron. A tarxeta xa non serve?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A tarxeta si que serve. Os certificados do DNIe caducan cada dous anos, antes que o documento físico. Con eles caducados podes seguir lendo os teus datos, pero non identificarte nin asinar. Renovalos é gratis e sen cita nun Punto de Actualización do DNIe (PAD); non existe renovación por Internet."
+            "text": "A tarxeta si que serve: os certificados do DNIe caducan cada dous anos, antes que o documento físico. Con eles caducados podes seguir lendo os teus datos, pero ningunha sede che deixará identificarte nin asinar. Renovalos é gratis e sen cita: nun Punto de Actualización do DNIe (PAD) de calquera Oficina de Expedición do DNIe (comisaría), co teu PIN e coa túa pegada dactilar, xéranse certificados novos na mesma tarxeta. Non existe renovación por Internet. DNIe para Mac avísate da caducidade ao ler a tarxeta. Detalles en dnielectronico.es. Se o documento físico é o que venceu, pide cita en citapreviadnie.es. Guía completa: PIN bloqueado ou caducado."
           }
         },
         {
           "@type": "Question",
-          "name": "Funciona co meu DNIe? (xeracións 1.0 á 4.0)",
+          "name": "Funciona co meu DNIe? (xeracións 1.0 a 4.0)",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Si. DNIe para Mac funciona cun lector de tarxetas de contacto (USB, tipo CCID) e detecta a xeración automaticamente. Os DNIe 1.0 e 2.0 son «só de contacto»; os DNIe 3.0 e 4.0 engaden NFC, pero con DNIe para Mac úsanse polo lector igual que as demais."
+            "text": "DNIe para Mac funciona cun lector de tarxetas de contacto (USB, tipo CCID) e detecta automaticamente a xeración do teu DNIe. DNIe 1.0 e 2.0: son tarxetas «só de contacto» — non teñen NFC, así que o lector é a súa única vía. DNIe para Mac identifícaas e indícacho. DNIe 3.0 e 4.0: ademais do contacto incorporan NFC (o chip sen contacto que usa, por exemplo, a app oficial MiDNI no móbil). Con DNIe para Mac úsanse polo lector, igual que as demais."
           }
         },
         {
@@ -278,7 +302,7 @@
           "name": "E AutoFirma? E Firefox?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "As sedes que esixen AutoFirma seguen funcionando: DNIe para Mac é interoperable con ela. A identificación usa a integración nativa de macOS (CryptoTokenKit), así que o certificado do teu DNIe aparece no propio diálogo do navegador: en Safari, Chrome, Edge e tamén en Firefox, que en macOS le de serie os certificados de cliente do sistema."
+            "text": "Se a sede pide AutoFirma, necesítala; pode estar instalada no mesmo Mac que DNIe para Mac. AutoFirma le o DNIe pola súa conta, co seu propio controlador Java, JMulticard, activado de serie. A identificación vai pola integración nativa de macOS (CryptoTokenKit): o certificado do teu DNIe aparece no propio diálogo do navegador, en Safari, Chrome, Edge e tamén en Firefox, que en macOS le de serie os certificados de cliente do sistema. Esa identificación no navegador é a función de pagamento, DNIe Pro. Comparativa completa: AutoFirma en Mac. Se prefires a vía oficial en Firefox, sen a app: o DNIe en Firefox nun Mac."
           }
         },
         {
@@ -286,7 +310,7 @@
           "name": "Que necesito para comezar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un Mac con macOS 13 ou posterior (Intel ou Apple Silicon), un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN. Nada máis: nin Java, nin configuracións de sistema, nin perfís."
+            "text": "Un Mac con macOS 13 ou posterior, un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN. Nada máis: nin Java, nin configuracións de sistema, nin perfís raros. O lector pode ser calquera compatible co estándar CCID: macOS recoñéceos sen instalar drivers. Asegúrate de que sexa de contacto —con rañura para o chip—, non só NFC, e se o teu Mac só ten portos USB-C conéctao cun adaptador directo antes que a través dun hub sen alimentación propia. Se dubidas do teu: que lector de DNIe serve nun Mac."
           }
         },
         {
@@ -294,7 +318,7 @@
           "name": "Que é gratis e que se paga?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ler o DNIe, asinar en PAdES, CAdES e XAdES e validar documentos asinados é gratis para sempre: sen conta, sen caducidade e sen período de proba. A única función de pagamento é DNIe Pro, que engade a identificación co DNIe dentro de Safari, Chrome, Edge e Firefox; custa 9,99 € ao ano con 3 días de proba gratuíta, ou 44,99 € nun pagamento único de por vida. Todo se compra mediante In-App Purchase de Apple e o estado das compras e subscricións consúltase e cámbiase desde os axustes da App Store."
+            "text": "Ler o teu DNIe, asinar en PAdES, CAdES e XAdES e validar documentos asinados é gratis para sempre: sen conta, sen caducidade e sen ningún período de proba que expire. A única función de pagamento é DNIe Pro, que engade a identificación co DNIe dentro de Safari, Chrome, Edge e Firefox: 9,99 € ao ano con 3 días de proba gratuíta, ou 44,99 € unha soa vez. Cómprase mediante In-App Purchase de Apple; o estado das túas compras e subscricións podes consultalo e cambialo en calquera momento desde os axustes da App Store."
           }
         }
       ]
@@ -348,7 +372,7 @@
       <div>
         <p class="eyebrow">Para macOS · lector e asinador do DNIe · <span class="unofficial">produto non oficial</span></p>
         <h1>O teu DNIe no Mac: le, identifícate e asina.</h1>
-        <p class="lede">DNIe para Mac le a túa tarxeta, identifícate nas sedes electrónicas e asina os teus documentos nos formatos europeos estándar. No teu idioma, en todos os teus navegadores — e sen que un só dato saia do teu Mac.</p>
+        <p class="lede">DNIe para Mac le o teu DNI electrónico, identifícate nas sedes electrónicas e asina os teus documentos nos formatos europeos estándar. No teu idioma, en todos os teus navegadores — e sen que un só dato saia do teu Mac.</p>
         <div class="cta-row">
           <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">
             <span class="two-line"><small>Descárgao no</small> Mac App Store</span>
@@ -398,16 +422,20 @@
         </article>
         <article class="journey">
           <p class="verb">Identifícate</p>
-          <h3>Todas as sedes, todos os navegadores</h3>
-          <p>Entra co teu DNIe na Agencia Tributaria, a Seguridad Social ou a DGT desde Safari, Chrome, Edge e Firefox: o certificado aparece no propio diálogo do navegador, pola integración nativa de macOS (CryptoTokenKit). E as sedes que piden AutoFirma seguen funcionando: DNIe para Mac é compatible.</p>
+          <h3>O teu DNIe en Safari, Chrome, Edge e Firefox</h3>
+          <p>Con DNIe Pro entras co teu DNIe na Agencia Tributaria, a Seguridad Social ou a DGT desde Safari, Chrome, Edge e Firefox: o certificado aparece no propio diálogo do navegador. O software oficial da Policía para Mac, en cambio, está pensado para Firefox. Paso a paso: <a href="dnie-safari-chrome-mac.html">o DNIe en Safari, Chrome e Edge nun Mac</a>.</p>
           <span class="spec">SAFARI · CHROME · EDGE · FIREFOX · AUTOFIRMA</span>
         </article>
         <article class="journey">
           <p class="verb">Asina</p>
           <h3>Asina PDF co teu DNIe, sen Adobe</h3>
-          <p>Asina PDF e calquera arquivo en PAdES, CAdES ou XAdES coa cadea de certificados completa, selo de tempo RFC-3161 e, se queres, unha sinatura visible co teu logotipo na primeira, na última ou en todas as páxinas. Directamente na app.</p>
+          <p>Asina PDF e calquera arquivo en PAdES, CAdES ou XAdES coa cadea de certificados completa, selo de tempo RFC-3161 e, se queres, unha sinatura visible co teu logotipo na primeira, na última ou en todas as páxinas. Directamente na app. Paso a paso, e por que a sinatura de Vista Previa non é unha sinatura electrónica: <a href="asinar-pdf-dnie-mac.html">como asinar un PDF co DNIe nun Mac</a>.</p>
           <span class="spec">PAdES · CAdES · XAdES · RFC-3161</span>
         </article>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="../assets/captura-firmar.webp" width="1024" height="888" loading="lazy" decoding="async" alt="DNIe para Mac en macOS: opcións de sinatura con sinatura visible no PDF e selo de tempo"><figcaption>Asinar: sinatura visible e selo de tempo</figcaption></figure>
+        <figure class="shot"><img src="../assets/captura-sedes.webp" width="1136" height="1720" loading="lazy" decoding="async" alt="DNIe para Mac: lista de sedes electrónicas que se abren no teu navegador, como a Agencia Tributaria, a Seguridad Social ou a DGT"><figcaption>Sedes electrónicas, a un clic</figcaption></figure>
       </div>
     </section>
 
@@ -436,7 +464,7 @@
         </div>
       </dl>
 
-      <p class="section-intro spaced">E cando algo se torce, tamén: se o teu PIN está bloqueado ou os teus certificados caducaron, DNIe para Mac non se limita a un erro críptico — díseche exactamente <a href="#faq">que facer e onde</a>.</p>
+      <p class="section-intro spaced">E cando algo se torce, tamén: se o teu PIN está bloqueado ou os teus certificados caducaron, DNIe para Mac non se limita a un erro críptico — diche exactamente <a href="#faq">que facer e onde</a>.</p>
     </section>
 
     <!-- ── languages ── -->
@@ -501,13 +529,25 @@
         </details>
 
         <details>
+          <summary>Como se instala o DNIe nun Mac?</summary>
+          <div class="answer">
+            <p>O DNIe en si non se instala: as claves dos seus certificados están no chip e nunca saen da tarxeta. O que se instala é o software que o le, e hai dúas vías.</p>
+            <ul>
+              <li>A oficial da Policía: o módulo PKCS#11 libpkcs11-dnie, con paquetes para Mac con Intel e con Apple Silicon (a 16 de setembro de 2026, a versión 1.6.8). As súas instrucións só explican como cargalo en Firefox, e hai que facelo a man: contámoscho na guía do <a href="dnie-firefox-mac.html">DNIe en Firefox nun Mac</a>.</li>
+              <li>DNIe para Mac: conecta un <a href="lector-dnie-mac.html">lector USB de contacto</a>, instala a app desde a Mac App Store e insire a tarxeta. Ler, asinar e validar é gratis; identificarte en Safari, Chrome, Edge e Firefox é DNIe Pro.</li>
+            </ul>
+            <p>Paso a paso: <a href="instalar-dnie-mac.html">como instalar o DNIe nun Mac</a>.</p>
+          </div>
+        </details>
+
+        <details>
           <summary>O meu PIN está bloqueado. Que fago?</summary>
           <div class="answer">
             <p>Tras 3 intentos fallidos o DNIe bloquéase, e non existe PUK: a única forma de establecer un PIN novo é presencial. A boa noticia: non precisas cita previa.</p>
             <ol>
-              <li>Acude a unha Oficina de Expedición del DNIe (comisaría) coa túa tarxeta.</li>
+              <li>Acode a unha Oficina de Expedición do DNIe (comisaría) coa túa tarxeta.</li>
               <li>Usa un Punto de Actualización do DNIe (PAD): son quioscos de autoservizo.</li>
-              <li>Identifícate coa túa pegada dactilar e establece o PIN novo. Gratis.</li>
+              <li>Identifícate coa túa pegada dactilar e establece o PIN novo.</li>
             </ol>
             <p>Non se pode desbloquear por Internet nin por teléfono. DNIe para Mac detecta o bloqueo e amósache esta mesma guía dentro da app. Información oficial en <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>. Guía completa: <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
           </div>
@@ -517,12 +557,12 @@
           <summary>Os meus certificados caducaron. A tarxeta xa non serve?</summary>
           <div class="answer">
             <p>A tarxeta si que serve: os certificados do DNIe caducan cada dous anos, antes que o documento físico. Con eles caducados podes seguir lendo os teus datos, pero ningunha sede che deixará identificarte nin asinar.</p>
-            <p>Renovalos é gratis e sen cita: nun Punto de Actualización do DNIe (PAD) de calquera Oficina de Expedición del DNIe (comisaría), coa túa pegada dactilar, xéranse certificados novos na mesma tarxeta. Non existe renovación por Internet. DNIe para Mac avísate da caducidade ao ler a tarxeta. Detalles en <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>. Se o documento físico é o que venceu, pide cita en <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a>. Guía completa: <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
+            <p>Renovalos é gratis e sen cita: nun Punto de Actualización do DNIe (PAD) de calquera Oficina de Expedición do DNIe (comisaría), co teu PIN e coa túa pegada dactilar, xéranse certificados novos na mesma tarxeta. Non existe renovación por Internet. DNIe para Mac avísate da caducidade ao ler a tarxeta. Detalles en <a href="https://www.dnielectronico.es/PortalDNIe/" rel="noopener">dnielectronico.es</a>. Se o documento físico é o que venceu, pide cita en <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a>. Guía completa: <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
           </div>
         </details>
 
         <details>
-          <summary>Funciona co meu DNIe? (xeracións 1.0 á 4.0)</summary>
+          <summary>Funciona co meu DNIe? (xeracións 1.0 a 4.0)</summary>
           <div class="answer">
             <p>DNIe para Mac funciona cun lector de tarxetas de contacto (USB, tipo CCID) e detecta automaticamente a xeración do teu DNIe.</p>
             <ul>
@@ -535,16 +575,16 @@
         <details>
           <summary>E AutoFirma? E Firefox?</summary>
           <div class="answer">
-            <p>As sedes que esixen <a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> seguen funcionando: DNIe para Mac é interoperable con ela, non a substitúe á forza.</p>
-            <p>A identificación vai pola integración nativa de macOS (CryptoTokenKit): o certificado do teu DNIe aparece no propio diálogo do navegador, en Safari, Chrome, Edge e tamén en Firefox, que en macOS le de serie os certificados de cliente do sistema. Comparativa completa: <a href="autofirma-mac.html">AutoFirma en Mac</a>.</p>
+            <p>Se a sede pide <a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a>, necesítala; pode estar instalada no mesmo Mac que DNIe para Mac. AutoFirma le o DNIe pola súa conta, co seu propio controlador Java, JMulticard, activado de serie.</p>
+            <p>A identificación vai pola integración nativa de macOS (CryptoTokenKit): o certificado do teu DNIe aparece no propio diálogo do navegador, en Safari, Chrome, Edge e tamén en Firefox, que en macOS le de serie os certificados de cliente do sistema. Esa identificación no navegador é a función de pagamento, DNIe Pro. Comparativa completa: <a href="autofirma-mac.html">AutoFirma en Mac</a>. Se prefires a vía oficial en Firefox, sen a app: <a href="dnie-firefox-mac.html">o DNIe en Firefox nun Mac</a>.</p>
           </div>
         </details>
 
         <details>
           <summary>Que necesito para comezar?</summary>
           <div class="answer">
-            <p>Un Mac con macOS 13 ou posterior (Intel ou Apple Silicon), un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN. Nada máis: nin Java, nin configuracións de sistema, nin perfís raros.</p>
-            <p>O lector pode ser calquera compatible co estándar <a href="glosario.html#ccid">CCID</a>: macOS recoñéceos sen instalar drivers. Asegúrate de que sexa <strong>de contacto</strong> —con rañura para o chip—, non só NFC, e se o teu Mac só ten portos USB-C conéctao cun adaptador directo antes que a través dun hub sen alimentación propia.</p>
+            <p>Un Mac con macOS 13 ou posterior, un lector de tarxetas USB de contacto, o teu DNIe e o teu PIN. Nada máis: nin Java, nin configuracións de sistema, nin perfís raros.</p>
+            <p>O lector pode ser calquera compatible co estándar <a href="glosario.html#ccid">CCID</a>: macOS recoñéceos sen instalar drivers. Asegúrate de que sexa <strong>de contacto</strong> —con rañura para o chip—, non só NFC, e se o teu Mac só ten portos USB-C conéctao cun adaptador directo antes que a través dun hub sen alimentación propia. Se dubidas do teu: <a href="lector-dnie-mac.html">que lector de DNIe serve nun Mac</a>.</p>
           </div>
         </details>
 
@@ -591,11 +631,13 @@
         <li><a href="quen-somos.html">Quen somos</a></li>
         <li><a href="privacidade.html">Política de privacidade</a></li>
         <li><a href="condicions.html">Condicións de uso</a></li>
+        <li><a href="instalar-dnie-mac.html">Instalar o DNIe en Mac</a></li>
         <li><a href="pin-bloqueado.html">PIN bloqueado ou caducado</a></li>
         <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
         <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
         <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF</a></li>
         <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a></li>
         <li><a href="glosario.html">Glosario</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Canle de Telegram</a></li>

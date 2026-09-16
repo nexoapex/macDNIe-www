@@ -269,6 +269,28 @@ a { color: inherit; }
   .journey:first-child { border-top: 0; padding-top: 0; }
   .journey:last-child { padding-bottom: 0; }
 }
+/* Real app captures under the journeys, cropped to the dialog. Column widths
+   follow each image's aspect ratio (1024/888 : 1136/1720), so both render at
+   the same height side by side; below 720px they stack, the tall one capped. */
+.shots {
+  display: grid; grid-template-columns: 1153fr 660fr; gap: clamp(14px, 2.4vw, 26px);
+  align-items: start; margin-top: 52px;
+}
+.shot { margin: 0; min-width: 0; }
+.shot img {
+  display: block; width: 100%; max-width: 100%; height: auto;
+  border: 1px solid var(--line); border-radius: clamp(12px, 2.2vw, 18px);
+  background: var(--sink);
+}
+.shot figcaption {
+  margin-top: 12px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--ink-faint);
+}
+@media (max-width: 720px) {
+  .shots { grid-template-columns: 1fr; }
+  .shot:last-child img { max-width: 320px; }
+}
 
 /* ── privacy pledge ── */
 .pledges {

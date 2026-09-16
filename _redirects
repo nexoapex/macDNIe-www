@@ -12,34 +12,60 @@
 
 # The host previously served (and internally linked to) an extensionless twin
 # of every page; netlify.toml now turns that off. Consolidate any that were
-# already discovered onto the canonical .html URL.
+# already discovered onto the canonical .html URL. Every non-index page gets a
+# line, kept sorted; scripts/audit.py fails if a page is missing one.
 /autofirma-mac                      /autofirma-mac.html   301!
 /ca/autofirma-mac                   /ca/autofirma-mac.html   301!
 /ca/condicions                      /ca/condicions.html   301!
+/ca/dnie-firefox-mac                /ca/dnie-firefox-mac.html   301!
+/ca/dnie-safari-chrome-mac          /ca/dnie-safari-chrome-mac.html   301!
 /ca/glossari                        /ca/glossari.html   301!
+/ca/installar-dnie-mac              /ca/installar-dnie-mac.html   301!
+/ca/lector-dnie-mac                 /ca/lector-dnie-mac.html   301!
 /ca/pin-bloquejat                   /ca/pin-bloquejat.html   301!
 /ca/privadesa                       /ca/privadesa.html   301!
 /ca/qui-som                         /ca/qui-som.html   301!
+/ca/signar-pdf-dnie-mac             /ca/signar-pdf-dnie-mac.html   301!
 /condiciones                        /condiciones.html   301!
+/dnie-firefox-mac                   /dnie-firefox-mac.html   301!
+/dnie-safari-chrome-mac             /dnie-safari-chrome-mac.html   301!
 /en/about                           /en/about.html   301!
 /en/autofirma-mac                   /en/autofirma-mac.html   301!
+/en/dnie-card-reader-mac            /en/dnie-card-reader-mac.html   301!
+/en/dnie-firefox-mac                /en/dnie-firefox-mac.html   301!
 /en/dnie-glossary                   /en/dnie-glossary.html   301!
 /en/dnie-pin-blocked                /en/dnie-pin-blocked.html   301!
+/en/dnie-safari-chrome-mac          /en/dnie-safari-chrome-mac.html   301!
+/en/install-dnie-mac                /en/install-dnie-mac.html   301!
 /en/privacy                         /en/privacy.html   301!
+/en/sign-pdf-dnie-mac               /en/sign-pdf-dnie-mac.html   301!
 /en/terms                           /en/terms.html   301!
 /eu/autofirma-mac                   /eu/autofirma-mac.html   301!
+/eu/dnie-firefox-mac                /eu/dnie-firefox-mac.html   301!
+/eu/dnie-instalatu-mac              /eu/dnie-instalatu-mac.html   301!
+/eu/dnie-irakurgailua-mac           /eu/dnie-irakurgailua-mac.html   301!
+/eu/dnie-safari-chrome-mac          /eu/dnie-safari-chrome-mac.html   301!
 /eu/erabilera-baldintzak            /eu/erabilera-baldintzak.html   301!
 /eu/glosarioa                       /eu/glosarioa.html   301!
 /eu/nor-gara                        /eu/nor-gara.html   301!
+/eu/pdf-sinatu-dnie-mac             /eu/pdf-sinatu-dnie-mac.html   301!
 /eu/pin-blokeatua                   /eu/pin-blokeatua.html   301!
 /eu/pribatutasun-politika           /eu/pribatutasun-politika.html   301!
+/firmar-pdf-dnie-mac                /firmar-pdf-dnie-mac.html   301!
+/gl/asinar-pdf-dnie-mac             /gl/asinar-pdf-dnie-mac.html   301!
 /gl/autofirma-mac                   /gl/autofirma-mac.html   301!
 /gl/condicions                      /gl/condicions.html   301!
+/gl/dnie-firefox-mac                /gl/dnie-firefox-mac.html   301!
+/gl/dnie-safari-chrome-mac          /gl/dnie-safari-chrome-mac.html   301!
 /gl/glosario                        /gl/glosario.html   301!
+/gl/instalar-dnie-mac               /gl/instalar-dnie-mac.html   301!
+/gl/lector-dnie-mac                 /gl/lector-dnie-mac.html   301!
 /gl/pin-bloqueado                   /gl/pin-bloqueado.html   301!
 /gl/privacidade                     /gl/privacidade.html   301!
 /gl/quen-somos                      /gl/quen-somos.html   301!
 /glosario                           /glosario.html   301!
+/instalar-dnie-mac                  /instalar-dnie-mac.html   301!
+/lector-dnie-mac                    /lector-dnie-mac.html   301!
 /pin-bloqueado                      /pin-bloqueado.html   301!
 /privacidad                         /privacidad.html   301!
 /quienes-somos                      /quienes-somos.html   301!

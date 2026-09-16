@@ -6,7 +6,7 @@
   <title>The DNIe in Firefox on a Mac: the PKCS#11 module</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="“Unable to add module”: why the Spanish DNIe fails in Firefox on macOS, which PKCS#11 module to install for your processor, and how to load it properly.">
+  <meta name="description" content="“No es posible añadir el módulo” (“Unable to add module”): why the DNIe fails in Firefox on macOS, which PKCS#11 module your processor needs and how to load it.">
   <link rel="canonical" href="https://macdnie.com/en/dnie-firefox-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-firefox-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-firefox-mac.html">
@@ -16,14 +16,14 @@
   <link rel="alternate" hreflang="x-default" href="https://macdnie.com/dnie-firefox-mac.html">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/dnie-firefox-mac.html">
-  <meta property="og:site_name" content="DNIe para Mac">
+  <meta property="og:site_name" content="DNIe for Mac">
   <meta property="og:title" content="The DNIe in Firefox on a Mac, without the module error">
-  <meta property="og:description" content="Firefox does not use the macOS keychain: it needs its own PKCS#11 module. Which one to install, where it lives, and why “unable to add module” appears.">
+  <meta property="og:description" content="Firefox cannot read the DNIe by itself: it needs a PKCS#11 module. Which one to install, where it lives, and why “No es posible añadir el módulo” (“Unable to add module”) appears.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta property="og:image:alt" content="DNIe for Mac — Spanish DNIe reader and signer for macOS">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="es_ES">
   <meta property="og:locale:alternate" content="ca_ES">
@@ -31,7 +31,7 @@
   <meta property="og:locale:alternate" content="gl_ES">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://macdnie.com/og.png">
-  <meta name="twitter:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta name="twitter:image:alt" content="DNIe for Mac — Spanish DNIe reader and signer for macOS">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,14 +87,15 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "https://macdnie.com/#website",
-      "url": "https://macdnie.com/",
-      "name": "DNIe para Mac",
+      "@id": "https://macdnie.com/en/#website",
+      "url": "https://macdnie.com/en/",
+      "name": "DNIe for Mac",
       "publisher": {
         "@id": "https://macdnie.com/#org"
       }
@@ -105,7 +107,7 @@
       "name": "The DNIe in Firefox on a Mac: the PKCS#11 module",
       "inLanguage": "en",
       "isPartOf": {
-        "@id": "https://macdnie.com/#website"
+        "@id": "https://macdnie.com/en/#website"
       },
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -115,7 +117,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Firefox does not use CryptoTokenKit, so the DNIe only shows up there through a PKCS#11 module. Which module to install on macOS for each processor, its exact path, how to import the root certificate, and the causes of the \"unable to add module\" error.",
+      "description": "Firefox cannot read the DNIe by itself: it needs the official PKCS#11 module or an app that publishes the DNIe into the macOS keychain. Which module to install for each processor, its exact path, how to import the root certificate, and the causes of the \"No es posible añadir el módulo\" (\"Unable to add module\") error.",
       "about": [
         {
           "@type": "Thing",
@@ -159,10 +161,22 @@
         {
           "@type": "WebPage",
           "url": "https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/fallo-inicio-sesion.html"
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-08-21",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -201,31 +215,49 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Download the build for your architecture",
-          "text": "The downloads area of dnielectronico.es offers two versions: the plain one for Intel Macs and the one marked _arm for Apple Silicon. Installing the wrong one is the number-one cause of the module error."
+          "text": "Download the file that matches your Mac. If you are not sure which you have: Apple menu > About This Mac; if the chip name starts with \"Apple\", you need the _arm build."
         },
         {
           "@type": "HowToStep",
           "position": 2,
           "name": "Install the package",
-          "text": "Open the .dmg and double-click the installer, or install the .pkg. The files end up in /Library/Libpkcs11-dnie."
+          "text": "Open the .dmg and double-click the installer icon (or install the .pkg) and follow the assistant. Everything lands inside /Library/Libpkcs11-dnie."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Open Security Devices in Firefox",
-          "text": "Go to Firefox > Settings > Privacy & Security, scroll to Certificates and click \"Security Devices\"."
+          "name": "Open the Device Manager in Firefox",
+          "text": "In Firefox, go to Settings > Privacy and security, scroll down to Certificates and click Manage security devices."
         },
         {
           "@type": "HowToStep",
           "position": 4,
           "name": "Load the module",
-          "text": "Click \"Load\", give it a name (for example \"DNIe P11 Module\") and enter the path /Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so."
+          "text": "Click Load, give the module a name (the official manual suggests \"DNIE Módulo P11\") and enter the path: /Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so"
         },
         {
           "@type": "HowToStep",
           "position": 5,
+          "name": "Check that the module appears in the list",
+          "text": "Confirm. If all went well, the module appears in the list with one slot per connected reader."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Open the certificate authorities",
+          "text": "In Settings > Privacy and security > Certificates, click Manage certificates and go to the Authorities tab."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
           "name": "Import the root certificate",
-          "text": "In Certificates > View Certificates > Authorities, click \"Import\" and choose /Library/Libpkcs11-dnie/share/ac_raiz_dnie.crt. Tick all three trust boxes."
+          "text": "Click Import and point it at /Library/Libpkcs11-dnie/AC RAIZ DNIE 2.crt (in the file picker: Macintosh HD > Library > Libpkcs11-dnie)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Tick the trust boxes",
+          "text": "The assistant asks you to set the trust: tick every box it offers, as the help page that the official installer opens tells you to."
         }
       ]
     },
@@ -239,7 +271,15 @@
           "name": "Why does the DNIe work in Safari but not in Firefox?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because they use different certificate stores. Safari, Chrome and Edge read the card's certificates through CryptoTokenKit, macOS's native integration, which needs nothing installed. Firefox keeps its own store and does not use that integration: to see the DNIe it needs you to load a PKCS#11 module."
+            "text": "Because they reach the card by different routes. Safari, Chrome and Edge only see the DNIe if a CryptoTokenKit extension publishes it into the macOS keychain: the system recognizes the CCID reader, but has no built-in support for the DNIe, which is not a PIV card. Firefox keeps its own store: it can read the card with the official PKCS#11 module or, in current versions, use the identity another app has published into the keychain (the security.osclientcerts.autoload preference)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the DNIe work in Firefox but not in Safari or Chrome?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the Spanish Police's official software for Mac is a PKCS#11 module, and of the common browsers Firefox is the one that lets you load that kind of module: the official instructions only explain how to do it in Firefox. Safari, Chrome and Edge look for certificates in the macOS keychain, and the DNIe only appears there if an app publishes it through CryptoTokenKit, as DNIe for Mac does with DNIe Pro. In that case it also appears in Firefox, which in current versions reads the system's client certificates out of the box. We explain it step by step in the guide to the DNIe in Safari, Chrome and Edge."
           }
         },
         {
@@ -252,10 +292,10 @@
         },
         {
           "@type": "Question",
-          "name": "I get \"unable to add module\". What does that mean?",
+          "name": "I get \"No es posible añadir el módulo\" (\"Unable to add module\"). What does that mean?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That Firefox found the path but could not load the library. There are four usual causes: installing the module for the wrong architecture (Intel on an Apple Silicon Mac or the other way round), a path that does not exist because the install never completed, a module already loaded under that same name, or trying to load it with no reader connected."
+            "text": "That Firefox found the path but could not load the library. There are four usual causes: installing the module for the wrong architecture (Intel on an Apple Silicon Mac or the other way round), a path that does not exist because the install never completed, a module already loaded under that same name, or trying to load it with the DNIe inserted (Spain's Tax Agency says to load it again without the card)."
           }
         },
         {
@@ -320,17 +360,17 @@
   <main id="content" class="wrap prose">
     <p class="eyebrow">Help</p>
     <h1>The DNIe in Firefox on a Mac: the PKCS#11 module</h1>
-    <p class="updated">Guide updated: 21 August 2026 · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guide updated: <time datetime="2026-09-16">16 September 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">If your DNIe works in Safari but Firefox behaves as though it did not exist, nothing is broken: Firefox <strong>does not use the macOS certificate store</strong>. It keeps its own, and to make it see the card you have to load a PKCS#11 module. This guide covers which one, where it lives, and why the "unable to add module" error appears.</p>
+    <p class="lead">If Firefox behaves as though your DNIe did not exist, nothing is broken: Firefox keeps its own certificate store and, to read the card by itself, it needs a PKCS#11 module. This guide covers which one, where it lives, and why the "No es posible añadir el módulo" error ("Unable to add module" in English-language Firefox) appears.</p>
 
     <h2>Why Firefox needs a separate module</h2>
-    <p>Safari, Chrome and Edge reach the DNIe's certificates through <strong>CryptoTokenKit</strong>, macOS's smart-card subsystem. Apple documents that the system natively recognises any USB CCID-class reader with no extra software: that is why, in those browsers, the certificate simply appears in the browser's own dialog.</p>
+    <p>Safari, Chrome and Edge use the macOS keychain, and smart cards reach it through <strong>CryptoTokenKit</strong>. Apple documents that macOS <a href="https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web" rel="noopener">recognizes USB CCID-class readers and PIV cards out of the box</a>, but the DNIe is not a PIV card: for its certificate to appear in those browsers' dialog, a CryptoTokenKit extension has to publish it into the keychain, such as the one DNIe Pro turns on in DNIe for Mac.</p>
     <p>Firefox takes no part in that. It keeps its own store (NSS) and talks to cards through the <strong>PKCS#11</strong> standard, a generic interface for cryptographic devices. Without a PKCS#11 module loaded, Firefox has literally no way to see your DNIe.</p>
-    <p>There is a detail that changes everything if you use an app that publishes the DNIe into the keychain: since Firefox 75 there is a preference, <code>security.osclientcerts.autoload</code>, which loads an internal module called <em>osclientcerts</em> to read the system's client certificates on Windows and macOS. In current Firefox on macOS it is on by default, verified in Firefox 155, and it is why an identity published into the keychain, such as the one DNIe for Mac publishes, shows up in Firefox with nothing to install. What it does <em>not</em> do is read the card by itself: with no app publishing it, Firefox needs the card's PKCS#11 module.</p>
+    <p>There is a detail that changes everything if you use an app that publishes the DNIe into the keychain: since Firefox 75 there is a preference, <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener"><code>security.osclientcerts.autoload</code></a>, which loads an internal module called <em>osclientcerts</em> to read the system's client certificates on Windows and macOS. In current Firefox on macOS it is on by default (we verified it in Firefox 155 and, as of 16 September 2026, it still is in the <a href="https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml" rel="noopener">source code of Firefox 156</a> and of ESR 140 and 153), and it is why an identity published into the keychain, such as the one DNIe for Mac publishes, shows up in Firefox with nothing to install. What it does <em>not</em> do is read the card by itself: with no app publishing it, Firefox needs the card's PKCS#11 module.</p>
 
     <h2>Which module to install (and which not)</h2>
-    <p>The official DNIe module is published by Spain's Directorate-General of the Police in the <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">downloads area of dnielectronico.es</a>. As of today the version is <strong>1.6.8</strong>, offered as four files:</p>
+    <p>The official DNIe module is published by Spain's Directorate-General of the Police in the <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">downloads area of dnielectronico.es</a>. As of 16 September 2026, the version is <strong>1.6.8</strong>, offered as four files:</p>
     <div class="compare-wrap">
       <table class="compare">
         <tr><th scope="col">Mac</th><th scope="col">Files</th></tr>
@@ -338,40 +378,41 @@
         <tr><td>Apple Silicon (ARM)</td><td><code>libpkcs11-dnie-1.6.8_arm.dmg</code> · <code>libpkcs11-dnie-1.6.8_arm.pkg</code></td></tr>
       </table>
     </div>
-    <p>The page itself states that both cover <strong>macOS 26 Tahoe, 15 Sequoia, 14 Sonoma and 13 Ventura</strong>. Choosing wrong here is the single most common mistake, and it is explained below.</p>
+    <p>The page itself states that both cover <strong>macOS 26 Tahoe, 15 Sequoia, 14 Sonoma and 13 Ventura</strong>. It does not yet mention macOS 27, which Apple released on 14 September 2026. Choosing wrong here is the single most common mistake, and it is explained below.</p>
     <p>One classic confusion: the FNMT publishes <em>another</em> module, for its own card and the DNIe, which installs at <code>/Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so</code>. Different file, different path. If you follow a tutorial whose path does not match what you installed, Firefox will load nothing.</p>
 
     <h2>Installing it and loading it into Firefox</h2>
     <ol>
       <li>Download the file that matches your Mac. If you are not sure which you have: Apple menu &gt; About This Mac; if the chip name starts with "Apple", you need the <code>_arm</code> build.</li>
       <li>Open the <code>.dmg</code> and double-click the installer icon (or install the <code>.pkg</code>) and follow the assistant. Everything lands inside <code>/Library/Libpkcs11-dnie</code>.</li>
-      <li>In Firefox, go to <strong>Settings &gt; Privacy &amp; Security</strong>, scroll down to <strong>Certificates</strong> and click <strong>Security Devices</strong>.</li>
-      <li>Click <strong>Load</strong>, give the module a name —the official manual suggests "DNIe Módulo P11"— and enter the path:<br><code>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so</code></li>
+      <li>In Firefox, go to <strong>Settings &gt; Privacy and security</strong>, scroll down to <strong>Certificates</strong> and click <strong>Manage security devices</strong>.</li>
+      <li>Click <strong>Load</strong>, give the module a name (the <a href="https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf" rel="noopener">official manual</a> suggests "DNIE Módulo P11") and enter the path:<br><code>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so</code></li>
       <li>Confirm. If all went well, the module appears in the list with one slot per connected reader.</li>
     </ol>
-    <p>The official manual describes the menu as "Preferencias &gt; Avanzado &gt; Cifrado &gt; Dispositivos de seguridad": that is a Firefox layout from more than a decade ago — the document is written for Mac OS X Mountain Lion and Mavericks. Today's location is the one in step 3; the rest of the procedure is unchanged.</p>
+    <p>The official manual describes the menu as "Preferencias &gt; Avanzado &gt; Cifrado &gt; Dispositivos de seguridad": that is a Firefox layout from more than a decade ago — the document is written for Mac OS X Mountain Lion and Mavericks. Today's location is the one in step 3; the rest of loading the module works the same way.</p>
 
     <h2>Importing the root certificate</h2>
-    <p>With the module loaded, Firefox can see your certificates but may still not trust who issued them. The installer leaves the DNIe root certificate next to the module:</p>
+    <p>With the module loaded, Firefox can see your certificates but may still not trust who issued them. The 1.6.8 installer leaves the DNIe root certificate next to the module, though not at the path given in the official manual and in the guide from Spain's Tax Agency:</p>
     <ol>
-      <li>In <strong>Settings &gt; Privacy &amp; Security &gt; Certificates</strong>, click <strong>View Certificates</strong> and go to the <strong>Authorities</strong> tab.</li>
-      <li>Click <strong>Import</strong> and point it at <code>/Library/Libpkcs11-dnie/share/ac_raiz_dnie.crt</code>.</li>
-      <li>The assistant asks you to set the trust: tick <strong>all three boxes</strong>, as the official manual instructs.</li>
+      <li>In <strong>Settings &gt; Privacy and security &gt; Certificates</strong>, click <strong>Manage certificates</strong> and go to the <strong>Authorities</strong> tab.</li>
+      <li>Click <strong>Import</strong> and point it at <code>/Library/Libpkcs11-dnie/AC RAIZ DNIE 2.crt</code> (in the file picker: Macintosh HD &gt; Library &gt; Libpkcs11-dnie).</li>
+      <li>The assistant asks you to set the trust: tick <strong>every box</strong> it offers, as the help page that the official installer opens tells you to.</li>
     </ol>
 
-    <h2>"Unable to add module": the four causes</h2>
+    <h2>"No es posible añadir el módulo" ("Unable to add module"): the four causes</h2>
     <p>That message means one thing only: Firefox found the file but could not load it as a cryptographic module. On a Mac it is almost always one of these four.</p>
     <ul>
       <li><strong>Wrong architecture.</strong> Since version 84, Firefox for macOS is a universal binary and runs natively as arm64 on Apple Silicon. An arm64 process cannot load a library built for Intel: if you installed the module without the <code>_arm</code> suffix on an M1 or later Mac, this is exactly the error. Uninstall and install the right one.</li>
-      <li><strong>The path does not exist.</strong> Check before arguing with Firefox. In Terminal:<br><code>ls -l /Library/Libpkcs11-dnie/lib/</code><br>If <code>libpkcs11-dnie.so</code> is not there, the install never completed and there is nothing to load.</li>
-      <li><strong>A module with that name is already loaded.</strong> Firefox will not accept two modules with the same name. If you have tried the install several times, look at the Security Devices list, unload the previous one and load it again.</li>
-      <li><strong>The reader is not connected.</strong> Some modules fail to initialise when they find no reader. Plug the reader in —with the DNIe inserted— and try again. If the Mac cannot even see the reader, the problem is upstream: see the <a href="dnie-card-reader-mac.html">card reader guide</a>.</li>
+      <li><strong>The path does not exist.</strong> Check before arguing with Firefox. In Terminal:<br><code>ls -l /Library/Libpkcs11-dnie/lib/</code><br>If <code>libpkcs11-dnie.so</code> is not there, the install never completed and there is nothing to load.<br>If you follow the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Tax Agency's guide</a>, you will also see <code>/Library/Libpkcs11-dnietif/lib/libpkcs11-dnietif.so</code>: the official 1.6.8 package does not install that path, only <code>/Library/Libpkcs11-dnie/lib/libpkcs11-dnie.so</code>.</li>
+      <li><strong>A module with that name is already loaded.</strong> Firefox will not accept two modules with the same name. If you have tried the install several times, look at the Device Manager list, unload the previous one and load it again.</li>
+      <li><strong>The DNIe was in the reader when you loaded it.</strong> For this error, the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Tax Agency</a> says to quit Firefox, take out the DNIe and load the module again without the card inserted. Once the module is loaded, close Firefox, insert the DNIe, open Firefox again and click "Log In" in the Device Manager. If the Mac cannot even see the reader, the problem is upstream: see the <a href="dnie-card-reader-mac.html">card reader guide</a>.</li>
     </ul>
     <p>To start from scratch, uninstalling is simply <strong>deleting the <code>/Library/Libpkcs11-dnie</code> folder</strong>, which is what the official manual says.</p>
 
     <h2>Checking that it worked</h2>
-    <p>Under <strong>Security Devices</strong> you should see the module with one slot per reader; with the DNIe inserted, the slot shows as occupied. The real test is signing in to an e-government portal: when it asks for a certificate, Firefox should offer the DNIe's and prompt for the PIN.</p>
-    <p>One detail that saves grief: the official manual recommends setting the <strong>Certificates</strong> option to "Ask you every time" when a server requests your personal certificate, rather than letting Firefox pick one automatically. The DNIe carries two certificates —one for authentication and one for signing— and for signing in it is the authentication one you want.</p>
+    <p>In the <strong>Device Manager</strong> you should see the module with one slot per reader; with the DNIe inserted, the slot shows as occupied. The real test is signing in to an e-government portal: when it asks for a certificate, Firefox should offer the DNIe's and prompt for the PIN.</p>
+    <p>One detail that saves grief: the official manual recommends setting the <strong>Certificates</strong> option to "Ask you every time" when a server requests your personal certificate, rather than letting Firefox pick one automatically. The DNIe carries two certificates — one for authentication and one for signing — and for signing in it is the authentication one you want.</p>
+    <p>If, when you sign in with the DNIe, Firefox answers "Falló el inicio de sesión" ("Failed to Login" in English-language Firefox) after you type the PIN, the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/fallo-inicio-sesion.html" rel="noopener">Tax Agency</a> lists four causes: an operating system that is not compatible with your version of the DNIe, a module that is not the latest version or is not properly linked from the Device Manager, a reader on its list of readers that cause problems with the DNIe 3.0, or a <a href="dnie-pin-blocked.html">blocked PIN</a>. If the Device Manager shows "Unnamed Slot", or the reader's manufacturer or model, instead of the DNIe, close Firefox, reconnect the card (in a different USB port if you can) and open Firefox again.</p>
 
     <h2>What you do not need</h2>
     <ul>
@@ -381,7 +422,7 @@
     </ul>
 
     <h2>If you would rather install nothing</h2>
-    <p>All of the above is necessary <em>because</em> Firefox has nowhere to read the card from. With <strong>DNIe Pro</strong>, DNIe for Mac publishes your DNIe into the macOS keychain and Firefox reads it from there, just like Safari, Chrome or Edge, with no modules and no root certificates to import. The <a href="./#pricing">pricing and what is free</a> are set out on the home page.</p>
+    <p>All of the above is necessary <em>because</em> Firefox has nowhere to read the card from. With <strong>DNIe Pro</strong>, DNIe for Mac publishes your DNIe into the macOS keychain and Firefox reads it from there, just like Safari, Chrome or Edge, with no modules and no root certificates to import. How to turn it on, step by step: the guide to the <a href="dnie-safari-chrome-mac.html#paso-a-paso">DNIe in Safari, Chrome and Edge</a>. The <a href="./#pricing">pricing and what is free</a> are set out on the home page. If you are weighing this route against the official module, we compare the two in <a href="install-dnie-mac.html">how to install the DNIe on a Mac</a>.</p>
     <p>And if what you want is to sign a document rather than sign in, the browser plays no part at all: see <a href="sign-pdf-dnie-mac.html">how to sign a PDF with the DNIe on a Mac</a>.</p>
 
     <h2>Frequently asked questions</h2>
@@ -389,7 +430,13 @@
       <details>
         <summary>Why does the DNIe work in Safari but not in Firefox?</summary>
         <div class="answer">
-          <p>Because they use different certificate stores. Safari, Chrome and Edge read the card's certificates through CryptoTokenKit, macOS's native integration, which needs nothing installed. Firefox keeps its own store and does not use that integration: to see the DNIe it needs you to load a PKCS#11 module.</p>
+          <p>Because they reach the card by different routes. Safari, Chrome and Edge only see the DNIe if a CryptoTokenKit extension publishes it into the macOS keychain: the system recognizes the CCID reader, but has no built-in support for the DNIe, which is not a PIV card. Firefox keeps its own store: it can read the card with the official PKCS#11 module or, in current versions, use the identity another app has published into the keychain (the security.osclientcerts.autoload preference).</p>
+        </div>
+      </details>
+      <details>
+        <summary>Why does the DNIe work in Firefox but not in Safari or Chrome?</summary>
+        <div class="answer">
+          <p>Because the Spanish Police's official software for Mac is a PKCS#11 module, and of the common browsers Firefox is the one that lets you load that kind of module: the official instructions only explain how to do it in Firefox. Safari, Chrome and Edge look for certificates in the macOS keychain, and the DNIe only appears there if an app publishes it through CryptoTokenKit, as DNIe for Mac does with DNIe Pro. In that case it also appears in Firefox, which in current versions reads the system's client certificates out of the box. We explain it step by step in the guide to the <a href="dnie-safari-chrome-mac.html">DNIe in Safari, Chrome and Edge</a>.</p>
         </div>
       </details>
       <details>
@@ -399,9 +446,9 @@
         </div>
       </details>
       <details>
-        <summary>I get "unable to add module". What does that mean?</summary>
+        <summary>I get "No es posible añadir el módulo" ("Unable to add module"). What does that mean?</summary>
         <div class="answer">
-          <p>That Firefox found the path but could not load the library. There are four usual causes: installing the module for the wrong architecture (Intel on an Apple Silicon Mac or the other way round), a path that does not exist because the install never completed, a module already loaded under that same name, or trying to load it with no reader connected.</p>
+          <p>That Firefox found the path but could not load the library. There are four usual causes: installing the module for the wrong architecture (Intel on an Apple Silicon Mac or the other way round), a path that does not exist because the install never completed, a module already loaded under that same name, or trying to load it with the DNIe inserted (Spain's Tax Agency says to load it again without the card).</p>
         </div>
       </details>
       <details>
@@ -427,11 +474,13 @@
         <li><a href="about.html">About us</a></li>
         <li><a href="privacy.html">Privacy policy</a></li>
         <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
         <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
         <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
         <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
         <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
         <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
         <li><a href="dnie-glossary.html">Glossary</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>

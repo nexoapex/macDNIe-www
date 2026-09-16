@@ -48,6 +48,7 @@
       "@type": "Organization",
       "@id": "https://macdnie.com/#org",
       "name": "nexoapex",
+      "alternateName": "Nexo Apex",
       "url": "https://macdnie.com/",
       "email": "macdnie@nexoapex.com",
       "legalName": "NEXO APEX S.L.",
@@ -86,13 +87,14 @@
       },
       "sameAs": [
         "https://nexoapex.com",
-        "https://t.me/macDNIe"
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://macdnie.com/eu/#website",
-      "url": "https://macdnie.com/",
+      "url": "https://macdnie.com/eu/",
       "name": "DNIe Mac-erako",
       "publisher": {
         "@id": "https://macdnie.com/#org"
@@ -149,7 +151,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-08-21",
+      "dateModified": "2026-09-16",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -257,7 +259,7 @@
           "@type": "DefinedTerm",
           "@id": "https://macdnie.com/eu/glosarioa.html#cryptotokenkit",
           "name": "CryptoTokenKit",
-          "description": "macOS-en framework bat da, nabigatzaileei txartel adimendun baten ziurtagiriak jatorriz ezagutzeko aukera ematen diena, nabigatzailearen elkarrizketa-koadroan bertan erakutsiz."
+          "description": "Txartel adimendunetarako eta token kriptografikoetarako macOS-en framework bat. CryptoTokenKit luzapen batek txartel baten ziurtagiriak giltza-sortan argitaratzen ditu, eta horrela agertzen dira nabigatzaileen identifikazio-elkarrizketa-koadroan. macOS-ek PIV txartelen euskarria dakar berez; DNIea ez da PIV txartela, eta bere luzapen propioa behar du."
         },
         {
           "@type": "DefinedTerm",
@@ -323,7 +325,7 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Erreferentzia</p>
     <h1>DNIearen eta sinadura elektronikoaren glosarioa</h1>
-    <p class="updated">Eguneratua: 2026ko uztailaren 28a · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Eguneratua: <time datetime="2026-09-16">2026ko irailaren 16a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">DNIearekin irakurtzean, identifikatzean edo sinatzean agertzen diren termino teknikoak, bakoitza esaldi batean azalduta: sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren berezko kontzeptuak.</p>
 
@@ -337,7 +339,7 @@
     <p>PINa DNIearen txipa desblokeatzen duen kodea da, irakurtzeko, harekin identifikatzeko edo sinatzeko. SIM txartel batekin alderatuta, <strong>DNIeak ez du PUKrik</strong>: PINa 3 saiakera hutsen ondoren blokeatzen bada, PIN berri bat ezartzeko modu bakarra aurrez aurrekoa da, PAD batean. Gida osoa: <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a>.</p>
 
     <h2 id="pades">PAdES</h2>
-    <p><em>PDF Advanced Electronic Signatures.</em> PDF fitxategiak jatorrizko formatua mantenduz elektronikoki sinatzeko Europako estandarra (ETSI EN 319 142).</p>
+    <p><em>PDF Advanced Electronic Signatures.</em> PDF fitxategiak jatorrizko formatua mantenduz elektronikoki sinatzeko Europako estandarra (ETSI EN 319 142). Nola egin: <a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin sinatu Mac batean</a>.</p>
 
     <h2 id="cades">CAdES</h2>
     <p><em>CMS Advanced Electronic Signatures.</em> Edozein motatako fitxategi elektronikoki sinatzeko Europako estandarra (ETSI EN 319 122), ez PDF bakarrik, sinadura jatorrizko dokumentuarekin batera paketatuz.</p>
@@ -352,7 +354,7 @@
     <p><em>Online Certificate Status Protocol.</em> Ziurtagiri digital bat errebokatu den denbora errealean egiaztatzeko protokoloa, dagokion ziurtagiriaren identifikatzailea bakarrik kontsultatuz.</p>
 
     <h2 id="pkcs11">PKCS#11</h2>
-    <p>Aplikazioek —nabigatzaileek, esaterako— txartel adimendunetara eta token kriptografikoetara sartzeko interfaze komuna definitzen duen estandar kriptografikoa. Firefoxek txartel batekin zuzenean hitz egiteko erabiltzen du; macOS-en, gainera, DNIearen ziurtagirietara sistemaren biltegiaren bidez iristen da, modulurik kargatu gabe. Gehiago <a href="dnie-firefox-mac.html">DNIea Firefoxen</a> gidan.</p>
+    <p>Aplikazioek —nabigatzaileek, esaterako— txartel adimendunetara eta token kriptografikoetara sartzeko interfaze komuna definitzen duen estandar kriptografikoa. Firefoxek txartel batekin zuzenean hitz egiteko erabiltzen du; macOS-en, beste aplikazio batek sistemako giltza-sortan argitaratutako identitate bat ere erabil dezake, modulurik kargatu gabe. Gehiago <a href="dnie-firefox-mac.html">DNIea Firefoxen</a> gidan.</p>
 
     <h2 id="pkcs15">PKCS#15</h2>
     <p>DNIea bezalako txartel adimendun baten txipean ziurtagiriak, gakoak eta datuak nola antolatzen eta gordetzen diren definitzen duen estandarra, edozein irakurgailu bateragarrik modu uniformean interpretatu ahal izateko.</p>
@@ -367,7 +369,7 @@
     <p><em>Chip/Smart Card Interface Device.</em> Txartel adimendunen irakurgailuentzako USB gailu-klase estandarra, macOS-ek jatorriz ezagutzen duena, kontrolatzaile gehigarririk instalatu beharrik gabe. Gida praktikoa: <a href="dnie-irakurgailua-mac.html">zein DNIe irakurgailuk balio duten Mac batean</a>.</p>
 
     <h2 id="cryptotokenkit">CryptoTokenKit</h2>
-    <p>macOS-en framework bat da, nabigatzaileei txartel adimendun baten ziurtagiriak jatorriz ezagutzeko aukera ematen diena, nabigatzailearen identifikazio-elkarrizketa-koadroan bertan erakutsiz.</p>
+    <p>Txartel adimendunetarako eta token kriptografikoetarako macOS-en framework bat. CryptoTokenKit luzapen batek txartel baten ziurtagiriak giltza-sortan argitaratzen ditu, eta horrela agertzen dira nabigatzaileen identifikazio-elkarrizketa-koadroan. macOS-ek PIV txartelen euskarria dakar berez; DNIea ez da PIV txartela, eta bere luzapen propioa behar du.</p>
 
     <h2 id="pad">PAD (DNIeren Eguneratze Puntua)</h2>
     <p>Oficinas de Expedición del DNIe-etan (komisaldegietan) instalatutako autozerbitzuko kioskoa, PINa desblokeatzeko edo iraungitako ziurtagiriak berritzeko, identitatea hatz-markarekin egiaztatuz. Doakoa eta aldez aurretiko hitzordurik gabe. Xehetasun osoa <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a>-n.</p>
@@ -388,11 +390,13 @@
         <li><a href="nor-gara.html">Nor gara</a></li>
         <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
         <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
         <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
         <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
         <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
         <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
         <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
         <li><a href="glosarioa.html">Glosarioa</a></li>
         <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
         <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
