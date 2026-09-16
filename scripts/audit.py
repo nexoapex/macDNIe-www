@@ -17,9 +17,29 @@ balance. This one covers what a search or answer engine sees:
   * a page in the sitemap that does not exist, or a page missing from it
   * internal links written extensionless (they 301 to the .html form)
 
+and the rules that keep the five languages and their metadata in step:
+
+  * dates: the sitemap <lastmod> of a page, its WebPage/AboutPage dateModified
+    and its visible date are one date. Every <p class="updated"> (guides,
+    about pages, and the legal pages' «Última actualización» line, which uses
+    the same class) must wrap that date in <time datetime="YYYY-MM-DD">, and
+    the text inside <time> must name the same day, month and year in the
+    page's language. Index pages have no visible date, so only lastmod applies.
+  * WebSite node: exactly one per page, the page language's own —
+    @id <home>#website and url <home>, where <home> is https://macdnie.com/
+    for Spanish and https://macdnie.com/en/ (ca/, eu/, gl/) for the others —
+    and every WebPage/AboutPage isPartOf.@id points at it.
+  * _redirects: every non-index page has its "/<path>  /<path>.html  301!"
+    line, so the extensionless twin never serves a duplicate 200.
+  * FAQPage parity: when a page has both visible <details> FAQ entries and a
+    FAQPage node, the question names equal the <summary> texts, in order
+    (tags stripped, entities decoded, whitespace collapsed).
+
 Stdlib only, like everything else in scripts/.
 """
 import collections, glob, json, os, pathlib, re, sys, urllib.parse
+import xml.etree.ElementTree as ET
+from html import unescape
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://macdnie.com/"
@@ -27,6 +47,18 @@ LANGS = ["es", "en", "ca", "eu", "gl"]
 
 TITLE_MAX = 60
 DESC_MIN, DESC_MAX = 110, 160
+
+SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+# Month names as they appear in each language's visible dates. Stems, so the
+# Basque genitive («irailaren») and the Catalan elision («d'agost») match.
+MONTHS = {
+    "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre",
+    "en": "January February March April May June July August September October November December",
+    "ca": "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre",
+    "eu": "urtarril otsail martxo apiril maiatz ekain uztail abuztu irail urri azaro abendu",
+    "gl": "xaneiro febreiro marzo abril maio xuño xullo agosto setembro outubro novembro decembro",
+}
 
 
 def first(pattern, text):
@@ -43,6 +75,30 @@ def page_url(relpath):
     return BASE + relpath
 
 
+def page_lang(relpath):
+    """es lives at the root; the other four languages in their own folder."""
+    head = relpath.split("/", 1)[0]
+    return head if "/" in relpath and head in LANGS else "es"
+
+
+def lang_home(lang):
+    return BASE if lang == "es" else f"{BASE}{lang}/"
+
+
+def plain(fragment):
+    """Visible text of an HTML fragment: tags stripped, entities decoded."""
+    text = unescape(re.sub(r"<[^>]+>", "", fragment)).replace("\xa0", " ")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def date_text_matches(text, iso, lang):
+    """Does the visible date name the same day, month and year as iso?"""
+    year, month, day = iso.split("-")
+    return (re.search(rf"(?<!\d){int(day)}(?!\d)", text) is not None
+            and re.search(rf"(?<!\d){year}(?!\d)", text) is not None
+            and MONTHS[lang].split()[int(month) - 1].lower() in text.lower())
+
+
 def main():
     pages = {}
     for f in sorted(glob.glob(str(ROOT / "**/*.html"), recursive=True)):
@@ -55,8 +111,23 @@ def main():
     titles, descs = collections.Counter(), collections.Counter()
     alt_sets = {}
 
+    # sitemap.xml -> {loc: lastmod}; a <url> with no <lastmod> maps to ""
+    lastmods = {}
+    for entry in ET.parse(ROOT / "sitemap.xml").getroot().iter(SITEMAP_NS + "url"):
+        lastmods[entry.findtext(SITEMAP_NS + "loc", "").strip()] = \
+            entry.findtext(SITEMAP_NS + "lastmod", "").strip()
+
+    # _redirects -> {(from, to, status)}, comments and blank lines skipped
+    redirects = set()
+    for line in (ROOT / "_redirects").read_text(encoding="utf-8").splitlines():
+        parts = line.split()
+        if len(parts) == 3 and not parts[0].startswith("#"):
+            redirects.add(tuple(parts))
+
     for rel, html in pages.items():
         url = page_url(rel)
+        lang = page_lang(rel)
+        home = lang_home(lang)
 
         title = first(r"<title>(.*?)</title>", html)
         desc = first(r'<meta name="description" content="(.*?)"', html)
@@ -112,12 +183,21 @@ def main():
                 continue
             issues.append(f"extensionless link     {rel} -> {href}")
 
+        # extensionless twin must 301 to the .html form
+        if os.path.basename(rel) != "index.html":
+            alias = ("/" + rel[: -len(".html")], "/" + rel, "301!")
+            if alias not in redirects:
+                issues.append(f"no 301! alias          {rel}: _redirects lacks "
+                              f"\"{alias[0]}  {alias[1]}  301!\"")
+
+        nodes = []
         for blob in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             try:
                 graph = json.loads(blob).get("@graph", [])
             except Exception as exc:
                 issues.append(f"invalid JSON-LD        {rel}: {exc}")
                 continue
+            nodes += graph
             for node in graph:
                 t = node.get("@type")
                 if t == "WebPage":
@@ -130,6 +210,68 @@ def main():
                     for q in node.get("mainEntity", []):
                         if not q.get("name") or not q.get("acceptedAnswer", {}).get("text"):
                             issues.append(f"incomplete FAQ entry   {rel}")
+
+        # WebSite: exactly one, scoped to the page's language home
+        sites = [n for n in nodes if n.get("@type") == "WebSite"]
+        site_id = home + "#website"
+        if len(sites) != 1:
+            issues.append(f"WebSite nodes = {len(sites)}       {rel}: expected 1, "
+                          f"@id {site_id} and url {home}")
+        for site in sites:
+            if site.get("@id") != site_id:
+                issues.append(f"WebSite.@id wrong      {rel}: {site.get('@id')} (expected {site_id})")
+            if site.get("url") != home:
+                issues.append(f"WebSite.url wrong      {rel}: {site.get('url')} (expected {home})")
+
+        # dates: lastmod == dateModified == the visible <time datetime>
+        webpages = [n for n in nodes if n.get("@type") in ("WebPage", "AboutPage")]
+        modified = None
+        for node in webpages:
+            t = node["@type"]
+            part_of = node.get("isPartOf")
+            if isinstance(part_of, dict):
+                part_of = part_of.get("@id")
+            if part_of != site_id:
+                issues.append(f"{t}.isPartOf wrong {rel}: {part_of} (expected {site_id})")
+            modified = node.get("dateModified")
+            if not modified:
+                issues.append(f"{t} missing dateModified {rel}")
+            elif url in lastmods and lastmods[url] != modified:
+                issues.append(f"lastmod != dateModified {rel}: sitemap {lastmods[url] or '(none)'}, "
+                              f"{t}.dateModified {modified}")
+
+        for para in re.findall(r'<p class="[^"]*\bupdated\b[^"]*">(.*?)</p>', html, re.S):
+            times = re.findall(r'<time datetime="([^"]*)">(.*?)</time>', para, re.S)
+            if not times:
+                issues.append(f"no <time> in .updated  {rel}: \"{plain(para)[:60]}\" "
+                              f"(dateModified {modified or '(none)'})")
+                continue
+            for iso, shown in times:
+                if modified and iso != modified:
+                    issues.append(f"<time> != dateModified {rel}: <time datetime> {iso}, "
+                                  f"dateModified {modified}")
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", iso):
+                    issues.append(f"bad <time datetime>    {rel}: \"{iso}\" (expected YYYY-MM-DD)")
+                elif not date_text_matches(plain(shown), iso, lang):
+                    issues.append(f"updated text != datetime {rel}: \"{plain(shown)}\" "
+                                  f"does not name {iso} in '{lang}'")
+
+        # FAQPage question names must be the visible <summary> texts, in order
+        visible = [plain(s) for s in re.findall(
+            r'<details(?:\s+class="[^"]*\bfaq\b[^"]*")?>\s*<summary>(.*?)</summary>', html, re.S)]
+        for faq in (n for n in nodes if n.get("@type") == "FAQPage"):
+            if not visible:
+                break
+            names = [plain(q.get("name", "")) for q in faq.get("mainEntity", [])]
+            if len(names) != len(visible):
+                issues.append(f"FAQ count differs      {rel}: {len(visible)} visible <summary>, "
+                              f"{len(names)} FAQPage questions")
+            for i, (shown, name) in enumerate(zip(visible, names), 1):
+                if shown != name:
+                    issues.append(f"FAQ question differs   {rel} #{i}: <summary> \"{shown}\" "
+                                  f"!= FAQPage \"{name}\"")
+                    if len(names) != len(visible):
+                        break  # an entry added or dropped shifts every later pair
 
     # hreflang reciprocity across the cluster
     by_url = {page_url(r): r for r in pages}
@@ -145,8 +287,7 @@ def main():
                 issues.append(f"hreflang not reciprocal {rel} <-> {other}")
 
     # sitemap must match the set of real pages
-    smap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    listed = set(re.findall(r"<loc>(.*?)</loc>", smap))
+    listed = set(lastmods)
     real = set(by_url)
     for u in sorted(listed - real):
         issues.append(f"sitemap URL not a page {u}")
@@ -183,7 +324,8 @@ def check_external(pages):
 
     urls = set()
     for html in pages.values():
-        urls |= set(re.findall(r'href="(https?://[^"]+)"', html))
+        # attribute values are HTML-escaped (&amp;); request what a browser would
+        urls |= {unescape(u) for u in re.findall(r'href="(https?://[^"]+)"', html)}
         for blob in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             try:
                 urls |= set(walk(json.loads(blob)))

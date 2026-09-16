@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 h=functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(ROOT))
 srv=http.server.ThreadingHTTPServer(("127.0.0.1",PORT),h)
 threading.Thread(target=srv.serve_forever,daemon=True).start()
-PATHS=["/","/lector-dnie-mac.html","/autofirma-mac.html","/glosario.html","/firmar-pdf-dnie-mac.html","/dnie-firefox-mac.html","/en/","/en/sign-pdf-dnie-mac.html","/eu/dnie-irakurgailua-mac.html","/ca/dnie-firefox-mac.html","/gl/asinar-pdf-dnie-mac.html"]
+PATHS=["/","/lector-dnie-mac.html","/autofirma-mac.html","/glosario.html","/firmar-pdf-dnie-mac.html","/dnie-firefox-mac.html","/instalar-dnie-mac.html","/dnie-safari-chrome-mac.html","/en/","/en/sign-pdf-dnie-mac.html","/en/install-dnie-mac.html","/eu/dnie-irakurgailua-mac.html","/eu/dnie-safari-chrome-mac.html","/ca/dnie-firefox-mac.html","/gl/asinar-pdf-dnie-mac.html","/gl/instalar-dnie-mac.html"]
 def lum(c):
     m=re.match(r'rgba?\((\d+), (\d+), (\d+)',c)
     if not m: return None
