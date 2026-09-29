@@ -69,3 +69,10 @@
 /pin-bloqueado                      /pin-bloqueado.html   301!
 /privacidad                         /privacidad.html   301!
 /quienes-somos                      /quienes-somos.html   301!
+
+# Software-certificate guides (canonical .html URLs).
+/certificado-digital-mac  /certificado-digital-mac.html  301!
+/en/digital-certificate-mac  /en/digital-certificate-mac.html  301!
+/ca/certificat-digital-mac  /ca/certificat-digital-mac.html  301!
+/eu/ziurtagiri-digitala-mac  /eu/ziurtagiri-digitala-mac.html  301!
+/gl/certificado-dixital-mac  /gl/certificado-dixital-mac.html  301!

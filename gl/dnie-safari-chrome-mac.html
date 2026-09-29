@@ -207,11 +207,11 @@
         },
         {
           "@type": "WebPage",
-          "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc"
+          "url": "https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/client_cert_store_mac.cc"
         },
         {
           "@type": "WebPage",
-          "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/ssl_client_auth_cache.h"
+          "url": "https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/ssl_client_auth_cache.h"
         },
         {
           "@type": "WebPage",
@@ -242,8 +242,8 @@
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
         }
       ],
-      "datePublished": "2026-09-16",
-      "dateModified": "2026-09-16",
+      "datePublished": "2026-09-29",
+      "dateModified": "2026-09-29",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -412,7 +412,7 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Axuda</p>
     <h1>O DNIe en Safari, Chrome e Edge nun Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-09-16">16 de setembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-09-29">29 de setembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Si, o DNIe (DNI electrónico) funciona en Safari, Chrome e Edge nun Mac, pero non por si só: eses navegadores toman os certificados do chaveiro de macOS, e o DNIe só chega aí se unha app o publica, como DNIe para Mac con DNIe Pro. A vía oficial e gratuíta é Firefox co módulo PKCS#11.</p>
 
@@ -429,7 +429,7 @@
         <tr><th scope="row">Firefox</th><td>O seu propio almacén e, de serie, tamén o chaveiro</td><td>Si, cargando o módulo PKCS#11</td><td>Si, sen módulo</td></tr>
       </table>
     </div>
-    <p class="plans-foot">Fontes: <a href="https://support.apple.com/es-es/guide/deployment/depc47f60521/web" rel="noopener">Apple</a> (Safari), o <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">código de Chromium 153</a> (Chrome) e <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener">Mozilla</a> (Firefox), a 16 de setembro de 2026. Para Edge non atopamos documentación de Microsoft sobre macOS; está baseado en Chromium.</p>
+    <p class="plans-foot">Fontes: <a href="https://support.apple.com/es-es/guide/deployment/depc47f60521/web" rel="noopener">Apple</a> (Safari), o <a href="https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">código de Chromium 153</a> (Chrome) e <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener">Mozilla</a> (Firefox), a 16 de setembro de 2026. Para Edge non atopamos documentación de Microsoft sobre macOS; está baseado en Chromium.</p>
     <p>Para usar o DNIe en Safari, Chrome ou Edge, unha app ten que publicalo no chaveiro. Faino DNIe Pro, e na Mac App Store hai outras apps que anuncian o mesmo; a vía oficial e gratuíta segue sendo Firefox. Resumo por navegador: <a href="instalar-dnie-mac.html#navegadores">como instalar o DNIe nun Mac</a>.</p>
 
     <h2 id="paso-a-paso">Como usar o DNIe en Safari, Chrome e Edge con DNIe para Mac</h2>
@@ -462,9 +462,9 @@
     </ul>
 
     <h2 id="chrome-edge">Chrome ou Edge non recoñecen o certificado do DNIe</h2>
-    <p>Chrome busca os certificados de cliente entre as identidades do chaveiro de macOS, segundo <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">o seu código fonte</a>, e Edge está baseado en Chromium. A <a href="#safari-no-pide">lista de Safari</a> vale para os dous, con dous matices.</p>
+    <p>Chrome busca os certificados de cliente entre as identidades do chaveiro de macOS, segundo <a href="https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">o seu código fonte</a>, e Edge está baseado en Chromium. A <a href="#safari-no-pide">lista de Safari</a> vale para os dous, con dous matices.</p>
     <ul>
-      <li><strong>Chrome lembra o que escolliches.</strong> Chromium <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/ssl_client_auth_cache.h" rel="noopener">garda por servidor</a> a decisión que tomaches no diálogo, incluída a de non enviar ningún certificado. Se cancelaches ou escolliches mal, pecha o navegador con Cmd+Q e volve abrilo.</li>
+      <li><strong>Chrome lembra o que escolliches.</strong> Chromium <a href="https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/ssl_client_auth_cache.h" rel="noopener">garda por servidor</a> a decisión que tomaches no diálogo, incluída a de non enviar ningún certificado. Se cancelaches ou escolliches mal, pecha o navegador con Cmd+Q e volve abrilo.</li>
       <li><strong>AutoFirma precisa un permiso máis.</strong> Desde a versión 147, Chrome e Edge piden permiso para a conexión WebSocket coa que a sede fala con AutoFirma: mira <a href="#autofirma">cando a sede pide AutoFirma</a>.</li>
     </ul>
 
@@ -523,6 +523,7 @@
     <div class="wrap">
       <p class="disclaimer"><strong>Produto non oficial.</strong> DNIe para Mac non está afiliado nin respaldado pola Dirección General de la Policía, o Ministerio del Interior nin o Gobierno de España. «DNIe» designa o Documento Nacional de Identidad electrónico, expedido pola Dirección General de la Policía. Todo o tratamento do DNIe ocorre no teu dispositivo; non se transmite ningún dato persoal.</p>
       <ul class="foot-nav">
+        <li><a href="certificado-dixital-mac.html">Certificado dixital en Mac</a></li>
         <li><a href="quen-somos.html">Quen somos</a></li>
         <li><a href="privacidade.html">Política de privacidade</a></li>
         <li><a href="condicions.html">Condicións de uso</a></li>

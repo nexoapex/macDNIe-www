@@ -43,3 +43,7 @@
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=86400
+
+# Internal research artifacts are accessible for review, not search landing pages.
+/docs/seo/*
+  X-Robots-Tag: noindex

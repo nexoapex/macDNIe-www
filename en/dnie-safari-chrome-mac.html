@@ -207,11 +207,11 @@
         },
         {
           "@type": "WebPage",
-          "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc"
+          "url": "https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/client_cert_store_mac.cc"
         },
         {
           "@type": "WebPage",
-          "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/ssl_client_auth_cache.h"
+          "url": "https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/ssl_client_auth_cache.h"
         },
         {
           "@type": "WebPage",
@@ -242,8 +242,8 @@
           "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
         }
       ],
-      "datePublished": "2026-09-16",
-      "dateModified": "2026-09-16",
+      "datePublished": "2026-09-29",
+      "dateModified": "2026-09-29",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -412,7 +412,7 @@
   <main id="content" class="wrap prose">
     <p class="eyebrow">Help</p>
     <h1>The DNIe in Safari, Chrome and Edge on a Mac</h1>
-    <p class="updated">Guide updated: <time datetime="2026-09-16">16 September 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guide updated: <time datetime="2026-09-29">29 September 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Yes, the DNIe (Spain's electronic national ID card) works in Safari, Chrome and Edge on a Mac, but not on its own: those browsers take certificates from the macOS keychain, and the DNIe only gets there if an app publishes it, such as DNIe for Mac with DNIe Pro. The official, free route is Firefox with the PKCS#11 module.</p>
 
@@ -429,7 +429,7 @@
         <tr><th scope="row">Firefox</th><td>Its own store and, by default, the keychain too</td><td>Yes, by loading the PKCS#11 module</td><td>Yes, with no module</td></tr>
       </table>
     </div>
-    <p class="plans-foot">Sources: <a href="https://support.apple.com/es-es/guide/deployment/depc47f60521/web" rel="noopener">Apple</a> (Safari), the <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">Chromium 153 source code</a> (Chrome) and <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener">Mozilla</a> (Firefox), as of 16 September 2026. For Edge we found no Microsoft documentation covering macOS; it is based on Chromium.</p>
+    <p class="plans-foot">Sources: <a href="https://support.apple.com/es-es/guide/deployment/depc47f60521/web" rel="noopener">Apple</a> (Safari), the <a href="https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">Chromium 153 source code</a> (Chrome) and <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener">Mozilla</a> (Firefox), as of 16 September 2026. For Edge we found no Microsoft documentation covering macOS; it is based on Chromium.</p>
     <p>To use the DNIe in Safari, Chrome or Edge, an app has to publish it into the keychain. DNIe Pro does that, and other apps on the Mac App Store advertise the same; the official, free route is still Firefox. For a browser-by-browser summary, see <a href="install-dnie-mac.html#navegadores">how to install the DNIe on a Mac</a>.</p>
 
     <h2 id="paso-a-paso">How to use the DNIe in Safari, Chrome and Edge with DNIe for Mac</h2>
@@ -462,9 +462,9 @@
     </ul>
 
     <h2 id="chrome-edge">Chrome or Edge doesn't recognize the DNIe certificate</h2>
-    <p>Chrome looks for client certificates among the identities in the macOS keychain, according to <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">its source code</a>, and Edge is based on Chromium. The <a href="#safari-no-pide">Safari checklist</a> applies to both, with two caveats.</p>
+    <p>Chrome looks for client certificates among the identities in the macOS keychain, according to <a href="https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">its source code</a>, and Edge is based on Chromium. The <a href="#safari-no-pide">Safari checklist</a> applies to both, with two caveats.</p>
     <ul>
-      <li><strong>Chrome remembers what you chose.</strong> Chromium <a href="https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.48/net/ssl/ssl_client_auth_cache.h" rel="noopener">keeps the choice you made in the dialog for each server</a>, including a choice not to send any certificate. If you canceled or picked the wrong one, quit the browser with Cmd+Q and open it again.</li>
+      <li><strong>Chrome remembers what you chose.</strong> Chromium <a href="https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/ssl_client_auth_cache.h" rel="noopener">keeps the choice you made in the dialog for each server</a>, including a choice not to send any certificate. If you canceled or picked the wrong one, quit the browser with Cmd+Q and open it again.</li>
       <li><strong>AutoFirma needs one more permission.</strong> Since version 147, Chrome and Edge ask for permission for the WebSocket connection the portal uses to talk to AutoFirma: see <a href="#autofirma">when the portal asks for AutoFirma</a>.</li>
     </ul>
 
@@ -523,6 +523,7 @@
     <div class="wrap">
       <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
       <ul class="foot-nav">
+        <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
         <li><a href="about.html">About us</a></li>
         <li><a href="privacy.html">Privacy policy</a></li>
         <li><a href="terms.html">Terms of use</a></li>

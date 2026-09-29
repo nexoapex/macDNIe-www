@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FNMT certificate on Mac: install, find and use it</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="Install your FNMT digital certificate on Mac from a .p12 or .pfx backup. Find it in Keychain Access, fix common issues and distinguish it from DNIe.">
+  <link rel="canonical" href="https://macdnie.com/en/digital-certificate-mac.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/certificado-digital-mac.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/digital-certificate-mac.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/certificat-digital-mac.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/ziurtagiri-digitala-mac.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/certificado-dixital-mac.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/certificado-digital-mac.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/en/digital-certificate-mac.html">
+  <meta property="og:site_name" content="DNIe for Mac">
+  <meta property="og:title" content="FNMT certificate on Mac: install, find and use it">
+  <meta property="og:description" content="Install your FNMT digital certificate on Mac from a .p12 or .pfx backup. Find it in Keychain Access, fix common issues and distinguish it from DNIe.">
+  <meta property="og:image" content="https://macdnie.com/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DNIe for Mac — Spanish DNIe reader and signer for macOS">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="eu_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://macdnie.com/og.png">
+  <meta name="twitter:image:alt" content="DNIe for Mac — Spanish DNIe reader and signer for macOS">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "alternateName": "Nexo Apex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/en/#website",
+      "url": "https://macdnie.com/en/",
+      "name": "DNIe for Mac",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/en/digital-certificate-mac.html#webpage",
+      "url": "https://macdnie.com/en/digital-certificate-mac.html",
+      "name": "FNMT certificate on Mac: install, find and use it",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://macdnie.com/en/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "description": "Install your FNMT digital certificate on Mac from a .p12 or .pfx backup. Find it in Keychain Access, fix common issues and distinguish it from DNIe.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "FNMT-RCM",
+          "sameAs": "https://www.sede.fnmt.gob.es/"
+        },
+        {
+          "@type": "Thing",
+          "name": "macOS"
+        },
+        {
+          "@type": "Thing",
+          "name": "DNIe"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www3.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico/certificado-no-aparece-internet-explorer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-safari.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-google-chrome.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-mozilla-firefox.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www3.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/es/certificados/persona-fisica/obtener-certificado-con-dnie"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-con-dnie/configuracion-previa"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-con-dnie/solicitar-certificado"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-con-dnie/descargar-certificado"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html"
+        }
+      ],
+      "datePublished": "2026-09-29",
+      "dateModified": "2026-09-29",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://macdnie.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Digital certificate on Mac",
+          "item": "https://macdnie.com/en/digital-certificate-mac.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe for Mac, home">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe</span> for Mac</b>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link" href="./#features">Features</a>
+      <a class="nav-link" href="./#pricing">Pricing</a>
+      <a class="nav-link" href="./#faq">FAQ</a>
+      <details class="lang-menu">
+        <summary aria-label="Change language">EN</summary>
+        <div class="lang-menu-list">
+          <a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+          <a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#download">Download</a>
+    </nav>
+  </header>
+
+  <main id="content" class="wrap prose">
+    <p class="eyebrow">Help</p>
+    <h1>Digital certificate on Mac: install it and find it</h1>
+    <p class="updated">Guide updated: <time datetime="2026-09-29">29 September 2026</time> · by <a href="about.html">nexoapex</a></p>
+
+    <p class="lead">To install a backup of your FNMT digital certificate on a Mac, import the .p12 or .pfx file into Keychain Access so Safari and Chrome can use it. If you have an electronic ID card, follow the <a href="install-dnie-mac.html">DNIe guide</a>: its private key stays on the card. These are two different ways to identify yourself and sign.</p>
+
+    <h2 id="elegir">Do you have a file or a card?</h2>
+    <p>Before installing anything, identify what you have. This determines which instructions you need:</p>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th scope="col">What you have</th><th scope="col">Next step</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Personal .p12 or .pfx backup</th><td><a href="#instalar">Import it on your Mac</a> using the backup password.</td></tr>
+        <tr><th scope="row">Only a .cer or .crt file</th><td>It does not contain the private key you need to identify yourself. You need your personal backup with its private key; changing the extension will not add it.</td></tr>
+        <tr><th scope="row">Physical DNIe card</th><td>You need a reader, your PIN and software that reads the card. <a href="install-dnie-mac.html">Set up your DNIe on Mac</a>.</td></tr>
+        <tr><th scope="row">You do not have a certificate yet</th><td>See the <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica" rel="noopener">official FNMT options</a> or <a href="#obtener-con-dnie">apply using your DNIe</a>.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Spain’s Tax Agency (AEAT) explains why <a href="https://www3.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico/certificado-no-aparece-internet-explorer.html" rel="noopener">a backup without the private key cannot be used to log in</a>. A certificate authority’s public certificate is not your personal certificate either.</p>
+
+    <h2 id="instalar">How to install a digital certificate for Safari and Chrome</h2>
+    <ol>
+      <li>Search for <strong>Keychain Access</strong> in Spotlight and open the app.</li>
+      <li>Select the <strong>login</strong> keychain. Choose <strong>File &gt; Import Items</strong> and open your .p12 or .pfx file.</li>
+      <li>Enter the password used to protect that backup. It is not necessarily your Mac password or DNIe PIN.</li>
+      <li>Find your identity under <strong>My Certificates</strong>. Check the holder, issuer and expiry date before selecting it on a government website.</li>
+    </ol>
+    <p>The AEAT documents this import for <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-safari.html" rel="noopener">Safari</a> and <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-google-chrome.html" rel="noopener">Chrome</a>: both use the Mac’s keychain. To open the utility in recent versions, <a href="https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac" rel="noopener">Apple says to search for it in Spotlight</a>.</p>
+
+    <h2 id="donde-esta">Where is my digital certificate on a Mac?</h2>
+    <p>For Safari and Chrome, look in Keychain Access, login, My Certificates. If you imported it into Firefox, also check its own certificate store: <strong>Settings &gt; Privacy &amp; Security &gt; Certificates &gt; View Certificates &gt; Your Certificates</strong>.</p>
+    <p>To import it directly into Firefox, click <strong>Import</strong> in that tab and select the .p12 or .pfx backup. The <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-mozilla-firefox.html" rel="noopener">AEAT guide for Firefox</a> explains the backup password. Do not confuse this step with loading the <a href="dnie-firefox-mac.html">DNIe PKCS#11 module</a>.</p>
+
+    <h2 id="no-funciona">It is installed but does not work: what to check</h2>
+    <ul>
+      <li><strong>It does not appear when you open a government website:</strong> check that you imported an identity with its private key into the store your browser uses. A .cer file alone is not enough.</li>
+      <li><strong>It has expired:</strong> importing the same backup again does not renew its validity. Check its status with the issuer. The <a href="https://www3.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico.html" rel="noopener">AEAT explains how to find expired certificates</a>.</li>
+      <li><strong>You can log in, but signing fails:</strong> identification and signing are separate steps. If the website opens AutoFirma, see <a href="autofirma-mac.html">AutoFirma errors on Mac</a>.</li>
+      <li><strong>It is your DNIe certificate:</strong> follow the checks for <a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a> and <a href="dnie-pin-blocked.html">DNIe PIN and certificates</a>. Do not try to convert it into a .p12 file.</li>
+    </ul>
+
+    <h2 id="obtener-con-dnie">Can I obtain an FNMT certificate using my DNIe on Mac?</h2>
+    <p>The <a href="https://www.sede.fnmt.gob.es/es/certificados/persona-fisica/obtener-certificado-con-dnie" rel="noopener">FNMT lets you apply for a certificate using a valid, unrevoked DNIe</a>, without visiting an office to prove your identity. A separate certificate is issued: the card’s private key is not exported.</p>
+    <ol>
+      <li>Prepare your reader and DNIe. Follow the <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-con-dnie/configuracion-previa" rel="noopener">FNMT’s preliminary setup</a>, which includes the FNMT-RCM Configurator, AutoFirma and DNIe software. Its section for M chips says to open the Configurator and accept Rosetta if prompted.</li>
+      <li>Complete the <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-con-dnie/solicitar-certificado" rel="noopener">application using your DNIe</a> and keep the new password: the FNMT warns that if you forget it, you will have to start a new application.</li>
+      <li><a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-con-dnie/descargar-certificado" rel="noopener">Download it using the same computer, browser and user account</a> used for the application. Keep a protected backup.</li>
+    </ol>
+    <p>These instructions are based on official documentation consulted on 29 September 2026; they do not represent a test of this procedure with DNIe Pro. The Configurator generates the application’s keys, and AutoFirma handles signing when the procedure requires it.</p>
+
+    <h2 id="copia">How do I make a backup for another computer?</h2>
+    <p>In Keychain Access, select your personal certificate and choose <strong>File &gt; Export Items</strong>. Choose .p12 and protect the backup with a password. The <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">AEAT documents how to make a backup on a Mac</a>. If .p12 is unavailable, check that you have the private key; exporting only the public certificate does not create a backup you can use for signing.</p>
+
+    <h2 id="macdnie">When do you need DNIe for Mac?</h2>
+    <p>To use your DNIe card. The app lets you read it and sign documents with it; DNIe Pro adds browser integration. <strong>It does not import or manage FNMT software certificates in .p12/.pfx files.</strong> If you already have one, follow the instructions above; to sign with it, see <a href="autofirma-mac.html">AutoFirma</a>. To use your card, start by <a href="install-dnie-mac.html">setting up your DNIe on Mac</a>.</p>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
+      <ul class="foot-nav">
+        <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+        <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+        <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
+        <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+        <li><a href="dnie-glossary.html">Glossary</a></li>
+        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+        <li><a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
+        <li><a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
+        <li><a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+        <li><a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
+      </ul>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
+    </div>
+  </footer>
+    <!-- ── cookie / analytics consent ── -->
+    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+      <div class="wrap consent-inner">
+        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
+        <div class="consent-actions">
+          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+        </div>
+      </div>
+    </div>
+    <script defer src="../assets/consent.js"></script>
+</body>
+</html>
