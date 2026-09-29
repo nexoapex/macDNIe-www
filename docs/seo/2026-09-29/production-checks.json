@@ -1,0 +1,499 @@
+{
+  "checked_at": "2026-09-29T12:10:13.071264+00:00",
+  "pages": [
+    {
+      "url": "https://macdnie.com/",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/privacidad.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/privacy.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/privadesa.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/pribatutasun-politika.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/privacidade.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/quienes-somos.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/about.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/qui-som.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/nor-gara.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/quen-somos.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/condiciones.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/terms.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/condicions.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/erabilera-baldintzak.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/condicions.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/instalar-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/install-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/installar-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/dnie-instalatu-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/instalar-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/pin-bloqueado.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/dnie-pin-blocked.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/pin-bloquejat.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/pin-blokeatua.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/pin-bloqueado.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/autofirma-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/autofirma-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/autofirma-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/autofirma-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/autofirma-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/glosario.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/dnie-glossary.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/glossari.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/glosarioa.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/glosario.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/lector-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/dnie-card-reader-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/lector-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/dnie-irakurgailua-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/lector-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/firmar-pdf-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/sign-pdf-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/signar-pdf-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/pdf-sinatu-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/asinar-pdf-dnie-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/dnie-firefox-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/dnie-firefox-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/dnie-firefox-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/dnie-firefox-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/dnie-firefox-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/dnie-safari-chrome-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/dnie-safari-chrome-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/dnie-safari-chrome-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/dnie-safari-chrome-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/dnie-safari-chrome-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/certificado-digital-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/en/digital-certificate-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/ca/certificat-digital-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/eu/ziurtagiri-digitala-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    },
+    {
+      "url": "https://macdnie.com/gl/certificado-dixital-mac.html",
+      "status": 200,
+      "matches_local": true,
+      "noindex": false
+    }
+  ],
+  "redirects": [
+    {
+      "url": "https://macdnie.com/instalar-dnie-mac",
+      "status": 301,
+      "location": "/instalar-dnie-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/dnie-safari-chrome-mac",
+      "status": 301,
+      "location": "/dnie-safari-chrome-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/certificado-digital-mac",
+      "status": 301,
+      "location": "/certificado-digital-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/en/install-dnie-mac",
+      "status": 301,
+      "location": "/en/install-dnie-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/en/dnie-safari-chrome-mac",
+      "status": 301,
+      "location": "/en/dnie-safari-chrome-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/en/digital-certificate-mac",
+      "status": 301,
+      "location": "/en/digital-certificate-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/ca/installar-dnie-mac",
+      "status": 301,
+      "location": "/ca/installar-dnie-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/ca/dnie-safari-chrome-mac",
+      "status": 301,
+      "location": "/ca/dnie-safari-chrome-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/ca/certificat-digital-mac",
+      "status": 301,
+      "location": "/ca/certificat-digital-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/eu/dnie-instalatu-mac",
+      "status": 301,
+      "location": "/eu/dnie-instalatu-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/eu/dnie-safari-chrome-mac",
+      "status": 301,
+      "location": "/eu/dnie-safari-chrome-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/eu/ziurtagiri-digitala-mac",
+      "status": 301,
+      "location": "/eu/ziurtagiri-digitala-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/gl/instalar-dnie-mac",
+      "status": 301,
+      "location": "/gl/instalar-dnie-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/gl/dnie-safari-chrome-mac",
+      "status": 301,
+      "location": "/gl/dnie-safari-chrome-mac.html"
+    },
+    {
+      "url": "https://macdnie.com/gl/certificado-dixital-mac",
+      "status": 301,
+      "location": "/gl/certificado-dixital-mac.html"
+    }
+  ],
+  "assets": [
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "matches_local": true
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "matches_local": true
+    },
+    {
+      "path": "2bbbd93645ed5b330b2e41c2fd005d0b.txt",
+      "status": 200,
+      "matches_local": true
+    },
+    {
+      "path": "assets/captura-firmar.webp",
+      "status": 200,
+      "matches_local": true
+    },
+    {
+      "path": "assets/captura-sedes.webp",
+      "status": 200,
+      "matches_local": true
+    }
+  ]
+}
