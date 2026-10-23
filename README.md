@@ -51,6 +51,9 @@ macDNIe-www/
 │                               the Chrome/Edge 147 prompt), and how the app fits beside it
 ├── firmar-pdf-dnie-mac.html    signing a PDF with the DNIe: why Preview's signature
 │                               is not one, PAdES/CAdES/XAdES, the three routes, VALIDe
+├── exportar-certificado-digital-mac.html
+│                               exporting an FNMT software identity from Keychain
+│                               Access as a password-protected .p12 backup
 ├── lector-dnie-mac.html        which USB card readers work on a Mac, how to check one, and
 │                               how to check the DNIe itself (#comprobar-dnie)
 ├── pin-bloqueado.html          forgotten or blocked PIN, the PAD, expired and revoked
@@ -82,7 +85,7 @@ macDNIe-www/
 ├── robots.txt
 ├── license.xml                 RSL 1.0 licence (AI use permitted, attribution required)
 ├── 2bbbd93645ed5b330b2e41c2fd005d0b.txt   IndexNow key file (public by design)
-├── sitemap.xml                 65 URLs, each with es/en/ca/eu/gl + x-default alternates
+├── sitemap.xml                 70 URLs, each with es/en/ca/eu/gl + x-default alternates
 └── scripts/
     ├── check-links.py          internal link + anchor + tag-structure checker (stdlib only)
     ├── audit.py                SEO/GEO audit: titles, descriptions (and duplicates),
@@ -108,6 +111,7 @@ Each page exists five times. The slugs (all `.html`):
 | Home | `index` | `index` | `index` | `index` | `index` |
 | Install pillar | `instalar-dnie-mac` | `install-dnie-mac` | `installar-dnie-mac` | `dnie-instalatu-mac` | `instalar-dnie-mac` |
 | Software certificate | `certificado-digital-mac` | `digital-certificate-mac` | `certificat-digital-mac` | `ziurtagiri-digitala-mac` | `certificado-dixital-mac` |
+| Export software certificate | `exportar-certificado-digital-mac` | `export-digital-certificate-mac` | `exportar-certificat-digital-mac` | `ziurtagiri-digitala-esportatu-mac` | `exportar-certificado-dixital-mac` |
 | Safari, Chrome, Edge | `dnie-safari-chrome-mac` | `dnie-safari-chrome-mac` | `dnie-safari-chrome-mac` | `dnie-safari-chrome-mac` | `dnie-safari-chrome-mac` |
 | Firefox | `dnie-firefox-mac` | `dnie-firefox-mac` | `dnie-firefox-mac` | `dnie-firefox-mac` | `dnie-firefox-mac` |
 | AutoFirma | `autofirma-mac` | `autofirma-mac` | `autofirma-mac` | `autofirma-mac` | `autofirma-mac` |
@@ -353,12 +357,12 @@ answers a cluster those endpoints return verbatim:
   concrete answer. It is deliberately honest that the App Store build does not
   ship a Firefox module: the useful answer here is the official one.
 
-The software-certificate cluster is now covered by `certificado-digital-mac.html`
+The software-certificate cluster is covered by `certificado-digital-mac.html`
 and its four mirrors: importing an FNMT .p12/.pfx, locating it in Keychain Access
-or Firefox, diagnosing missing/expired identities, the official FNMT request
-with a DNIe, and a short backup section. It explicitly says the app does not
-import or manage software certificates. Separate export/iPhone content remains
-deferred until GSC evidence justifies the effort.
+or Firefox, diagnosing missing/expired identities, and the official FNMT request
+with a DNIe. `exportar-certificado-digital-mac.html` and its mirrors give the
+separate export and backup steps. The guides state that the app does not import
+or manage software certificates. iPhone content remains outside this Mac site.
 
 The 2026-09-29 decision and its limits are recorded in
 [the SEO release report](docs/seo/2026-09-29/decision.md), with raw Google Spain

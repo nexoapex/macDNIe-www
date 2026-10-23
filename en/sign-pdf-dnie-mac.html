@@ -176,7 +176,7 @@
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-10-23",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -334,9 +334,17 @@
   <main id="content" class="wrap prose">
     <p class="eyebrow">Help</p>
     <h1>How to sign a PDF with the DNIe on a Mac</h1>
-    <p class="updated">Guide updated: <time datetime="2026-09-16">16 September 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guide updated: <time datetime="2026-10-23">23 October 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Two completely different things get called "signing a PDF". One is <strong>drawing your mark</strong> on top of the document, which is what Preview does. The other is <strong>signing it electronically</strong> with your DNIe's certificate, which is what Spanish public bodies ask for. This guide explains the difference, and the three real ways to do the second one on a Mac. If what you have is an FNMT software certificate installed in the keychain, use AutoFirma: DNIe for Mac signs only with the DNIe.</p>
+
+    <h2 id="choose-certificate">How to sign a PDF document electronically on a Mac</h2>
+    <ul>
+      <li><strong>FNMT software certificate (.p12/.pfx):</strong> <a href="digital-certificate-mac.html#instalar">import it into the keychain</a>, open <a href="autofirma-mac.html#install">AutoFirma</a>, select the PDF and choose your certificate when signing. DNIe for Mac does not use software certificates.</li>
+      <li><strong>Certificate on your DNIe card:</strong> you need a card reader and PIN. Follow the DNIe for Mac steps below, or use AutoFirma when a government website invokes it.</li>
+      <li><strong>Only a visible handwritten mark:</strong> Preview can place an image on the PDF. If the recipient requires a digital signature backed by a certificate, use one of the routes above.</li>
+    </ul>
+    <p>For a signed PDF that can be checked with a certificate, choose <a href="dnie-glossary.html#pades">PAdES</a> when the app offers a format choice. Then <a href="#validate">validate the result</a>; a visible mark alone does not prove the signature is valid.</p>
 
     <h2>Preview's signature is not an electronic signature</h2>
     <p>Preview has a signature tool in its markup bar, and it does its job well. Apple documents three ways to create the signature: writing it <strong>on the trackpad with your finger</strong>, holding <strong>a signed sheet of paper up to the camera</strong>, or signing <strong>on a nearby iPhone or iPad</strong>. In all three cases the result is the same: an image of your handwriting placed over the PDF.</p>
@@ -382,7 +390,7 @@
     <p>Acrobat Reader signs PDFs with a certificate, and it is the route many people already have to hand. It needs the certificate to be visible to the application: the DNIe's arrive through macOS's smart-card subsystem or through a PKCS#11 module — the same kind of module you need to <a href="dnie-firefox-mac.html">use the DNIe in Firefox</a>. To sign, choose "Digitally sign", select the DNIe's signing certificate, draw the box where the signature should appear, and type the PIN.</p>
     <p>Bear in mind that Acrobat Reader signs in PAdES, and PDFs only. If the procedure asks for CAdES or XAdES, you need one of the two options above.</p>
 
-    <h2>How to validate the electronic signature on a PDF</h2>
+    <h2 id="validate">How to validate the electronic signature on a PDF</h2>
     <p>A visible mark on the PDF does not mean the signature is valid. There are two ways to actually check.</p>
     <ul>
       <li><strong>VALIDe</strong>, the Spanish government's validation service: at <a href="https://valide.redsara.es/valide/" rel="noopener">valide.redsara.es</a>, the "Validar Firma" option tells you whether the signature is intact, which certificate produced it and whether it was valid. The same service offers "Validar Certificado", "Realizar Firma", "Visualizar Firma" and "Validar Sede Electrónica".</li>

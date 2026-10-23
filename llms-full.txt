@@ -270,6 +270,12 @@ Telegram channel: https://t.me/macDNIe — a public channel for questions about 
 
 ## FNMT software certificates on Mac
 
-Updated 29 September 2026. [es](https://macdnie.com/certificado-digital-mac.html) · [en](https://macdnie.com/en/digital-certificate-mac.html) · [ca](https://macdnie.com/ca/certificat-digital-mac.html) · [eu](https://macdnie.com/eu/ziurtagiri-digitala-mac.html) · [gl](https://macdnie.com/gl/certificado-dixital-mac.html)
+Updated 23 October 2026. [es](https://macdnie.com/certificado-digital-mac.html) · [en](https://macdnie.com/en/digital-certificate-mac.html) · [ca](https://macdnie.com/ca/certificat-digital-mac.html) · [eu](https://macdnie.com/eu/ziurtagiri-digitala-mac.html) · [gl](https://macdnie.com/gl/certificado-dixital-mac.html)
 
 For Safari and Chrome, import your personal .p12/.pfx backup into the login keychain using Keychain Access. Firefox also offers an import into its own certificate store. A .cer alone has no private key. The DNIe is a different identity stored on a physical card: its private keys cannot be exported. The FNMT can issue a separate software certificate after identity verification with a valid DNIe; follow its Configurador, AutoFirma and download requirements. DNIe para Mac reads and signs with the card and does not import FNMT software certificates. The linked guides cite AEAT, FNMT and Apple documentation and explain the distinction.
+
+## Exporting a software certificate from a Mac
+
+Updated 23 October 2026. [es](https://macdnie.com/exportar-certificado-digital-mac.html) · [en](https://macdnie.com/en/export-digital-certificate-mac.html) · [ca](https://macdnie.com/ca/exportar-certificat-digital-mac.html) · [eu](https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html) · [gl](https://macdnie.com/gl/exportar-certificado-dixital-mac.html)
+
+Select the personal identity under login → My Certificates in Keychain Access, then File → Export Items and Personal Information Exchange (.p12). Protect the backup with a password. If export is unavailable, check that the private key is present. Firefox has a separate certificate store and its own backup command. An exported .cer cannot sign, and the DNIe card never exports its private key. The guides cite AEAT and Apple.
