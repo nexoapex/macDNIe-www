@@ -5,6 +5,17 @@ Static, hand-written HTML + shared CSS/JS. **No build step, no dependencies**
 exception is Google Analytics, loaded only after explicit cookie-banner
 consent — see `privacidad.html` §6 and `assets/consent.js`.
 
+Pages load the committed `assets/*.min.css` and `assets/*.min.js` files. Edit
+the readable `site.css`, `site.js` and `consent.js` sources, then regenerate
+their minified counterparts before committing:
+
+```sh
+npm exec --yes --package=esbuild@0.25.12 -- esbuild assets/site.css assets/site.js assets/consent.js --minify --outdir=assets --out-extension:.css=.min.css --out-extension:.js=.min.js
+```
+
+This pinned tool is only needed when editing assets. Netlify still deploys the
+repository root directly, with no install or build command.
+
 ## Deploy
 
 Upload the contents of this repository's root to any static host — GitHub
@@ -158,6 +169,18 @@ each page's metadata to four rules:
 - **FAQ markup matches the FAQ.** Where a page has both, the FAQPage question
   names equal the visible `<summary>` texts, in order.
 
+It also rejects unsupported robots directives, identical H1/title text,
+unminified local CSS/JS references and AutoFirma paragraphs of 100 words or
+more. The October 2026 SEMrush fixes split long paragraphs in all five
+languages and keep their dates synchronized with the sitemap.
+
+The optional homepage `SoftwareApplication` nodes were withdrawn in October
+2026: Google requires a genuine rating or review for software-app rich
+results, and the site does not publish any. Do not invent one or copy an App
+Store aggregate rating. Restore app rich-result markup only when an eligible,
+visible review is available. WebPage, WebSite, Organization and FAQ markup
+remain; app features, pricing and download links are still visible in HTML.
+
 `check-links.py` verifies every internal href/src resolves, every `#anchor`
 exists in its target document, and that tags balance; it also prints the
 external URLs so they can be spot-checked (all were returning HTTP 200 on
@@ -188,9 +211,10 @@ generation** are free but require attribution. They are split on purpose — a
 citation is renderable in an answer, not in a training run, and a blanket
 attribution condition risks a licensing pipeline excluding the domain outright.
 The app, its code, its trade marks and the site design are not covered. It is announced
-three ways: a `License:` directive in `robots.txt`, a
-`<link rel="license" type="application/rsl+xml">` in every page's `<head>`, and
-a `Link:` response header in `_headers`. The human-readable equivalent is §8 of
+through a `<link rel="license" type="application/rsl+xml">` in every page's
+`<head>` and a `Link:` response header in `_headers`. `robots.txt` also points
+to it in a comment; the nonstandard `License:` directive causes crawler
+validation errors and must not be restored. The human-readable equivalent is §8 of
 the terms page in each language (anchor `#rsl-ia`); keep the two in sync.
 
 ## Fact discipline
@@ -356,7 +380,7 @@ and browser pillars receive their actual first-publication date on this release.
 - **A short demo video**: the screenshots are done. Two real UI captures sit in
   `#funciones`/`#features` on the five home pages, `assets/captura-firmar.webp`
   (signing options, 1024×888) and `assets/captura-sedes.webp` (the sede
-  launcher, 1136×1720), and `SoftwareApplication.screenshot` lists both. Don't
+  launcher, 1136×1720). Don't
   add the card-reading screen without the owner's OK (it shows his full name),
   or the DNIe Pro/paywall screens (their prices are in the pixels). A 90-second
   demo on YouTube is still the single biggest AI-citation signal currently at

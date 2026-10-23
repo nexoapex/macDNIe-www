@@ -4,7 +4,7 @@
 # Licensing terms, machine-readable (RSL 1.0 — https://rslstandard.org/rsl):
 # free to crawl, index, train on and answer from, with attribution.
 # Human-readable equivalent: https://macdnie.com/condiciones.html (§8).
-License: https://macdnie.com/license.xml
+# Licence: https://macdnie.com/license.xml (also exposed via HTML and HTTP Link headers)
 
 User-agent: *
 Allow: /

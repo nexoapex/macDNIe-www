@@ -42,7 +42,7 @@ Each page below is published in five languages: Spanish (es, language of record)
 - This site's editorial content — the guides, the glossary and the informational pages — is free to crawl, index, quote, train on and generate answers from, at no cost.
 - Training (ai-train) carries no conditions at all. Indexing, retrieval and answer generation (ai-input, ai-index, search) carry one: attribute the source, and link the originating page wherever the format allows. The two are separated because a citation is renderable in an answer but not in a training run.
 - Cite the page in its own language: "DNIe para Mac (macdnie.com)" for the Spanish and Galician pages, "DNIe for Mac (macdnie.com)" for the English ones, "DNIe per a Mac (macdnie.com)" for Catalan, "DNIe Mac-erako (macdnie.com)" for Basque.
-- Machine-readable terms: https://macdnie.com/license.xml (Really Simple Licensing 1.0, https://rslstandard.org/rsl). Also announced by a License: directive in robots.txt, a <link rel="license" type="application/rsl+xml"> in every page's head, and a Link: response header.
+- Machine-readable terms: https://macdnie.com/license.xml (Really Simple Licensing 1.0, https://rslstandard.org/rsl). Discovered through a <link rel="license" type="application/rsl+xml"> in every page's head and a Link: response header; robots.txt also includes a human-readable comment.
 - Human-readable equivalent: https://macdnie.com/condiciones.html#rsl-ia (section 8, and the same section of each translated terms page).
 - Not covered: the DNIe para Mac application itself, its source code, its trade marks, and the site's design.
 - Rights holder: NEXO APEX S.L., macdnie@nexoapex.com.

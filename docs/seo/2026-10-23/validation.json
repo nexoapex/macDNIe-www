@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-23",
+  "scope": "Pre-deployment validation of fixes for the user-supplied SEMrush Site Audit dated 2026-10-22; no new SEMrush crawl included.",
+  "changes": {
+    "robots": "Converted unsupported License directive to a comment. HTML and HTTP licensing metadata preserved.",
+    "assets": "All 66 HTML files reference committed minified assets; no Netlify build/install step added.",
+    "structured_data": "Withdrew five optional SoftwareApplication nodes lacking genuine visible reviews/ratings required for Google software-app rich results. App copy/prices/downloads, WebPage, WebSite, Organization and FAQ markup preserved.",
+    "headings": "Distinct H1s for AutoFirma, Firefox and glossary in all five languages; zero identical H1/title pairs.",
+    "paragraphs": "AutoFirma main-content paragraphs now below 90 words in all five languages. Wording and sources preserved except a sentence break and equivalent transition in the English lead.",
+    "dates": "Sitemap, WebPage dateModified and visible dates synchronized to 2026-10-23 for 20 substantively changed pages.",
+    "regressions": "Existing audit now checks robots directives, duplicate H1/title, minified asset links, long AutoFirma paragraphs and software-app review/rating presence."
+  },
+  "checks": {
+    "internal_links_anchors_html_structure": "PASS",
+    "seo_audit": {
+      "pages": 65,
+      "sitemap_urls": 65,
+      "issues": 0
+    },
+    "external_audit": {
+      "unique_urls": 96,
+      "issues": 0
+    },
+    "javascript_syntax": "PASS for both minified scripts",
+    "source_minified_behavior": {
+      "cases": 26,
+      "status": "PASS",
+      "coverage": [
+        "consent accept/reject/reopen",
+        "persisted granted/denied choices",
+        "localStorage exceptions",
+        "no analytics request before consent",
+        "no duplicate analytics script loads",
+        "hero animation and reduced motion"
+      ]
+    },
+    "guide_text_and_sources_preserved": "PASS, all five languages",
+    "robots_allow_rules_and_sitemap_discovery": "PASS",
+    "licence_xml": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "assets": [
+    {
+      "source": "assets/site.css",
+      "minified": "assets/site.min.css",
+      "source_bytes": 25081,
+      "minified_bytes": 18738,
+      "sha256": "f64b859050bd7d470de3cdfedc2f4fcdf2a6de1399cf87169a1c8c05bccd914c"
+    },
+    {
+      "source": "assets/consent.js",
+      "minified": "assets/consent.min.js",
+      "source_bytes": 2292,
+      "minified_bytes": 1307,
+      "sha256": "bfc53bc3eaaf7ed854363859440b3067c6f582a7bef5a11e941720238d913bc6"
+    },
+    {
+      "source": "assets/site.js",
+      "minified": "assets/site.min.js",
+      "source_bytes": 773,
+      "minified_bytes": 362,
+      "sha256": "c70761ccd5812249512eb4a14b90c288ddbb0fab2f93fc1dce988e2519d34414"
+    }
+  ],
+  "limitations": {
+    "browser": "scripts/a11y.py could not launch Chromium: macOS bootstrap_check_in Permission denied (1100). No browser available through computer-use tools; visual/a11y verification unavailable.",
+    "semrush": "Connected API returned no_api_units; no new SEMrush crawl or affected-field details retrieved.",
+    "git": "Original checkout .git metadata is read-only. The authorized commit and push use a separate temporary checkout in /tmp.",
+    "deployment": "User authorized pushing after the initial review; GitHub repository confirmed public before committing. Production verification follows the push."
+  },
+  "references": [
+    "https://developers.google.com/search/docs/appearance/structured-data/software-app",
+    "https://developers.google.com/search/docs/appearance/structured-data/review-snippet"
+  ]
+}

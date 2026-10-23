@@ -111,6 +111,14 @@ def main():
     titles, descs = collections.Counter(), collections.Counter()
     alt_sets = {}
 
+    # Keep robots.txt compatible with standard crawlers. Licensing discovery is
+    # provided by HTML/HTTP Link metadata; a License directive is not standard.
+    for number, line in enumerate((ROOT / "robots.txt").read_text().splitlines(), 1):
+        line = line.split("#", 1)[0].strip()
+        if line and line.split(":", 1)[0].lower() not in (
+                "user-agent", "allow", "disallow", "sitemap"):
+            issues.append(f"unsupported robots directive at line {number}: {line}")
+
     # sitemap.xml -> {loc: lastmod}; a <url> with no <lastmod> maps to ""
     lastmods = {}
     for entry in ET.parse(ROOT / "sitemap.xml").getroot().iter(SITEMAP_NS + "url"):
@@ -147,6 +155,20 @@ def main():
         h1s = len(re.findall(r"<h1[\s>]", html))
         if h1s != 1:
             issues.append(f"h1 count = {h1s}          {rel}")
+        heading = first(r"<h1(?:\s[^>]*)?>(.*?)</h1>", html)
+        if heading and plain(heading).casefold() == plain(title).casefold():
+            issues.append(f"h1 duplicates title    {rel}")
+
+        for asset in re.findall(r'(?:href|src)="([^"]+\.(?:css|js))"', html):
+            if not asset.startswith(("https://", "http://", "//")) and ".min." not in asset:
+                issues.append(f"unminified asset       {rel}: {asset}")
+
+        if os.path.basename(rel) == "autofirma-mac.html":
+            main = first(r"<main\b[^>]*>(.*?)</main>", html)
+            for para in re.findall(r"<p\b[^>]*>(.*?)</p>", main, re.S):
+                words = len(plain(para).split())
+                if words >= 100:
+                    issues.append(f"long paragraph ({words} words) {rel}: {plain(para)[:60]}")
 
         levels = [int(x) for x in re.findall(r"<h([1-6])[\s>]", html)]
         for a, b in zip(levels, levels[1:]):
@@ -200,6 +222,8 @@ def main():
             nodes += graph
             for node in graph:
                 t = node.get("@type")
+                if t == "SoftwareApplication" and not (node.get("review") or node.get("aggregateRating")):
+                    issues.append(f"SoftwareApplication needs a genuine visible review/rating for rich results: {rel}")
                 if t == "WebPage":
                     for req in ("url", "name", "inLanguage", "isPartOf", "publisher"):
                         if req not in node:

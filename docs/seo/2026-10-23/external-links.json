@@ -1,0 +1,255 @@
+{
+  "checked_at": "2026-10-23T12:59:18.947041+00:00",
+  "method": "HEAD and GET, following redirects; initial targeted checks before edits",
+  "results": [
+    {
+      "url": "https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/",
+      "HEAD": {
+        "status": 403
+      },
+      "GET": {
+        "status": 403
+      }
+    },
+    {
+      "url": "https://valide.redsara.es/valide/",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://valide.redsara.es/valide/",
+        "type": "text/html"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://valide.redsara.es/valide/",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.citapreviadnie.es/",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.citapreviadnie.es/",
+        "type": "text/html"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.citapreviadnie.es/",
+        "type": "text/html"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PDFs/CAMBIO_PIN_SIN_CONTRA.pdf",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PDFs/CAMBIO_PIN_SIN_CONTRA.pdf",
+        "type": "application/pdf"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PDFs/CAMBIO_PIN_SIN_CONTRA.pdf",
+        "type": "application/pdf"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PDFs/ComprobacionBloqueoPIN.pdf",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PDFs/ComprobacionBloqueoPIN.pdf",
+        "type": "application/pdf"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PDFs/ComprobacionBloqueoPIN.pdf",
+        "type": "application/pdf"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf",
+        "type": "application/pdf"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf",
+        "type": "application/pdf"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf",
+        "type": "application/pdf"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PDFs/manuales_instalacion_unix/Manual_de_Instalacion_de_MulticardPKCS11_DNIE.pdf",
+        "type": "application/pdf"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1010",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1010",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1010",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1046",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1046",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1046",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1110",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1110",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1110",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_2100",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_2100",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_2100",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_320",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_320",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_320",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&id_menu=7",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&id_menu=7",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&id_menu=7",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    },
+    {
+      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_430",
+      "HEAD": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_430",
+        "type": "text/html;charset=ISO-8859-1"
+      },
+      "GET": {
+        "status": 200,
+        "final_url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_430",
+        "type": "text/html;charset=ISO-8859-1"
+      }
+    }
+  ],
+  "later_full_audit": {
+    "command": "python3 scripts/audit.py --external",
+    "unique_urls": 96,
+    "issues": 0,
+    "note": "This audit uses HEAD with GET fallback for 403/405. Mozilla returned 403 initially, then passed the later full audit. External statuses may vary for SEMrush."
+  }
+}

@@ -14,7 +14,7 @@
     2. ai-input/ai-index/search — free, attribution required.
 
   Human-readable equivalent: https://macdnie.com/condiciones.html#rsl-ia (§8)
-  Discovery: robots.txt (License:), <link rel="license"> in every page's head,
+  Discovery: <link rel="license"> in every page's head,
   and a Link: response header (see _headers).
 -->
 <rsl xmlns="https://rslstandard.org/rsl">
