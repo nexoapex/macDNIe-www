@@ -1,0 +1,12 @@
+{
+  "project": {"project_id": 31675792, "url": "macdnie.com", "tools": ["tracking", "siteaudit"]},
+  "site_audit_snapshots": [],
+  "site_audit_info": {"status": "FINISHED", "pages_crawled": 0, "pages_limit": 100, "last_audit": 0, "next_audit": -1, "total_checks": 0, "errors": 0, "warnings": 0, "notices": 0},
+  "position_tracking_campaigns": [{"id": "31675792_5672118", "url": "macdnie.com", "type": "rootdomain", "engine": "google", "location": "United States (2840)", "language": "English", "device": "desktop", "keywords_count": 1}],
+  "tracking_position_organic_2026-09-22_to_2026-10-22": {
+    "keyword": "dnie", "volume_us": 590, "cpc": 25.1, "intent": "informational",
+    "position": 14, "position_change_30d": 0, "visibility_pct": 3.57143, "share_of_voice": 1.3,
+    "estimated_traffic": 0.25567, "landing_url": "https://macdnie.com/en/",
+    "serp_features": ["org", "rel", "rev", "vid", "res"]
+  }
+}
