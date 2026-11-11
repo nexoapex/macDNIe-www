@@ -63,6 +63,10 @@ macDNIe-www/
 ├── privacidad.html             Spanish privacy policy (real, complete)
 ├── condiciones.html            Spanish terms of use
 ├── 404.html                    not-found page (bilingual, root-absolute links, noindex)
+├── app-dnie-movil.html         landing page of the phone app «DNIe NFC: firma y trámites»:
+│                               what it does, reading the DNIe by NFC (CAN, antenna, PIN),
+│                               signing, sede login, plans, requirements, privacy, FAQ;
+│                               store buttons (plain links, no badge artwork)
 ├── movil/                      the phone app «DNIe NFC: firma y trámites» (iPhone and
 │   ├── index.html              Android): help/support page, served at /movil/ (the
 │   ├── privacidad.html         stores' support URL), its privacy policy and its terms
@@ -75,6 +79,12 @@ macDNIe-www/
 │   ├── consent.js              cookie banner; loads Google Analytics only after consent
 │   ├── captura-firmar.webp     real app capture: signing options (home #funciones)
 │   ├── captura-sedes.webp      real app capture: the sede launcher (home #funciones)
+│   ├── movil-<lang>-{home,sign,browser}.webp
+│   │                           phone-app captures (Android, demo card), 540×960, one set
+│   │                           per language, from macDNIe-app/mobile/android/screenshots
+│   ├── app-dnie-nfc-256.webp, app-dnie-nfc-512.png
+│   │                           phone-app icon (macDNIe-app/brand/app-icon-nfc-1024.png):
+│   │                           landing-page image and its og:image
 │   ├── favicon.svg             the brand mark (copy of macDNIe-app's app/src/logo.svg)
 │   ├── icon-*.png, apple-touch-icon.png
 │   └── og-source.svg           source for og.png — regenerate with:
@@ -90,7 +100,7 @@ macDNIe-www/
 ├── robots.txt
 ├── license.xml                 RSL 1.0 licence (AI use permitted, attribution required)
 ├── 2bbbd93645ed5b330b2e41c2fd005d0b.txt   IndexNow key file (public by design)
-├── sitemap.xml                 85 URLs, each with es/en/ca/eu/gl + x-default alternates
+├── sitemap.xml                 90 URLs, each with es/en/ca/eu/gl + x-default alternates
 └── scripts/
     ├── check-links.py          internal link + anchor + tag-structure checker (stdlib only)
     ├── audit.py                SEO/GEO audit: titles, descriptions (and duplicates),
@@ -127,6 +137,7 @@ Each page exists five times. The slugs (all `.html`):
 | About | `quienes-somos` | `about` | `qui-som` | `nor-gara` | `quen-somos` |
 | Privacy | `privacidad` | `privacy` | `privadesa` | `pribatutasun-politika` | `privacidade` |
 | Terms | `condiciones` | `terms` | `condicions` | `erabilera-baldintzak` | `condicions` |
+| Phone app landing | `app-dnie-movil` | `dnie-nfc-phone-app` | `app-dnie-mobil` | `dnie-aplikazioa-mugikorra` | `app-dnie-mobil` |
 | Phone app help | `movil/` | `mobile/` | `mobil/` | `mugikorra/` | `mobil/` |
 | Phone app privacy | `movil/privacidad` | `mobile/privacy` | `mobil/privadesa` | `mugikorra/pribatutasun-politika` | `mobil/privacidade` |
 | Phone app terms | `movil/condiciones` | `mobile/terms` | `mobil/condicions` | `mugikorra/erabilera-baldintzak` | `mobil/condicions` |
@@ -138,6 +149,24 @@ like the home pages, has a `/<folder>/index.html  /<folder>/  301!` line in
 copy, `store/plans.json`, `store/privacy-answers.md`) and the app's string
 catalogues. The Mac privacy and terms pages carry a closing «App para iPhone y
 Android» section (`#app-movil`) that points to them.
+
+The phone-app landing pages (`app-dnie-movil.html` and its mirrors) sit at the
+language root like the guides and share their section ids (`#leer-nfc`,
+`#firmar`, `#sedes`, `#planes`, `#requisitos`, `#faq`…). They are a product
+page, not a guide, so they do not join the footer guide list on every page:
+the «App DNIe para móvil» footer link appears only on the five home pages,
+the fifteen phone-app help/privacy/terms pages and the landing pages
+themselves, and each home page has a short localized section (`#movil`,
+`#mobile`, `#mobil`, `#mugikorra`) that links to it. Their facts trace to the
+same `macDNIe-app/mobile/content/store/` files; the captures are real Android
+screens with a demo card, and the App Store and Google Play links
+(`id6833098745`, `com.nexoapex.dnie`) only resolve once the stores approve the
+app. Like the home pages, they carry no `SoftwareApplication`/
+`MobileApplication` node (see below): plans and prices are visible HTML, and
+the structured data is WebPage, BreadcrumbList and FAQPage. If the phone-app
+prices change, update the landing pages (visible plans and the price FAQ, in
+both HTML and FAQPage), the help pages, §2 of the phone-app terms and the
+llms files together.
 
 ## The five-language content-parity rule
 
@@ -379,8 +408,9 @@ or Firefox, diagnosing missing/expired identities, and the official FNMT request
 with a DNIe. `exportar-certificado-digital-mac.html` and its mirrors give the
 separate export and backup steps. The guides state that the app does not import
 or manage software certificates. Phone-app content is limited to the phone
-app's own help, privacy and terms pages under `movil/` and its mirrors; the
-guides remain about the Mac.
+app's landing pages (`app-dnie-movil.html` and mirrors) and its own help,
+privacy and terms pages under `movil/` and its mirrors; the guides remain
+about the Mac.
 
 The 2026-09-29 decision and its limits are recorded in
 [the SEO release report](docs/seo/2026-09-29/decision.md), with raw Google Spain
