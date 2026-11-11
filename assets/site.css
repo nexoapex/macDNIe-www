@@ -461,6 +461,20 @@ a { color: inherit; }
 .prose .compare tr:first-child th { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-text); border-bottom-color: var(--line); }
 .prose .compare-wrap { overflow-x: auto; }
 
+/* ── phone-app landing pages: icon, store buttons, phone captures ── */
+.prose .btn { text-decoration: none; }
+.prose .btn-gold, .prose .btn-gold:hover { color: var(--gold-ink); }
+.prose .btn-ghost { color: var(--ink); }
+.prose .btn-ghost:hover { color: var(--gold-text); }
+.prose .cta-row { margin-top: 22px; }
+.app-icon { display: block; width: 88px; height: 88px; border-radius: 20px; margin-top: 22px; }
+.shots.phones { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 28px; }
+@media (max-width: 720px) {
+  .shots.phones { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .shots.phones .shot:last-child img { max-width: 100%; }
+  .shots.phones .shot figcaption { font-size: 10px; letter-spacing: 0.04em; }
+}
+
 /* ── 404 ── */
 .notfound {
   min-height: 62vh; display: grid; place-content: center; text-align: center;

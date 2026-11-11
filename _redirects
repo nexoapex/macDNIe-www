@@ -101,3 +101,10 @@
 /ca/mobil/condicions  /ca/mobil/condicions.html  301!
 /eu/mugikorra/erabilera-baldintzak  /eu/mugikorra/erabilera-baldintzak.html  301!
 /gl/mobil/condicions  /gl/mobil/condicions.html  301!
+
+# Phone app (DNIe NFC): landing page (what it does, NFC reading, plans).
+/app-dnie-movil  /app-dnie-movil.html  301!
+/en/dnie-nfc-phone-app  /en/dnie-nfc-phone-app.html  301!
+/ca/app-dnie-mobil  /ca/app-dnie-mobil.html  301!
+/eu/dnie-aplikazioa-mugikorra  /eu/dnie-aplikazioa-mugikorra.html  301!
+/gl/app-dnie-mobil  /gl/app-dnie-mobil.html  301!
