@@ -83,3 +83,21 @@
 /ca/exportar-certificat-digital-mac  /ca/exportar-certificat-digital-mac.html  301!
 /eu/ziurtagiri-digitala-esportatu-mac  /eu/ziurtagiri-digitala-esportatu-mac.html  301!
 /gl/exportar-certificado-dixital-mac  /gl/exportar-certificado-dixital-mac.html  301!
+
+# Phone app (DNIe NFC): help, privacy and terms. The help page is the
+# folder's index.html, served at the folder URL like the home pages.
+/movil/index.html  /movil/  301!
+/en/mobile/index.html  /en/mobile/  301!
+/ca/mobil/index.html  /ca/mobil/  301!
+/eu/mugikorra/index.html  /eu/mugikorra/  301!
+/gl/mobil/index.html  /gl/mobil/  301!
+/movil/privacidad  /movil/privacidad.html  301!
+/en/mobile/privacy  /en/mobile/privacy.html  301!
+/ca/mobil/privadesa  /ca/mobil/privadesa.html  301!
+/eu/mugikorra/pribatutasun-politika  /eu/mugikorra/pribatutasun-politika.html  301!
+/gl/mobil/privacidade  /gl/mobil/privacidade.html  301!
+/movil/condiciones  /movil/condiciones.html  301!
+/en/mobile/terms  /en/mobile/terms.html  301!
+/ca/mobil/condicions  /ca/mobil/condicions.html  301!
+/eu/mugikorra/erabilera-baldintzak  /eu/mugikorra/erabilera-baldintzak.html  301!
+/gl/mobil/condicions  /gl/mobil/condicions.html  301!

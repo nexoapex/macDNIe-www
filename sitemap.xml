@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/privacidad.html</loc>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/privacidad.html"/>
@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/privacy.html</loc>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/privacidad.html"/>
@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/privadesa.html</loc>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/privacidad.html"/>
@@ -115,7 +115,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/pribatutasun-politika.html</loc>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/privacidad.html"/>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/privacidade.html</loc>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/privacidad.html"/>
@@ -199,7 +199,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/condiciones.html</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/condiciones.html"/>
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/terms.html</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/condiciones.html"/>
@@ -223,7 +223,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/condicions.html</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/condiciones.html"/>
@@ -235,7 +235,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/erabilera-baldintzak.html</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/condiciones.html"/>
@@ -247,7 +247,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/condicions.html</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/condiciones.html"/>
@@ -846,5 +846,185 @@
     <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html"/>
     <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/exportar-certificado-dixital-mac.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/exportar-certificado-digital-mac.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/movil/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/en/mobile/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/ca/mobil/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/eu/mugikorra/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/gl/mobil/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/movil/privacidad.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/privadesa.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/pribatutasun-politika.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/privacidade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/en/mobile/privacy.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/privadesa.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/pribatutasun-politika.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/privacidade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/ca/mobil/privadesa.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/privadesa.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/pribatutasun-politika.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/privacidade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/eu/mugikorra/pribatutasun-politika.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/privadesa.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/pribatutasun-politika.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/privacidade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/gl/mobil/privacidade.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/privadesa.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/pribatutasun-politika.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/privacidade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/movil/condiciones.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/condiciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/erabilera-baldintzak.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/condiciones.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/en/mobile/terms.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/condiciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/erabilera-baldintzak.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/condiciones.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/ca/mobil/condicions.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/condiciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/erabilera-baldintzak.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/condiciones.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/eu/mugikorra/erabilera-baldintzak.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/condiciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/erabilera-baldintzak.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/condiciones.html"/>
+  </url>
+  <url>
+    <loc>https://macdnie.com/gl/mobil/condicions.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/condiciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/mobile/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/mugikorra/erabilera-baldintzak.html"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/mobil/condicions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macdnie.com/movil/condiciones.html"/>
   </url>
 </urlset>

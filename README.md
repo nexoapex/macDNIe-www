@@ -63,6 +63,11 @@ macDNIe-www/
 ├── privacidad.html             Spanish privacy policy (real, complete)
 ├── condiciones.html            Spanish terms of use
 ├── 404.html                    not-found page (bilingual, root-absolute links, noindex)
+├── movil/                      the phone app «DNIe NFC: firma y trámites» (iPhone and
+│   ├── index.html              Android): help/support page, served at /movil/ (the
+│   ├── privacidad.html         stores' support URL), its privacy policy and its terms
+│   └── condiciones.html        and subscriptions; mirrored in en/mobile/, ca/mobil/,
+│                               eu/mugikorra/, gl/mobil/ (slugs below)
 ├── en/  ca/  eu/  gl/          the four mirrors, one file per Spanish page (slugs below)
 ├── assets/
 │   ├── site.css                the single shared stylesheet (light + dark via tokens)
@@ -85,7 +90,7 @@ macDNIe-www/
 ├── robots.txt
 ├── license.xml                 RSL 1.0 licence (AI use permitted, attribution required)
 ├── 2bbbd93645ed5b330b2e41c2fd005d0b.txt   IndexNow key file (public by design)
-├── sitemap.xml                 70 URLs, each with es/en/ca/eu/gl + x-default alternates
+├── sitemap.xml                 85 URLs, each with es/en/ca/eu/gl + x-default alternates
 └── scripts/
     ├── check-links.py          internal link + anchor + tag-structure checker (stdlib only)
     ├── audit.py                SEO/GEO audit: titles, descriptions (and duplicates),
@@ -122,6 +127,17 @@ Each page exists five times. The slugs (all `.html`):
 | About | `quienes-somos` | `about` | `qui-som` | `nor-gara` | `quen-somos` |
 | Privacy | `privacidad` | `privacy` | `privadesa` | `pribatutasun-politika` | `privacidade` |
 | Terms | `condiciones` | `terms` | `condicions` | `erabilera-baldintzak` | `condicions` |
+| Phone app help | `movil/` | `mobile/` | `mobil/` | `mugikorra/` | `mobil/` |
+| Phone app privacy | `movil/privacidad` | `mobile/privacy` | `mobil/privadesa` | `mugikorra/pribatutasun-politika` | `mobil/privacidade` |
+| Phone app terms | `movil/condiciones` | `mobile/terms` | `mobil/condicions` | `mugikorra/erabilera-baldintzak` | `mobil/condicions` |
+
+The phone-app pages sit one folder deeper than the rest, so their relative
+links carry one more `../`. The help page is its folder's `index.html` and,
+like the home pages, has a `/<folder>/index.html  /<folder>/  301!` line in
+`_redirects`. Their facts trace to `macDNIe-app/mobile/content/` (store
+copy, `store/plans.json`, `store/privacy-answers.md`) and the app's string
+catalogues. The Mac privacy and terms pages carry a closing «App para iPhone y
+Android» section (`#app-movil`) that points to them.
 
 ## The five-language content-parity rule
 
@@ -362,7 +378,9 @@ and its four mirrors: importing an FNMT .p12/.pfx, locating it in Keychain Acces
 or Firefox, diagnosing missing/expired identities, and the official FNMT request
 with a DNIe. `exportar-certificado-digital-mac.html` and its mirrors give the
 separate export and backup steps. The guides state that the app does not import
-or manage software certificates. iPhone content remains outside this Mac site.
+or manage software certificates. Phone-app content is limited to the phone
+app's own help, privacy and terms pages under `movil/` and its mirrors; the
+guides remain about the Mac.
 
 The 2026-09-29 decision and its limits are recorded in
 [the SEO release report](docs/seo/2026-09-29/decision.md), with raw Google Spain
