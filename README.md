@@ -1,4 +1,4 @@
-# macdnie.com — marketing site
+# macdnie.com — marketing website
 
 Static, hand-written HTML + shared CSS/JS. **No build step, no dependencies**
 (no CDNs, no web fonts, no build tooling). The one deliberate third-party
