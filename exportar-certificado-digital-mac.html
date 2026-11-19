@@ -147,7 +147,7 @@
         }
       ],
       "datePublished": "2026-10-23",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -245,10 +245,21 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Ayuda</p>
     <h1>Cómo exportar un certificado digital desde un Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-10-23">23 de octubre de 2026</time> · por <a href="quienes-somos.html">nexoapex</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">nexoapex</a></p>
 
     <p class="lead">Para exportar un certificado digital FNMT desde un Mac, abre Acceso a Llaveros, selecciona la identidad en <strong>inicio de sesión → Mis certificados</strong> y usa <strong>Archivo → Exportar ítems</strong>. Guarda un archivo .p12 protegido con contraseña. El certificado del DNIe es distinto: su clave privada permanece dentro de la tarjeta y no se puede exportar.</p>
-    <h2>Antes de empezar: comprueba que tienes la clave privada</h2>
+    <nav class="toc" aria-label="En esta guía">
+      <p class="toc-h">En esta guía</p>
+      <ol>
+        <li><a href="#antes">Antes de empezar: comprueba que tienes la clave privada</a></li>
+        <li><a href="#pasos">Exportar el certificado a .p12, paso a paso</a></li>
+        <li><a href="#no-puedo">Si no aparece .p12 o «Exportar ítems» está desactivado</a></li>
+        <li><a href="#firefox">¿Y si el certificado está en Firefox?</a></li>
+        <li><a href="#proteger">Protege la copia y distingue el DNIe</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="antes">Antes de empezar: comprueba que tienes la clave privada</h2>
     <p>En Acceso a Llaveros, busca tu identidad en <em>Mis certificados</em> del llavero <em>inicio de sesión</em>. Si solo tienes un archivo .cer o .crt, tienes el certificado público, pero no la clave privada necesaria para firmar. Una copia personal utilizable suele ser .p12 o .pfx. Si todavía no la has importado, sigue la guía para <a href="certificado-digital-mac.html#instalar">instalar el certificado digital en Mac</a>.</p>
     <h2 id="pasos">Exportar el certificado a .p12, paso a paso</h2>
     <ol>
@@ -261,10 +272,15 @@
     <p>Estos pasos siguen las instrucciones de la <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">Agencia Tributaria para hacer una copia en Safari/Mac</a> y la <a href="https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac" rel="noopener">guía de Apple para exportar ítems del llavero</a>.</p>
     <h2 id="no-puedo">Si no aparece .p12 o «Exportar ítems» está desactivado</h2>
     <p>Asegúrate de seleccionar la identidad completa en <em>Mis certificados</em>, no solo el certificado público. Apple indica que «Exportar ítems» queda desactivado cuando alguno de los ítems seleccionados no puede exportarse. Si la clave privada no está disponible, cambiar el nombre de un .cer a .p12 no la recupera. La Agencia Tributaria señala que, si no puedes exportar el certificado o no funciona, tendrás que obtener otro certificado.</p>
-    <h2>¿Y si el certificado está en Firefox?</h2>
+    <h2 id="firefox">¿Y si el certificado está en Firefox?</h2>
     <p>Firefox puede guardar la identidad en su propio almacén, separado de Acceso a Llaveros. Revisa <em>Ajustes → Privacidad y seguridad → Certificados → Ver certificados → Sus certificados</em>. Si solo está allí, haz la copia desde Firefox; la <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html" rel="noopener">Agencia Tributaria explica esa ruta</a>. Para usar después la copia en Safari o Chrome, <a href="certificado-digital-mac.html#instalar">impórtala en el llavero del Mac</a>.</p>
-    <h2>Protege la copia y distingue el DNIe</h2>
+    <h2 id="proteger">Protege la copia y distingue el DNIe</h2>
     <p>El archivo .p12 contiene la identidad y su clave privada: quien tenga el archivo y la contraseña podría usarlo. Guárdalo en un lugar seguro, evita enviarlo por correo y bórralo de carpetas compartidas cuando termines. Esta exportación sirve para certificados de software; el <a href="instalar-dnie-mac.html">DNIe físico</a> firma dentro de su chip y no entrega su clave privada. Si lo que quieres es <a href="firmar-pdf-dnie-mac.html">firmar un PDF con el DNIe</a>, usa la tarjeta y un lector.</p>
+
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
   </main>
 
   <footer class="site-foot">

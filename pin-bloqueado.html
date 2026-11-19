@@ -162,7 +162,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -343,17 +343,39 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Ayuda</p>
     <h1>PIN del DNIe bloqueado u olvidado y certificados caducados</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-09-16">16 de septiembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">El DNIe (DNI electrónico) no tiene PUK. Si el PIN se bloquea tras 3 intentos fallidos, o si el certificado ha caducado (algo que pasa cada dos años, antes que la tarjeta física), la única solución es presencial: un Punto de Actualización del DNIe (PAD), con tu huella dactilar, gratis y sin cita previa. No existe forma de arreglarlo por Internet ni por teléfono.</p>
 
-    <h2>¿Por qué se bloquea el PIN del DNIe?</h2>
+    <nav class="toc" aria-label="En esta guía">
+      <p class="toc-h">En esta guía</p>
+      <ol>
+        <li><a href="#por-que">¿Por qué se bloquea el PIN del DNIe?</a></li>
+        <li><a href="#olvidado">¿Qué hago si he olvidado el PIN del DNIe?</a></li>
+        <li><a href="#desbloquear">Cómo desbloquear el PIN del DNIe, paso a paso</a></li>
+        <li><a href="#por-internet">¿Se puede cambiar o desbloquear el PIN del DNIe por Internet?</a></li>
+        <li><a href="#pad">¿Qué es un PAD (Punto de Actualización del DNIe)?</a></li>
+        <li><a href="#caducados">Certificados caducados: la tarjeta sigue sirviendo</a></li>
+        <li><a href="#renovar">Cómo renovar los certificados del DNIe</a></li>
+        <li><a href="#revocado">Certificado del DNIe revocado: qué significa y qué hacer</a></li>
+        <li><a href="#tarjeta-caducada">¿Y si además ha caducado la tarjeta física, no solo el certificado?</a></li>
+        <li><a href="#dnie-para-mac">Cómo te ayuda DNIe para Mac</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="por-que">¿Por qué se bloquea el PIN del DNIe?</h2>
     <p>Es una medida de seguridad del propio chip, igual que en una tarjeta SIM: tras <strong>3 intentos seguidos</strong> con un PIN incorrecto, el DNIe se bloquea automáticamente para impedir que alguien lo pruebe por fuerza bruta. La diferencia con una SIM es que el DNIe <strong>no tiene un código PUK</strong> con el que revertir el bloqueo tú mismo desde casa. Si algún programa te avisa de que «la tarjeta inteligente está bloqueada», lo más probable es que se trate de este mismo bloqueo.</p>
 
-    <h2>¿Qué hago si he olvidado el PIN del DNIe?</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="olvidado">¿Qué hago si he olvidado el PIN del DNIe?</h2>
     <p>La vía oficial es cambiarlo por uno nuevo. El PIN inicial se genera al azar al expedir el DNIe y se entrega en un <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">«sobre ciego»</a>. Si lo has olvidado o has perdido el sobre, acude a un Punto de Actualización del DNIe (PAD) de una Oficina de Expedición, sin cita previa. Allí elige «He olvidado mi contraseña», coloca en el lector de huellas el dedo que indique la pantalla, pulsa «Cambiar contraseña» y define el PIN nuevo. Así lo describe el <a href="https://www.dnielectronico.es/PDFs/CAMBIO_PIN_SIN_CONTRA.pdf" rel="noopener">manual oficial de la Policía</a>. No gastes intentos probando: al tercer fallo seguido la tarjeta se bloquea, y el remedio es el mismo.</p>
 
-    <h2>Cómo desbloquear el PIN del DNIe, paso a paso</h2>
+    <h2 id="desbloquear">Cómo desbloquear el PIN del DNIe, paso a paso</h2>
     <ol>
       <li><strong>Acude a una Oficina de Expedición del DNIe</strong> — cualquier comisaría que tenga este servicio, con tu tarjeta encima.</li>
       <li><strong>Busca el Punto de Actualización del DNIe (PAD)</strong> — es un quiosco de autoservicio dentro de la propia oficina; no hace falta pedir cita ni pasar por ventanilla.</li>
@@ -361,31 +383,37 @@
     </ol>
     <p>DNIe para Mac detecta el bloqueo en cuanto introduces el PIN y te muestra estos mismos pasos dentro de la app, con un enlace para localizar tu oficina.</p>
 
-    <h2>¿Se puede cambiar o desbloquear el PIN del DNIe por Internet?</h2>
+    <h2 id="por-internet">¿Se puede cambiar o desbloquear el PIN del DNIe por Internet?</h2>
     <p><strong>No.</strong> La Policía lo dice expresamente: «Por motivos de seguridad NO ES POSIBLE cambiar el PIN a través de Internet» (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">dnielectronico.es</a>). Ni para cambiar un PIN que recuerdas ni para desbloquear uno bloqueado: las dos cosas se hacen en persona, en un PAD. Si recuerdas el PIN, basta con teclearlo; si lo has olvidado o está bloqueado, te identificas con tu huella dactilar. Tampoco se puede por teléfono. Desconfía de cualquier servicio, app o «gestoría» que ofrezca desbloquear tu DNIe online: no es un trámite que exista.</p>
 
-    <h2>¿Qué es un PAD (Punto de Actualización del DNIe)?</h2>
+    <h2 id="pad">¿Qué es un PAD (Punto de Actualización del DNIe)?</h2>
     <p>Un <strong>Punto de Actualización del DNIe</strong> es un quiosco de autoservicio instalado en las Oficinas de Expedición (comisarías). Sirve para cambiar o desbloquear el PIN y para renovar certificados caducados. Para desbloquear el PIN o renovar los certificados te identificas con tu huella dactilar, no necesitas cita previa y el servicio es gratuito.</p>
     <p>¿Dónde está el PAD más cercano? No todas las comisarías expiden el DNIe: consulta el listado oficial de <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&amp;id_menu=7" rel="noopener">oficinas de expedición del DNIe</a> de la Dirección General de la Policía y busca la más próxima. Llévate la tarjeta; no hace falta nada más.</p>
 
-    <h2>Certificados caducados: la tarjeta sigue sirviendo</h2>
+    <h2 id="caducados">Certificados caducados: la tarjeta sigue sirviendo</h2>
     <p>Los certificados del DNIe caducan cada <strong>dos años</strong>, mucho antes que el documento físico (que dura varios años más). No es una costumbre administrativa: lo fija el artículo 11.3 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Real Decreto 255/2025</a>, que regula el DNI — «el plazo de validez de los certificados electrónicos contenidos en el Documento Nacional de Identidad será de dos años». Con los certificados caducados puedes seguir <strong>leyendo</strong> tus datos con normalidad, pero ninguna sede electrónica te dejará <strong>identificarte</strong> ni <strong>firmar</strong> hasta que los renueves.</p>
     <p>¿Cómo saber cuándo caducan o si ya han caducado? Si diste un correo electrónico al expedir el DNI, la Policía te avisa en esa dirección un mes antes de que caduquen los certificados (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028" rel="noopener">dnielectronico.es</a>). Al leer la tarjeta, DNIe para Mac marca gratis cada certificado como «Vigente», «Caducado» o «Revocado»; para saber si sigue vigente o está revocado consulta el servicio OCSP, así que necesita conexión a Internet.</p>
 
-    <h2>Cómo renovar los certificados del DNIe</h2>
+    <h2 id="renovar">Cómo renovar los certificados del DNIe</h2>
     <p>Casi igual que el desbloqueo del PIN: en un PAD de cualquier Oficina de Expedición, con tu PIN y tu huella dactilar, gratis y sin cita previa. El quiosco genera certificados nuevos sobre la misma tarjeta física — no hace falta una tarjeta nueva ni existe renovación por Internet. DNIe para Mac te avisa de la caducidad en cuanto lee tu tarjeta.</p>
 
-    <h2>Certificado del DNIe revocado: qué significa y qué hacer</h2>
+    <h2 id="revocado">Certificado del DNIe revocado: qué significa y qué hacer</h2>
     <p>Un certificado revocado se ha anulado antes de caducar: ninguna sede lo acepta para identificarte ni para firmar, y la revocación es definitiva. Ocurre, entre otros casos, al denunciar la pérdida o el robo del DNIe, a petición del titular o cuando se expide un DNI nuevo, porque los certificados de la tarjeta anterior quedan anulados. Lo detalla la <a href="https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf" rel="noopener">Declaración de Prácticas y Políticas de Certificación</a> del DNIe.</p>
     <p>Si la tarjeta sigue en tu poder y vigente, la solución es generar certificados nuevos en la misma tarjeta, en un PAD, con tu PIN y tu huella dactilar. La Policía contempla expresamente renovar el certificado de firma revocado a petición del titular (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028" rel="noopener">dnielectronico.es</a>). Si el PIN está bloqueado, desbloquéalo antes en el mismo PAD. Si tu DNIe fue sustituido por otro, usa el más reciente. Nada de esto se puede hacer por Internet.</p>
 
-    <h2>¿Y si además ha caducado la tarjeta física, no solo el certificado?</h2>
+    <h2 id="tarjeta-caducada">¿Y si además ha caducado la tarjeta física, no solo el certificado?</h2>
     <p>Eso es un caso distinto. Si lo que ha vencido es el documento en sí (no solo el certificado), el PAD no sirve: hace falta pedir cita previa en <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a> para que te expidan un DNIe nuevo.</p>
 
-    <h2>Cómo te ayuda DNIe para Mac</h2>
+    <h2 id="dnie-para-mac">Cómo te ayuda DNIe para Mac</h2>
     <p>Al leer tu tarjeta, DNIe para Mac detecta si los certificados han caducado o están revocados; si el PIN está bloqueado, lo detecta en cuanto lo introduces. En los dos casos te lo explica sin errores crípticos, con esta misma guía integrada en la app. DNIe para Mac es un <a href="condiciones.html">producto no oficial</a> de nexoapex: no gestiona el bloqueo ni la renovación — eso solo lo puede hacer la Policía en un PAD —, pero te ahorra ir a ciegas. Más sobre <a href="./#como-funciona">cómo funciona DNIe para Mac</a> o <a href="./#descargar">cómo conseguirlo</a>.</p>
     <p>Si la tarjeta está bien pero el Mac no la lee, mira <a href="lector-dnie-mac.html">qué lector de DNIe vale en un Mac</a>; si lo que falla es AutoFirma, repasa <a href="autofirma-mac.html">los fallos de AutoFirma en Mac</a>.</p>
 
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
     <div class="faq">
       <details>
         <summary>¿Cómo puedo saber cuál es el PIN de mi DNIe?</summary>

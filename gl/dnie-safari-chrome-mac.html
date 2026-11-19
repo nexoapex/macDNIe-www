@@ -240,11 +240,11 @@
         },
         {
           "@type": "WebPage",
-          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
+          "url": "https://apps.apple.com/es/app/id6790735098"
         }
       ],
       "datePublished": "2026-09-29",
-      "dateModified": "2026-09-29",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -288,25 +288,25 @@
           "@type": "HowToStep",
           "position": 2,
           "name": "Instala DNIe para Mac",
-          "text": "Na Mac App Store aparece como «DNIe - Firma y autenticación»."
+          "text": "Na Mac App Store aparece como «DNIe: lector y firma digital». Ao abrila, detecta o lector e a tarxeta sen que premas nada e saúdate polo teu nome."
         },
         {
           "@type": "HowToStep",
           "position": 3,
           "name": "Activa DNIe Pro",
-          "text": "En «O teu DNIe no navegador», preme «Desbloquear» e escolle «Subscrición anual», que comeza con 3 días gratis, ou «Licenza de por vida». Se xa o compraches, preme «Restaurar compras»."
+          "text": "Preme «Entrar en webs co teu DNIe» e escolle «Subscrición anual», que comeza con 3 días gratis, ou «Licenza de por vida». Se xa o compraches, preme «Restaurar compras»."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Conecta o DNIe co teu PIN",
-          "text": "Preme «Conectar» e introduce o PIN. Inserir a tarxeta non abonda: a app só publica o DNIe no chaveiro tras este paso, e o recadro «O teu DNIe no navegador» confírmao."
+          "name": "Actívao co teu PIN",
+          "text": "Preme outra vez «Entrar en webs co teu DNIe», que agora indica «Activar co teu PIN», e introduce o PIN. Inserir a tarxeta non abonda: a app só publica o DNIe no chaveiro tras este paso, e confírmao con «Activo en todos os navegadores» (durante a proba, «Proba activa · en todos os navegadores»)."
         },
         {
           "@type": "HowToStep",
           "position": 5,
           "name": "Entra na sede",
-          "text": "Desde Safari, Chrome ou Edge, ou co botón «Sedes» da app, escolle o acceso con DNIe ou certificado electrónico."
+          "text": "Desde Safari, Chrome ou Edge, ou cos accesos de «Sedes electrónicas» da app, escolle o acceso con DNIe ou certificado electrónico."
         },
         {
           "@type": "HowToStep",
@@ -318,7 +318,7 @@
           "@type": "HowToStep",
           "position": 7,
           "name": "Deixa a app aberta e a tarxeta dentro",
-          "text": "Se sacas o DNIe ou premes «Desconectar», o certificado desaparece ata que repitas o paso 4."
+          "text": "Se sacas o DNIe ou premes «Desconectar», o certificado desaparece ata que repitas o paso 4. Tamén hai que repetilo cada vez que volves abrir a app."
         }
       ]
     },
@@ -340,7 +340,7 @@
           "name": "Como instalo o DNIe en Chrome nun Mac?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No Mac, Chrome busca os certificados no chaveiro de macOS, así que o que se instala non é un módulo para Chrome, senón unha app que publique alí o DNIe. Con DNIe para Mac, activa DNIe Pro, preme «Conectar» e introduce o PIN; o certificado aparecerá no diálogo de Chrome. Sen app, a vía oficial é Firefox co módulo PKCS#11."
+            "text": "No Mac, Chrome busca os certificados no chaveiro de macOS, así que o que se instala non é un módulo para Chrome, senón unha app que publique alí o DNIe. Con DNIe para Mac, preme «Entrar en webs co teu DNIe», activa DNIe Pro e introduce o PIN; o certificado aparecerá no diálogo de Chrome. Sen app, a vía oficial é Firefox co módulo PKCS#11."
           }
         },
         {
@@ -348,7 +348,7 @@
           "name": "Por que Chrome non recoñece o certificado do DNIe no meu Mac?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Porque o DNIe non está no chaveiro, que é onde Chrome busca os certificados en macOS. Con DNIe Pro, comproba que o recadro «O teu DNIe no navegador» confirma que está activo e conectado, e que os certificados están vixentes. Se cancelaches o diálogo, pecha Chrome con Cmd+Q e volve entrar."
+            "text": "Porque o DNIe non está no chaveiro, que é onde Chrome busca os certificados en macOS. Con DNIe Pro, comproba que «Entrar en webs co teu DNIe» indica «Activo en todos os navegadores» e que os certificados están vixentes. Se cancelaches o diálogo, pecha Chrome con Cmd+Q e volve entrar."
           }
         },
         {
@@ -440,15 +440,30 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Axuda</p>
     <h1>O DNIe en Safari, Chrome e Edge nun Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-09-29">29 de setembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de novembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Si, o DNIe (DNI electrónico) funciona en Safari, Chrome e Edge nun Mac, pero non por si só: eses navegadores toman os certificados do chaveiro de macOS, e o DNIe só chega aí se unha app o publica, como DNIe para Mac con DNIe Pro. A vía oficial e gratuíta é Firefox co módulo PKCS#11.</p>
+
+    <nav class="toc" aria-label="Nesta guía">
+      <p class="toc-h">Nesta guía</p>
+      <ol>
+        <li><a href="#por-que">Por que Safari, Chrome e Edge non ven o DNIe?</a></li>
+        <li><a href="#paso-a-paso">Como usar o DNIe en Safari, Chrome e Edge con DNIe para Mac</a></li>
+        <li><a href="#que-certificado">Que certificado escoller: autenticación ou sinatura?</a></li>
+        <li><a href="#safari-no-pide">Safari non pide o certificado ou non aparece o DNIe</a></li>
+        <li><a href="#chrome-edge">Chrome ou Edge non recoñecen o certificado do DNIe</a></li>
+        <li><a href="#error-conexion-mac">«Error de conexión con DNI electrónico en Mac OS X» e erro 403 na Agencia Tributaria</a></li>
+        <li><a href="#firefox">E o DNIe en Firefox?</a></li>
+        <li><a href="#autofirma">Cando a sede pide AutoFirma</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ol>
+    </nav>
 
     <h2 id="por-que">Por que Safari, Chrome e Edge non ven o DNIe?</h2>
     <p>Porque non falan coa tarxeta: toman os certificados do chaveiro de macOS, e macOS non inclúe nada que leve o DNIe ata aí. As tarxetas chegan ao chaveiro a través de <a href="glosario.html#cryptotokenkit">CryptoTokenKit</a>, que, <a href="https://developer.apple.com/documentation/cryptotokenkit/using-cryptographic-assets-stored-on-a-smart-card" rel="noopener">segundo a documentación de Apple</a>, presenta os seus certificados ás aplicacións como elementos do chaveiro.</p>
     <p>O que macOS trae de serie resúmeo a <a href="https://support.apple.com/es-es/guide/deployment/depd0b888248/web" rel="noopener">guía de despregamento de Apple</a>: «Apple ofrece compatibilidad nativa con tarjetas inteligentes de verificación de identidad personal (PIV), lectores conformes con el protocolo USB CCID e identificadores por hardware compatibles con el estándar PIV». Por iso o Mac recoñece o lector sen drivers. Pero o DNIe non é unha tarxeta PIV: <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_2100" rel="noopener">segundo a Policía</a>, a autenticación coa que abre a súa canle cifrada baséase na especificación europea <a href="glosario.html#cwa14890">CWA 14890</a>.</p>
     <p>A Policía indica que en macOS o DNI electrónico se usa <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1110" rel="noopener">«a través de un módulo criptográfico denominado PKCS#11»</a>, e o seu paquete libpkcs11-dnie 1.6.8 non trae ningunha extensión de CryptoTokenKit. Dos navegadores habituais, Firefox é o que permite cargar un <a href="glosario.html#pkcs11">módulo PKCS#11</a>.</p>
-    <div class="compare-wrap">
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="Por que Safari, Chrome e Edge non ven o DNIe?">
       <table class="compare">
         <tr><th></th><th scope="col">De onde toma os certificados</th><th scope="col">Co software oficial</th><th scope="col">Con DNIe Pro</th></tr>
         <tr><th scope="row">Safari</th><td>Chaveiro de macOS</td><td>Non ve o DNIe</td><td>Si</td></tr>
@@ -460,18 +475,23 @@
     <p class="plans-foot">Fontes: <a href="https://support.apple.com/es-es/guide/deployment/depc47f60521/web" rel="noopener">Apple</a> (Safari), o <a href="https://github.com/chromium/chromium/blob/153.0.8010.48/net/ssl/client_cert_store_mac.cc" rel="noopener">código de Chromium 153</a> (Chrome) e <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener">Mozilla</a> (Firefox), a 16 de setembro de 2026. Para Edge non atopamos documentación de Microsoft sobre macOS; está baseado en Chromium.</p>
     <p>Para usar o DNIe en Safari, Chrome ou Edge, unha app ten que publicalo no chaveiro. Faino DNIe Pro, e na Mac App Store hai outras apps que anuncian o mesmo; a vía oficial e gratuíta segue sendo Firefox. Resumo por navegador: <a href="instalar-dnie-mac.html#navegadores">como instalar o DNIe nun Mac</a>.</p>
 
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> le o teu DNIe, asina PDF con el e valida sinaturas, gratis. Precisas macOS 13 ou posterior e un lector de tarxetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgao no</small> Mac App Store</span></a>
+    </aside>
+
     <h2 id="paso-a-paso">Como usar o DNIe en Safari, Chrome e Edge con DNIe para Mac</h2>
     <p>DNIe Pro, a única función de pagamento de DNIe para Mac, publica o DNIe no chaveiro para que Safari, Chrome e Edge o vexan. A app precisa macOS 13 ou posterior e un lector USB de contacto.</p>
     <ol>
       <li><strong>Conecta o lector e insire o DNIe.</strong> Vale un lector USB de contacto de clase CCID; se dubidas do teu, mira <a href="lector-dnie-mac.html">que lector de DNIe serve nun Mac</a>.</li>
-      <li><strong>Instala DNIe para Mac.</strong> Na <a href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">Mac App Store</a> aparece como «DNIe - Firma y autenticación».</li>
-      <li><strong>Activa DNIe Pro.</strong> En «O teu DNIe no navegador», preme «Desbloquear» e escolle «Subscrición anual», que comeza con 3 días gratis, ou «Licenza de por vida». Se xa o compraches, preme «Restaurar compras».</li>
-      <li><strong>Conecta o DNIe co teu PIN.</strong> Preme «Conectar» e introduce o PIN. Inserir a tarxeta non abonda: a app só publica o DNIe no chaveiro tras este paso, e o recadro «O teu DNIe no navegador» confírmao.</li>
-      <li><strong>Entra na sede.</strong> Desde Safari, Chrome ou Edge, ou co botón «Sedes» da app, escolle o acceso con DNIe ou certificado electrónico.</li>
+      <li><strong>Instala DNIe para Mac.</strong> Na <a href="https://apps.apple.com/es/app/id6790735098" rel="noopener">Mac App Store</a> aparece como «DNIe: lector y firma digital». Ao abrila, detecta o lector e a tarxeta sen que premas nada e saúdate polo teu nome.</li>
+      <li><strong>Activa DNIe Pro.</strong> Preme «Entrar en webs co teu DNIe» e escolle «Subscrición anual», que comeza con 3 días gratis, ou «Licenza de por vida». Se xa o compraches, preme «Restaurar compras».</li>
+      <li><strong>Actívao co teu PIN.</strong> Preme outra vez «Entrar en webs co teu DNIe», que agora indica «Activar co teu PIN», e introduce o PIN. Inserir a tarxeta non abonda: a app só publica o DNIe no chaveiro tras este paso, e confírmao con «Activo en todos os navegadores» (durante a proba, «Proba activa · en todos os navegadores»).</li>
+      <li><strong>Entra na sede.</strong> Desde Safari, Chrome ou Edge, ou cos accesos de «Sedes electrónicas» da app, escolle o acceso con DNIe ou certificado electrónico.</li>
       <li><strong>Escolle o teu certificado.</strong> O diálogo é o do propio navegador e pode amosar os dous certificados do DNIe. Se DNIe para Mac che pide o PIN, introdúceo.</li>
-      <li><strong>Deixa a app aberta e a tarxeta dentro.</strong> Se sacas o DNIe ou premes «Desconectar», o certificado desaparece ata que repitas o paso 4.</li>
+      <li><strong>Deixa a app aberta e a tarxeta dentro.</strong> Se sacas o DNIe ou premes «Desconectar», o certificado desaparece ata que repitas o paso 4. Tamén hai que repetilo cada vez que volves abrir a app.</li>
     </ol>
-    <p>DNIe Pro custa 9,99 € ao ano con 3 días de proba, ou 44,99 € unha soa vez (prezos da <a href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">Mac App Store</a> en España a 16 de setembro de 2026). A subscrición renóvase soa agás que a canceles polo menos 24 horas antes. Ler, asinar e validar é gratis e non caduca: <a href="./#precio">prezo e funcións gratuítas</a>.</p>
+    <p>DNIe Pro custa 9,99 € ao ano con 3 días de proba, ou 44,99 € unha soa vez (prezos da <a href="https://apps.apple.com/es/app/id6790735098" rel="noopener">Mac App Store</a> en España a 16 de setembro de 2026). A subscrición renóvase soa agás que a canceles polo menos 24 horas antes. Ler, asinar e validar é gratis e non caduca: <a href="./#precio">prezo e funcións gratuítas</a>.</p>
 
     <h2 id="que-certificado">Que certificado escoller: autenticación ou sinatura?</h2>
     <p>Para entrar nunha sede corresponde o certificado de autenticación, pero a Agencia Tributaria pide o de sinatura na súa axuda para Mac. Se a sede rexeita o que escolliches, pecha o navegador e proba co outro.</p>
@@ -481,10 +501,10 @@
     <h2 id="safari-no-pide">Safari non pide o certificado ou non aparece o DNIe</h2>
     <p>Safari só pode ofrecerche o DNIe mentres está no chaveiro. Se non che pide o certificado ou o DNIe non sae na lista, repasa isto por orde.</p>
     <ul>
-      <li><strong>A app le a tarxeta.</strong> Se se queda en «Agardando un DNIe…», o fallo está no lector ou na tarxeta: <a href="lector-dnie-mac.html">guía de lectores</a>.</li>
-      <li><strong>DNIe Pro está activo e conectado.</strong> Se a app di «Función Pro · úsao en todos os navegadores», falta activalo; se di «Es usuario Pro · conecta o DNIe para usalo en todos os navegadores», falta premer «Conectar».</li>
-      <li><strong>A app segue aberta e o DNIe, dentro.</strong> Ao sacar a tarxeta ou premer «Desconectar», a app retira o DNIe do chaveiro.</li>
-      <li><strong>Os certificados están en vigor.</strong> Caducan aos dous anos, segundo o artigo 11.3 do <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Real Decreto 255/2025</a>. DNIe para Mac marca cada un como «Vixente», «Caducado» ou «Revogado»; para «Vixente» e «Revogado» precisa conexión a Internet. Máis en <a href="lector-dnie-mac.html#comprobar-dnie">como comprobar que o DNIe funciona</a>.</li>
+      <li><strong>A app le a tarxeta.</strong> Se se queda en «Insire o teu DNIe no lector», o fallo está no lector ou na tarxeta: <a href="lector-dnie-mac.html">guía de lectores</a>.</li>
+      <li><strong>DNIe Pro está comprado e activado.</strong> Mira que indica «Entrar en webs co teu DNIe». Con «Pro · 3 días gratis», falta comprar DNIe Pro; con «Activar co teu PIN», falta activalo: prémeo e introduce o PIN. Ten que indicar «Activo en todos os navegadores».</li>
+      <li><strong>A app segue aberta e o DNIe, dentro.</strong> Ao sacar a tarxeta ou premer «Desconectar», a app retira o DNIe do chaveiro. Despois de volver abrir a app tamén hai que activalo outra vez co PIN.</li>
+      <li><strong>Os certificados están en vigor.</strong> Caducan aos dous anos, segundo o artigo 11.3 do <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Real Decreto 255/2025</a>. En «Ver os meus datos», DNIe para Mac marca cada un como «Vixente», «Caducado» ou «Revogado»; para «Vixente» e «Revogado» precisa conexión a Internet. Máis en <a href="lector-dnie-mac.html#comprobar-dnie">como comprobar que o DNIe funciona</a>.</li>
       <li><strong>O PIN non está bloqueado.</strong> Se está bloqueado, a app avísate. Desbloquéase en persoa, sen cita previa: <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</li>
       <li><strong>Empeza de cero.</strong> Pecha Safari con Cmd+Q e volve entrar, como pide a Agencia Tributaria: «Reinicia la sesión abierta del navegador».</li>
     </ul>
@@ -511,7 +531,12 @@
     <p>A sede fala con AutoFirma por unha conexión WebSocket con 127.0.0.1, o teu propio Mac, e desde <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome 147</a> (7 de abril de 2026) e <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge 147</a> (9 de abril de 2026) esa conexión precisa o teu permiso. Se ignoras ou rexeitas o aviso, a sede non pode comunicarse con AutoFirma. Como recoñecelo e que facer: <a href="autofirma-mac.html#problemas">AutoFirma non funciona no teu Mac</a>.</p>
     <p>Para asinar os teus propios documentos non fai falta nin navegador nin AutoFirma: <a href="asinar-pdf-dnie-mac.html">asinar un PDF co DNIe</a> é gratis con DNIe para Mac. Podes ver <a href="./#como-funciona">como funciona a app</a> ou <a href="./#descargar">descargar DNIe para Mac</a>.</p>
 
-    <h2>Preguntas frecuentes</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> le o teu DNIe, asina PDF con el e valida sinaturas, gratis. Precisas macOS 13 ou posterior e un lector de tarxetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgao no</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
     <div class="faq">
       <details>
         <summary>Pódese usar o DNIe en Safari nun Mac?</summary>
@@ -522,13 +547,13 @@
       <details>
         <summary>Como instalo o DNIe en Chrome nun Mac?</summary>
         <div class="answer">
-          <p>No Mac, Chrome busca os certificados no chaveiro de macOS, así que o que se instala non é un módulo para Chrome, senón unha app que publique alí o DNIe. Con DNIe para Mac, activa DNIe Pro, preme «Conectar» e introduce o PIN; o certificado aparecerá no diálogo de Chrome. Sen app, a vía oficial é Firefox co módulo PKCS#11.</p>
+          <p>No Mac, Chrome busca os certificados no chaveiro de macOS, así que o que se instala non é un módulo para Chrome, senón unha app que publique alí o DNIe. Con DNIe para Mac, preme «Entrar en webs co teu DNIe», activa DNIe Pro e introduce o PIN; o certificado aparecerá no diálogo de Chrome. Sen app, a vía oficial é Firefox co módulo PKCS#11.</p>
         </div>
       </details>
       <details>
         <summary>Por que Chrome non recoñece o certificado do DNIe no meu Mac?</summary>
         <div class="answer">
-          <p>Porque o DNIe non está no chaveiro, que é onde Chrome busca os certificados en macOS. Con DNIe Pro, comproba que o recadro «O teu DNIe no navegador» confirma que está activo e conectado, e que os certificados están vixentes. Se cancelaches o diálogo, pecha Chrome con Cmd+Q e volve entrar.</p>
+          <p>Porque o DNIe non está no chaveiro, que é onde Chrome busca os certificados en macOS. Con DNIe Pro, comproba que «Entrar en webs co teu DNIe» indica «Activo en todos os navegadores» e que os certificados están vixentes. Se cancelaches o diálogo, pecha Chrome con Cmd+Q e volve entrar.</p>
         </div>
       </details>
       <details>

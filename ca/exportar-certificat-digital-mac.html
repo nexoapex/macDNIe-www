@@ -147,7 +147,7 @@
         }
       ],
       "datePublished": "2026-10-23",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -245,22 +245,42 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Ajuda</p>
     <h1>Com exportar un certificat digital des del Mac</h1>
-    <p class="updated">Guia actualitzada: <time datetime="2026-10-23">23 d’octubre de 2026</time> · per <a href="qui-som.html">nexoapex</a></p>
+    <p class="updated">Guia actualitzada: <time datetime="2026-11-19">19 de novembre de 2026</time> · per <a href="qui-som.html">nexoapex</a></p>
 
-    <p class="lead">Per exportar un certificat FNMT del Mac, obre Accés a Clauers, selecciona la identitat a <strong>inici de sessió → Els meus certificats</strong> i tria <strong>Arxiu → Exportar ítems</strong>. Desa una còpia .p12 amb contrasenya. La clau privada del DNIe roman a la targeta i no es pot exportar.</p>
-    <h2>Comprova la clau privada</h2>
-    <p>Un fitxer .cer o .crt només conté el certificat públic; per signar et cal la identitat amb la clau privada. Si tens una còpia .p12 o .pfx, segueix la guia per <a href="certificat-digital-mac.html#instalar">instal·lar-la al Mac</a>.</p>
-    <h2 id="pasos">Passos per crear la còpia .p12</h2>
+    <p class="lead">Per exportar un certificat digital de la FNMT des d'un Mac, obre Accés a Clauers, selecciona la identitat a <strong>inici de sessió → Els meus certificats</strong> i fes servir <strong>Arxiu → Exportar ítems</strong>. Desa un fitxer .p12 protegit amb contrasenya. El certificat del DNIe és diferent: la seva clau privada roman dins la targeta i no es pot exportar.</p>
+    <nav class="toc" aria-label="En aquesta guia">
+      <p class="toc-h">En aquesta guia</p>
+      <ol>
+        <li><a href="#antes">Abans de començar: comprova que tens la clau privada</a></li>
+        <li><a href="#pasos">Exportar el certificat a .p12, pas a pas</a></li>
+        <li><a href="#no-puedo">Si no surt .p12 o «Exportar ítems» està desactivat</a></li>
+        <li><a href="#firefox">I si el certificat és al Firefox?</a></li>
+        <li><a href="#proteger">Protegeix la còpia i distingeix el DNIe</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="antes">Abans de començar: comprova que tens la clau privada</h2>
+    <p>A Accés a Clauers, busca la teva identitat a <em>Els meus certificats</em> del clauer <em>inici de sessió</em>. Si només tens un fitxer .cer o .crt, tens el certificat públic, però no la clau privada que cal per signar. Una còpia personal utilitzable sol ser un fitxer .p12 o .pfx. Si encara no l'has importat, segueix la guia per <a href="certificat-digital-mac.html#instalar">instal·lar el certificat digital al Mac</a>.</p>
+    <h2 id="pasos">Exportar el certificat a .p12, pas a pas</h2>
     <ol>
-      <li>Obre <strong>Accés a Clauers</strong> amb Spotlight.</li>
-      <li>Ves a <strong>inici de sessió → Els meus certificats</strong> i selecciona la teva identitat.</li>
-      <li>Tria <strong>Arxiu → Exportar ítems</strong> i el format <strong>Intercanvi d’informació personal (.p12)</strong>.</li>
-      <li>Desa el fitxer i protegeix-lo amb una contrasenya que conservaràs per separat.</li>
-    </ol><p>L’<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">Agència Tributària</a> i <a href="https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac" rel="noopener">Apple</a> documenten aquests passos.</p>
-    <h2 id="no-puedo">No surt .p12?</h2>
-    <p>Selecciona la identitat completa, no només el certificat públic. Apple indica que l’opció d’exportar queda desactivada si un element seleccionat no es pot exportar. Canviar l’extensió d’un .cer no recupera la clau privada. Si no es pot exportar, l’Agència Tributària recomana obtenir un certificat nou.</p>
-    <h2>Firefox i DNIe</h2>
-    <p>Firefox pot tenir un magatzem independent: consulta <em>Paràmetres → Privadesa i seguretat → Certificats → Mostra els certificats</em> i fes-hi la còpia si només hi és allà. L’<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html" rel="noopener">Agència Tributària explica com</a>. Aquesta exportació no s’aplica al <a href="installar-dnie-mac.html">DNIe físic</a>; la seva clau privada no surt del xip.</p>
+      <li>Obre <strong>Accés a Clauers</strong> des de Spotlight.</li>
+      <li>Selecciona <strong>inici de sessió → Els meus certificats</strong> i marca el teu certificat personal.</li>
+      <li>Tria <strong>Arxiu → Exportar ítems</strong>. Al format, selecciona <strong>Intercanvi d'informació personal (.p12)</strong>.</li>
+      <li>Tria un nom i una ubicació, prem Desar i crea una contrasenya per protegir la còpia.</li>
+      <li>Comprova que s'ha generat el fitxer .p12 abans de moure'l a un altre equip. Conserva la contrasenya per separat.</li>
+    </ol>
+    <p>Aquests passos segueixen les instruccions de l'<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">Agència Tributària per fer una còpia al Safari/Mac</a> i la <a href="https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac" rel="noopener">guia d'Apple per exportar ítems del clauer</a>.</p>
+    <h2 id="no-puedo">Si no surt .p12 o «Exportar ítems» està desactivat</h2>
+    <p>Assegura't de seleccionar la identitat completa a <em>Els meus certificats</em>, no només el certificat públic. Apple indica que «Exportar ítems» queda desactivat quan algun dels ítems seleccionats no es pot exportar. Si la clau privada no està disponible, canviar el nom d'un .cer a .p12 no la recupera. L'Agència Tributària assenyala que, si no pots exportar el certificat o no funciona, n'hauràs d'obtenir un altre.</p>
+    <h2 id="firefox">I si el certificat és al Firefox?</h2>
+    <p>El Firefox pot desar la identitat al seu propi magatzem, separat d'Accés a Clauers. Revisa <em>Paràmetres → Privadesa i seguretat → Certificats → Mostra els certificats</em>. Si només és allà, fes la còpia des del Firefox; l'<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html" rel="noopener">Agència Tributària explica aquesta ruta</a>. Per fer servir després la còpia al Safari o al Chrome, <a href="certificat-digital-mac.html#instalar">importa-la al clauer del Mac</a>.</p>
+    <h2 id="proteger">Protegeix la còpia i distingeix el DNIe</h2>
+    <p>El fitxer .p12 conté la identitat i la seva clau privada: qui tingui el fitxer i la contrasenya el podria fer servir. Desa'l en un lloc segur, evita enviar-lo per correu i esborra'l de les carpetes compartides quan acabis. Aquesta exportació serveix per a certificats de programari; el <a href="installar-dnie-mac.html">DNIe físic</a> signa dins del seu xip i no lliura la clau privada. Si el que vols és <a href="signar-pdf-dnie-mac.html">signar un PDF amb el DNIe</a>, fes servir la targeta i un lector.</p>
+
+    <aside class="guide-cta" aria-label="DNIe per a Mac">
+      <p><strong>DNIe per a Mac</strong> llegeix el teu DNIe, hi signa PDF i valida signatures, gratis. Necessites macOS 13 o posterior i un lector de targetes USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=ca" rel="noopener"><span class="two-line"><small>Descarrega'l a la</small> Mac App Store</span></a>
+    </aside>
   </main>
 
   <footer class="site-foot">

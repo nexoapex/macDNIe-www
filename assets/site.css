@@ -693,13 +693,13 @@ body:has(.consent-banner:not([hidden])) .site-foot { padding-bottom: 260px; }
   margin: 28px 0 8px; padding: 18px 22px 14px;
   border: 1px solid var(--line); border-radius: 12px; background: var(--raise);
 }
-.toc-h {
-  font-family: var(--mono); font-size: 11.5px; font-weight: 600;
+.prose .toc-h {
+  font-family: var(--mono); font-size: 11.5px; font-weight: 600; line-height: 1.6;
   text-transform: uppercase; letter-spacing: 0.14em; color: var(--gold-text); margin: 0 0 6px;
 }
 .prose .toc ol, .prose .toc ul { margin: 0; padding-left: 22px; }
 .prose .toc li { margin: 0; font-size: 15px; line-height: 1.5; }
-.prose .toc a { display: inline-block; padding-block: 4px; }
+.prose .toc a { display: block; padding-block: 4px; }
 .prose .toc ul { list-style: disc; margin-bottom: 4px; }
 .prose .toc.toc-terms ul { list-style: none; padding-left: 0; columns: 2; column-gap: 28px; }
 @media (min-width: 700px) {
@@ -732,7 +732,7 @@ body:has(.consent-banner:not([hidden])) .site-foot { padding-bottom: 260px; }
 .prose .availability-note { font-size: 14px; }
 
 /* ── small standalone contact links in legal prose: a taller tap target ── */
-.prose a[href^="mailto:"], .prose a[href^="tel:"] { display: inline-block; padding-block: 3px; }
+.prose a[href^="mailto:"]:not(.btn), .prose a[href^="tel:"]:not(.btn) { display: inline-block; padding-block: 3px; }
 
 /* ── 404: where to go next ── */
 .notfound h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 730; letter-spacing: -0.026em; line-height: 1.1; margin: 18px 0 6px; }

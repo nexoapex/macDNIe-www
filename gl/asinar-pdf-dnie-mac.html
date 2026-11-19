@@ -177,7 +177,7 @@
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -362,22 +362,43 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Axuda</p>
     <h1>Como asinar un PDF co DNIe nun Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-09-16">16 de setembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de novembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">En galego chamámoslle «asinar un PDF» a dúas cousas que non se parecen en nada. Unha é <strong>debuxar a túa rúbrica</strong> enriba do documento, que é o que fai Vista Previa. A outra é <strong>asinalo electronicamente</strong> co certificado do teu DNIe, que é o que piden os organismos públicos. Esta guía explica a diferenza e as tres formas reais de facer a segunda nun Mac. Se o que tes é un certificado de software da FNMT instalado no chaveiro, usa AutoFirma: DNIe para Mac asina só co DNIe.</p>
+    <p class="lead">Para asinar un PDF co DNIe nun Mac precisas un lector USB de contacto, o teu DNIe cos certificados vixentes e o seu PIN. Abre o PDF en DNIe para Mac (gratis) ou en AutoFirma, escribe o PIN e garda o resultado: queda asinado en formato PAdES co teu certificado de sinatura. A sinatura de Vista Previa é só unha imaxe, non unha sinatura electrónica.</p>
+    <p>En galego chamámoslle «asinar un PDF» a dúas cousas que non se parecen en nada. Unha é <strong>debuxar a túa rúbrica</strong> enriba do documento, que é o que fai Vista Previa. A outra é <strong>asinalo electronicamente</strong> co certificado do teu DNIe, que é o que piden os organismos públicos. Esta guía explica a diferenza e as tres formas reais de facer a segunda nun Mac. Se o que tes é un certificado de software da FNMT instalado no chaveiro, usa AutoFirma: DNIe para Mac asina só co DNIe.</p>
 
-    <h2>A sinatura de Vista Previa non é unha sinatura electrónica</h2>
-    <p>Vista Previa inclúe unha ferramenta de sinatura na barra de marcado, e funciona moi ben para o que é. Apple documenta que podes crear a sinatura de tres maneiras: escribíndoa <strong>no trackpad co dedo</strong>, sostendo <strong>un papel asinado diante da cámara</strong>, ou asinando <strong>nun iPhone ou iPad próximo</strong>. Nos tres casos o resultado é o mesmo: unha imaxe da túa rúbrica colocada sobre o PDF.</p>
+    <nav class="toc" aria-label="Nesta guía">
+      <p class="toc-h">Nesta guía</p>
+      <ol>
+        <li><a href="#vista-previa">Vale a sinatura de Vista Previa como sinatura electrónica?</a></li>
+        <li><a href="#que-ocurre">Que ocorre de verdade cando asinas co DNIe</a></li>
+        <li><a href="#tres-formas">As tres formas de asinar un PDF co DNIe nun Mac</a></li>
+        <li><a href="#con-dnie-para-mac">Con DNIe para Mac, paso a paso</a></li>
+        <li><a href="#con-autofirma">Con AutoFirma</a></li>
+        <li><a href="#con-acrobat">Con Adobe Acrobat Reader</a></li>
+        <li><a href="#validar">Como validar a sinatura electrónica dun PDF</a></li>
+        <li><a href="#errores">Erros frecuentes ao asinar</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="vista-previa">Vale a sinatura de Vista Previa como sinatura electrónica?</h2>
+    <p>Non: o que pon Vista Previa é unha imaxe da túa rúbrica, sen ningún certificado detrás. Vista Previa inclúe unha ferramenta de sinatura na barra de marcado, e funciona moi ben para o que é. Apple documenta que podes crear a sinatura de tres maneiras: escribíndoa <strong>no trackpad co dedo</strong>, sostendo <strong>un papel asinado diante da cámara</strong>, ou asinando <strong>nun iPhone ou iPad próximo</strong>. Nos tres casos o resultado é o mesmo: unha imaxe da túa rúbrica colocada sobre o PDF.</p>
     <p>Esa imaxe non leva ningún certificado detrás. Non acredita quen a puxo, non queda vinculada ao contido do documento e non se rompe se alguén edita o PDF despois. Serve para devolver un formulario a unha xestoría ou para un contrato entre particulares que se conforme con iso. Non serve cando a administración pide unha sinatura electrónica: alí o documento ten que levar dentro unha sinatura criptográfica feita co teu certificado.</p>
 
-    <h2>Que ocorre de verdade cando asinas co DNIe</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> le o teu DNIe, asina PDF con el e valida sinaturas, gratis. Precisas macOS 13 ou posterior e un lector de tarxetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgao no</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="que-ocurre">Que ocorre de verdade cando asinas co DNIe</h2>
     <p>O teu DNIe garda dous certificados distintos no chip. O de <strong>autenticación</strong> serve para identificarte nunha sede electrónica; o de <strong>sinatura</strong> serve para asinar documentos. A Agencia Tributaria indícao na súa <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/error-conexion-dni-electronico-mac-x.html" rel="noopener">axuda sobre o erro de conexión co DNIe en Mac</a>: hai que seleccionar o certificado de «firma» e non o de «autenticación». Confundilos é unha das causas máis habituais de «non me deixa asinar».</p>
     <p>Cando asinas, a clave privada <strong>non sae da tarxeta en ningún momento</strong>. O Mac envíalle ao chip o resumo do documento, o chip asínao internamente despois de que introduzas o PIN, e devolve a sinatura. Por iso fai falta o lector físico e por iso tres PIN incorrectos seguidos bloquean a tarxeta.</p>
     <p>Esa sinatura empaquétase nun dos tres formatos europeos estándar, que podes consultar no <a href="glosario.html">glosario</a>: <a href="glosario.html#pades">PAdES</a> se asinas un PDF e queres que siga sendo un PDF normal, <a href="glosario.html#cades">CAdES</a> para calquera tipo de arquivo, e <a href="glosario.html#xades">XAdES</a> para documentos XML. Enriba pódeselle engadir un <strong>selo de tempo</strong> RFC-3161, que acredita a data e a hora ante un terceiro: sen el, a data da sinatura é só a do reloxo do teu Mac.</p>
     <p>E hai un prazo que convén ter presente: os certificados do DNIe <strong>caducan aos dous anos</strong>. Non é un costume, é norma — o <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Real Decreto 255/2025</a>, que regula o DNI, fíxao no seu artigo 11.3. Aínda hai axudas oficiais que falan de 60 meses, entre elas a da Agencia Tributaria sobre o erro de conexión en Mac; o prazo vixente é o do real decreto. Cos certificados caducados podes seguir lendo os teus datos, pero non asinar. Renóvanse gratis e sen cita nun Punto de Actualización do DNIe: cóntao a guía de <a href="pin-bloqueado.html">PIN bloqueado ou certificados caducados</a>.</p>
 
-    <h2>As tres formas de asinar un PDF co DNIe nun Mac</h2>
-    <div class="compare-wrap">
+    <h2 id="tres-formas">As tres formas de asinar un PDF co DNIe nun Mac</h2>
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="As tres formas de asinar un PDF co DNIe nun Mac">
       <table class="compare">
         <tr><th></th><th scope="col">DNIe para Mac</th><th scope="col">AutoFirma</th><th scope="col">Adobe Acrobat Reader</th></tr>
         <tr><th scope="row">Editor</th><td>nexoapex (non oficial)</td><td>Goberno de España</td><td>Adobe</td></tr>
@@ -390,7 +411,7 @@
     </div>
     <p class="plans-foot">As filas de AutoFirma e de Acrobat Reader resumen a súa función pública; para o resto das súas características consulta as fontes oficiais, <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a> e a documentación de Adobe.</p>
 
-    <h2>Con DNIe para Mac, paso a paso</h2>
+    <h2 id="con-dnie-para-mac">Con DNIe para Mac, paso a paso</h2>
     <p>Antes de empezar precisas o DNIe e o seu PIN, un lector USB de contacto e a app instalada. Se partes de cero, mira primeiro <a href="instalar-dnie-mac.html">como instalar o DNIe nun Mac</a>.</p>
     <ol>
       <li>Conecta o lector USB de contacto e insire o DNIe co chip cara arriba. macOS recoñece calquera lector <strong>CCID</strong> sen instalar nada; se dubidas do teu, mira a guía de <a href="lector-dnie-mac.html">lectores de DNIe</a>.</li>
@@ -401,23 +422,23 @@
     </ol>
     <p>Asinar e validar son <strong>gratis e sen caducidade</strong> en DNIe para Mac: non hai período de proba sobre esas funcións. Podes ver <a href="./#como-funciona">como funciona</a> ou <a href="./#descargar">levalo ao Mac</a>.</p>
 
-    <h2>Con AutoFirma</h2>
+    <h2 id="con-autofirma">Con AutoFirma</h2>
     <p>AutoFirma é a aplicación oficial do Goberno de España, e en moitos trámites non é opcional: é a propia sede electrónica a que a invoca desde o navegador. Descárgaa só desde <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">firmaelectronica.gob.es</a>, que publica versións distintas para Mac con procesador Intel e para Apple Silicon — instalar a que non toca é unha fonte clásica de problemas.</p>
     <p>Para asinar un PDF pola túa conta: abre AutoFirma, escolle o arquivo, selecciona o formato de sinatura, escolle o <strong>certificado de sinatura</strong> do DNIe no diálogo e escribe o PIN.</p>
     <p>Se AutoFirma non chega a amosarche o certificado, case nunca é culpa do DNIe. As doce causas habituais —Gatekeeper, o lector, Java, Rosetta, o erro SAF_45— están desagregadas na guía de <a href="autofirma-mac.html">AutoFirma en Mac</a>. Hai ademais un problema aberto en macOS Tahoe: con <strong>AutoFirma 1.9.2 en Mac con Apple Silicon</strong>, a algúns usuarios a aplicación non lles lista ningún certificado do chaveiro e avisa de que «No se han encontrado certificados válidos en el almacén» (no seu rexistro, «No habia certificados validos en el almacen del usuario»), aínda que os certificados funcionen nos navegadores. Viuse en macOS 26.4.1 e 26.5.2 e, a 16 de setembro de 2026, segue aberto nos issues <a href="https://github.com/ctt-gob-es/clienteafirma/issues/520" rel="noopener">520</a> e <a href="https://github.com/ctt-gob-es/clienteafirma/issues/548" rel="noopener">548</a> do repositorio oficial de AutoFirma. Que comprobar se che pasa explicámolo na guía de <a href="autofirma-mac.html#saf19">AutoFirma en Mac</a>.</p>
 
-    <h2>Con Adobe Acrobat Reader</h2>
+    <h2 id="con-acrobat">Con Adobe Acrobat Reader</h2>
     <p>Acrobat Reader asina PDF con certificado, e é a vía que moita xente xa ten a man. Precisa que o certificado sexa visible para a aplicación: os do DNIe chegan a través do subsistema de tarxetas de macOS ou dun módulo PKCS#11 — o mesmo tipo de módulo que fai falta para <a href="dnie-firefox-mac.html">usar o DNIe en Firefox</a>. Ao asinar, escolle «Asinar dixitalmente», selecciona o certificado de sinatura do DNIe, debuxa o recadro onde queres que se vexa a sinatura e escribe o PIN.</p>
     <p>Ten en conta que Acrobat Reader asina en PAdES e só PDF. Se o trámite che pide CAdES ou XAdES, precisas unha das dúas opcións anteriores.</p>
 
-    <h2>Como validar a sinatura electrónica dun PDF</h2>
+    <h2 id="validar">Como validar a sinatura electrónica dun PDF</h2>
     <p>Que o PDF amose unha rúbrica non significa que a sinatura sexa válida. Para comprobalo de verdade tes dous camiños.</p>
     <ul>
       <li><strong>VALIDe</strong>, o validador da Administración Xeral do Estado: en <a href="https://valide.redsara.es/valide/" rel="noopener">valide.redsara.es</a>, a opción «Validar Firma» diche se a sinatura é íntegra, con que certificado se fixo e se estaba vixente. O mesmo servizo ofrece «Validar Certificado», «Realizar Firma», «Visualizar Firma» e «Validar Sede Electrónica».</li>
       <li><strong>En local</strong>, con DNIe para Mac: a validación comproba integridade, cadea de confianza, revogación por OCSP e selo de tempo sen que o documento saia do teu equipo. É a diferenza relevante se o que vas validar é unha nómina, unha escritura ou un contrato.</li>
     </ul>
 
-    <h2>Erros frecuentes ao asinar</h2>
+    <h2 id="errores">Erros frecuentes ao asinar</h2>
     <ul>
       <li><strong>«O certificado non aparece».</strong> Comproba primeiro que escolliches o de sinatura e non o de autenticación, e despois que non estean caducados: dous anos pasan rápido.</li>
       <li><strong>«O PIN non mo acepta».</strong> Tres intentos fallidos bloquean a tarxeta, e o DNIe <em>non ten PUK</em>: só se desbloquea en persoa, nun PAD. A guía de <a href="pin-bloqueado.html">PIN bloqueado</a> explica o trámite.</li>
@@ -426,7 +447,12 @@
       <li><strong>A data da sinatura non cadra.</strong> Sen selo de tempo, a data é a do reloxo do teu Mac. Activa o selado se o trámite ten prazo.</li>
     </ul>
 
-    <h2>Preguntas frecuentes</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> le o teu DNIe, asina PDF con el e valida sinaturas, gratis. Precisas macOS 13 ou posterior e un lector de tarxetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgao no</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
     <div class="faq">
       <details>
         <summary>Podo asinar un PDF co DNIe desde Vista Previa?</summary>

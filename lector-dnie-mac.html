@@ -168,7 +168,7 @@
         }
       ],
       "datePublished": "2026-08-01",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -329,15 +329,36 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Ayuda</p>
     <h1>Lector de DNIe para Mac: cuál sirve y cuál no</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-09-16">16 de septiembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">El DNIe (DNI electrónico) es una tarjeta de contacto: para leerla en un Mac hace falta un lector físico. La buena noticia es que <strong>macOS trae el driver de serie</strong>. Desde macOS 10.15, cualquier lector USB que cumpla la clase <strong>CCID</strong> funciona sin instalar absolutamente nada — y casi todos los lectores de DNIe que se venden en España la cumplen.</p>
 
-    <h2>Qué significa «compatible con Mac» de verdad</h2>
+    <nav class="toc" aria-label="En esta guía">
+      <p class="toc-h">En esta guía</p>
+      <ol>
+        <li><a href="#compatible">Qué significa «compatible con Mac» de verdad</a></li>
+        <li><a href="#ccid">Cómo saber si un lector es CCID antes de comprarlo</a></li>
+        <li><a href="#no-detecta">El Mac no detecta el lector de DNIe: cómo comprobarlo</a></li>
+        <li><a href="#alimentacion">Alimentación: el fallo tonto más frecuente</a></li>
+        <li><a href="#nfc">¿Y el NFC? El DNIe 3.0 y 4.0 lo llevan, pero el Mac no</a></li>
+        <li><a href="#no-lee">El lector funciona, pero no lee el DNIe</a></li>
+        <li><a href="#comprobar-dnie">Comprobar que el DNIe funciona, no solo el lector</a></li>
+        <li><a href="#comprar">Qué mirar al comprar, resumido</a></li>
+        <li><a href="#dnie-para-mac">Dónde encaja DNIe para Mac</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="compatible">Qué significa «compatible con Mac» de verdad</h2>
     <p>La etiqueta de la caja rara vez ayuda: muchos lectores perfectamente válidos solo mencionan Windows, y algunos que anuncian «compatible con Mac» lo único que añaden es un instalador que no necesitas. Lo que de verdad importa es una sola cosa: que el lector sea <strong>CCID</strong> («Chip Card Interface Device»), la clase estándar de USB para lectores de tarjetas inteligentes.</p>
     <p>Apple documenta que macOS incluye <a href="https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web" rel="noopener">soporte nativo para lectores USB de clase CCID</a> a través de CryptoTokenKit, sin software adicional. Es decir: si el lector es CCID, lo conectas y el sistema ya lo reconoce. Si el fabricante te pide instalar un driver para macOS, casi siempre es que quiere ofrecerte su propia utilidad, no que el lector lo necesite.</p>
 
-    <h2>Cómo saber si un lector es CCID antes de comprarlo</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="ccid">Cómo saber si un lector es CCID antes de comprarlo</h2>
     <ul>
       <li>Busca en la ficha del producto las siglas <strong>CCID</strong>, o la frase «driverless» / «sin drivers».</li>
       <li>Busca <strong>ISO 7816</strong>: es la norma de las tarjetas de contacto, y el DNIe la cumple. Un lector que menciona ISO 7816 y CCID va a funcionar.</li>
@@ -346,7 +367,7 @@
     </ul>
     <p>No hace falta gastar mucho. Un lector de contacto básico cumple exactamente igual que uno caro; lo que pagas de más suele ser formato (empotrable, con teclado) o certificaciones que el uso doméstico no necesita.</p>
 
-    <h2>El Mac no detecta el lector de DNIe: cómo comprobarlo</h2>
+    <h2 id="no-detecta">El Mac no detecta el lector de DNIe: cómo comprobarlo</h2>
     <p>Antes de dar por perdido un lector que ya tienes, comprueba si el sistema lo detecta. Con el lector conectado:</p>
     <ol>
       <li>Abre <strong>Información del Sistema</strong> (mantén pulsada la tecla <kbd>⌥</kbd> y elige <em>Menú Apple &gt; Información del Sistema</em>).</li>
@@ -355,14 +376,14 @@
     </ol>
     <p>Si prefieres el Terminal, <code>system_profiler SPUSBDataType</code> imprime lo mismo. <strong>Que aparezca ahí significa que el Mac ve el hardware</strong>. Si aparece el lector pero ninguna aplicación encuentra la tarjeta, el problema está más arriba — y casi siempre es la tarjeta, no el lector: mírala en <a href="pin-bloqueado.html">PIN bloqueado o certificado caducado</a>.</p>
 
-    <h2>Alimentación: el fallo tonto más frecuente</h2>
+    <h2 id="alimentacion">Alimentación: el fallo tonto más frecuente</h2>
     <p>Los lectores de sobremesa consumen más de lo que parece. Conectado a un hub USB-C sin alimentación propia — o a un monitor que hace de hub — un lector puede aparecer y desaparecer, o no llegar a inicializarse. Apple advierte de lo mismo para los lectores CCID de sobremesa conectados a un iPhone o un iPad. Antes de concluir que el lector está roto, <strong>pruébalo en un puerto del propio Mac</strong>, o en un hub con alimentación.</p>
 
-    <h2>¿Y el NFC? El DNIe 3.0 y 4.0 lo llevan, pero el Mac no</h2>
+    <h2 id="nfc">¿Y el NFC? El DNIe 3.0 y 4.0 lo llevan, pero el Mac no</h2>
     <p>Las versiones recientes del DNIe incorporan una interfaz sin contacto (NFC), que es lo que permite leerlo acercándolo a un móvil. En un Mac eso no es una alternativa: <strong>los Mac no tienen lector NFC accesible para las aplicaciones</strong>, así que la vía por contacto — la tarjeta insertada en un lector — es la única disponible. Que tu DNIe sea 3.0 o 4.0 no cambia qué lector necesitas.</p>
     <p>Tampoco sirve DNIeRemote, la aplicación de la Policía que convierte un móvil Android con NFC en lector del DNIe 3.0: a 16 de septiembre de 2026 solo publica su aplicación de escritorio para Windows y Linux, no para Mac (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">dnielectronico.es</a>).</p>
 
-    <h2>El lector funciona, pero no lee el DNIe</h2>
+    <h2 id="no-lee">El lector funciona, pero no lee el DNIe</h2>
     <p>Es la situación más confusa, y casi nunca es culpa del lector. Por orden de probabilidad:</p>
     <ul>
       <li><strong>La tarjeta no está bien insertada</strong> — el chip debe entrar mirando hacia arriba y llegar al fondo.</li>
@@ -375,7 +396,7 @@
     <p>El de la FNMT te pide identificarte con el certificado del DNIe desde el navegador, así que en un Mac necesita Firefox con el módulo oficial o una app que publique el DNIe en el llavero de macOS, como DNIe Pro, la opción de pago de DNIe para Mac. Si todo está bien, el estado que aparece es «Válido y no revocado», según la <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Agencia Tributaria</a>. VALIDe, en cambio, lee el certificado a través de AutoFirma o de un archivo con el certificado.</p>
     <p>Sin pasar por el navegador, DNIe para Mac lee la tarjeta gratis y marca cada certificado como «Vigente», «Caducado» o «Revocado»; para saber si sigue vigente o está revocado consulta el servicio OCSP, así que necesita conexión a Internet. Si los certificados están caducados o revocados, o el PIN está bloqueado, sigue la guía de <a href="pin-bloqueado.html">PIN bloqueado o caducado</a>.</p>
 
-    <h2>Qué mirar al comprar, resumido</h2>
+    <h2 id="comprar">Qué mirar al comprar, resumido</h2>
     <table>
       <thead><tr><th>Mira esto</th><th>Por qué</th></tr></thead>
       <tbody>
@@ -387,10 +408,16 @@
       </tbody>
     </table>
 
-    <h2>Dónde encaja DNIe para Mac</h2>
+    <h2 id="dnie-para-mac">Dónde encaja DNIe para Mac</h2>
     <p>DNIe para Mac habla con el lector a través del propio subsistema de tarjetas de macOS, así que <strong>si el sistema ve el lector, la app también</strong>. No instala drivers ni pide permisos especiales, y cuando algo falla te dice qué es —tarjeta mal insertada, PIN bloqueado, certificado caducado— en lugar de un error genérico. Puedes ver <a href="./#como-funciona">cómo funciona</a> o <a href="./#descargar">llevártelo al Mac</a>.</p>
     <p>El lector es solo el primer paso. Qué más necesitas según el navegador que uses, y cuándo hace falta AutoFirma, lo explica la guía para <a href="instalar-dnie-mac.html">instalar el DNIe en un Mac</a>. Con el lector listo, también puedes <a href="firmar-pdf-dnie-mac.html">firmar un PDF con el DNIe</a> o, si usas Firefox sin la app, <a href="dnie-firefox-mac.html">cargar el módulo del DNIe en Firefox</a>.</p>
 
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
     <div class="faq">
       <details>
         <summary>¿Necesito instalar algún driver para el lector en macOS?</summary>

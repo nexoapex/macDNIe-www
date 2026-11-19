@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://macdnie.com/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/"/>
@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/"/>
@@ -49,7 +49,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/"/>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/"/>
@@ -259,7 +259,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/instalar-dnie-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/instalar-dnie-mac.html"/>
@@ -271,7 +271,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/install-dnie-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/instalar-dnie-mac.html"/>
@@ -283,7 +283,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/installar-dnie-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/instalar-dnie-mac.html"/>
@@ -295,7 +295,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/dnie-instalatu-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/instalar-dnie-mac.html"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/instalar-dnie-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/instalar-dnie-mac.html"/>
@@ -319,7 +319,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/pin-bloqueado.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/pin-bloqueado.html"/>
@@ -331,7 +331,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/dnie-pin-blocked.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/pin-bloqueado.html"/>
@@ -343,7 +343,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/pin-bloquejat.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/pin-bloqueado.html"/>
@@ -355,7 +355,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/pin-blokeatua.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/pin-bloqueado.html"/>
@@ -367,7 +367,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/pin-bloqueado.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/pin-bloqueado.html"/>
@@ -379,7 +379,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/autofirma-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html"/>
@@ -391,7 +391,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/autofirma-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html"/>
@@ -403,7 +403,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/autofirma-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html"/>
@@ -415,7 +415,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/autofirma-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html"/>
@@ -427,7 +427,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/autofirma-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html"/>
@@ -439,7 +439,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/glosario.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html"/>
@@ -451,7 +451,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/dnie-glossary.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html"/>
@@ -463,7 +463,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/glossari.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html"/>
@@ -475,7 +475,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/glosarioa.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html"/>
@@ -487,7 +487,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/glosario.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html"/>
@@ -499,7 +499,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/lector-dnie-mac.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html"/>
@@ -511,7 +511,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/dnie-card-reader-mac.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html"/>
@@ -523,7 +523,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/lector-dnie-mac.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html"/>
@@ -535,7 +535,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/dnie-irakurgailua-mac.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html"/>
@@ -547,7 +547,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/lector-dnie-mac.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html"/>
@@ -559,7 +559,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/firmar-pdf-dnie-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html"/>
@@ -571,7 +571,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/sign-pdf-dnie-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html"/>
@@ -583,7 +583,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/signar-pdf-dnie-mac.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html"/>
@@ -595,7 +595,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/pdf-sinatu-dnie-mac.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html"/>
@@ -607,7 +607,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/asinar-pdf-dnie-mac.html</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html"/>
@@ -619,7 +619,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/dnie-firefox-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-firefox-mac.html"/>
@@ -631,7 +631,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/dnie-firefox-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-firefox-mac.html"/>
@@ -643,7 +643,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/dnie-firefox-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-firefox-mac.html"/>
@@ -655,7 +655,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/dnie-firefox-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-firefox-mac.html"/>
@@ -667,7 +667,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/dnie-firefox-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-firefox-mac.html"/>
@@ -679,7 +679,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/dnie-safari-chrome-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-safari-chrome-mac.html"/>
@@ -691,7 +691,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/dnie-safari-chrome-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-safari-chrome-mac.html"/>
@@ -703,7 +703,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/dnie-safari-chrome-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-safari-chrome-mac.html"/>
@@ -715,7 +715,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/dnie-safari-chrome-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-safari-chrome-mac.html"/>
@@ -727,7 +727,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/dnie-safari-chrome-mac.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-safari-chrome-mac.html"/>
@@ -739,7 +739,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/certificado-digital-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/certificado-digital-mac.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/digital-certificate-mac.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/certificat-digital-mac.html"/>
@@ -749,7 +749,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/digital-certificate-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/certificado-digital-mac.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/digital-certificate-mac.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/certificat-digital-mac.html"/>
@@ -759,7 +759,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/certificat-digital-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/certificado-digital-mac.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/digital-certificate-mac.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/certificat-digital-mac.html"/>
@@ -769,7 +769,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/ziurtagiri-digitala-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/certificado-digital-mac.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/digital-certificate-mac.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/certificat-digital-mac.html"/>
@@ -779,7 +779,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/certificado-dixital-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/certificado-digital-mac.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://macdnie.com/en/digital-certificate-mac.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/certificat-digital-mac.html"/>
@@ -789,7 +789,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/exportar-certificado-digital-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/exportar-certificado-digital-mac.html"/>
@@ -801,7 +801,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/export-digital-certificate-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/exportar-certificado-digital-mac.html"/>
@@ -813,7 +813,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/exportar-certificat-digital-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/exportar-certificado-digital-mac.html"/>
@@ -825,7 +825,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/exportar-certificado-digital-mac.html"/>
@@ -837,7 +837,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/exportar-certificado-dixital-mac.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/exportar-certificado-digital-mac.html"/>
@@ -849,7 +849,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/app-dnie-movil.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/app-dnie-movil.html"/>
@@ -861,7 +861,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/dnie-nfc-phone-app.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/app-dnie-movil.html"/>
@@ -873,7 +873,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/app-dnie-mobil.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/app-dnie-movil.html"/>
@@ -885,7 +885,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/dnie-aplikazioa-mugikorra.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/app-dnie-movil.html"/>
@@ -897,7 +897,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/app-dnie-mobil.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/app-dnie-movil.html"/>
@@ -909,7 +909,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/movil/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
@@ -921,7 +921,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/en/mobile/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
@@ -933,7 +933,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/ca/mobil/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
@@ -945,7 +945,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/eu/mugikorra/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>
@@ -957,7 +957,7 @@
   </url>
   <url>
     <loc>https://macdnie.com/gl/mobil/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://macdnie.com/movil/"/>

@@ -177,7 +177,7 @@
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -388,18 +388,38 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Ayuda</p>
     <h1>Configurar el módulo PKCS#11 del DNIe en Firefox</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-10-23">23 de octubre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Si Firefox se comporta como si tu DNIe no existiera, no está roto nada: Firefox tiene su propio almacén de certificados y, para leer la tarjeta por su cuenta, necesita un módulo PKCS#11. Esta guía explica cuál, dónde está y por qué aparece el error «No es posible añadir el módulo».</p>
 
-    <h2>Por qué Firefox necesita un módulo aparte</h2>
+    <nav class="toc" aria-label="En esta guía">
+      <p class="toc-h">En esta guía</p>
+      <ol>
+        <li><a href="#por-que">Por qué Firefox necesita un módulo aparte</a></li>
+        <li><a href="#que-modulo">Qué módulo instalar (y cuál no)</a></li>
+        <li><a href="#instalar">Instalarlo y cargarlo en Firefox</a></li>
+        <li><a href="#certificado-raiz">Importar el certificado raíz</a></li>
+        <li><a href="#no-es-posible">«No es posible añadir el módulo»: las cuatro causas</a></li>
+        <li><a href="#comprobar">Comprobar que ha funcionado</a></li>
+        <li><a href="#no-hace-falta">Lo que no hace falta</a></li>
+        <li><a href="#sin-instalar">Si prefieres no instalar nada</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="por-que">Por qué Firefox necesita un módulo aparte</h2>
     <p>Safari, Chrome y Edge usan el llavero de macOS, y las tarjetas inteligentes llegan a él a través de <strong>CryptoTokenKit</strong>. Apple documenta que macOS <a href="https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web" rel="noopener">reconoce de serie los lectores USB de clase CCID y las tarjetas PIV</a>, pero el DNIe no es una tarjeta PIV: para que su certificado aparezca en el diálogo de esos navegadores hace falta una extensión de CryptoTokenKit que lo publique en el llavero, como la que activa DNIe Pro en DNIe para Mac.</p>
     <p>Firefox no participa de eso. Mantiene su propio almacén (NSS) y habla con las tarjetas por el estándar <strong>PKCS#11</strong>, que es una interfaz genérica para dispositivos criptográficos. Sin un módulo PKCS#11 cargado, Firefox literalmente no tiene forma de ver tu DNIe.</p>
     <p>Hay un matiz que lo cambia todo si usas una app que publique el DNIe en el llavero: desde Firefox 75 existe una preferencia, <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener"><code>security.osclientcerts.autoload</code></a>, que carga un módulo interno llamado <em>osclientcerts</em> para leer los certificados de cliente del sistema en Windows y macOS. En las versiones actuales de Firefox para macOS viene activada de serie (lo comprobamos en Firefox 155 y, a 16 de septiembre de 2026, sigue así en el <a href="https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml" rel="noopener">código de Firefox 156</a> y de las versiones ESR 140 y 153), y es la razón por la que una identidad publicada en el llavero, como la que publica DNIe para Mac, aparece en Firefox sin instalar nada. Lo que <em>no</em> hace es leer la tarjeta por su cuenta: sin una app que la publique, Firefox necesita el módulo PKCS#11 de la tarjeta.</p>
 
-    <h2>Qué módulo instalar (y cuál no)</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="que-modulo">Qué módulo instalar (y cuál no)</h2>
     <p>El módulo oficial del DNIe lo publica la Dirección General de la Policía en el <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">área de descargas de dnielectronico.es</a>. A 16 de septiembre de 2026, la versión es <strong>1.6.8</strong> y se ofrece en cuatro archivos:</p>
-    <div class="compare-wrap">
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="Qué módulo instalar (y cuál no)">
       <table class="compare">
         <tr><th scope="col">Mac</th><th scope="col">Archivos</th></tr>
         <tr><td>Intel (x64)</td><td><code>libpkcs11-dnie-1.6.8.dmg</code> · <code>libpkcs11-dnie-1.6.8.pkg</code></td></tr>
@@ -409,7 +429,7 @@
     <p>La propia página indica que ambas cubren <strong>macOS 26 Tahoe, 15 Sequoia, 14 Sonoma y 13 Ventura</strong>. Todavía no menciona macOS 27, que Apple publicó el 14 de septiembre de 2026. Elegir mal aquí es el error más frecuente de todos, y lo explicamos más abajo.</p>
     <p>Y una confusión clásica: la FNMT publica <em>otro</em> módulo distinto, para su propia tarjeta y el DNIe, que se instala en <code>/Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so</code>. No es el mismo archivo ni la misma ruta. Si sigues un tutorial y la ruta no coincide con la que tienes instalada, Firefox no cargará nada.</p>
 
-    <h2>Instalarlo y cargarlo en Firefox</h2>
+    <h2 id="instalar">Instalarlo y cargarlo en Firefox</h2>
     <ol>
       <li>Descarga el archivo que corresponde a tu Mac. Si no sabes cuál tienes: menú Apple &gt; Acerca de este Mac; si el chip empieza por «Apple», necesitas la versión <code>_arm</code>.</li>
       <li>Abre el <code>.dmg</code> y haz doble clic en el icono del instalador (o instala el <code>.pkg</code>) y sigue el asistente. Todo queda dentro de <code>/Library/Libpkcs11-dnie</code>.</li>
@@ -419,7 +439,7 @@
     </ol>
     <p>El manual oficial describe el menú como «Preferencias &gt; Avanzado &gt; Cifrado &gt; Dispositivos de seguridad»: es la ruta de un Firefox de hace más de una década — el documento está escrito para Mac OS X Mountain Lion y Mavericks. La ubicación de hoy es la del paso 3; el resto de la carga del módulo sigue siendo igual.</p>
 
-    <h2>Importar el certificado raíz</h2>
+    <h2 id="certificado-raiz">Importar el certificado raíz</h2>
     <p>Con el módulo cargado, Firefox ya ve tus certificados, pero todavía puede no fiarse de quién los emitió. El instalador 1.6.8 deja el certificado raíz del DNIe junto al módulo, aunque no en la ruta que citan el manual oficial y la guía de la Agencia Tributaria:</p>
     <ol>
       <li>En <strong>Ajustes &gt; Privacidad &amp; Seguridad &gt; Certificados</strong>, pulsa <strong>Administrar certificados</strong> y ve a la pestaña <strong>Autoridades</strong>.</li>
@@ -427,7 +447,7 @@
       <li>El asistente te pedirá que establezcas la confianza: marca <strong>todas las casillas</strong> que te ofrezca, tal como indica la página de ayuda que abre el instalador oficial.</li>
     </ol>
 
-    <h2>«No es posible añadir el módulo»: las cuatro causas</h2>
+    <h2 id="no-es-posible">«No es posible añadir el módulo»: las cuatro causas</h2>
     <p>Ese mensaje significa una sola cosa: Firefox ha encontrado el archivo pero no ha podido cargarlo como módulo criptográfico. En un Mac casi siempre es una de estas cuatro.</p>
     <ul>
       <li><strong>Arquitectura equivocada.</strong> Desde la versión 84, Firefox para macOS es un binario universal y en un Mac con Apple Silicon se ejecuta de forma nativa en arm64. Un proceso arm64 no puede cargar una biblioteca compilada para Intel: si instalaste el módulo sin el sufijo <code>_arm</code> en un Mac M1 o posterior, el error es exactamente este. Desinstala e instala el correcto.</li>
@@ -437,23 +457,28 @@
     </ul>
     <p>Si quieres empezar de cero, para desinstalar basta con <strong>eliminar la carpeta <code>/Library/Libpkcs11-dnie</code></strong>, que es lo que indica el manual oficial.</p>
 
-    <h2>Comprobar que ha funcionado</h2>
+    <h2 id="comprobar">Comprobar que ha funcionado</h2>
     <p>En el <strong>Administrador de dispositivos</strong> deberías ver el módulo con una ranura por cada lector; con el DNIe insertado, la ranura aparece ocupada. La prueba de fuego es entrar en una sede electrónica: al pedirte el certificado, Firefox debería ofrecerte los del DNIe y pedirte el PIN.</p>
     <p>Un detalle que ahorra disgustos: el manual oficial recomienda dejar en <strong>Certificados</strong> la opción «Preguntar cada vez» para cuándo un servidor solicite tu certificado personal, en lugar de dejar que Firefox elija uno automáticamente. El DNIe lleva dos certificados —uno de autenticación y otro de firma— y para identificarte es el de autenticación el que toca.</p>
     <p>Si al iniciar sesión con el DNIe, después de introducir el PIN, Firefox responde «Falló el inicio de sesión», la <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/fallo-inicio-sesion.html" rel="noopener">Agencia Tributaria</a> recoge cuatro causas: un sistema operativo no compatible con tu versión del DNIe, un módulo que no es la última versión o no está bien enlazado desde el Administrador de dispositivos, un lector del listado de problemáticos con el DNIe 3.0, o el <a href="pin-bloqueado.html">PIN bloqueado</a>. Si en el Administrador de dispositivos aparece «Unnamed Slot», el fabricante o el modelo del lector en lugar del DNIe, cierra Firefox, vuelve a conectar la tarjeta (si puedes, cambia el lector de puerto USB) y abre Firefox de nuevo.</p>
 
-    <h2>Lo que no hace falta</h2>
+    <h2 id="no-hace-falta">Lo que no hace falta</h2>
     <ul>
       <li><strong>Drivers del lector.</strong> macOS incluye soporte nativo para lectores CCID desde la 10.15.</li>
       <li><strong>Java.</strong> El módulo PKCS#11 no lo usa. Java entra en juego con AutoFirma, que es otra cosa: lo cuenta la guía de <a href="autofirma-mac.html">AutoFirma en Mac</a>.</li>
       <li><strong>Perfiles de configuración ni permisos especiales.</strong> Si un tutorial te pide desactivar SIP o instalar un perfil, desconfía.</li>
     </ul>
 
-    <h2>Si prefieres no instalar nada</h2>
+    <h2 id="sin-instalar">Si prefieres no instalar nada</h2>
     <p>Todo lo anterior es necesario <em>porque</em> Firefox no tiene de dónde leer la tarjeta. Con <strong>DNIe Pro</strong>, DNIe para Mac publica tu DNIe en el llavero de macOS y Firefox lo lee de ahí, igual que Safari, Chrome o Edge, sin módulos ni certificados raíz que importar. Cómo activarlo, paso a paso: la guía del <a href="dnie-safari-chrome-mac.html#paso-a-paso">DNIe en Safari, Chrome y Edge</a>. Su <a href="./#precio">precio y qué es gratis</a> están detallados en la portada. Si dudas entre esta vía y el módulo oficial, las comparamos en <a href="instalar-dnie-mac.html">cómo instalar el DNIe en un Mac</a>.</p>
     <p>Y si lo que quieres es firmar un documento, no identificarte, el navegador no interviene en absoluto: mira <a href="firmar-pdf-dnie-mac.html">cómo firmar un PDF con el DNIe en un Mac</a>.</p>
 
-    <h2>Preguntas frecuentes</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
     <div class="faq">
       <details>
         <summary>¿Por qué el DNIe funciona en Safari pero no en Firefox?</summary>

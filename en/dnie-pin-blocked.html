@@ -162,7 +162,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -343,17 +343,39 @@
   <main id="content" class="wrap prose">
     <p class="eyebrow">Help</p>
     <h1>Blocked or forgotten DNIe PIN, and expired certificates</h1>
-    <p class="updated">Guide updated: <time datetime="2026-09-16">16 September 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guide updated: <time datetime="2026-11-19">19 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">The DNIe (the Spanish electronic ID card) has no PUK. If the PIN gets blocked after 3 failed attempts, or the certificate has expired (which happens every two years, well before the physical card), the only fix is in person, at a DNIe Update Point (PAD), with your fingerprint, free and with no appointment. There is no way to fix it online or by phone.</p>
 
-    <h2>Why does the DNIe PIN get blocked?</h2>
+    <nav class="toc" aria-label="In this guide">
+      <p class="toc-h">In this guide</p>
+      <ol>
+        <li><a href="#por-que">Why does the DNIe PIN get blocked?</a></li>
+        <li><a href="#olvidado">What should I do if I've forgotten my DNIe PIN?</a></li>
+        <li><a href="#desbloquear">How to unblock a DNIe PIN, step by step</a></li>
+        <li><a href="#por-internet">Can the DNIe PIN be changed or unblocked online?</a></li>
+        <li><a href="#pad">What exactly is a PAD (DNIe Update Point)?</a></li>
+        <li><a href="#caducados">Expired certificates: the card still works</a></li>
+        <li><a href="#renovar">How to renew DNIe certificates</a></li>
+        <li><a href="#revocado">Revoked DNIe certificate: what it means and what to do</a></li>
+        <li><a href="#tarjeta-caducada">What if the physical card has expired too, not just the certificate?</a></li>
+        <li><a href="#dnie-para-mac">How DNIe for Mac helps</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="por-que">Why does the DNIe PIN get blocked?</h2>
     <p>It's a security measure built into the chip itself, the same idea as a SIM card: after <strong>3 consecutive wrong PIN entries</strong>, the DNIe locks itself to prevent brute-forcing. The difference from a SIM is that the DNIe has <strong>no PUK code</strong> you can use to reverse the block yourself from home. If a program warns you that "the smart card is blocked" ("la tarjeta inteligente está bloqueada" in Spanish), this same block is the most likely reason.</p>
 
-    <h2>What should I do if I've forgotten my DNIe PIN?</h2>
+    <aside class="guide-cta" aria-label="DNIe for Mac">
+      <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=en-GB" rel="noopener"><span class="two-line"><small>Download on the</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="olvidado">What should I do if I've forgotten my DNIe PIN?</h2>
     <p>The official route is to change it for a new one. The initial PIN is generated at random when the DNIe is issued and handed to you in a <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">sealed envelope ("sobre ciego")</a>. If you have forgotten it or lost the envelope, go to a DNIe Update Point (PAD) at an issuing office, with no appointment. There, choose "He olvidado mi contraseña" (I have forgotten my password), place the finger the screen asks for on the fingerprint reader, press "Cambiar contraseña" (Change password) and set the new PIN. That is how the <a href="https://www.dnielectronico.es/PDFs/CAMBIO_PIN_SIN_CONTRA.pdf" rel="noopener">official Police manual</a> describes it. Don't use up attempts guessing: the third wrong entry in a row blocks the card, and the fix is the same.</p>
 
-    <h2>How to unblock a DNIe PIN, step by step</h2>
+    <h2 id="desbloquear">How to unblock a DNIe PIN, step by step</h2>
     <ol>
       <li><strong>Go to a DNIe issuing office</strong> — any police station that offers this service, with your card on you.</li>
       <li><strong>Find the DNIe Update Point (PAD)</strong> — a self-service kiosk inside the office itself; no appointment, no counter queue.</li>
@@ -361,31 +383,37 @@
     </ol>
     <p>DNIe for Mac detects the block as soon as you enter the PIN and shows you these same steps inside the app, with a link to find your office.</p>
 
-    <h2>Can the DNIe PIN be changed or unblocked online?</h2>
+    <h2 id="por-internet">Can the DNIe PIN be changed or unblocked online?</h2>
     <p><strong>No.</strong> The Police say so explicitly: "Por motivos de seguridad NO ES POSIBLE cambiar el PIN a través de Internet" — for security reasons, the PIN cannot be changed over the internet (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">dnielectronico.es</a>). That goes both for changing a PIN you remember and for unblocking a blocked one: both are done in person, at a PAD. If you remember the PIN, typing it in is enough; if you have forgotten it or it is blocked, you identify yourself with your fingerprint. It can't be done by phone either. Be wary of any service, app or agency offering to unblock your DNIe online — that procedure does not exist.</p>
 
-    <h2>What exactly is a PAD (DNIe Update Point)?</h2>
+    <h2 id="pad">What exactly is a PAD (DNIe Update Point)?</h2>
     <p>A <strong>DNIe Update Point</strong> is a self-service kiosk installed inside DNIe issuing offices (police stations). You use it to change or unblock the PIN and to renew expired certificates. To unblock the PIN or renew the certificates you identify yourself with your fingerprint, you need no appointment, and the service is free.</p>
     <p>Where is the nearest PAD? Not every police station issues the DNIe: check the National Police's official list of <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&amp;id_menu=7" rel="noopener">DNIe issuing offices</a> and pick the closest one. Bring the card — nothing else is needed.</p>
 
-    <h2>Expired certificates: the card still works</h2>
+    <h2 id="caducados">Expired certificates: the card still works</h2>
     <p>DNIe certificates expire every <strong>two years</strong> — much sooner than the physical document, which stays valid for several more years. That is not an administrative habit: it is set by article 11.3 of <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Royal Decree 255/2025</a>, which regulates Spain's national ID — "el plazo de validez de los certificados electrónicos contenidos en el Documento Nacional de Identidad será de dos años" (the electronic certificates on the national identity document are valid for two years). With expired certificates you can still <strong>read</strong> your data normally, but no e-government site will let you <strong>sign in</strong> or <strong>sign</strong> until you renew them.</p>
     <p>How do you know when they expire, or whether they already have? If you gave an email address when your ID was issued, the Police email you there a month before the certificates expire (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028" rel="noopener">dnielectronico.es</a>). When it reads the card, DNIe for Mac labels each certificate, for free, as "Vigente" (valid), "Caducado" (expired) or "Revocado" (revoked); to tell whether a certificate is still valid or has been revoked it queries the OCSP service, so it needs an internet connection.</p>
 
-    <h2>How to renew DNIe certificates</h2>
+    <h2 id="renovar">How to renew DNIe certificates</h2>
     <p>Almost the same way as unblocking the PIN: at a PAD in any issuing office, with your PIN and your fingerprint, for free, no appointment. The kiosk generates fresh certificates on your existing card — you don't need a new card, and there is no online renewal. DNIe for Mac warns you about expiry as soon as it reads your card.</p>
 
-    <h2>Revoked DNIe certificate: what it means and what to do</h2>
+    <h2 id="revocado">Revoked DNIe certificate: what it means and what to do</h2>
     <p>A revoked certificate has been invalidated before its expiry date: no e-government site accepts it for signing in or for signing, and revocation is permanent. It happens, among other cases, when the DNIe is reported lost or stolen, when the holder requests it, or when a new ID card is issued, because the previous card's certificates are invalidated. The DNIe's <a href="https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf" rel="noopener">Certification Practice and Policy Statement</a> sets this out.</p>
     <p>If the card is still in your hands and valid, the fix is to generate new certificates on the same card, at a PAD, with your PIN and your fingerprint. The Police explicitly provide for renewing a signing certificate revoked at the holder's request (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028" rel="noopener">dnielectronico.es</a>). If the PIN is blocked, unblock it first at the same PAD. If your DNIe has been replaced by a newer one, use the newer card. None of this can be done online.</p>
 
-    <h2>What if the physical card has expired too, not just the certificate?</h2>
+    <h2 id="tarjeta-caducada">What if the physical card has expired too, not just the certificate?</h2>
     <p>That's a different case. If the document itself is past its validity date — not just the certificate — the PAD won't help: you need to book an appointment at <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a> to be issued a new DNIe.</p>
 
-    <h2>How DNIe for Mac helps</h2>
+    <h2 id="dnie-para-mac">How DNIe for Mac helps</h2>
     <p>When it reads your card, DNIe for Mac detects whether the certificates have expired or been revoked; if the PIN is blocked, it detects that as soon as you enter it. Either way it explains the problem in plain language instead of a cryptic error, with this same guidance built into the app. DNIe for Mac is an <a href="terms.html">unofficial product</a> by nexoapex: it can't perform the unblock or renewal itself — only the Police at a PAD can — but it saves you from guessing. More on <a href="./#how-it-works">how DNIe for Mac works</a> or <a href="./#download">how to get it</a>.</p>
     <p>If the card is fine but your Mac won't read it, see <a href="dnie-card-reader-mac.html">which DNIe card reader works on a Mac</a>; if AutoFirma is what fails, go through <a href="autofirma-mac.html">the ways AutoFirma fails on a Mac</a>.</p>
 
+    <aside class="guide-cta" aria-label="DNIe for Mac">
+      <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=en-GB" rel="noopener"><span class="two-line"><small>Download on the</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Frequently asked questions</h2>
     <div class="faq">
       <details>
         <summary>How can I find out what my DNIe PIN is?</summary>

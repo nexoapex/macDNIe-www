@@ -1,4 +1,60 @@
-# macdnie.com — 301s for renamed URLs (Netlify / Cloudflare Pages format).
+# macdnie.com — redirects and rewrites (Netlify / Cloudflare Pages format).
+# One rule per line: from, to, status. The first matching rule wins, so the
+# order of the blocks matters. A "!" forces the rule even when a file exists at
+# the path. scripts/audit.py reads every three-field line.
+
+# The Netlify hostname serves a full second copy of the site: send it to the
+# real one. (Deploy previews use other hostnames and are not affected.)
+http://macdnie.netlify.app/*   https://macdnie.com/:splat  301!
+https://macdnie.netlify.app/*  https://macdnie.com/:splat  301!
+
+# www -> apex, straight to HTTPS. Netlify already sends www to the primary
+# domain; these only matter if they save the extra hop on http://www.
+# Deliberately absent, because they loop or cannot be proven not to:
+#   - "http://macdnie.com/* https://macdnie.com/:splat": same host on both
+#     sides, and Netlify upgrades to HTTPS by itself in one hop anyway;
+#   - anything that adds or removes a trailing slash (/en -> /en/): Netlify
+#     matches a rule with or without the slash, so the rule matches its own
+#     target. The canonical tag covers those variants.
+http://www.macdnie.com/*   https://macdnie.com/:splat  301!
+https://www.macdnie.com/*  https://macdnie.com/:splat  301!
+
+# Repository-only files. The repository root is the publish directory, so
+# everything in it is deployed; these answer the files that are not part of
+# the site with the 404 page (_headers adds X-Robots-Tag: noindex to the same
+# paths as a second layer). scripts/audit.py fails if a root entry is neither
+# site content nor listed here.
+# Limit, measured on the live site on 2026-11-19: Netlify matches a rule
+# against the exact path (case-sensitive), but serves files in any letter case
+# and with trailing whitespace. A rule therefore hides the address it names,
+# not the file. The spellings below are the ones a crawler or scanner tries;
+# the complete fix is not to deploy the files at all (see netlify.toml).
+/README.md   /404.html  404!
+/readme.md   /404.html  404!
+/Readme.md   /404.html  404!
+/README.MD   /404.html  404!
+/AGENTS.md   /404.html  404!
+/agents.md   /404.html  404!
+/Agents.md   /404.html  404!
+/AGENTS.MD   /404.html  404!
+/CLAUDE.md   /404.html  404!
+/claude.md   /404.html  404!
+/Claude.md   /404.html  404!
+/CLAUDE.MD   /404.html  404!
+/docs/*      /404.html  404!
+/Docs/*      /404.html  404!
+/DOCS/*      /404.html  404!
+/scripts/*   /404.html  404!
+/Scripts/*   /404.html  404!
+/SCRIPTS/*   /404.html  404!
+
+# iOS and some crawlers ask for the touch icon at the root whatever the page's
+# <link rel="apple-touch-icon"> says. Serve the one in assets/ there (a
+# rewrite, not a redirect: the address stays the same).
+/apple-touch-icon.png              /assets/apple-touch-icon.png  200
+/apple-touch-icon-precomposed.png  /assets/apple-touch-icon.png  200
+
+# 301s for renamed URLs.
 /en/blocked-pin.html   /en/dnie-pin-blocked.html   301
 /en/glossary.html      /en/dnie-glossary.html      301
 

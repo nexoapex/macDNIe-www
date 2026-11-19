@@ -190,7 +190,7 @@
         },
         {
           "@type": "WebPage",
-          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
+          "url": "https://apps.apple.com/es/app/id6790735098"
         },
         {
           "@type": "WebPage",
@@ -250,7 +250,7 @@
         }
       ],
       "datePublished": "2026-09-29",
-      "dateModified": "2026-09-29",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -295,25 +295,25 @@
           "@type": "HowToStep",
           "position": 2,
           "name": "Deskargatu aplikazioa Mac App Storetik",
-          "text": "Deskargatu doan «DNIe - Firma y autenticación» Mac App Storetik eta ireki."
+          "text": "Deskargatu doan «DNIe: lector y firma digital» Mac App Storetik eta ireki."
         },
         {
           "@type": "HowToStep",
           "position": 3,
           "name": "Utzi aplikazioari ziurtagiriak irakurtzen",
-          "text": "Aplikazioak txartela detektatzen du, zure ziurtagiriak PINa eskatu gabe irakurtzen ditu eta bakoitza «Indarrean», «Iraungita» edo «Errebokatuta» gisa markatzen du; «Indarrean» eta «Errebokatuta» markatzeko Interneteko konexioa behar du."
+          "text": "Aplikazioak irakurgailua eta txartela bere kabuz detektatzen ditu, ezer sakatu gabe; zure ziurtagiriak PINa eskatu gabe irakurtzen ditu eta zure izenaz agurtzen zaitu. «Nire datuak ikusi» atalean, ziurtagiri bakoitza «Indarrean», «Iraungita» edo «Errebokatuta» gisa markatzen du; «Indarrean» eta «Errebokatuta» markatzeko Interneteko konexioa behar du."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Konektatu DNIea zure PINarekin",
-          "text": "Sakatu «Konektatu» eta sartu zure PINa. «Erakutsi datuak», zure filiazioa eta argazkia ikusteko, eta «Sinatu dokumentua» aktibatzen dira."
+          "name": "Aukeratu zer egin nahi duzun",
+          "text": "Aukeratu zer egin nahi duzun: «Dokumentu bat sinatu», «Webguneetan sartu DNIearekin», «Sinadura bat egiaztatu» edo «Nire datuak ikusi». Aplikazioak behar denean bakarrik eskatzen du PINa: sinatzeko, eta zure filiazioa eta argazkia erakusteko («Erakutsi PINarekin»)."
         },
         {
           "@type": "HowToStep",
           "position": 5,
           "name": "Aktibatu DNIe Pro nabigatzailerako",
-          "text": "Nabigatzailean identifikatzeko, «Zure DNIe nabigatzailean» atalean, sakatu «Desblokeatu» eta aukeratu urteko harpidetza edo bizi osorako lizentzia. DNIe Pro aktibo dagoela, baita proba-aldian ere, zure ziurtagiria Safari, Chrome, Edge eta Firefoxen elkarrizketa-koadroan agertzen da."
+          "text": "Nabigatzailean identifikatzeko, sakatu «Webguneetan sartu DNIearekin». Oraindik DNIe Pro ez baduzu, aplikazioak urteko harpidetza edo bizi osorako lizentzia eskaintzen dizu. DNIe Prorekin, baita proba-aldian ere, aplikazioak PINa eskatzen dizu («Aktibatu PINarekin»); «Aktibo nabigatzaile guztietan» adierazten duenean (edo, proba-aldian, «Proba aktiboa · nabigatzaile guztietan»), zure ziurtagiria Safari, Chrome, Edge eta Firefoxen elkarrizketa-koadroan agertzen da."
         }
       ]
     },
@@ -451,7 +451,7 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Laguntza</p>
     <h1>Nola instalatu eta erabili DNIea (NAN elektronikoa) Mac batean</h1>
-    <p class="updated">Gida eguneratua: <time datetime="2026-09-29">2026ko irailaren 29a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Gida eguneratua: <time datetime="2026-11-19">2026ko azaroaren 19a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">DNIea (NAN elektronikoa) Mac batean instalatzea hura irakurtzen duen softwarea instalatzea da: haren gako pribatuak ez dira txipetik ateratzen. Bi bide daude: Poliziaren modulu ofiziala, doakoa baina Firefoxerako bakarrik, edo DNIe Mac-erako bezalako aplikazio bat, doan irakurtzen eta sinatzen duena eta, DNIe Prorekin, Safarin, Chromen, Edgen eta Firefoxen identifikatzen zaituena.</p>
     <ul>
@@ -460,9 +460,29 @@
       <li><strong>Zure datuak irakurri edo zeure PDF bat sinatu nahi duzu:</strong> DNIe Mac-erako, doan (sinatzeko AutoFirmak ere balio du). Sinadura egoitzak eskatzen badu, <a href="#autofirma">AutoFirma</a>.</li>
     </ul>
 
+    <nav class="toc" aria-label="Gida honetan">
+      <p class="toc-h">Gida honetan</p>
+      <ol>
+        <li><a href="#no-se-instala">DNIea edo haren ziurtagiria Macen instalatu behar al da?</a></li>
+        <li><a href="#que-necesitas">Zer behar duzu hasi aurretik?</a></li>
+        <li><a href="#via-oficial">Bide ofiziala: Poliziaren PKCS#11 modulua, Firefoxerako bakarrik</a></li>
+        <li><a href="#via-app">Aplikazioaren bidea: DNIe Mac-erako, Mac App Storetik</a></li>
+        <li><a href="#navegadores">Zein nabigatzailetan dabil bide bakoitza?</a></li>
+        <li><a href="#autofirma">AutoFirma behar al da Macen?</a></li>
+        <li><a href="#macos">DNIea macOS Tahoen, macOS 27an eta Apple txipa duten Macetan</a></li>
+        <li><a href="#no-funciona">DNIeak ez du funtzionatzen zure Macen: nondik hasi</a></li>
+        <li><a href="#faq">Ohiko galderak</a></li>
+      </ol>
+    </nav>
+
     <h2 id="no-se-instala">DNIea edo haren ziurtagiria Macen instalatu behar al da?</h2>
     <p>Ez. Ziurtagiriak txartelean daude. <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1010" rel="noopener">DNIearen segurtasunari buruzko Poliziaren orriaren</a> arabera, gakoak txartelaren barruan sortzen dira, eta sinatzeko balio duten gako pribatuei buruz hau dio: «no se pueden extraer nunca de la tarjeta». Horregatik egon behar du DNIeak irakurgailuan identifikatzen zaren edo sinatzen duzun bakoitzean: txipak egiten du eragiketa, zuk PINa sartu ondoren.</p>
     <p>Instalatzen dena txartelarekin hitz egiten duen softwarea da, eta programa bakoitzak leku desberdin batean bilatzen du zure ziurtagiria: Firefoxek <a href="glosarioa.html#pkcs11">PKCS#11 modulu</a> bat karga dezake, Safarik eta Chromek macOS-en giltza-sortatik hartzen dute, eta AutoFirmak bere kabuz irakurtzen du txartela.</p>
+
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
 
     <h2 id="que-necesitas">Zer behar duzu hasi aurretik?</h2>
     <ul>
@@ -484,19 +504,19 @@
     <p>Doakoa da, baina eskuz konfiguratzen da. Erro-ziurtagiria, «No es posible añadir el módulo» errorea (Firefox euskaraz baduzu, «Ezin da modulua gehitu») eta modulua nola kendu: <a href="dnie-firefox-mac.html">DNIea Firefoxen Mac batean</a>.</p>
 
     <h2 id="via-app">Aplikazioaren bidea: DNIe Mac-erako, Mac App Storetik</h2>
-    <p>DNIe Mac-erako nexoapexen aplikazio ez-ofiziala da: ez du Javarik behar, ezta modulurik konfiguratzerik ere. Mac App Storen <a href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">«DNIe - Firma y autenticación»</a> izena du, eta macOS 13 edo berriagoa behar du.</p>
+    <p>DNIe Mac-erako nexoapexen aplikazio ez-ofiziala da: ez du Javarik behar, ezta modulurik konfiguratzerik ere. Mac App Storen <a href="https://apps.apple.com/es/app/id6790735098" rel="noopener">«DNIe: lector y firma digital»</a> izena du, eta macOS 13 edo berriagoa behar du.</p>
     <ol>
       <li>Konektatu irakurgailua eta sartu DNIea, txipa gora begira.</li>
-      <li>Deskargatu doan «DNIe - Firma y autenticación» <a href="./#descargar">Mac App Storetik</a> eta ireki.</li>
-      <li>Aplikazioak txartela detektatzen du, zure ziurtagiriak PINa eskatu gabe irakurtzen ditu eta bakoitza «Indarrean», «Iraungita» edo «Errebokatuta» gisa markatzen du; «Indarrean» eta «Errebokatuta» markatzeko Interneteko konexioa behar du.</li>
-      <li>Sakatu «Konektatu» eta sartu zure PINa. «Erakutsi datuak», zure filiazioa eta argazkia ikusteko, eta «Sinatu dokumentua» aktibatzen dira.</li>
-      <li>Nabigatzailean identifikatzeko, «Zure DNIe nabigatzailean» atalean, sakatu «Desblokeatu» eta aukeratu urteko harpidetza edo bizi osorako lizentzia. DNIe Pro aktibo dagoela, baita proba-aldian ere, zure ziurtagiria Safari, Chrome, Edge eta Firefoxen elkarrizketa-koadroan agertzen da.</li>
+      <li>Deskargatu doan «DNIe: lector y firma digital» <a href="https://apps.apple.com/es/app/id6790735098" rel="noopener">Mac App Storetik</a> eta ireki.</li>
+      <li>Aplikazioak irakurgailua eta txartela bere kabuz detektatzen ditu, ezer sakatu gabe; zure ziurtagiriak PINa eskatu gabe irakurtzen ditu eta zure izenaz agurtzen zaitu. «Nire datuak ikusi» atalean, ziurtagiri bakoitza «Indarrean», «Iraungita» edo «Errebokatuta» gisa markatzen du; «Indarrean» eta «Errebokatuta» markatzeko Interneteko konexioa behar du.</li>
+      <li>Aukeratu zer egin nahi duzun: «Dokumentu bat sinatu», «Webguneetan sartu DNIearekin», «Sinadura bat egiaztatu» edo «Nire datuak ikusi». Aplikazioak behar denean bakarrik eskatzen du PINa: sinatzeko, eta zure filiazioa eta argazkia erakusteko («Erakutsi PINarekin»).</li>
+      <li>Nabigatzailean identifikatzeko, sakatu «Webguneetan sartu DNIearekin». Oraindik DNIe Pro ez baduzu, aplikazioak urteko harpidetza edo bizi osorako lizentzia eskaintzen dizu. DNIe Prorekin, baita proba-aldian ere, aplikazioak PINa eskatzen dizu («Aktibatu PINarekin»); «Aktibo nabigatzaile guztietan» adierazten duenean (edo, proba-aldian, «Proba aktiboa · nabigatzaile guztietan»), zure ziurtagiria Safari, Chrome, Edge eta Firefoxen elkarrizketa-koadroan agertzen da.</li>
     </ol>
-    <p>DNIe Prorekin, txartela sartzea ez da nahikoa: aplikazioak DNIea zure PINarekin konektatu ondoren baino ez du giltza-sortan argitaratzen. Utzi aplikazioa irekita identifikatzen zaren bitartean; txartela ateratzean, ziurtagiria agertzeari uzten dio.</p>
+    <p>DNIe Prorekin, txartela sartzea ez da nahikoa: aplikazioak zure PINarekin aktibatu ondoren baino ez du DNIea giltza-sortan argitaratzen, eta berriro aktibatu behar da aplikazioa irekitzen duzun edo txartela berriro sartzen duzun bakoitzean. Utzi aplikazioa irekita identifikatzen zaren bitartean; txartela ateratzean, ziurtagiria agertzeari uzten dio.</p>
     <p>Doan eta iraungitzerik gabe dituzu: zure datuen irakurketa, PAdES, CAdES eta XAdES sinadura, sinatutako PDFen balidazioa, ziurtagirien egoera eta egoitzen abiarazlea. <strong>DNIe Pro</strong>, nabigatzaileko identifikazioa, ordainpeko funtzio bakarra da: 9,99 € urtean, 3 eguneko probarekin, edo 44,99 € behin bakarrik (Mac App Storeko <a href="./#precio">prezioak</a> Espainian, 2026ko irailaren 16an). Harpidetza automatikoki berritzen da, berritu baino gutxienez 24 ordu lehenago bertan behera uzten ez baduzu.</p>
 
     <h2 id="navegadores">Zein nabigatzailetan dabil bide bakoitza?</h2>
-    <div class="compare-wrap">
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="Zein nabigatzailetan dabil bide bakoitza?">
       <table class="compare">
         <tr><th></th><th scope="col">Bide ofiziala (PKCS#11 modulua)</th><th scope="col">DNIe Mac-erako, DNIe Prorekin</th></tr>
         <tr><th scope="row">Safari</th><td>Ez</td><td>Bai</td></tr>
@@ -534,13 +554,18 @@
       <li><strong>Irakurgailuak funtzionatzen du, baina ez dakizu DNIeak balio duen.</strong> Irakurri <a href="dnie-irakurgailua-mac.html#comprobar-dnie">nola egiaztatu DNIeak funtzionatzen duela</a>.</li>
       <li><strong>PINa blokeatuta, edo ziurtagiriak iraungita edo errebokatuta.</strong> Ez da Internet bidez konpontzen: <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a>.</li>
       <li><strong>Firefoxek «No es posible añadir el módulo» edo «Falló el inicio de sesión» dio (Firefox euskaraz baduzu, «Ezin da modulua gehitu» edo «Huts egin du saioa hastean»).</strong> <a href="dnie-firefox-mac.html">DNIea Firefoxen Mac batean</a>.</li>
-      <li><strong>Safarik, Chromek edo Edgek ez dute ziurtagiria erakusten.</strong> DNIe Prorekin, egiaztatu aplikazioa irekita dagoela eta txartela zure PINarekin konektatuta dagoela. Oraindik agertzen ez bada: <a href="dnie-safari-chrome-mac.html#safari-no-pide">Safarik ez du ziurtagiria eskatzen</a> edo <a href="dnie-safari-chrome-mac.html#chrome-edge">Chromek edo Edgek ez dute ezagutzen</a>.</li>
+      <li><strong>Safarik, Chromek edo Edgek ez dute ziurtagiria erakusten.</strong> DNIe Prorekin, egiaztatu aplikazioa irekita dagoela eta «Webguneetan sartu DNIearekin» aukerak «Aktibo nabigatzaile guztietan» adierazten duela. Oraindik agertzen ez bada: <a href="dnie-safari-chrome-mac.html#safari-no-pide">Safarik ez du ziurtagiria eskatzen</a> edo <a href="dnie-safari-chrome-mac.html#chrome-edge">Chromek edo Edgek ez dute ezagutzen</a>.</li>
       <li><strong>Agencia Tributariak konexio-errore bat edo 403 errore bat ematen du DNIearekin.</strong> Begiratu <a href="dnie-safari-chrome-mac.html#error-conexion-mac">zer dioten haren Macerako laguntza-orriek</a>.</li>
       <li><strong>AutoFirmak «No se han encontrado certificados válidos en el almacén» dio.</strong> <a href="autofirma-mac.html#saf19">Zer esan nahi duen eta zer berrikusi</a>.</li>
       <li><strong>«No se pudo contactar con AutoFirma», edo macOS-ek ez du AutoFirma irekitzen uzten.</strong> <a href="autofirma-mac.html#problemas">AutoFirmaren hutsegiteak macOS-en</a>.</li>
     </ul>
 
-    <h2>Ohiko galderak</h2>
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Ohiko galderak</h2>
     <div class="faq">
       <details>
         <summary>DNIearen ziurtagiria Macen instalatu behar al da?</summary>

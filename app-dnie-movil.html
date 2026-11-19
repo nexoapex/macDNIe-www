@@ -138,7 +138,7 @@
         }
       ],
       "datePublished": "2026-11-11",
-      "dateModified": "2026-11-11",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -215,7 +215,7 @@
           "name": "¿Cuánto cuesta la app DNIe NFC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Se descarga gratis y el plan Gratis tiene anuncios. Plus cuesta 12,99 €/año, con anuncios, y Pro 19,99 €/año, sin anuncios y con 3 días de prueba gratuita. Las suscripciones se gestionan en tu cuenta de Apple o de Google."
+            "text": "La descarga será gratuita y el plan Gratis tendrá anuncios. Plus cuesta 12,99 €/año, con anuncios, y Pro 19,99 €/año, sin anuncios y con 3 días de prueba gratuita. Las suscripciones se gestionan en tu cuenta de Apple o de Google."
           }
         },
         {
@@ -314,16 +314,29 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">App para iPhone y Android</p>
     <h1>Leer el DNI electrónico con el móvil: la app DNIe NFC para iPhone y Android</h1>
-    <p class="updated">Última actualización: <time datetime="2026-11-11">11 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Última actualización: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+
+    <!-- PHONE-APP AVAILABILITY · START. The apps are not in the stores yet (iPhone: in App Store review; Android: pending), so this block stands in for the store buttons. -->
+    <div class="availability" id="descarga">
+      <p class="soon-badge">Próximamente</p>
+      <p><strong>DNIe NFC todavía no se puede descargar.</strong> La versión para iPhone está en revisión de Apple y la de Android se publicará después en Google Play. Estado a 19 de noviembre de 2026.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="mailto:macdnie@nexoapex.com?subject=Av%C3%ADsame%20cuando%20salga%20DNIe%20NFC&amp;body=Quiero%20que%20me%20avis%C3%A9is%20cuando%20DNIe%20NFC%20est%C3%A9%20disponible.%20Mi%20m%C3%B3vil%20es%3A%20iPhone%20/%20Android.">Avísame por correo</a>
+      </div>
+      <p class="availability-note">Te escribiremos una sola vez, cuando la app esté disponible para tu móvil. ¿Tienes un Mac? <a href="./#descargar">DNIe para Mac ya está disponible</a>.</p>
+    </div>
+    <!-- PHONE-APP AVAILABILITY · END -->
+    <!-- STORE BUTTONS · switch on when the apps are live: delete the availability block above and uncomment this one (if only one store is live, uncomment it and keep the other link out).
+    <div class="cta-row" id="descarga">
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6833098745" rel="noopener"><span class="two-line"><small>Descárgala en el</small> App Store (iPhone)</span></a>
+      <a class="btn btn-appstore btn-ghost" href="https://play.google.com/store/apps/details?id=com.nexoapex.dnie" rel="noopener"><span class="two-line"><small>Disponible en</small> Google Play (Android)</span></a>
+    </div>
+    -->
 
     <p class="lead">«DNIe NFC: firma y trámites» es la app de NEXO APEX S.L. que convierte tu móvil en lector del DNI electrónico. Acercas el DNIe 3.0 o 4.0 al dorso del iPhone o del Android y la app lee el chip por NFC: tus datos, tu foto y tus certificados. Con el mismo gesto firmas un PDF o te identificas en las sedes electrónicas que admiten DNIe. Sin lector de tarjetas, y sin que tu DNIe ni tu PIN salgan del móvil.</p>
 
     <img class="app-icon" src="assets/app-dnie-nfc-256.webp" width="256" height="256" alt="Icono de la app DNIe NFC: un chip dorado con ondas NFC">
-    <div class="cta-row">
-      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6833098745" rel="noopener"><span class="two-line"><small>Descárgala en el</small> App Store (iPhone)</span></a>
-      <a class="btn btn-appstore btn-ghost" href="https://play.google.com/store/apps/details?id=com.nexoapex.dnie" rel="noopener"><span class="two-line"><small>Disponible en</small> Google Play (Android)</span></a>
-    </div>
-    <p class="hero-note">iPhone con iOS 17 o posterior · Android 8.0 o posterior con NFC · DNIe 3.0 o 4.0 · gratis con anuncios</p>
+    <p class="hero-note">iPhone con iOS 17 o posterior · Android 8.0 o posterior con NFC · DNIe 3.0 o 4.0 · será gratis con anuncios</p>
 
     <div class="shots phones">
       <figure class="shot"><img src="assets/movil-es-home.webp" width="540" height="960" loading="lazy" decoding="async" alt="Pantalla de inicio de DNIe NFC en Android con una tarjeta de demostración: certificados vigentes y los accesos Firmar un documento y Comprobar una firma"><figcaption>Tu DNIe, listo con un toque</figcaption></figure>
@@ -343,7 +356,7 @@
     </ul>
 
     <h2 id="leer-nfc">Cómo leer el DNIe con el móvil por NFC</h2>
-    <p>Los DNIe 3.0 (2015) y 4.0 (2021) llevan, además de los contactos, un chip sin contacto que el móvil lee por NFC. Para abrir la comunicación, la tarjeta pide su CAN; para firmar o identificarte, además, tu PIN.</p>
+    <p>Para leer el DNI electrónico con el móvil por NFC necesitas un DNIe 3.0 (2015) o 4.0 (2021), que además de los contactos llevan un chip sin contacto, y un móvil con NFC: un iPhone con iOS 17 o posterior, o un Android con la versión 8.0 o posterior. En la app escribes el CAN, el número de 6 dígitos impreso en la cara delantera de la tarjeta, que abre la comunicación con el chip. Después apoyas el DNIe plano contra la antena NFC del móvil: en el iPhone está en la parte superior trasera y en Android suele estar en el centro o en la mitad superior del dorso. Mantenlo quieto hasta que termine la lectura. Con el CAN, la app lee tus datos, tu foto y tus certificados; el PIN solo hace falta para firmar un documento o identificarte en una sede electrónica.</p>
     <ol>
       <li><strong>Ten a mano el CAN</strong>: el número de 6 dígitos impreso en la cara delantera del DNIe. La app lo pide la primera vez y lo guarda cifrado (en el llavero del iPhone o en el almacén cifrado de Android); puedes borrarlo cuando quieras.</li>
       <li><strong>Busca la antena NFC</strong>. En el iPhone está en la parte superior trasera. En Android su posición cambia según el modelo: suele estar en el centro o en la mitad superior del dorso.</li>
@@ -420,7 +433,7 @@
       <details>
         <summary>¿Cuánto cuesta la app DNIe NFC?</summary>
         <div class="answer">
-          <p>Se descarga gratis y el plan Gratis tiene anuncios. Plus cuesta 12,99&nbsp;€/año, con anuncios, y Pro 19,99&nbsp;€/año, sin anuncios y con 3 días de prueba gratuita. Las suscripciones se gestionan en tu cuenta de Apple o de Google.</p>
+          <p>La descarga será gratuita y el plan Gratis tendrá anuncios. Plus cuesta 12,99&nbsp;€/año, con anuncios, y Pro 19,99&nbsp;€/año, sin anuncios y con 3 días de prueba gratuita. Las suscripciones se gestionan en tu cuenta de Apple o de Google.</p>
         </div>
       </details>
       <details>

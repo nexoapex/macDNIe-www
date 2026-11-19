@@ -162,7 +162,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -343,17 +343,39 @@
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Ajuda</p>
     <h1>PIN del DNIe bloquejat o oblidat i certificats caducats</h1>
-    <p class="updated">Guia actualitzada: <time datetime="2026-09-16">16 de setembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guia actualitzada: <time datetime="2026-11-19">19 de novembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">El DNIe (DNI electrònic) no té PUK. Si el PIN es bloqueja després de 3 intents fallits, o si el certificat ha caducat (una cosa que passa cada dos anys, abans que la targeta física), l'única solució és presencial: un Punt d'Actualització del DNIe (PAD), amb la teva empremta dactilar, gratis i sense cita prèvia. No hi ha manera d'arreglar-ho per Internet ni per telèfon.</p>
 
-    <h2>Per què es bloqueja el PIN del DNIe?</h2>
+    <nav class="toc" aria-label="En aquesta guia">
+      <p class="toc-h">En aquesta guia</p>
+      <ol>
+        <li><a href="#por-que">Per què es bloqueja el PIN del DNIe?</a></li>
+        <li><a href="#olvidado">Què faig si he oblidat el PIN del DNIe?</a></li>
+        <li><a href="#desbloquear">Com desbloquejar el PIN del DNIe, pas a pas</a></li>
+        <li><a href="#por-internet">Es pot canviar o desbloquejar el PIN del DNIe per Internet?</a></li>
+        <li><a href="#pad">Què és un PAD (Punt d'Actualització del DNIe)?</a></li>
+        <li><a href="#caducados">Certificats caducats: la targeta continua servint</a></li>
+        <li><a href="#renovar">Com renovar els certificats del DNIe</a></li>
+        <li><a href="#revocado">Certificat del DNIe revocat: què vol dir i què cal fer</a></li>
+        <li><a href="#tarjeta-caducada">I si a més ha caducat la targeta física, no només el certificat?</a></li>
+        <li><a href="#dnie-para-mac">Com t'ajuda DNIe per a Mac</a></li>
+        <li><a href="#faq">Preguntes freqüents</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="por-que">Per què es bloqueja el PIN del DNIe?</h2>
     <p>És una mesura de seguretat del mateix xip, igual que en una targeta SIM: després de <strong>3 intents seguits</strong> amb un PIN incorrecte, el DNIe es bloqueja automàticament per impedir que algú el provi per força bruta. La diferència amb una SIM és que el DNIe <strong>no té un codi PUK</strong> amb què revertir el bloqueig tu mateix des de casa. Si algun programa t'avisa que «la targeta intel·ligent està bloquejada» (en castellà, «la tarjeta inteligente está bloqueada»), el més probable és que es tracti d'aquest mateix bloqueig.</p>
 
-    <h2>Què faig si he oblidat el PIN del DNIe?</h2>
+    <aside class="guide-cta" aria-label="DNIe per a Mac">
+      <p><strong>DNIe per a Mac</strong> llegeix el teu DNIe, hi signa PDF i valida signatures, gratis. Necessites macOS 13 o posterior i un lector de targetes USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=ca" rel="noopener"><span class="two-line"><small>Descarrega'l a la</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="olvidado">Què faig si he oblidat el PIN del DNIe?</h2>
     <p>La via oficial és canviar-lo per un de nou. El PIN inicial es genera a l'atzar en expedir el DNIe i es lliura en un sobre tancat, el <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">«sobre ciego»</a>. Si l'has oblidat o has perdut el sobre, acudeix a un Punt d'Actualització del DNIe (PAD) d'una Oficina de Expedición, sense cita prèvia. Allà tria «He olvidado mi contraseña», posa al lector d'empremtes el dit que t'indiqui la pantalla, prem «Cambiar contraseña» i defineix el PIN nou. Així ho descriu el <a href="https://www.dnielectronico.es/PDFs/CAMBIO_PIN_SIN_CONTRA.pdf" rel="noopener">manual oficial de la Policia</a>. No malgastis intents fent proves: al tercer error seguit la targeta es bloqueja, i el remei és el mateix.</p>
 
-    <h2>Com desbloquejar el PIN del DNIe, pas a pas</h2>
+    <h2 id="desbloquear">Com desbloquejar el PIN del DNIe, pas a pas</h2>
     <ol>
       <li><strong>Acudeix a una Oficina de Expedición del DNIe</strong> — qualsevol comissaria que tingui aquest servei, amb la targeta a sobre.</li>
       <li><strong>Busca el Punt d'Actualització del DNIe (PAD)</strong> — és un quiosc d'autoservei dins de la mateixa oficina; no cal demanar cita ni passar per finestreta.</li>
@@ -361,31 +383,37 @@
     </ol>
     <p>DNIe per a Mac detecta el bloqueig tan bon punt introdueixes el PIN i et mostra aquests mateixos passos dins de l'app, amb un enllaç per localitzar la teva oficina.</p>
 
-    <h2>Es pot canviar o desbloquejar el PIN del DNIe per Internet?</h2>
+    <h2 id="por-internet">Es pot canviar o desbloquejar el PIN del DNIe per Internet?</h2>
     <p><strong>No.</strong> La Policia ho diu expressament: «Por motivos de seguridad NO ES POSIBLE cambiar el PIN a través de Internet» (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">dnielectronico.es</a>). Ni per canviar un PIN que recordes ni per desbloquejar-ne un de bloquejat: totes dues coses es fan en persona, en un PAD. Si recordes el PIN, n'hi ha prou de teclejar-lo; si l'has oblidat o està bloquejat, t'identifiques amb la teva empremta dactilar. Tampoc no es pot fer per telèfon. Desconfia de qualsevol servei, app o «gestoria» que ofereixi desbloquejar el teu DNIe online: no és un tràmit que existeixi.</p>
 
-    <h2>Què és un PAD (Punt d'Actualització del DNIe)?</h2>
+    <h2 id="pad">Què és un PAD (Punt d'Actualització del DNIe)?</h2>
     <p>Un <strong>Punt d'Actualització del DNIe</strong> és un quiosc d'autoservei instal·lat a les Oficinas de Expedición (comissaries). Serveix per canviar o desbloquejar el PIN i per renovar certificats caducats. Per desbloquejar el PIN o renovar els certificats t'identifiques amb la teva empremta dactilar, no necessites cita prèvia i el servei és gratuït.</p>
     <p>On és el PAD més proper? No totes les comissaries expedeixen el DNIe: consulta el llistat oficial d'<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&amp;id_menu=7" rel="noopener">oficines d'expedició del DNIe</a> de la Dirección General de la Policía i tria la més pròxima. Emporta't la targeta; no cal res més.</p>
 
-    <h2>Certificats caducats: la targeta continua servint</h2>
+    <h2 id="caducados">Certificats caducats: la targeta continua servint</h2>
     <p>Els certificats del DNIe caduquen cada <strong>dos anys</strong>, molt abans que el document físic (que dura uns quants anys més). No és un costum administratiu: ho fixa l'article 11.3 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Reial decret 255/2025</a>, que regula el DNI — «el plazo de validez de los certificados electrónicos contenidos en el Documento Nacional de Identidad será de dos años». Amb els certificats caducats pots continuar <strong>llegint</strong> les teves dades amb normalitat, però cap seu electrònica et deixarà <strong>identificar-te</strong> ni <strong>signar</strong> fins que els renovis.</p>
     <p>Com saber quan caduquen o si ja han caducat? Si vas donar una adreça de correu electrònic quan et van expedir el DNI, la Policia t'avisa a aquesta adreça un mes abans que caduquin els certificats (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028" rel="noopener">dnielectronico.es</a>). En llegir la targeta, DNIe per a Mac marca gratis cada certificat com a «Vigent», «Caducat» o «Revocat»; per saber si continua vigent o està revocat consulta el servei OCSP, així que necessita connexió a Internet.</p>
 
-    <h2>Com renovar els certificats del DNIe</h2>
+    <h2 id="renovar">Com renovar els certificats del DNIe</h2>
     <p>Gairebé igual que el desbloqueig del PIN: en un PAD de qualsevol Oficina de Expedición, amb el teu PIN i la teva empremta dactilar, gratis i sense cita prèvia. El quiosc genera certificats nous sobre la mateixa targeta física — no cal una targeta nova ni existeix renovació per Internet. DNIe per a Mac t'avisa de la caducitat tan bon punt llegeix la teva targeta.</p>
 
-    <h2>Certificat del DNIe revocat: què vol dir i què cal fer</h2>
+    <h2 id="revocado">Certificat del DNIe revocat: què vol dir i què cal fer</h2>
     <p>Un certificat revocat s'ha anul·lat abans de caducar: cap seu electrònica no l'accepta per identificar-te ni per signar, i la revocació és definitiva. Passa, entre altres casos, quan es denuncia la pèrdua o el robatori del DNIe, a petició del titular o quan s'expedeix un DNI nou, perquè els certificats de la targeta anterior queden anul·lats. Ho detalla la <a href="https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf" rel="noopener">Declaración de Prácticas y Políticas de Certificación</a> del DNIe.</p>
     <p>Si la targeta continua en el teu poder i és vigent, la solució és generar certificats nous a la mateixa targeta, en un PAD, amb el teu PIN i la teva empremta dactilar. La Policia preveu expressament renovar el certificat de signatura revocat a petició del titular (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028" rel="noopener">dnielectronico.es</a>). Si el PIN està bloquejat, desbloqueja'l abans al mateix PAD. Si el teu DNIe s'ha substituït per un altre, fes servir el més recent. Res d'això no es pot fer per Internet.</p>
 
-    <h2>I si a més ha caducat la targeta física, no només el certificat?</h2>
+    <h2 id="tarjeta-caducada">I si a més ha caducat la targeta física, no només el certificat?</h2>
     <p>Això és un cas diferent. Si el que ha vençut és el document en si (no només el certificat), el PAD no serveix: cal demanar cita prèvia a <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a> perquè t'expedeixin un DNIe nou.</p>
 
-    <h2>Com t'ajuda DNIe per a Mac</h2>
+    <h2 id="dnie-para-mac">Com t'ajuda DNIe per a Mac</h2>
     <p>En llegir la teva targeta, DNIe per a Mac detecta si els certificats han caducat o estan revocats; si el PIN està bloquejat, ho detecta tan bon punt l'introdueixes. En tots dos casos t'ho explica sense errors críptics, amb aquesta mateixa guia integrada a l'app. DNIe per a Mac és un <a href="condicions.html">producte no oficial</a> de nexoapex: no gestiona el bloqueig ni la renovació — això només ho pot fer la Policia en un PAD —, però t'estalvia anar a cegues. Més sobre <a href="./#como-funciona">com funciona DNIe per a Mac</a> o <a href="./#descargar">com aconseguir-lo</a>.</p>
     <p>Si la targeta està bé però el Mac no la llegeix, mira <a href="lector-dnie-mac.html">quin lector de DNIe serveix en un Mac</a>; si el que falla és l'AutoFirma, repassa <a href="autofirma-mac.html">les errades de l'AutoFirma al Mac</a>.</p>
 
+    <aside class="guide-cta" aria-label="DNIe per a Mac">
+      <p><strong>DNIe per a Mac</strong> llegeix el teu DNIe, hi signa PDF i valida signatures, gratis. Necessites macOS 13 o posterior i un lector de targetes USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=ca" rel="noopener"><span class="two-line"><small>Descarrega'l a la</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntes freqüents</h2>
     <div class="faq">
       <details>
         <summary>Com puc saber quin és el PIN del meu DNIe?</summary>

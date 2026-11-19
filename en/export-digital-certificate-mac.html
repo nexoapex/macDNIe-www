@@ -147,7 +147,7 @@
         }
       ],
       "datePublished": "2026-10-23",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-19",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -245,10 +245,21 @@
   <main id="content" class="wrap prose">
     <p class="eyebrow">Help</p>
     <h1>How to export a digital certificate from a Mac</h1>
-    <p class="updated">Guide updated: <time datetime="2026-10-23">23 October 2026</time> · by <a href="about.html">nexoapex</a></p>
+    <p class="updated">Guide updated: <time datetime="2026-11-19">19 November 2026</time> · by <a href="about.html">nexoapex</a></p>
 
     <p class="lead">To export an FNMT digital certificate on a Mac, open Keychain Access, select your identity under <strong>login → My Certificates</strong>, and choose <strong>File → Export Items</strong>. Save a password-protected .p12 file. A DNIe card is different: its private key stays on the chip and cannot be exported.</p>
-    <h2>First check that the private key is present</h2>
+    <nav class="toc" aria-label="In this guide">
+      <p class="toc-h">In this guide</p>
+      <ol>
+        <li><a href="#antes">First check that the private key is present</a></li>
+        <li><a href="#pasos">Export to .p12 step by step</a></li>
+        <li><a href="#no-puedo">If .p12 is missing or Export Items is dimmed</a></li>
+        <li><a href="#firefox">What if the certificate is in Firefox?</a></li>
+        <li><a href="#proteger">Protect the backup; keep the DNIe separate</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="antes">First check that the private key is present</h2>
     <p>Look for your identity in the login keychain under My Certificates. A .cer or .crt file contains only the public certificate; it cannot sign by itself. A usable personal backup is normally a .p12 or .pfx file. If you still need to import one, follow the <a href="digital-certificate-mac.html#instalar">Mac certificate installation guide</a>.</p>
     <h2 id="pasos">Export to .p12 step by step</h2>
     <ol>
@@ -261,10 +272,15 @@
     <p>These steps follow the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">Spanish Tax Agency's Mac backup guide</a> and <a href="https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac" rel="noopener">Apple's Keychain Access instructions</a>.</p>
     <h2 id="no-puedo">If .p12 is missing or Export Items is dimmed</h2>
     <p>Select the full identity under My Certificates rather than only its public certificate. Apple says Export Items is dimmed when at least one selected item cannot be exported. Renaming a .cer file to .p12 will not restore a missing private key. The Tax Agency says that if the certificate cannot be exported or no longer works, you need to obtain another certificate.</p>
-    <h2>What if the certificate is in Firefox?</h2>
+    <h2 id="firefox">What if the certificate is in Firefox?</h2>
     <p>Firefox may hold your identity in a separate certificate store. Check <em>Settings → Privacy &amp; Security → Certificates → View Certificates → Your Certificates</em>. If it only appears there, export the backup from Firefox, as the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html" rel="noopener">Tax Agency explains</a>. To use the result in Safari or Chrome, <a href="digital-certificate-mac.html#instalar">import it into the Mac keychain</a>.</p>
-    <h2>Protect the backup; keep the DNIe separate</h2>
+    <h2 id="proteger">Protect the backup; keep the DNIe separate</h2>
     <p>The .p12 file contains your identity and private key. Someone with the file and password could use them, so store the copy securely and remove temporary copies from shared folders. This guide is for software certificates. A <a href="install-dnie-mac.html">DNIe card</a> signs inside its chip and never exports its private key. To <a href="sign-pdf-dnie-mac.html">sign a PDF with the DNIe</a>, use the card and a reader.</p>
+
+    <aside class="guide-cta" aria-label="DNIe for Mac">
+      <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=en-GB" rel="noopener"><span class="two-line"><small>Download on the</small> Mac App Store</span></a>
+    </aside>
   </main>
 
   <footer class="site-foot">
