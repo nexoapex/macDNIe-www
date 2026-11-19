@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -179,6 +180,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar ao contido</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Esta web usa <strong>Google Analytics</strong>, pero só co teu permiso: ata que o des, non se carga ningún recurso de Google nin se garda ningunha cookie de analítica. Podes cambiar de opinión cando queiras. Máis información na <a href="privacidade.html#analitica">política de privacidade</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rexeitar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe para Mac, inicio">
@@ -200,17 +211,34 @@
     <nav class="site-nav" aria-label="Principal">
       <a class="nav-link" href="./#funciones">Funcións</a>
       <a class="nav-link" href="./#precio">Prezo</a>
+      <a class="nav-link" href="./#axuda">Axuda</a>
       <a class="nav-link" href="./#faq">Preguntas</a>
       <details class="lang-menu">
-        <summary aria-label="Cambiar de idioma">GL</summary>
+        <summary aria-label="GL, idioma: galego. Cambiar de idioma">GL</summary>
         <div class="lang-menu-list">
-          <a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
-          <a href="../en/digital-certificate-mac.html" hreflang="en" lang="en">English</a>
-          <a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
-          <a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+          <a href="../en/export-digital-certificate-mac.html" hreflang="en" lang="en">English</a>
+          <a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../eu/ziurtagiri-digitala-esportatu-mac.html" hreflang="eu" lang="eu">Euskara</a>
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Descargar</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funcións</a>
+          <a href="./#precio">Prezo</a>
+          <a href="./#axuda">Axuda</a>
+          <a href="./#faq">Preguntas</a>
+          <a href="app-dnie-mobil.html">App para móbil</a>
+          <div class="nav-menu-langs">
+            <a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/export-digital-certificate-mac.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../eu/ziurtagiri-digitala-esportatu-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
@@ -238,40 +266,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Produto non oficial.</strong> DNIe para Mac non está afiliado nin respaldado pola Dirección General de la Policía, o Ministerio del Interior nin o Gobierno de España. «DNIe» designa o Documento Nacional de Identidad electrónico, expedido pola Dirección General de la Policía. Todo o tratamento do DNIe ocorre no teu dispositivo; non se transmite ningún dato persoal.</p>
-      <ul class="foot-nav">
-        <li><a href="certificado-dixital-mac.html">Certificado dixital en Mac</a></li>
-        <li><a href="quen-somos.html">Quen somos</a></li>
-        <li><a href="privacidade.html">Política de privacidade</a></li>
-        <li><a href="condicions.html">Condicións de uso</a></li>
-        <li><a href="instalar-dnie-mac.html">Instalar o DNIe en Mac</a></li>
-        <li><a href="pin-bloqueado.html">PIN bloqueado ou caducado</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
-        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
-        <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a></li>
-        <li><a href="glosario.html">Glosario</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Canle de Telegram</a></li>
-        <li><a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/digital-certificate-mac.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="#" class="consent-reopen">Preferencias de cookies</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guías</p>
+          <ul class="foot-nav">
+            <li><a href="instalar-dnie-mac.html">Instalar o DNIe en Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
+            <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloqueado.html">PIN bloqueado ou caducado</a></li>
+            <li><a href="certificado-dixital-mac.html">Certificado dixital en Mac</a></li>
+            <li><a href="exportar-certificado-dixital-mac.html">Exportar un certificado (.p12)</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produto</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe para Mac</a></li>
+            <li><a href="app-dnie-mobil.html">App DNIe para móbil</a></li>
+            <li><a href="quen-somos.html">Quen somos</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacidade.html">Política de privacidade</a></li>
+            <li><a href="condicions.html">Condicións de uso</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacto e idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canle de Telegram</a></li>
+            <li><a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/export-digital-certificate-mac.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../eu/ziurtagiri-digitala-esportatu-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><button type="button" class="consent-reopen">Preferencias de cookies</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada por defecto</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
-      <div class="wrap consent-inner">
-        <p>Esta web usa <strong>Google Analytics</strong>, pero só co teu permiso: ata que o des, non se carga ningún recurso de Google nin se garda ningunha cookie de analítica. Podes cambiar de opinión cando queiras. Máis información na <a href="privacidade.html#analitica">política de privacidade</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Rexeitar</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

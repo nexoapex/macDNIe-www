@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -374,6 +375,16 @@
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+    <div class="wrap consent-inner">
+      <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe for Mac, home">
@@ -395,9 +406,10 @@
     <nav class="site-nav" aria-label="Main">
       <a class="nav-link" href="./#features">Features</a>
       <a class="nav-link" href="./#pricing">Pricing</a>
+      <a class="nav-link" href="./#help">Help</a>
       <a class="nav-link" href="./#faq">FAQ</a>
       <details class="lang-menu">
-        <summary aria-label="Change language">EN</summary>
+        <summary aria-label="EN, language: English. Change language">EN</summary>
         <div class="lang-menu-list">
           <a href="../dnie-safari-chrome-mac.html" hreflang="es" lang="es">Español</a>
           <a href="../ca/dnie-safari-chrome-mac.html" hreflang="ca" lang="ca">Català</a>
@@ -406,6 +418,22 @@
         </div>
       </details>
       <a class="nav-cta" href="./#download">Download</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menu</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#features">Features</a>
+          <a href="./#pricing">Pricing</a>
+          <a href="./#help">Help</a>
+          <a href="./#faq">FAQ</a>
+          <a href="dnie-nfc-phone-app.html">Phone app</a>
+          <div class="nav-menu-langs">
+            <a href="../dnie-safari-chrome-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../ca/dnie-safari-chrome-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../eu/dnie-safari-chrome-mac.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/dnie-safari-chrome-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
@@ -522,40 +550,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
-      <ul class="foot-nav">
-        <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
-        <li><a href="about.html">About us</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
-        <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
-        <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
-        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
-        <li><a href="dnie-glossary.html">Glossary</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
-        <li><a href="../dnie-safari-chrome-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../ca/dnie-safari-chrome-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../eu/dnie-safari-chrome-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/dnie-safari-chrome-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guides</p>
+          <ul class="foot-nav">
+            <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
+            <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+            <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+            <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+            <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
+            <li><a href="export-digital-certificate-mac.html">Export a certificate (.p12)</a></li>
+            <li><a href="dnie-glossary.html">Glossary</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Product</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe for Mac</a></li>
+            <li><a href="dnie-nfc-phone-app.html">DNIe phone app</a></li>
+            <li><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contact and language</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+            <li><a href="../dnie-safari-chrome-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../ca/dnie-safari-chrome-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../eu/dnie-safari-chrome-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/dnie-safari-chrome-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookie preferences</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
-      <div class="wrap consent-inner">
-        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

@@ -18,6 +18,7 @@
   --line:      #cfcfc7;
   --gold:      #9c7616;
   --gold-text: #816010;   /* AA-compliant gold for small text (4.68:1 on --bg) */
+  --gold-btn:  #816010;   /* button fill: --gold-ink text on it is 5.4:1 (--gold gave 3.9:1) */
   --gold-ink:  #fbf7ec;
   --ok:        #2a6e47;
   --warn:      #7a5610;
@@ -38,6 +39,7 @@
     --line:      #2a2e36;
     --gold:      #d7a637;
     --gold-text: #d7a637;   /* passes 8.25:1 on dark --bg */
+    --gold-btn:  #d7a637;
     --gold-ink:  #17130a;
     --ok:        #4fb07f;
     --warn:      #d3a34a;
@@ -73,7 +75,7 @@ a { color: inherit; }
 /* skip link */
 .skip {
   position: absolute; left: -999px; top: 8px; z-index: 10;
-  background: var(--gold); color: var(--gold-ink);
+  background: var(--gold-btn); color: var(--gold-ink);
   padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600;
 }
 .skip:focus { left: 8px; }
@@ -90,7 +92,7 @@ a { color: inherit; }
   font-weight: 700; font-size: 18px; letter-spacing: -0.015em;
 }
 .brand svg { width: 34px; height: 34px; flex-shrink: 0; }
-.brand b { font-weight: 700; }
+.brand b { font-weight: 700; white-space: nowrap; }
 .brand b span { color: var(--gold-text); }
 .site-nav { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 26px); }
 .site-nav a {
@@ -111,7 +113,7 @@ a { color: inherit; }
   list-style: none; cursor: pointer;
   font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.1em;
   color: var(--ink-soft);
-  border: 1px solid var(--line); border-radius: 6px;
+  border: 1px solid var(--ink-faint); border-radius: 6px;
   padding: 5px 9px; display: flex; align-items: center; gap: 5px;
 }
 .lang-menu summary::-webkit-details-marker { display: none; }
@@ -130,12 +132,54 @@ a { color: inherit; }
 }
 .lang-menu-list a:hover { background: var(--sink); color: var(--ink); }
 .nav-cta {
-  background: var(--gold); color: var(--gold-ink) !important;
+  background: var(--gold-btn); color: var(--gold-ink) !important;
   padding: 8px 15px; border-radius: 8px; font-weight: 640;
+  display: inline-flex; align-items: center; white-space: nowrap;
 }
 .nav-cta:hover { color: var(--gold-ink) !important; box-shadow: 0 0 0 4px var(--gold-glow); }
+/* Phone menu: the same no-JS <details> disclosure as the language menu. Up to
+   760px it replaces the page links and the language button, which are hidden. */
+.vh {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+.site-head { position: relative; }
+.nav-menu { display: none; }
+.nav-menu summary {
+  list-style: none; cursor: pointer;
+  width: 44px; height: 44px; display: grid; place-items: center;
+  color: var(--ink); border: 1px solid var(--ink-faint); border-radius: 8px;
+}
+.nav-menu summary::-webkit-details-marker { display: none; }
+.nav-menu summary svg { width: 22px; height: 22px; display: block; }
+.nav-menu[open] summary { color: var(--gold-text); border-color: var(--gold-text); }
+.nav-menu-list {
+  position: absolute; z-index: 30; top: calc(100% - 4px);
+  left: clamp(20px, 5vw, 48px); right: clamp(20px, 5vw, 48px);
+  background: var(--raise); border: 1px solid var(--line); border-radius: 12px;
+  padding: 8px; box-shadow: var(--shadow); display: grid;
+}
+.site-nav .nav-menu-list a {
+  display: flex; align-items: center; min-height: 44px; padding: 0 12px;
+  border-radius: 8px; color: var(--ink); font-size: 16px; font-weight: 560;
+}
+.site-nav .nav-menu-list a:hover { background: var(--sink); color: var(--ink); }
+.nav-menu-langs {
+  display: grid; grid-template-columns: 1fr 1fr;
+  margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line);
+}
+.site-nav .nav-menu-langs a { color: var(--ink-soft); font-size: 15px; }
 @media (max-width: 760px) {
-  .site-nav .nav-link { display: none; }
+  .site-nav .nav-link, .site-nav .lang-menu { display: none; }
+  .nav-menu { display: block; }
+  .site-nav { gap: 10px; }
+  .nav-cta { min-height: 44px; }
+}
+@media (max-width: 380px) {
+  .site-head { gap: 10px; }
+  .brand { font-size: 15.5px; gap: 8px; }
+  .brand svg { width: 28px; height: 28px; }
+  .nav-cta { padding-inline: 11px; font-size: 13.5px; }
 }
 
 /* ── hero ── */
@@ -166,13 +210,13 @@ a { color: inherit; }
   padding: 13px 22px; border-radius: 10px;
   border: 1px solid transparent;
 }
-.btn-gold { background: var(--gold); color: var(--gold-ink); }
+.btn-gold { background: var(--gold-btn); color: var(--gold-ink); }
 .btn-gold:hover { box-shadow: 0 0 0 5px var(--gold-glow); }
-.btn-ghost { border-color: var(--line); color: var(--ink); background: transparent; }
+.btn-ghost { border-color: var(--ink-faint); color: var(--ink); background: transparent; }
 .btn-ghost:hover { border-color: var(--gold-text); color: var(--gold-text); }
 .btn-appstore small {
-  display: block; font-size: 10.5px; font-weight: 500; letter-spacing: 0.04em;
-  opacity: 0.85; margin-bottom: 1px;
+  display: block; font-size: 12px; font-weight: 500; letter-spacing: 0.03em;
+  margin-bottom: 1px;
 }
 .btn-appstore .two-line { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
 .hero-note { font-family: var(--mono); font-size: 12px; color: var(--ink-faint); margin-top: 18px; }
@@ -360,7 +404,7 @@ a { color: inherit; }
   letter-spacing: -0.02em; margin: 14px 0 2px; line-height: 1;
 }
 .price small { font-size: 0.42em; font-weight: 500; color: var(--ink-faint); letter-spacing: 0.04em; }
-.plan p { color: var(--ink-soft); font-size: 15px; line-height: 1.6; margin: 12px 0 0; }
+.plan p:not([class]) { color: var(--ink-soft); font-size: 15px; line-height: 1.6; margin: 12px 0 0; }
 .plans-foot { font-size: 13.5px; color: var(--ink-faint); max-width: 56em; margin-top: 22px; line-height: 1.6; }
 @media (max-width: 700px) {
   .plans { grid-template-columns: 1fr; }
@@ -404,21 +448,37 @@ a { color: inherit; }
   max-width: 66em; margin: 0;
 }
 .disclaimer strong { color: var(--ink-soft); }
+.foot-groups {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px clamp(20px, 3vw, 40px); margin-top: 30px;
+}
+.foot-h {
+  font-family: var(--mono); font-size: 11.5px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-soft); margin: 0;
+}
 .foot-nav {
-  display: flex; flex-wrap: wrap; gap: 4px 26px;
-  margin-top: 20px; padding: 0; list-style: none;
+  display: grid; gap: 4px;
+  margin: 10px 0 0; padding: 0; list-style: none;
   font-size: 13.5px;
+}
+@media (max-width: 760px) {
+  .foot-groups { grid-template-columns: 1fr; gap: 22px; }
+  .foot-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 }
 /* WCAG 2.2 AA target size (2.5.8, 24x24 minimum). These are standalone
    navigation links, not links inside a sentence, so the "inline in text"
    exception does not apply to them: at 13.5px the line box alone is ~18px.
    The row gap drops from 12px to 4px so the footer's overall height barely
    moves — the padding replaces the gap rather than adding to it. */
-.foot-nav a {
+.foot-nav a, .foot-nav button {
   color: var(--ink-soft); text-decoration: none;
   display: inline-flex; align-items: center; min-height: 24px;
 }
-.foot-nav a:hover { color: var(--gold-text); text-decoration: underline; text-underline-offset: 3px; }
+.foot-nav button {
+  appearance: none; -webkit-appearance: none; background: none; border: 0; padding: 0;
+  font: inherit; text-align: left; cursor: pointer;
+}
+.foot-nav a:hover, .foot-nav button:hover { color: var(--gold-text); text-decoration: underline; text-underline-offset: 3px; }
 .foot-meta { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.06em; color: var(--ink-faint); margin-top: 22px; }
 
 /* ── legal prose pages ── */
@@ -470,9 +530,12 @@ a { color: inherit; }
 .app-icon { display: block; width: 88px; height: 88px; border-radius: 20px; margin-top: 22px; }
 .shots.phones { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 28px; }
 @media (max-width: 720px) {
-  .shots.phones { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .shots.phones {
+    display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding-bottom: 10px; -webkit-overflow-scrolling: touch;
+  }
+  .shots.phones .shot { flex: 0 0 62%; scroll-snap-align: start; }
   .shots.phones .shot:last-child img { max-width: 100%; }
-  .shots.phones .shot figcaption { font-size: 10px; letter-spacing: 0.04em; }
 }
 
 /* ── 404 ── */
@@ -505,8 +568,12 @@ a { color: inherit; }
 .consent-actions { display: flex; gap: 12px; flex-shrink: 0; }
 .consent-actions .btn {
   appearance: none; -webkit-appearance: none; font-family: var(--sans);
-  padding: 9px 18px; font-size: 14px; cursor: pointer;
+  padding: 9px 18px; font-size: 14px; cursor: pointer; min-height: 44px;
+  background: var(--gold-btn); color: var(--gold-ink); border-color: transparent;
 }
+.consent-actions .btn:hover { box-shadow: 0 0 0 5px var(--gold-glow); color: var(--gold-ink); }
+/* While the banner is open the last footer rows must still scroll into view. */
+body:has(.consent-banner:not([hidden])) .site-foot { padding-bottom: 260px; }
 @media (max-width: 560px) {
   .consent-inner { padding-block: 16px; }
   .consent-actions { width: 100%; }
@@ -561,6 +628,8 @@ a { color: inherit; }
   margin: 10px 0 10px; text-wrap: balance;
 }
 .tg-body p { color: var(--ink-soft); margin: 0; max-width: 44em; font-size: 16px; line-height: 1.62; text-wrap: pretty; }
+.tg-body a { color: var(--ink); text-decoration-color: var(--gold-text); text-underline-offset: 3px; }
+.tg-body a:hover { color: var(--gold-text); }
 .tg-meta {
   font-family: var(--mono); font-size: 12px; letter-spacing: 0.02em; text-wrap: balance;
   color: var(--ink-faint) !important; margin-top: 14px !important;
@@ -585,7 +654,7 @@ a { color: inherit; }
   font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.01em;
   color: var(--ink-faint); text-decoration: none;
 }
-.hero-ask svg { width: 15px; height: 15px; flex: none; color: var(--gold-text); }
+.hero-ask svg { width: 15px; height: 15px; flex: none; color: var(--gold-text); fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .hero-ask span {
   text-decoration: underline; text-underline-offset: 3px;
   text-decoration-color: color-mix(in srgb, var(--gold-text) 40%, transparent);
@@ -593,3 +662,80 @@ a { color: inherit; }
 .hero-ask:hover { color: var(--gold-text); }
 .hero-ask:hover span { text-decoration-color: currentColor; }
 @media (max-width: 520px) { .hero-ask { font-size: 12px; gap: 7px; } }
+
+/* ── a line only phone visitors see: the Mac app installs on a Mac ── */
+.only-phone { display: none; }
+@media (max-width: 760px) and (pointer: coarse) {
+  .only-phone {
+    display: block; margin: 18px 0 0; padding: 14px 16px;
+    border: 1px solid var(--line); border-radius: 12px; background: var(--raise);
+    color: var(--ink-soft); font-size: 15px; line-height: 1.55; text-align: left;
+  }
+  .only-phone a { color: var(--ink); text-decoration-color: var(--gold-text); text-underline-offset: 3px; }
+}
+
+/* ── home: help section, one link per problem ── */
+.help-list {
+  margin: 40px 0 0; padding: 0; list-style: none;
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(24px, 4vw, 56px);
+}
+.help-list a {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 18px;
+  padding: 17px 0; border-top: 1px solid var(--line);
+  color: var(--ink); text-decoration: none; font-weight: 600; font-size: 16.5px; letter-spacing: -0.01em;
+}
+.help-list a::after { content: "→"; font-family: var(--mono); color: var(--gold-text); flex-shrink: 0; }
+.help-list a:hover { color: var(--gold-text); }
+@media (max-width: 700px) { .help-list { grid-template-columns: 1fr; } }
+
+/* ── guides: table of contents ── */
+.toc {
+  margin: 28px 0 8px; padding: 18px 22px 14px;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--raise);
+}
+.toc-h {
+  font-family: var(--mono); font-size: 11.5px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.14em; color: var(--gold-text); margin: 0 0 6px;
+}
+.prose .toc ol, .prose .toc ul { margin: 0; padding-left: 22px; }
+.prose .toc li { margin: 0; font-size: 15px; line-height: 1.5; }
+.prose .toc a { display: inline-block; padding-block: 4px; }
+.prose .toc ul { list-style: disc; margin-bottom: 4px; }
+.prose .toc.toc-terms ul { list-style: none; padding-left: 0; columns: 2; column-gap: 28px; }
+@media (min-width: 700px) {
+  .prose .toc > ol { columns: 2; column-gap: 36px; }
+  .prose .toc > ol > li { break-inside: avoid; }
+  .prose .toc.toc-terms ul { columns: 3; }
+}
+
+/* ── guides: the app, one step away ── */
+.guide-cta {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px;
+  margin: 34px 0; padding: 20px 24px;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--raise);
+}
+.prose .guide-cta p { margin: 0; flex: 1 1 300px; font-size: 15.5px; line-height: 1.6; }
+
+/* ── phone app: availability while it is not in the stores ── */
+.availability {
+  margin: 22px 0 26px; padding: 20px 24px;
+  border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 12px;
+  background: var(--raise);
+}
+.prose .availability p { margin: 0 0 10px; }
+.prose .availability p:last-child { margin-bottom: 0; }
+.prose .availability .cta-row { margin: 14px 0 12px; }
+.prose .soon-badge {
+  font-family: var(--mono); font-size: 11.5px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.14em; color: var(--warn);
+}
+.prose .availability-note { font-size: 14px; }
+
+/* ── small standalone contact links in legal prose: a taller tap target ── */
+.prose a[href^="mailto:"], .prose a[href^="tel:"] { display: inline-block; padding-block: 3px; }
+
+/* ── 404: where to go next ── */
+.notfound h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 730; letter-spacing: -0.026em; line-height: 1.1; margin: 18px 0 6px; }
+.notfound-links { margin: 0 auto 28px; padding: 0; list-style: none; display: grid; gap: 4px; max-width: 30em; }
+.notfound-links a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink); text-decoration-color: var(--gold-text); text-underline-offset: 3px; }
+.notfound-links a:hover { color: var(--gold-text); }
