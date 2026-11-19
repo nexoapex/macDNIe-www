@@ -34,10 +34,18 @@ and the rules that keep the five languages and their metadata in step:
   * FAQPage parity: when a page has both visible <details> FAQ entries and a
     FAQPage node, the question names equal the <summary> texts, in order
     (tags stripped, entities decoded, whitespace collapsed).
+  * repository-only files: the repository root is what the host publishes, so
+    every root entry that is not site content (README.md, AGENTS.md, docs/,
+    scripts/...) must have its "/<name>  /404.html  404!" line in _redirects
+    ("/<name>/*" for a folder) and an "X-Robots-Tag: noindex" block in
+    _headers. A new root file fails here until it is either hidden that way or
+    added to the site-content lists below.
+  * llms.txt and llms-full.txt: every sitemap URL appears in both, and every
+    page URL either file gives is a real page.
 
 Stdlib only, like everything else in scripts/.
 """
-import collections, glob, json, os, pathlib, re, sys, urllib.parse
+import collections, glob, json, os, pathlib, re, subprocess, sys, urllib.parse
 import xml.etree.ElementTree as ET
 from html import unescape
 
@@ -49,6 +57,15 @@ TITLE_MAX = 60
 DESC_MIN, DESC_MAX = 110, 160
 
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+# What the repository root holds that IS the site. Root *.html pages and the
+# IndexNow key file (<32 hex>.txt) count as well. Anything else is
+# repository-only and must be hidden from the published site.
+SITE_DIRS = {".well-known", "assets", "movil"} | {l for l in LANGS if l != "es"}
+SITE_FILES = {"favicon.ico", "license.xml", "llms-full.txt", "llms.txt", "og.png",
+              "robots.txt", "site.webmanifest", "sitemap.xml"}
+# Read by the host and never served (each returned 404 on the live site).
+HOST_FILES = {"_headers", "_redirects", "netlify.toml"}
 
 # Month names as they appear in each language's visible dates. Stems, so the
 # Basque genitive («irailaren») and the Catalan elision («d'agost») match.
@@ -99,6 +116,31 @@ def date_text_matches(text, iso, lang):
             and MONTHS[lang].split()[int(month) - 1].lower() in text.lower())
 
 
+def root_entries():
+    """Names in the repository root that a deploy would publish.
+
+    Tracked and not-yet-ignored files when this is a git checkout, the plain
+    directory listing otherwise. Dot-entries are left out: the host does not
+    deploy them, with the one exception of .well-known, which is site content.
+    """
+    try:
+        listed = subprocess.run(
+            ["git", "-C", str(ROOT), "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+            capture_output=True, check=True).stdout.decode("utf-8")
+        names = {path.split("/", 1)[0] for path in listed.split("\0") if path}
+        names = {n for n in names if (ROOT / n).exists()}
+    except (OSError, subprocess.CalledProcessError):
+        names = set(os.listdir(ROOT))
+    return sorted(n for n in names if not n.startswith(".") or n == ".well-known")
+
+
+def is_site_content(name):
+    if (ROOT / name).is_dir():
+        return name in SITE_DIRS
+    return (name in SITE_FILES or name in HOST_FILES or name.endswith(".html")
+            or re.fullmatch(r"[0-9a-f]{32}\.txt", name) is not None)
+
+
 def main():
     pages = {}
     for f in sorted(glob.glob(str(ROOT / "**/*.html"), recursive=True)):
@@ -131,6 +173,34 @@ def main():
         parts = line.split()
         if len(parts) == 3 and not parts[0].startswith("#"):
             redirects.add(tuple(parts))
+
+    # _headers -> {path: {header name, lower-cased: value}}
+    header_rules, block = {}, None
+    for line in (ROOT / "_headers").read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if line[0] not in " \t":
+            block = header_rules.setdefault(line.strip(), {})
+        elif block is not None and ":" in line:
+            name, value = line.split(":", 1)
+            block[name.strip().lower()] = value.strip()
+
+    # The root is the publish directory: a root entry that is not site content
+    # needs its forced 404 and, behind it, a noindex header.
+    for name in root_entries():
+        if is_site_content(name):
+            continue
+        is_dir = (ROOT / name).is_dir()
+        source = f"/{name}/*" if is_dir else f"/{name}"
+        if (source, "/404.html", "404!") not in redirects:
+            issues.append(f"repository-only {'folder' if is_dir else 'file'} is published: {name}: "
+                          f"_redirects lacks \"{source}  /404.html  404!\" "
+                          f"(or add it to the site-content lists in scripts/audit.py)")
+        covered = [path for path in ((source,) if is_dir else (source, source + "*"))
+                   if "noindex" in header_rules.get(path, {}).get("x-robots-tag", "")]
+        if not covered:
+            issues.append(f"repository-only {'folder' if is_dir else 'file'} has no noindex header: {name}: "
+                          f"_headers lacks \"{source if is_dir else source + '*'}\" with X-Robots-Tag: noindex")
 
     for rel, html in pages.items():
         url = page_url(rel)
@@ -317,6 +387,17 @@ def main():
         issues.append(f"sitemap URL not a page {u}")
     for u in sorted(real - listed):
         issues.append(f"page missing from sitemap {u}")
+
+    # llms.txt and llms-full.txt cover the same pages as the sitemap
+    for name in ("llms.txt", "llms-full.txt"):
+        text = (ROOT / name).read_text(encoding="utf-8")
+        mentioned = {u.split("#", 1)[0].rstrip(".,;:") for u in
+                     re.findall(r"https://macdnie\.com/[^\s)\"'<>·]*", text)}
+        for u in sorted(listed - mentioned):
+            issues.append(f"{name} omits a sitemap URL {u}")
+        for u in sorted(mentioned - real):
+            if u.endswith((".html", "/")):
+                issues.append(f"{name} links to a page that does not exist {u}")
 
     issues += [f"duplicate title x{n}     {t[:50]}" for t, n in titles.items() if n > 1]
     issues += [f"duplicate description x{n} {d[:46]}" for d, n in descs.items() if n > 1]

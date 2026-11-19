@@ -260,6 +260,7 @@ A: A Mac with macOS 13 or later, a USB contact card reader, your DNIe and your P
 Each page is published in es (language of record), en, ca, eu, gl.
 
 - Home: https://macdnie.com/ · https://macdnie.com/en/ · https://macdnie.com/ca/ · https://macdnie.com/eu/ · https://macdnie.com/gl/
+- Guides hub: https://macdnie.com/guias.html · https://macdnie.com/en/guides.html · https://macdnie.com/ca/guies.html · https://macdnie.com/eu/gidak.html · https://macdnie.com/gl/guias.html
 - Privacy policy: https://macdnie.com/privacidad.html · https://macdnie.com/en/privacy.html · https://macdnie.com/ca/privadesa.html · https://macdnie.com/eu/pribatutasun-politika.html · https://macdnie.com/gl/privacidade.html
 - Terms of use: https://macdnie.com/condiciones.html · https://macdnie.com/en/terms.html · https://macdnie.com/ca/condicions.html · https://macdnie.com/eu/erabilera-baldintzak.html · https://macdnie.com/gl/condicions.html
 - Phone app overview (DNIe NFC, coming soon): https://macdnie.com/app-dnie-movil.html · https://macdnie.com/en/dnie-nfc-phone-app.html · https://macdnie.com/ca/app-dnie-mobil.html · https://macdnie.com/eu/dnie-aplikazioa-mugikorra.html · https://macdnie.com/gl/app-dnie-mobil.html
@@ -274,6 +275,11 @@ Each page is published in es (language of record), en, ca, eu, gl.
 - Signing a PDF with the DNIe on a Mac: https://macdnie.com/firmar-pdf-dnie-mac.html · https://macdnie.com/en/sign-pdf-dnie-mac.html · https://macdnie.com/ca/signar-pdf-dnie-mac.html · https://macdnie.com/eu/pdf-sinatu-dnie-mac.html · https://macdnie.com/gl/asinar-pdf-dnie-mac.html
 - The DNIe in Firefox on a Mac: https://macdnie.com/dnie-firefox-mac.html · https://macdnie.com/en/dnie-firefox-mac.html · https://macdnie.com/ca/dnie-firefox-mac.html · https://macdnie.com/eu/dnie-firefox-mac.html · https://macdnie.com/gl/dnie-firefox-mac.html
 - The DNIe in Safari, Chrome and Edge on a Mac: https://macdnie.com/dnie-safari-chrome-mac.html · https://macdnie.com/en/dnie-safari-chrome-mac.html · https://macdnie.com/ca/dnie-safari-chrome-mac.html · https://macdnie.com/eu/dnie-safari-chrome-mac.html · https://macdnie.com/gl/dnie-safari-chrome-mac.html
+- The DNIe without a card reader: https://macdnie.com/dnie-sin-lector.html · https://macdnie.com/en/dnie-without-card-reader.html · https://macdnie.com/ca/dnie-sense-lector.html · https://macdnie.com/eu/dnie-irakurgailurik-gabe.html · https://macdnie.com/gl/dnie-sen-lector.html
+- The DNIe on an iPhone (NFC): https://macdnie.com/dnie-iphone.html · https://macdnie.com/en/dnie-iphone.html · https://macdnie.com/ca/dnie-iphone.html · https://macdnie.com/eu/dnie-iphone.html · https://macdnie.com/gl/dnie-iphone.html
+- The CAN number of the DNIe: https://macdnie.com/can-dnie.html · https://macdnie.com/en/dnie-can-number.html · https://macdnie.com/ca/can-dnie.html · https://macdnie.com/eu/dnie-can-zenbakia.html · https://macdnie.com/gl/can-dnie.html
+- The phone does not read the DNIe over NFC: https://macdnie.com/dnie-nfc-no-funciona.html · https://macdnie.com/en/dnie-nfc-not-working.html · https://macdnie.com/ca/dnie-nfc-no-funciona.html · https://macdnie.com/eu/dnie-nfc-ez-dabil.html · https://macdnie.com/gl/dnie-nfc-non-funciona.html
+- Signing a PDF with the DNIe from a phone: https://macdnie.com/firmar-pdf-dnie-movil.html · https://macdnie.com/en/sign-pdf-dnie-phone.html · https://macdnie.com/ca/signar-pdf-dnie-mobil.html · https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html · https://macdnie.com/gl/asinar-pdf-dnie-mobil.html
 - Glossary: https://macdnie.com/glosario.html · https://macdnie.com/en/dnie-glossary.html · https://macdnie.com/ca/glossari.html · https://macdnie.com/eu/glosarioa.html · https://macdnie.com/gl/glosario.html
 
 ## Contact
@@ -292,3 +298,39 @@ For Safari and Chrome, import your personal .p12/.pfx backup into the login keyc
 Updated 23 October 2026. [es](https://macdnie.com/exportar-certificado-digital-mac.html) · [en](https://macdnie.com/en/export-digital-certificate-mac.html) · [ca](https://macdnie.com/ca/exportar-certificat-digital-mac.html) · [eu](https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html) · [gl](https://macdnie.com/gl/exportar-certificado-dixital-mac.html)
 
 Select the personal identity under login → My Certificates in Keychain Access, then File → Export Items and Personal Information Exchange (.p12). Protect the backup with a password. If export is unavailable, check that the private key is present. Firefox has a separate certificate store and its own backup command. An exported .cer cannot sign, and the DNIe card never exports its private key. The guides cite AEAT and Apple.
+
+## Guides hub
+
+Updated 19 November 2026. [es](https://macdnie.com/guias.html) · [en](https://macdnie.com/en/guides.html) · [ca](https://macdnie.com/ca/guies.html) · [eu](https://macdnie.com/eu/gidak.html) · [gl](https://macdnie.com/gl/guias.html)
+
+Every guide on the site in one place, grouped by what you want to do and by device: on a Mac with a card reader, and on an iPhone or an Android phone over NFC. What a guide says about the DNIe, its certificates or a procedure links its official source (the National Police, the FNMT, the Tax Agency, the BOE or the manufacturer); what it says about the publisher's two apps comes from the apps themselves; facts that can change carry the date they were checked.
+
+## The DNIe without a card reader
+
+Updated 19 November 2026. [es](https://macdnie.com/dnie-sin-lector.html) · [en](https://macdnie.com/en/dnie-without-card-reader.html) · [ca](https://macdnie.com/ca/dnie-sense-lector.html) · [eu](https://macdnie.com/eu/dnie-irakurgailurik-gabe.html) · [gl](https://macdnie.com/gl/dnie-sen-lector.html)
+
+Without a card reader the DNIe can only be read over NFC, and that means a phone: an iPhone or an Android phone with NFC and a DNIe 3.0 or 4.0. From the phone you can sign a PDF, sign in to e-government sites or obtain an FNMT certificate (the official "Certificado digital FNMT" app has a «Lectura de DNIe» option that reads the card over NFC). On a Mac it cannot be done without a USB contact reader: macOS gives apps no NFC reader, and DNIeRemote, the National Police app that turns an Android phone with NFC into a DNIe 3.0 reader for a computer, publishes its desktop program for Windows and Linux only as of 19 November 2026, with no version for Mac or iPhone. A DNIe older than 3.0 has no NFC and works only with a contact reader.
+
+## The DNIe on an iPhone (NFC)
+
+Updated 19 November 2026. [es](https://macdnie.com/dnie-iphone.html) · [en](https://macdnie.com/en/dnie-iphone.html) · [ca](https://macdnie.com/ca/dnie-iphone.html) · [eu](https://macdnie.com/eu/dnie-iphone.html) · [gl](https://macdnie.com/gl/dnie-iphone.html)
+
+An iPhone with iOS 17 or later reads the DNIe 3.0 and 4.0 over NFC, with no card reader. It takes an app that talks to the chip, the CAN number printed on the card and, to sign, sign in or see your personal data, the PIN. The NFC antenna is at the top of the back, next to the cameras: hold the DNIe flat against it and keep it still for the few seconds the reading takes, and take off a thick or metal case. DNIe cards older than 3.0 have no NFC and cannot be read with a phone. The guide lists, as of 19 November 2026, the apps that use the DNIe on an iPhone: MiDNI (National Police, official: the digital version of the DNI), Certificado digital FNMT (FNMT, official: obtains an FNMT software certificate), Autofirma App (Government of Spain, official) and DNIe NFC (NEXO APEX S.L., unofficial, not yet in the App Store); DNIeRemote does not exist for iPhone.
+
+## The CAN number of the DNIe
+
+Updated 19 November 2026. [es](https://macdnie.com/can-dnie.html) · [en](https://macdnie.com/en/dnie-can-number.html) · [ca](https://macdnie.com/ca/can-dnie.html) · [eu](https://macdnie.com/eu/dnie-can-zenbakia.html) · [gl](https://macdnie.com/gl/can-dnie.html)
+
+The CAN (Card Access Number) is the 6-digit number printed on the front of the DNI 3.0 and 4.0, in the bottom right corner of the photo side. Apps ask for it to open communication with the chip over NFC: the contactless chip does not answer a reader that lacks it, so a DNI kept in a wallet cannot be read. It is not the PIN: it is printed in plain sight and cannot be used to sign. The PIN is the secret, 4 to 16 characters, handed over in a sealed envelope; it signs and identifies, and blocks after three wrong attempts in a row. A DNI with no CAN is older than 3.0: a contact-only card with no NFC chip.
+
+## The phone does not read the DNIe over NFC
+
+Updated 19 November 2026. [es](https://macdnie.com/dnie-nfc-no-funciona.html) · [en](https://macdnie.com/en/dnie-nfc-not-working.html) · [ca](https://macdnie.com/ca/dnie-nfc-no-funciona.html) · [eu](https://macdnie.com/eu/dnie-nfc-ez-dabil.html) · [gl](https://macdnie.com/gl/dnie-nfc-non-funciona.html)
+
+What to rule out first, for any app that reads the DNIe: a DNI older than 3.0 (no CAN printed on it, so no contactless chip); the card's position (on an iPhone, the top of the back next to the cameras; on Android, the centre or upper half of the back) and moving it during the few seconds of reading; a thick or metal case, or other cards nearby; NFC switched off on Android (there is nothing to switch on on an iPhone); and a CAN that does not match the card. If the app got as far as asking for the PIN and checking it, NFC works: a wrong or blocked PIN is a different problem, fixed in person at a police DNIe Update Point, because the DNIe has no PUK.
+
+## Signing a PDF with the DNIe from a phone
+
+Updated 19 November 2026. [es](https://macdnie.com/firmar-pdf-dnie-movil.html) · [en](https://macdnie.com/en/sign-pdf-dnie-phone.html) · [ca](https://macdnie.com/ca/signar-pdf-dnie-mobil.html) · [eu](https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html) · [gl](https://macdnie.com/gl/asinar-pdf-dnie-mobil.html)
+
+You need an iPhone with iOS 17 or later, or an Android 8.0 or later phone with NFC; a DNIe 3.0 or 4.0 with its signature certificate in force; the card's CAN and your PIN. You choose the PDF, enter the PIN and hold the card to the phone: the chip makes the signature and the result is a PDF in PAdES format. That is not the same as pasting an image of a handwritten signature, which carries no certificate. In DNIe NFC (not yet downloadable, see above), signing a PDF with the visible stamp in its standard position and checking signatures are free, with ads; placing and resizing the stamp, a drawn signature next to it, long-term (LTV) signatures and signing with an imported .p12 certificate belong to Plus (€12.99/year) and Pro (€19.99/year). A timestamp or a long-term signature needs an Internet connection. To check the result: «Comprobar una firma» in the app, or VALIDe (https://valide.redsara.es/valide/), option «Validar Firma».

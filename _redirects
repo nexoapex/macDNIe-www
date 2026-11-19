@@ -164,3 +164,36 @@ https://www.macdnie.com/*  https://macdnie.com/:splat  301!
 /ca/app-dnie-mobil  /ca/app-dnie-mobil.html  301!
 /eu/dnie-aplikazioa-mugikorra  /eu/dnie-aplikazioa-mugikorra.html  301!
 /gl/app-dnie-mobil  /gl/app-dnie-mobil.html  301!
+
+# Guides hub, the no-reader guide and the phone (NFC) guides. The mirror slugs
+# are the ones each Spanish page names in its hreflang set.
+/guias  /guias.html  301!
+/en/guides  /en/guides.html  301!
+/ca/guies  /ca/guies.html  301!
+/eu/gidak  /eu/gidak.html  301!
+/gl/guias  /gl/guias.html  301!
+/dnie-sin-lector  /dnie-sin-lector.html  301!
+/en/dnie-without-card-reader  /en/dnie-without-card-reader.html  301!
+/ca/dnie-sense-lector  /ca/dnie-sense-lector.html  301!
+/eu/dnie-irakurgailurik-gabe  /eu/dnie-irakurgailurik-gabe.html  301!
+/gl/dnie-sen-lector  /gl/dnie-sen-lector.html  301!
+/dnie-iphone  /dnie-iphone.html  301!
+/en/dnie-iphone  /en/dnie-iphone.html  301!
+/ca/dnie-iphone  /ca/dnie-iphone.html  301!
+/eu/dnie-iphone  /eu/dnie-iphone.html  301!
+/gl/dnie-iphone  /gl/dnie-iphone.html  301!
+/can-dnie  /can-dnie.html  301!
+/en/dnie-can-number  /en/dnie-can-number.html  301!
+/ca/can-dnie  /ca/can-dnie.html  301!
+/eu/dnie-can-zenbakia  /eu/dnie-can-zenbakia.html  301!
+/gl/can-dnie  /gl/can-dnie.html  301!
+/dnie-nfc-no-funciona  /dnie-nfc-no-funciona.html  301!
+/en/dnie-nfc-not-working  /en/dnie-nfc-not-working.html  301!
+/ca/dnie-nfc-no-funciona  /ca/dnie-nfc-no-funciona.html  301!
+/eu/dnie-nfc-ez-dabil  /eu/dnie-nfc-ez-dabil.html  301!
+/gl/dnie-nfc-non-funciona  /gl/dnie-nfc-non-funciona.html  301!
+/firmar-pdf-dnie-movil  /firmar-pdf-dnie-movil.html  301!
+/en/sign-pdf-dnie-phone  /en/sign-pdf-dnie-phone.html  301!
+/ca/signar-pdf-dnie-mobil  /ca/signar-pdf-dnie-mobil.html  301!
+/eu/pdf-sinatu-dnie-mugikorra  /eu/pdf-sinatu-dnie-mugikorra.html  301!
+/gl/asinar-pdf-dnie-mobil  /gl/asinar-pdf-dnie-mobil.html  301!
