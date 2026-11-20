@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIearen eta sinadura elektronikoaren glosarioa</title>
+  <title>NAN elektronikoaren glosarioa: NFC, CAN, PIN, PAdES, PKCS#11</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Zer diren PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD eta AutoFirma. DNIearen eta sinadura elektronikoaren terminoen glosario argia, macOS-en.">
+  <meta name="description" content="Zer diren CAN, NFC, PIN, PAD, PAdES, CAdES, XAdES, PKCS#11, OCSP, CCID eta AutoFirma. NAN elektronikoaren eta sinadura elektronikoaren glosario argia.">
   <link rel="canonical" href="https://macdnie.com/eu/glosarioa.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-glossary.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/glosarioa.html">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="DNIearen eta sinadura elektronikoaren glosarioa">
-  <meta property="og:description" content="PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD, egoitza elektronikoa, AutoFirma eta gehiago — argi azalduta.">
+  <meta property="og:title" content="NAN elektronikoaren (DNIe) eta sinadura elektronikoaren glosarioa">
+  <meta property="og:description" content="NFC, CAN, PIN, PAdES, CAdES, XAdES, PKCS#11, OCSP, PAD, egoitza elektronikoa, AutoFirma eta gehiago — argi azalduta.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/glosarioa.html#webpage",
       "url": "https://macdnie.com/eu/glosarioa.html",
-      "name": "DNIearen eta sinadura elektronikoaren glosarioa",
+      "name": "NAN elektronikoaren (DNIe) eta sinadura elektronikoaren glosarioa",
       "inLanguage": "eu",
       "isPartOf": {
         "@id": "https://macdnie.com/eu/#website"
@@ -117,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "DNIearen eta sinadura elektronikoaren termino teknikoen definizio argiak: sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren kontzeptuak.",
+      "description": "NAN elektronikoaren (DNIe) eta sinadura elektronikoaren termino teknikoen definizio argiak: NFC eta CAN, sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren kontzeptuak.",
       "about": [
         {
           "@type": "Thing",
@@ -151,7 +152,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -166,6 +167,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Gidak",
+          "item": "https://macdnie.com/eu/gidak.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Glosarioa",
           "item": "https://macdnie.com/eu/glosarioa.html"
         }
@@ -174,7 +181,7 @@
     {
       "@type": "DefinedTermSet",
       "@id": "https://macdnie.com/eu/glosarioa.html#glossary",
-      "name": "DNIearen eta sinadura elektronikoaren glosarioa",
+      "name": "NAN elektronikoaren (DNIe) eta sinadura elektronikoaren glosarioa",
       "inLanguage": "eu",
       "hasDefinedTerm": [
         {
@@ -194,6 +201,18 @@
           "@id": "https://macdnie.com/eu/glosarioa.html#pin-puk",
           "name": "PINa eta PUKa",
           "description": "PINa DNIearen txipa desblokeatzen duen kodea da, erabili ahal izateko. SIM txartel batekin alderatuta, DNIeak ez du PUKrik: PINa 3 saiakera hutsen ondoren blokeatzen bada, aurrez aurre bakarrik berrezar daiteke, PAD batean."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/eu/glosarioa.html#nfc",
+          "name": "NFC",
+          "description": "Near Field Communication. Oso irismen laburreko haririk gabeko komunikazioa. DNIe 3.0 eta 4.0 txartelek, kontaktu-txipaz gain, kontakturik gabeko interfaze bat dute, eta NFCa duen mugikor batek irakurtzen du txartela hurbiltzean; aurrekoek ez dute. Mac batek ez du aplikazioek erabil dezaketen NFC irakurgailurik."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/eu/glosarioa.html#can",
+          "name": "CAN",
+          "description": "Card Access Number, txartelerako sarbide-zenbakia. DNIe 3.0 eta 4.0 txartelen aurrealdean inprimatutako 6 digituak dira. Aplikazioek eskatzen dute, txiparekiko komunikazioa NFC bidez irekitzeko. Ez da PINa: txartelean bistan doa, eta ez du balio sinatzeko ez identifikatzeko."
         },
         {
           "@type": "DefinedTerm",
@@ -287,6 +306,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Joan edukira</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
+    <div class="wrap consent-inner">
+      <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe Mac-erako, hasiera">
@@ -308,9 +337,10 @@
     <nav class="site-nav" aria-label="Nagusia">
       <a class="nav-link" href="./#funciones">Funtzioak</a>
       <a class="nav-link" href="./#precio">Prezioa</a>
+      <a class="nav-link" href="./#laguntza">Laguntza</a>
       <a class="nav-link" href="./#faq">Galderak</a>
       <details class="lang-menu">
-        <summary aria-label="Aldatu hizkuntza">EU</summary>
+        <summary aria-label="EU, hizkuntza: euskara. Aldatu hizkuntza">EU</summary>
         <div class="lang-menu-list">
           <a href="../glosario.html" hreflang="es" lang="es">Español</a>
           <a href="../en/dnie-glossary.html" hreflang="en" lang="en">English</a>
@@ -319,24 +349,71 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Deskargatu</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menua</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funtzioak</a>
+          <a href="./#precio">Prezioa</a>
+          <a href="./#laguntza">Laguntza</a>
+          <a href="./#faq">Galderak</a>
+          <a href="dnie-aplikazioa-mugikorra.html">Mugikorrerako aplikazioa</a>
+          <div class="nav-menu-langs">
+            <a href="../glosario.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/dnie-glossary.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/glossari.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../gl/glosario.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Erreferentzia</p>
+    <p class="eyebrow"><a href="gidak.html">Gidak</a> · Hiztegia</p>
     <h1>DNIea eta sinadura elektronikoa ulertzeko terminoak</h1>
-    <p class="updated">Eguneratua: <time datetime="2026-10-23">2026ko urriaren 23a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Eguneratua: <time datetime="2026-11-20">2026ko azaroaren 20a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">DNIearekin irakurtzean, identifikatzean edo sinatzean agertzen diren termino teknikoak, bakoitza esaldi batean azalduta: sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren berezko kontzeptuak.</p>
+    <p class="lead">NAN elektronikoa (DNIe) irakurtzean, edo harekin identifikatzean edo sinatzean, agertzen diren termino teknikoak, Macen nahiz mugikorrean, bakoitza esaldi batean azalduta: sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren berezko kontzeptuak.</p>
+
+    <nav class="toc toc-terms" aria-label="Terminoak">
+      <p class="toc-h">Terminoak</p>
+      <ul>
+        <li><a href="#dnie">DNIe</a></li>
+        <li><a href="#certificado">Ziurtagiri digitala</a></li>
+        <li><a href="#pin-puk">PINa eta PUKa</a></li>
+        <li><a href="#nfc">NFC</a></li>
+        <li><a href="#can">CAN</a></li>
+        <li><a href="#pades">PAdES</a></li>
+        <li><a href="#cades">CAdES</a></li>
+        <li><a href="#xades">XAdES</a></li>
+        <li><a href="#rfc3161">Denbora-zigilua (RFC 3161)</a></li>
+        <li><a href="#ocsp">OCSP</a></li>
+        <li><a href="#pkcs11">PKCS#11</a></li>
+        <li><a href="#pkcs15">PKCS#15</a></li>
+        <li><a href="#cwa14890">CWA 14890</a></li>
+        <li><a href="#iso7816">ISO/IEC 7816-4</a></li>
+        <li><a href="#ccid">CCID</a></li>
+        <li><a href="#cryptotokenkit">CryptoTokenKit</a></li>
+        <li><a href="#pad">PAD (DNIeren Eguneratze Puntua)</a></li>
+        <li><a href="#sede">Egoitza elektronikoa</a></li>
+        <li><a href="#autofirma">AutoFirma</a></li>
+      </ul>
+    </nav>
 
     <h2 id="dnie">DNIe</h2>
-    <p>Espainiako nortasun-agiri elektroniko ofiziala (jatorrizko izenez, Documento Nacional de Identidad electrónico), Dirección General de la Policíak emana. Titularraren filiazioa, argazkia eta ziurtagiri digitalak dituen txip kriptografiko bat daukan txartela da.</p>
+    <p>Espainiako nortasun-agiri elektroniko ofiziala, edo NAN elektronikoa (jatorrizko izenez, Documento Nacional de Identidad electrónico), Dirección General de la Policíak emana. Titularraren filiazioa, argazkia eta ziurtagiri digitalak dituen txip kriptografiko bat daukan txartela da.</p>
 
     <h2 id="certificado">Ziurtagiri digitala</h2>
     <p>Ziurtapen-autoritate batek emandako fitxategi kriptografikoa da, gako publiko bat identitate batekin lotzen duena. DNIeak autentifikazio-ziurtagiri bat eta sinadura-ziurtagiri bat ditu; biak bi urtean behin iraungitzen dira, txartel fisikoa baino lehen. Ikus <a href="pin-blokeatua.html">iraungi badira zer egin</a>.</p>
 
     <h2 id="pin-puk">PINa eta PUKa</h2>
-    <p>PINa DNIearen txipa desblokeatzen duen kodea da, irakurtzeko, harekin identifikatzeko edo sinatzeko. SIM txartel batekin alderatuta, <strong>DNIeak ez du PUKrik</strong>: PINa 3 saiakera hutsen ondoren blokeatzen bada, PIN berri bat ezartzeko modu bakarra aurrez aurrekoa da, PAD batean. Gida osoa: <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a>.</p>
+    <p>PINa DNIearen txipa desblokeatzen duen kodea da, irakurtzeko, harekin identifikatzeko edo sinatzeko. SIM txartel batekin alderatuta, <strong>DNIeak ez du PUKrik</strong>: PINa 3 saiakera hutsen ondoren blokeatzen bada, PIN berri bat ezartzeko modu bakarra aurrez aurrekoa da, PAD batean. Gida osoa: <a href="pin-blokeatua.html">nola aldatu NAN elektronikoaren PINa</a> edo nola desblokeatu.</p>
+
+    <h2 id="nfc">NFC</h2>
+    <p><em>Near Field Communication.</em> Oso irismen laburreko haririk gabeko komunikazioa. DNIe 3.0 eta 4.0 txartelek, kontaktu-txipaz gain, kontakturik gabeko interfaze bat dute, eta NFCa duen mugikor batek irakurtzen du txartela hurbiltzean; aurrekoek ez dute. Mac batek ez du aplikazioek erabil dezaketen NFC irakurgailurik; beraz, ordenagailuan kontaktu-irakurgailu bat behar da. Gehiago: <a href="dnie-aplikazioa-mugikorra.html#leer-nfc">nola irakurri DNIea NFC bidez</a> eta <a href="dnie-nfc-ez-dabil.html">zer egin mugikorrak irakurtzen ez badu</a>.</p>
+
+    <h2 id="can">CAN</h2>
+    <p><em>Card Access Number</em>, txartelerako sarbide-zenbakia. DNIe 3.0 eta 4.0 txartelen aurrealdean inprimatutako 6 digituak dira. Aplikazioek eskatzen dute, txiparekiko komunikazioa NFC bidez irekitzeko. Ez da PINa: txartelean bistan doa, eta ez du balio sinatzeko ez identifikatzeko. Gida: <a href="dnie-can-zenbakia.html">NANaren CAN zenbakia, non dagoen eta zertarako balio duen</a>.</p>
 
     <h2 id="pades">PAdES</h2>
     <p><em>PDF Advanced Electronic Signatures.</em> PDF fitxategiak jatorrizko formatua mantenduz elektronikoki sinatzeko Europako estandarra (ETSI EN 319 142). Nola egin: <a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin sinatu Mac batean</a>.</p>
@@ -381,45 +458,63 @@
     <p>Gobierno de Españak doan banatutako sinadura elektronikoaren aplikazio ofiziala, egoitza elektroniko askok nabigatzailetik zuzenean deitzen diotena, unean bertan izapide bat sinatzeko. Konparaketa osoa: <a href="autofirma-mac.html">AutoFirma Macen</a>.</p>
 
     <p>Termino bat falta zaizu? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20Mac-erako%20—%20glosarioa">Idatzi guri</a> eta gehituko dugu.</p>
+
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
   </main>
 
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako aplikazioa ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktua, eta erakunde horiek ez dute babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
-      <ul class="foot-nav">
-        <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
-        <li><a href="nor-gara.html">Nor gara</a></li>
-        <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
-        <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
-        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
-        <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
-        <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
-        <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
-        <li><a href="glosarioa.html">Glosarioa</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
-        <li><a href="../glosario.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/dnie-glossary.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../ca/glossari.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../gl/glosario.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookien hobespenak</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Gidak</p>
+          <ul class="foot-nav">
+            <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
+            <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
+            <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
+            <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
+            <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
+            <li><a href="ziurtagiri-digitala-esportatu-mac.html">Ziurtagiria esportatu (.p12)</a></li>
+            <li><a href="glosarioa.html">Glosarioa</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produktua</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe Mac-erako</a></li>
+            <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
+            <li><a href="nor-gara.html">Nor gara</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Lege-oharrak</p>
+          <ul class="foot-nav">
+            <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
+            <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Harremana eta hizkuntza</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
+            <li><a href="../glosario.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/dnie-glossary.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/glossari.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../gl/glosario.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookien hobespenak</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analitika aukerakoa, lehenespenez desaktibatuta</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
-      <div class="wrap consent-inner">
-        <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

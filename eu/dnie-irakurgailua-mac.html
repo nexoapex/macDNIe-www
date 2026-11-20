@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe irakurgailua Mac-erako: zein erosi eta nola egiaztatu</title>
+  <title>NAN elektronikoaren irakurgailua Macen: zein erosi, zein ez</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="CCID klaseko edozein USB kontaktu-irakurgailuk, USB-C barne, irakurtzen du DNIea Macen kontrolatzailerik gabe. Nola aukeratu, egiaztatu eta zer egin ez badabil.">
+  <meta name="description" content="Edozein CCID USB kontaktu-irakurgailuk, USB-C barne, irakurtzen du NAN elektronikoa Macen, driverrik gabe. Nola aukeratu, egiaztatu eta zer egin ez badabil.">
   <link rel="canonical" href="https://macdnie.com/eu/dnie-irakurgailua-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-card-reader-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/dnie-irakurgailua-mac.html">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="DNIe irakurgailua Mac-erako: zein erosi eta nola egiaztatu">
-  <meta property="og:description" content="CCID klaseko edozein USB irakurgailuk funtzionatzen du DNIearekin macOS-en, kontrolatzailerik instalatu gabe. Nola egiaztatu erosi aurretik.">
+  <meta property="og:title" content="NAN elektronikoaren irakurgailua Macen: zein erosi, zein ez">
+  <meta property="og:description" content="CCID klaseko edozein USB irakurgailuk funtzionatzen du NAN elektronikoarekin macOS-en, kontrolatzailerik instalatu gabe. Nola egiaztatu erosi aurretik.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/dnie-irakurgailua-mac.html#webpage",
       "url": "https://macdnie.com/eu/dnie-irakurgailua-mac.html",
-      "name": "DNIe irakurgailua Mac-erako: zein erosi eta nola egiaztatu",
+      "name": "NAN elektronikoaren irakurgailua Macen: zein erosi, zein ez",
       "inLanguage": "eu",
       "isPartOf": {
         "@id": "https://macdnie.com/eu/#website"
@@ -117,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "CCID klaseko edozein USB irakurgailuk funtzionatzen du DNIearekin macOS-en, kontrolatzailerik instalatu gabe. Nola egiaztatu erosi aurretik.",
+      "description": "CCID klaseko edozein USB irakurgailuk funtzionatzen du NAN elektronikoarekin macOS-en, kontrolatzailerik instalatu gabe. Nola egiaztatu erosi aurretik.",
       "about": [
         {
           "@type": "Thing",
@@ -167,7 +168,7 @@
         }
       ],
       "datePublished": "2026-08-01",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -189,7 +190,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "DNIe irakurgailua Mac-erako",
+          "name": "Gidak",
+          "item": "https://macdnie.com/eu/gidak.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "NAN elektronikoaren irakurgailua Mac-erako",
           "item": "https://macdnie.com/eu/dnie-irakurgailua-mac.html"
         }
       ]
@@ -228,7 +235,7 @@
           "name": "DNIea Macen NFC bidez irakur dezaket, irakurgailurik gabe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ez. DNIe 3.0 eta 4.0k NFC interfazea duten arren, Macek ez diete NFC irakurgailurik eskaintzen aplikazioei. macOS-en bide bakarra USB bidezko kontaktu-irakurgailu bat da."
+            "text": "Ez. DNIe 3.0 eta 4.0k NFC interfazea duten arren, Macek ez diete NFC irakurgailurik eskaintzen aplikazioei. macOS-en bide bakarra USB bidezko kontaktu-irakurgailu bat da. Mugikor batekin, ordea, NFC bidez irakurtzen dira: hori egingo du iPhone eta Androiderako DNIe NFC aplikazioak, oraindik argitaratu gabe dagoenak."
           }
         },
         {
@@ -263,6 +270,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Joan edukira</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
+    <div class="wrap consent-inner">
+      <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe Mac-erako, hasiera">
@@ -284,9 +301,10 @@
     <nav class="site-nav" aria-label="Nagusia">
       <a class="nav-link" href="./#funciones">Funtzioak</a>
       <a class="nav-link" href="./#precio">Prezioa</a>
+      <a class="nav-link" href="./#laguntza">Laguntza</a>
       <a class="nav-link" href="./#faq">Galderak</a>
       <details class="lang-menu">
-        <summary aria-label="Aldatu hizkuntza">EU</summary>
+        <summary aria-label="EU, hizkuntza: euskara. Aldatu hizkuntza">EU</summary>
         <div class="lang-menu-list">
           <a href="../lector-dnie-mac.html" hreflang="es" lang="es">Español</a>
           <a href="../en/dnie-card-reader-mac.html" hreflang="en" lang="en">English</a>
@@ -295,21 +313,58 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Deskargatu</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menua</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funtzioak</a>
+          <a href="./#precio">Prezioa</a>
+          <a href="./#laguntza">Laguntza</a>
+          <a href="./#faq">Galderak</a>
+          <a href="dnie-aplikazioa-mugikorra.html">Mugikorrerako aplikazioa</a>
+          <div class="nav-menu-langs">
+            <a href="../lector-dnie-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/dnie-card-reader-mac.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/lector-dnie-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../gl/lector-dnie-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Laguntza</p>
-    <h1>DNIe irakurgailuak Macen: zeintzuk balio duten</h1>
-    <p class="updated">Gida eguneratua: <time datetime="2026-09-16">2026ko irailaren 16a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="gidak.html">Gidak</a> · Hasteko</p>
+    <h1>NAN elektronikoaren irakurgailua Mac-erako: zeinek balio duen eta zeinek ez</h1>
+    <p class="updated">Gida eguneratua: <time datetime="2026-11-20">2026ko azaroaren 20a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">DNIea (NAN elektronikoa) kontaktuzko txartela da: Mac batean irakurtzeko irakurgailu fisiko bat behar da. Berri ona da <strong>macOS-ek kontrolatzailea barne dakarrela</strong>. macOS 10.15etik aurrera, <strong>CCID</strong> klasea betetzen duen edozein USB irakurgailuk funtzionatzen du ezer instalatu gabe — eta Espainian saltzen diren DNIe irakurgailu ia guztiek betetzen dute.</p>
+    <p class="lead">NAN elektronikoa (DNIea) kontaktuzko txartela da: Mac batean irakurtzeko irakurgailu fisiko bat behar da. Berri ona da <strong>macOS-ek kontrolatzailea barne dakarrela</strong>. macOS 10.15etik aurrera, <strong>CCID</strong> klasea betetzen duen edozein USB irakurgailuk funtzionatzen du ezer instalatu gabe — eta Espainian saltzen diren DNIe irakurgailu ia guztiek betetzen dute.</p>
 
-    <h2>Zer esan nahi du benetan «Macekin bateragarria» izateak</h2>
+    <nav class="toc" aria-label="Gida honetan">
+      <p class="toc-h">Gida honetan</p>
+      <ol>
+        <li><a href="#compatible">Zer esan nahi du benetan «Macekin bateragarria» izateak</a></li>
+        <li><a href="#ccid">Nola jakin irakurgailu bat CCID den erosi aurretik</a></li>
+        <li><a href="#no-detecta">Macek ez du DNIe irakurgailua detektatzen: nola egiaztatu</a></li>
+        <li><a href="#alimentacion">Elikadura: akatsik ergelena eta ohikoena</a></li>
+        <li><a href="#nfc">Eta NFC? DNIe 3.0 eta 4.0k badute, baina Macek ez</a></li>
+        <li><a href="#no-lee">Irakurgailuak funtzionatzen du, baina ez du DNIea irakurtzen</a></li>
+        <li><a href="#comprobar-dnie">Egiaztatu DNIeak funtzionatzen duela, ez irakurgailuak bakarrik</a></li>
+        <li><a href="#comprar">Zer begiratu erostean, laburbilduta</a></li>
+        <li><a href="#dnie-para-mac">Non kokatzen den DNIe Mac-erako</a></li>
+        <li><a href="#faq">Ohiko galderak</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="compatible">Zer esan nahi du benetan «Macekin bateragarria» izateak</h2>
     <p>Kutxako etiketak gutxitan laguntzen du: guztiz baliagarriak diren irakurgailu askok Windows baino ez dute aipatzen, eta «Macekin bateragarria» iragartzen duten batzuek behar ez duzun instalatzaile bat baino ez dute gehitzen. Benetan garrantzitsua gauza bakarra da: irakurgailua <strong>CCID</strong> izatea («Chip Card Interface Device»), txartel adimendunen irakurgailuentzako USB klase estandarra.</p>
     <p>Applek dokumentatzen du macOS-ek <a href="https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web" rel="noopener">CCID klaseko USB irakurgailuentzako euskarri natiboa</a> daukala CryptoTokenKit bidez, software gehigarririk gabe. Hau da: irakurgailua CCID bada, konektatu eta sistemak ezagutzen du jada. Fabrikatzaileak macOS-erako kontrolatzaile bat instalatzeko eskatzen badizu, ia beti bere utilitatea eskaini nahi dizulako da, ez irakurgailuak behar duelako.</p>
 
-    <h2>Nola jakin irakurgailu bat CCID den erosi aurretik</h2>
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="ccid">Nola jakin irakurgailu bat CCID den erosi aurretik</h2>
     <ul>
       <li>Bilatu produktuaren fitxan <strong>CCID</strong> sigla, edo «driverless» / «kontrolatzailerik gabe» esaldia.</li>
       <li>Bilatu <strong>ISO 7816</strong>: kontaktuzko txartelen araua da, eta DNIeak betetzen du. ISO 7816 eta CCID aipatzen dituen irakurgailu batek funtzionatuko du.</li>
@@ -318,7 +373,7 @@
     </ul>
     <p>Ez da asko gastatu behar. Oinarrizko kontaktu-irakurgailu batek garestia den batek bezain ondo betetzen du; gehiago ordaintzen duzuna formatua (kapsulatua, teklatuduna) edo etxeko erabilerak behar ez dituen ziurtagiriak izan ohi dira.</p>
 
-    <h2>Macek ez du DNIe irakurgailua detektatzen: nola egiaztatu</h2>
+    <h2 id="no-detecta">Macek ez du DNIe irakurgailua detektatzen: nola egiaztatu</h2>
     <p>Dagoeneko duzun irakurgailu bat galdutzat eman aurretik, egiaztatu sistemak detektatzen duen. Irakurgailua konektatuta:</p>
     <ol>
       <li>Ireki <strong>Sistemaren Informazioa</strong> (eutsi <kbd>⌥</kbd> teklari eta aukeratu <em>Apple menua &gt; Sistemaren Informazioa</em>).</li>
@@ -327,14 +382,15 @@
     </ol>
     <p>Terminala nahiago baduzu, <code>system_profiler SPUSBDataType</code> aginduak gauza bera inprimatzen du. <strong>Han agertzeak esan nahi du Macek hardwarea ikusten duela</strong>. Irakurgailua agertzen bada baina aplikazio batek ere ez badu txartela aurkitzen, arazoa goragokoa da — eta ia beti txartela da, ez irakurgailua: begiratu <a href="pin-blokeatua.html">PINa blokeatuta edo ziurtagiria iraungita</a>.</p>
 
-    <h2>Elikadura: akatsik ergelena eta ohikoena</h2>
+    <h2 id="alimentacion">Elikadura: akatsik ergelena eta ohikoena</h2>
     <p>Mahaigaineko irakurgailuek dirudiena baino gehiago kontsumitzen dute. Elikadurarik gabeko USB-C hub batera konektatuta — edo hub gisa jokatzen duen monitore batera — irakurgailu bat agertu eta desagertu daiteke, edo ez da hasieratzera iristen. Applek gauza bera ohartarazten du iPhone edo iPad bati konektatutako mahaigaineko CCID irakurgailuei buruz. Irakurgailua hondatuta dagoela ondorioztatu aurretik, <strong>probatu Macaren beraren ataka batean</strong>, edo elikadura duen hub batean.</p>
 
-    <h2>Eta NFC? DNIe 3.0 eta 4.0k badute, baina Macek ez</h2>
+    <h2 id="nfc">Eta NFC? DNIe 3.0 eta 4.0k badute, baina Macek ez</h2>
     <p>DNIearen azken bertsioek kontakturik gabeko interfazea (NFC) daramate, eta horri esker irakur daiteke mugikor batera hurbilduta. Mac batean hori ez da aukera bat: <strong>Macek ez dute aplikazioentzat eskuragarri dagoen NFC irakurgailurik</strong>, beraz kontaktu bidezko bidea — txartela irakurgailu batean sartuta — da eskuragarri dagoen bakarra. Zure DNIea 3.0 edo 4.0 izateak ez du aldatzen zein irakurgailu behar duzun.</p>
     <p>DNIeRemotek ere ez du balio. Poliziaren aplikazio horrek NFC duen Android mugikor bat DNIe 3.0rako irakurgailu bihurtzen du, baina 2026ko irailaren 16an Windows eta Linuxerako mahaigaineko aplikazioa baino ez du argitaratzen, ez Macerako (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">dnielectronico.es</a>).</p>
+    <p>NFCrako, telefonoa dago: <a href="dnie-aplikazioa-mugikorra.html">NAN elektronikoa mugikorrarekin NFC bidez irakurtzea</a> da DNIe NFCk, iPhone eta Androiderako gure aplikazioak, egingo duena; oraindik ez dago argitaratuta. Gaur irakurgailurik gabe egin daitekeena hemen dago: <a href="dnie-irakurgailurik-gabe.html">nola erabili NAN elektronikoa txartel-irakurgailurik gabe</a>.</p>
 
-    <h2>Irakurgailuak funtzionatzen du, baina ez du DNIea irakurtzen</h2>
+    <h2 id="no-lee">Irakurgailuak funtzionatzen du, baina ez du DNIea irakurtzen</h2>
     <p>Egoerarik nahasgarriena da, eta ia inoiz ez da irakurgailuaren errua. Probabilitate ordenan:</p>
     <ul>
       <li><strong>Txartela ez dago ondo sartuta</strong> — txipak gora begira sartu behar du, eta barreneraino iritsi.</li>
@@ -347,7 +403,7 @@
     <p>FNMTrenak DNIearen ziurtagiriarekin identifikatzeko eskatzen dizu nabigatzailetik; beraz, Mac batean modulu ofiziala duen Firefox behar du, edo DNIea macOS-en giltza-sortan argitaratzen duen aplikazio bat, hala nola DNIe Pro, DNIe Mac-erako aplikazioaren ordainpeko aukera. Dena ondo badago, agertzen den egoera «Válido y no revocado» da, <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Agencia Tributariaren</a> arabera. VALIDek, aldiz, AutoFirmaren bidez edo ziurtagiria duen fitxategi baten bidez irakurtzen du ziurtagiria.</p>
     <p>Nabigatzailetik pasatu gabe, DNIe Mac-erako aplikazioak doan irakurtzen du txartela eta ziurtagiri bakoitza «Indarrean», «Iraungita» edo «Errebokatuta» gisa markatzen du; indarrean jarraitzen duen edo errebokatuta dagoen jakiteko OCSP zerbitzua kontsultatzen du, beraz Interneteko konexioa behar du. Ziurtagiriak iraungita edo errebokatuta badaude, edo PINa blokeatuta badago, jarraitu <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a> gida.</p>
 
-    <h2>Zer begiratu erostean, laburbilduta</h2>
+    <h2 id="comprar">Zer begiratu erostean, laburbilduta</h2>
     <table>
       <thead><tr><th>Begiratu hau</th><th>Zergatik</th></tr></thead>
       <tbody>
@@ -359,10 +415,16 @@
       </tbody>
     </table>
 
-    <h2>Non kokatzen den DNIe Mac-erako</h2>
-    <p>DNIe Mac-erako aplikazioak macOS-en beraren txartel-azpisistemaren bidez hitz egiten du irakurgailuarekin, beraz <strong>sistemak irakurgailua ikusten badu, aplikazioak ere bai</strong>. Ez du kontrolatzailerik instalatzen ez baimen berezirik eskatzen, eta zerbaitek huts egiten duenean zer den esaten dizu —txartela gaizki sartuta, PINa blokeatuta, ziurtagiria iraungita— errore generiko baten ordez. Ikus dezakezu <a href="./#como-funciona">nola funtzionatzen duen</a> edo <a href="./#descargar">nola eraman Macera</a>.</p>
+    <h2 id="dnie-para-mac">Non kokatzen den DNIe Mac-erako</h2>
+    <p><a href="./">DNIe Mac-erako, NAN elektronikoa Macen erabiltzeko aplikazioak</a>, macOS-en beraren txartel-azpisistemaren bidez hitz egiten du irakurgailuarekin, beraz <strong>sistemak irakurgailua ikusten badu, aplikazioak ere bai</strong>. Ez du kontrolatzailerik instalatzen ez baimen berezirik eskatzen, eta zerbaitek huts egiten duenean zer den esaten dizu —txartela gaizki sartuta, PINa blokeatuta, ziurtagiria iraungita— errore generiko baten ordez. Ikus dezakezu <a href="./#como-funciona">nola funtzionatzen duen</a> edo <a href="./#descargar">nola eraman Macera</a>.</p>
     <p>Irakurgailua lehen urratsa baino ez da. Erabiltzen duzun nabigatzailearen arabera zer gehiago behar duzun, eta AutoFirma noiz behar den, <a href="dnie-instalatu-mac.html">DNIea Mac batean instalatzeko</a> gidak azaltzen du. Irakurgailua prest duzula, gainera, <a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin sina dezakezu</a> edo, Firefox aplikaziorik gabe erabiltzen baduzu, <a href="dnie-firefox-mac.html">DNIearen modulua Firefoxen karga dezakezu</a>.</p>
 
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Ohiko galderak</h2>
     <div class="faq">
       <details>
         <summary>Kontrolatzailerik instalatu behar da irakurgailurako macOS-en?</summary>
@@ -385,7 +447,7 @@
       <details>
         <summary>DNIea Macen NFC bidez irakur dezaket, irakurgailurik gabe?</summary>
         <div class="answer">
-          <p>Ez. DNIe 3.0 eta 4.0k NFC interfazea duten arren, Macek ez diete NFC irakurgailurik eskaintzen aplikazioei. macOS-en bide bakarra USB bidezko kontaktu-irakurgailu bat da.</p>
+          <p>Ez. DNIe 3.0 eta 4.0k NFC interfazea duten arren, Macek ez diete NFC irakurgailurik eskaintzen aplikazioei. macOS-en bide bakarra USB bidezko kontaktu-irakurgailu bat da. Mugikor batekin, ordea, NFC bidez irakurtzen dira: hori egingo du <a href="dnie-aplikazioa-mugikorra.html">iPhone eta Androiderako DNIe NFC aplikazioak</a>, oraindik argitaratu gabe dagoenak. Telefonoan nola dabilen: <a href="dnie-iphone.html">NAN elektronikoa iPhonean, NFC bidez</a>.</p>
         </div>
       </details>
       <details>
@@ -412,40 +474,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako aplikazioa ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktua, eta erakunde horiek ez dute babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
-      <ul class="foot-nav">
-        <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
-        <li><a href="nor-gara.html">Nor gara</a></li>
-        <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
-        <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
-        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
-        <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
-        <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
-        <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
-        <li><a href="glosarioa.html">Glosarioa</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
-        <li><a href="../lector-dnie-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/dnie-card-reader-mac.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../ca/lector-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../gl/lector-dnie-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookien hobespenak</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Gidak</p>
+          <ul class="foot-nav">
+            <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
+            <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
+            <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
+            <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
+            <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
+            <li><a href="ziurtagiri-digitala-esportatu-mac.html">Ziurtagiria esportatu (.p12)</a></li>
+            <li><a href="glosarioa.html">Glosarioa</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produktua</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe Mac-erako</a></li>
+            <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
+            <li><a href="nor-gara.html">Nor gara</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Lege-oharrak</p>
+          <ul class="foot-nav">
+            <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
+            <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Harremana eta hizkuntza</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
+            <li><a href="../lector-dnie-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/dnie-card-reader-mac.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/lector-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../gl/lector-dnie-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookien hobespenak</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analitika aukerakoa, lehenespenez desaktibatuta</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
-      <div class="wrap consent-inner">
-        <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

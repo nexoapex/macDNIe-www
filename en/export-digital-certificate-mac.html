@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Export a digital certificate on Mac: .p12 backup</title>
+  <title>Export a digital certificate on Mac to .p12 (and to iPhone)</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Export an FNMT digital certificate from Keychain Access on your Mac, protect its .p12 backup, and learn why Export Items or the .p12 option may be unavailable.">
+  <meta name="description" content="Export your Spanish FNMT digital certificate from Keychain Access or Firefox on a Mac to a .p12 with its private key, and what to do if Export Items is dimmed.">
   <link rel="canonical" href="https://macdnie.com/en/export-digital-certificate-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/exportar-certificado-digital-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/export-digital-certificate-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/export-digital-certificate-mac.html">
   <meta property="og:site_name" content="DNIe for Mac">
-  <meta property="og:title" content="Export a digital certificate on Mac: .p12 backup">
-  <meta property="og:description" content="Export an FNMT digital certificate from Keychain Access on your Mac, protect its .p12 backup, and learn why Export Items or the .p12 option may be unavailable.">
+  <meta property="og:title" content="Export a digital certificate on Mac to .p12 (and to iPhone)">
+  <meta property="og:description" content="Export your Spanish FNMT digital certificate from Keychain Access or Firefox on a Mac to a .p12 with its private key, and what to do if Export Items is dimmed.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/en/export-digital-certificate-mac.html#webpage",
       "url": "https://macdnie.com/en/export-digital-certificate-mac.html",
-      "name": "Export a digital certificate on Mac: .p12 backup",
+      "name": "Export a digital certificate on Mac to .p12 (and to iPhone)",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://macdnie.com/en/#website"
@@ -113,9 +114,11 @@
         "@id": "https://macdnie.com/#org"
       },
       "author": {
-        "@id": "https://macdnie.com/#org"
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
       },
-      "description": "Export an FNMT digital certificate from Keychain Access on your Mac, protect its .p12 backup, and learn why Export Items or the .p12 option may be unavailable.",
+      "description": "Export your Spanish FNMT digital certificate from Keychain Access or Firefox on a Mac to a .p12 with its private key, and what to do if Export Items is dimmed.",
       "about": [
         {
           "@type": "Thing",
@@ -143,10 +146,18 @@
         {
           "@type": "WebPage",
           "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/en-gb/guide/deployment/depcdc9a6a3f/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/windows-importar-copia-certificado-google-chrome.html"
         }
       ],
       "datePublished": "2026-10-23",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -168,6 +179,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guides",
+          "item": "https://macdnie.com/en/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Export a digital certificate on Mac",
           "item": "https://macdnie.com/en/export-digital-certificate-mac.html"
         }
@@ -179,6 +196,16 @@
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+    <div class="wrap consent-inner">
+      <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe for Mac, home">
@@ -200,27 +227,56 @@
     <nav class="site-nav" aria-label="Main">
       <a class="nav-link" href="./#features">Features</a>
       <a class="nav-link" href="./#pricing">Pricing</a>
+      <a class="nav-link" href="./#help">Help</a>
       <a class="nav-link" href="./#faq">FAQ</a>
       <details class="lang-menu">
-        <summary aria-label="Change language">EN</summary>
+        <summary aria-label="EN, language: English. Change language">EN</summary>
         <div class="lang-menu-list">
-          <a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
-          <a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
-          <a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a>
-          <a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
+          <a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+          <a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../eu/ziurtagiri-digitala-esportatu-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="../gl/exportar-certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
         </div>
       </details>
       <a class="nav-cta" href="./#download">Download</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menu</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#features">Features</a>
+          <a href="./#pricing">Pricing</a>
+          <a href="./#help">Help</a>
+          <a href="./#faq">FAQ</a>
+          <a href="dnie-nfc-phone-app.html">Phone app</a>
+          <div class="nav-menu-langs">
+            <a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../eu/ziurtagiri-digitala-esportatu-mac.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/exportar-certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="content" class="wrap prose">
-    <p class="eyebrow">Help</p>
+    <p class="eyebrow"><a href="guides.html">Guides</a> · Digital certificate</p>
     <h1>How to export a digital certificate from a Mac</h1>
-    <p class="updated">Guide updated: <time datetime="2026-10-23">23 October 2026</time> · by <a href="about.html">nexoapex</a></p>
+    <p class="updated">Guide updated: <time datetime="2026-11-20">20 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">To export an FNMT digital certificate on a Mac, open Keychain Access, select your identity under <strong>login → My Certificates</strong>, and choose <strong>File → Export Items</strong>. Save a password-protected .p12 file. A DNIe card is different: its private key stays on the chip and cannot be exported.</p>
-    <h2>First check that the private key is present</h2>
+    <nav class="toc" aria-label="In this guide">
+      <p class="toc-h">In this guide</p>
+      <ol>
+        <li><a href="#antes">First check that the private key is present</a></li>
+        <li><a href="#pasos">Export to .p12 step by step</a></li>
+        <li><a href="#no-puedo">If .p12 is missing or Export Items is dimmed</a></li>
+        <li><a href="#firefox">What if the certificate is in Firefox?</a></li>
+        <li><a href="#iphone-windows">Exporting it for an iPhone or for Windows</a></li>
+        <li><a href="#proteger">Protect the backup; keep the DNIe separate</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="antes">First check that the private key is present</h2>
     <p>Look for your identity in the login keychain under My Certificates. A .cer or .crt file contains only the public certificate; it cannot sign by itself. A usable personal backup is normally a .p12 or .pfx file. If you still need to import one, follow the <a href="digital-certificate-mac.html#instalar">Mac certificate installation guide</a>.</p>
     <h2 id="pasos">Export to .p12 step by step</h2>
     <ol>
@@ -233,49 +289,75 @@
     <p>These steps follow the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">Spanish Tax Agency's Mac backup guide</a> and <a href="https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac" rel="noopener">Apple's Keychain Access instructions</a>.</p>
     <h2 id="no-puedo">If .p12 is missing or Export Items is dimmed</h2>
     <p>Select the full identity under My Certificates rather than only its public certificate. Apple says Export Items is dimmed when at least one selected item cannot be exported. Renaming a .cer file to .p12 will not restore a missing private key. The Tax Agency says that if the certificate cannot be exported or no longer works, you need to obtain another certificate.</p>
-    <h2>What if the certificate is in Firefox?</h2>
+    <h2 id="firefox">What if the certificate is in Firefox?</h2>
     <p>Firefox may hold your identity in a separate certificate store. Check <em>Settings → Privacy &amp; Security → Certificates → View Certificates → Your Certificates</em>. If it only appears there, export the backup from Firefox, as the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html" rel="noopener">Tax Agency explains</a>. To use the result in Safari or Chrome, <a href="digital-certificate-mac.html#instalar">import it into the Mac keychain</a>.</p>
-    <h2>Protect the backup; keep the DNIe separate</h2>
+    <h2 id="iphone-windows">Exporting it for an iPhone or for Windows</h2>
+    <p>The file is the same in all three cases: a .p12 with your certificate and its private key, protected with a password. What changes is how you take it to the other device and where you import it.</p>
+    <ul>
+      <li><strong>iPhone.</strong> Send it by AirDrop or with the Files app rather than by email. According to <a href="https://support.apple.com/en-gb/guide/deployment/depcdc9a6a3f/web" rel="noopener">Apple's documentation</a>, when you receive it you tap it to review its contents and tap again to add it to the device, which asks for the backup's password. DNIe NFC, our app for iPhone and Android, not yet released, will also let you <a href="dnie-nfc-phone-app.html#sedes">import that .p12 to log in to Spanish government websites</a>.</li>
+      <li><strong>Windows.</strong> Take it on a USB stick and open it on the PC: the Tax Agency explains <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/windows-importar-copia-certificado-google-chrome.html" rel="noopener">how to import the backup on Windows</a>. Nothing needs converting: .p12 and .pfx are two extensions for the same format, PKCS #12.</li>
+      <li><strong>Another Mac.</strong> <a href="digital-certificate-mac.html#instalar">Import it into Keychain Access</a> with the backup's password.</li>
+    </ul>
+    <p>When you have finished, delete the file from Downloads, from the USB stick or from wherever it was left along the way.</p>
+    <h2 id="proteger">Protect the backup; keep the DNIe separate</h2>
     <p>The .p12 file contains your identity and private key. Someone with the file and password could use them, so store the copy securely and remove temporary copies from shared folders. This guide is for software certificates. A <a href="install-dnie-mac.html">DNIe card</a> signs inside its chip and never exports its private key. To <a href="sign-pdf-dnie-mac.html">sign a PDF with the DNIe</a>, use the card and a reader.</p>
+
+    <aside class="guide-cta" aria-label="DNIe for Mac">
+      <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=en-GB" rel="noopener"><span class="two-line"><small>Download on the</small> Mac App Store</span></a>
+    </aside>
   </main>
 
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
-      <ul class="foot-nav">
-        <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
-        <li><a href="about.html">About us</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
-        <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
-        <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
-        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
-        <li><a href="dnie-glossary.html">Glossary</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
-        <li><a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guides</p>
+          <ul class="foot-nav">
+            <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
+            <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+            <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+            <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+            <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
+            <li><a href="export-digital-certificate-mac.html">Export a certificate (.p12)</a></li>
+            <li><a href="dnie-glossary.html">Glossary</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Product</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe for Mac</a></li>
+            <li><a href="dnie-nfc-phone-app.html">DNIe phone app</a></li>
+            <li><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contact and language</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+            <li><a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../eu/ziurtagiri-digitala-esportatu-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/exportar-certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookie preferences</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
-      <div class="wrap consent-inner">
-        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

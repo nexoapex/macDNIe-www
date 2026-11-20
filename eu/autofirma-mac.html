@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AutoFirma Macen: zergatik huts egiten duen eta zer egin</title>
+  <title>AutoFirma Macen: deskargatu, instalatu eta erroreak konpondu</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Zergatik huts egiten du AutoFirmak macOS-en (Gatekeeper, irakurgailua, ziurtagiria, Java) eta non dagoen arazoa nola jakin. DNIe Mac-erako aplikazioarekin.">
+  <meta name="description" content="Deskargatu eta instalatu AutoFirma Macen (Intel, Apple Silicon). Konpondu 12 hutsegite ohikoenak: ez da irekitzen, ez du konektatzen, SAF_19, ziurtagiririk ez.">
   <link rel="canonical" href="https://macdnie.com/eu/autofirma-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/autofirma-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/autofirma-mac.html">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="AutoFirma Macen: zergatik huts egiten du eta non kokatzen da DNIe Mac-erako">
-  <meta property="og:description" content="Zergatik huts egiten du AutoFirmak Macen, arazoa non dagoen nola aurkitu, eta DNIe Mac-erako aplikazioak nola osatzen duen.">
+  <meta property="og:title" content="AutoFirma Macen: deskargatu, instalatu eta erroreak konpondu">
+  <meta property="og:description" content="Nola deskargatu, instalatu eta eguneratu AutoFirma Macen, zergatik huts egiten duen eta nola konpondu errore bakoitza, banan-banan.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/autofirma-mac.html#webpage",
       "url": "https://macdnie.com/eu/autofirma-mac.html",
-      "name": "AutoFirma Macen: zergatik huts egiten du eta non kokatzen da DNIe Mac-erako",
+      "name": "AutoFirma Macen: deskargatu, instalatu eta erroreak konpondu",
       "inLanguage": "eu",
       "isPartOf": {
         "@id": "https://macdnie.com/eu/#website"
@@ -117,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Zergatik huts egiten du AutoFirmak macOS-en eta nola bereizi Gatekeeper-en arazoa, txartel-irakurgailuarena, DNIearen ziurtagiriarena edo Javarena. Gainera: zer da AutoFirma, Macen noiz behar den eta DNIe Mac-erako aplikazioak nola osatzen duen.",
+      "description": "Nola deskargatu, instalatu eta eguneratu AutoFirma Mac batean, zergatik huts egiten duen macOS-en eta nola bereizi Gatekeeper-en arazoa, txartel-irakurgailuarena, DNIearen ziurtagiriarena edo Javarena. Gainera: zer esan nahi duen «No se ha podido conectar con AutoFirma» mezuak, Macen noiz behar den AutoFirma eta DNIe Mac-erako aplikazioak nola osatzen duen.",
       "about": [
         {
           "@type": "Thing",
@@ -225,10 +226,18 @@
         {
           "@type": "WebPage",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/updater/Updater.java"
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -250,6 +259,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Gidak",
+          "item": "https://macdnie.com/eu/gidak.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "AutoFirma Macen",
           "item": "https://macdnie.com/eu/autofirma-mac.html"
         }
@@ -294,10 +309,10 @@
         },
         {
           "@type": "Question",
-          "name": "Nabigatzaileak «No se pudo contactar con AutoFirma» dio. Zer esan nahi du?",
+          "name": "Zer esan nahi du «No se ha podido conectar con AutoFirma» edo «No se pudo contactar con AutoFirma» mezuak?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Egoitzak afirma:// esteka bat irekitzen du, AutoFirma abiatu eta zerbitzari lokal bat altxatzen du, eta nabigatzailea wss://127.0.0.1 bidez konektatzen zaio, instalatzaileak zure Macen sortutako SSL ziurtagiri batekin. Ziurtagiri hori giltza-sortan ez badago edo fidagarria ez bada, nabigatzaileak konexioa eteten du. Probatu lehenik AutoFirmaren barruan «Herramientas → Restaurar instalación»; osatzen ez bada, instalatu eskuz AutoFirma_ROOT.cer eta autofirma.cer ~/Library/Application Support/AutoFirma karpetatik eta markatu biak beti fidagarri gisa sistemaren giltza-sortan. Ez bilatu 8080 bezalako ataka finkorik: AutoFirmak ataka dinamikoak erabiltzen ditu. Chromen eta Edgen, 147 bertsiotik aurrera, egiaztatu, gainera, ez duzula alde batera utzi edo ukatu nabigatzaileak zure gailuko aplikazioetara edo sare lokalera konektatzeko baimena eskatzen duen oharra."
+            "text": "Egoitzaren orriak AutoFirma abiarazi duela, baina ez duela lortu harekin hitz egitea; testua aldatu egiten da egoitza bakoitzak erabiltzen duen AutoFirmaren scriptaren bertsioaren arabera. Egoitzak afirma:// esteka bat irekitzen du, AutoFirma abiatu eta zerbitzari lokal bat altxatzen du, eta nabigatzailea wss://127.0.0.1 bidez konektatzen zaio, instalatzaileak zure Macen sortutako SSL ziurtagiri batekin. Ziurtagiri hori giltza-sortan ez badago edo fidagarria ez bada, nabigatzaileak konexioa eteten du. Probatu lehenik AutoFirmaren barruan «Herramientas → Restaurar instalación»; osatzen ez bada, instalatu eskuz AutoFirma_ROOT.cer eta autofirma.cer ~/Library/Application Support/AutoFirma karpetatik eta markatu biak beti fidagarri gisa sistemaren giltza-sortan. Ez bilatu 8080 bezalako ataka finkorik: AutoFirmak ataka dinamikoak erabiltzen ditu. Chromen eta Edgen, 147 bertsiotik aurrera, egiaztatu, gainera, ez duzula alde batera utzi edo ukatu nabigatzaileak zure gailuko aplikazioetara edo sare lokalera konektatzeko baimena eskatzen duen oharra."
           }
         },
         {
@@ -396,6 +411,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Joan edukira</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
+    <div class="wrap consent-inner">
+      <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe Mac-erako, hasiera">
@@ -417,9 +442,10 @@
     <nav class="site-nav" aria-label="Nagusia">
       <a class="nav-link" href="./#funciones">Funtzioak</a>
       <a class="nav-link" href="./#precio">Prezioa</a>
+      <a class="nav-link" href="./#laguntza">Laguntza</a>
       <a class="nav-link" href="./#faq">Galderak</a>
       <details class="lang-menu">
-        <summary aria-label="Aldatu hizkuntza">EU</summary>
+        <summary aria-label="EU, hizkuntza: euskara. Aldatu hizkuntza">EU</summary>
         <div class="lang-menu-list">
           <a href="../autofirma-mac.html" hreflang="es" lang="es">Español</a>
           <a href="../en/autofirma-mac.html" hreflang="en" lang="en">English</a>
@@ -428,66 +454,140 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Deskargatu</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menua</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funtzioak</a>
+          <a href="./#precio">Prezioa</a>
+          <a href="./#laguntza">Laguntza</a>
+          <a href="./#faq">Galderak</a>
+          <a href="dnie-aplikazioa-mugikorra.html">Mugikorrerako aplikazioa</a>
+          <div class="nav-menu-langs">
+            <a href="../autofirma-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/autofirma-mac.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/autofirma-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../gl/autofirma-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Laguntza</p>
-    <h1>Nola konpondu AutoFirmaren hutsegiteak zure Macean</h1>
-    <p class="updated">Gida eguneratua: <time datetime="2026-10-23">2026ko urriaren 23a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="gidak.html">Gidak</a> · Zerbaitek huts egiten duenean</p>
+    <h1>AutoFirma Macen: nola instalatu eta hutsegiteak konpondu</h1>
+    <p class="updated">Gida eguneratua: <time datetime="2026-11-20">2026ko azaroaren 20a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">AutoFirmak Mac batean funtzionatzen ez duenean, ohiko hutsegiteak bost taldetan sartzen dira: macOS-ek ez du uzten AutoFirma irekitzen, edo ez da abiatzen (Gatekeeper, Apple Silicon, instalazio nahastu bat); Macek edo AutoFirmak ez dute irakurgailua ikusten; AutoFirmak ez du ziurtagiria ikusten («No se han encontrado certificados válidos en el almacén»); nabigatzaileak ez du lortzen harekin konektatzea («No se pudo contactar con AutoFirma», SAF_45); edo DNIearen ziurtagiria iraungita dago edo PINa blokeatuta. Behean, <a href="#problemas">kasu bakoitza nola bereizi</a>.</p>
+    <p class="lead">AutoFirmak zure Macen funtzionatzen ez badu, hutsegitea ia beti bost geruza hauetako batean dago: macOS-ek ez du irekitzen uzten, irakurgailua ez da ezagutzen, AutoFirmak ez du ziurtagiria ikusten, nabigatzaileak ez du harekin konektatzea lortzen, edo DNIearen ziurtagiria iraungita dago edo PINa blokeatuta. Gida honek azaltzen du nola jakin zein den zure kasua eta nola konpondu.</p>
+
+    <p>Geruza bakoitzak bere sintomak ditu: Gatekeeper, Apple Silicon edo instalazio nahastu bat, abiatzen ez bada; «No se han encontrado certificados válidos en el almacén», ziurtagiria ikusten ez badu; «No se ha podido conectar con AutoFirma» (edo «No se pudo contactar con AutoFirma») edo SAF_45 errorea, nabigatzailearekiko konexioak huts egiten badu. Behean, <a href="#problemas">kasu bakoitza nola bereizi</a>.</p>
 
     <p>AutoFirma Gobierno de Españaren sinadura elektronikoaren aplikazio ofiziala da, eta egoitza elektroniko askok zuzenean deitzen diote sinatzeko. DNIe Mac-erako aplikazioak ez du nahitaez ordezkatzen: harekin elkarreragingarria da, eta gainera, bere aldetik, nabigatzailean identifikatzea, DNIe&nbsp;Prorekin, eta banakako dokumentuen sinadura ere bideratzen ditu, zure Macetik irten gabe.</p>
 
-    <h2>Zer da AutoFirma?</h2>
+    <nav class="toc" aria-label="Gida honetan">
+      <p class="toc-h">Gida honetan</p>
+      <ol>
+        <li><a href="#que-es">Zer da AutoFirma?</a></li>
+        <li><a href="#instalar">AutoFirma Macen deskargatu eta instalatu</a></li>
+        <li><a href="#actualizar">AutoFirma Macen eguneratu</a></li>
+        <li><a href="#problemas">AutoFirmak ez du funtzionatzen zure Macen: hutsegite ohikoenak</a>
+          <ul>
+            <li><a href="#gatekeeper">macOS-ek ez du AutoFirma irekitzen uzten (identifikatu gabeko garatzailea edo software maltzurra)</a></li>
+            <li><a href="#no-muestra-certificado">AutoFirmak ez du DNIearen ziurtagiria erakusten</a></li>
+            <li><a href="#lector-no-reconocido">Macek ez du txartel-irakurgailua ezagutzen</a></li>
+            <li><a href="#lector-no-detectado">macOS-ek irakurgailua ikusten du, baina AutoFirmak dio ez dagoela bat ere</a></li>
+            <li><a href="#error-java">AutoFirmak Java errorea ematen du</a></li>
+            <li><a href="#apple-silicon">AutoFirma ez da irekitzen Apple Silicon duen Mac batean (M1, M2, M3, M4, M5 edo MacBook Neo)</a></li>
+            <li><a href="#no-contacta">«No se ha podido conectar con AutoFirma» edo «No se pudo contactar con AutoFirma» errorea</a></li>
+            <li><a href="#saf45">AutoFirmak SAF_45 errorea ematen du («ezin izan da socket bat ireki»)</a></li>
+            <li><a href="#tras-reiniciar">AutoFirma ez da irekitzen ordenagailua berrabiarazi ondoren</a></li>
+            <li><a href="#llavero">AutoFirma 1.9 eta 1.9.1 bertsioek saioa hasteko giltza-sorta erabilezin utz zezaketen</a></li>
+            <li><a href="#saf19">AutoFirmak ez du ziurtagiririk aurkitzen: «No se han encontrado certificados válidos en el almacén» (SAF_19)</a></li>
+            <li><a href="#caducado-bloqueado">DNIearen ziurtagiria iraungi da edo PINa blokeatuta dago</a></li>
+          </ul>
+        </li>
+        <li><a href="#alternativa">DNIe Mac-erako aplikazioa AutoFirmaren alternatiba al da?</a></li>
+        <li><a href="#cuando">Noiz erabiltzen duzun bakoitza</a></li>
+        <li><a href="#comparativa">AutoFirma eta DNIe Mac-erako aplikazioa, elkarren ondoan</a></li>
+        <li><a href="#java">Hori guztirako Java instalatu behar dut?</a></li>
+        <li><a href="#firefox">Eta Firefoxen?</a></li>
+        <li><a href="#faq">Ohiko galderak</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="que-es">Zer da AutoFirma?</h2>
     <p><a href="https://firmaelectronica.gob.es/" rel="noopener">AutoFirma</a> Gobierno de Españak doan banatzen duen sinadura elektronikoaren bezeroa da. Egoitza elektroniko askok (Agencia Tributaria, Seguridad Social, DGT eta beste batzuek) nabigatzailetik deitzen diote, unean bertan izapide bat sinatzea behar dutenean. DNIe Mac-erako aplikazioa ez da AutoFirma, ezta ordezko ofiziala ere: nexoapexen aplikazio independentea da, zure DNIea irakurtzen duena, identifikatzen zaituena eta bere kabuz dokumentuak sinatzen dituena.</p>
+
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="instalar">AutoFirma Macen deskargatu eta instalatu</h2>
+    <ol>
+      <li>Ireki <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">AutoFirmaren deskargen orri ofiziala</a> eta aukeratu macOS-erako eta zure prozesadorerako bertsioa: Intel (x64) edo Apple Silicon (M1 eta ondorengoak).</li>
+      <li>Ireki deskargatutako instalatzailea eta jarraitu haren argibideei. macOS-ek irekitzea blokeatzen badu, kontsultatu gida honetako <a href="#problemas">Gatekeeper</a> atala.</li>
+      <li>Ireki AutoFirma zuzenean eta egiaztatu fitxategi bat hautatzeko pantailaraino iristen dela, egoitzatik izapide bat hasi aurretik. FNMTren software-ziurtagiri bat erabiltzeko, lehenik <a href="ziurtagiri-digitala-mac.html#instalar">inportatu giltza-sortan</a>; DNIerako, konektatu <a href="dnie-irakurgailua-mac.html">irakurgailua</a> eta sartu txartela.</li>
+    </ol>
+    <p>Orri ofizialak instalazio-eskuliburua eta eskuragarri dauden bertsioak ere argitaratzen ditu. Kontsultatu han uneko bertsioa AutoFirma eguneratu edo berrinstalatu aurretik.</p>
+
+    <h2 id="actualizar">AutoFirma Macen eguneratu</h2>
+    <p>AutoFirma ez da bere kabuz eguneratzen, ezta Mac App Storeren bidez ere. Abiatzean egiaztatzen du bertsio berririk ba ote dagoen, gehienez egunean behin eta bilaketa hori hobespenetan desaktibatu ez baduzu; baldin badago, galdetu egiten dizu eta deskargen webgunea irekitzen du. Ez du ezer deskargatzen ez instalatzen bere kabuz, <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/updater/Updater.java" rel="noopener">eguneratzailearen kodean</a> ikusten denez. Eguneratzea bertsio berria eskuz instalatzea da:</p>
+    <ol>
+      <li>Begiratu zein bertsio duzun: Finderren, hautatu AutoFirma Aplikazioak karpetan eta aukeratu <em>Fitxategia → Lortu informazioa</em> (<em>Archivo → Obtener información</em>). Konparatu <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">deskargen orri ofizialak</a> argitaratzen duenarekin.</li>
+      <li>Giltza-sortan software-ziurtagiriak gordetzen badituzu, <a href="ziurtagiri-digitala-esportatu-mac.html">egin aurretik .p12 kopia bat</a>. Zuhurtzia-neurri erraza da: macOS Tahoe 26.4 eta 26.4.1 bertsioetan AutoFirma 1.9 edo 1.9.1 instalatzeak <a href="#llavero">giltza-sorta eskuraezin utz zezakeen</a>.</li>
+      <li>Itxi AutoFirma eta arrastatu aplikazio zaharra Zakarrontzira. Bertsio bat bestearen gainean instalatzeak biak nahas ditzake, eta orduan <a href="#tras-reiniciar">AutoFirma ez da irekitzen berrabiarazi ondoren</a>.</li>
+      <li>Deskargatu zure prozesadoreari dagokion instalatzailea, Intel edo Apple Silicon, eta instalatu lehen aldian bezala.</li>
+      <li>Ireki AutoFirma behin, egoitzara itzuli aurretik. Gero nabigatzaileak harekin konektatzen ez badu, erabili <em>Herramientas → Restaurar instalación</em>: <a href="#no-contacta">«No se ha podido conectar con AutoFirma»</a> atalean azaltzen dugu.</li>
+    </ol>
 
     <h2 id="problemas">AutoFirmak ez du funtzionatzen zure Macen: hutsegite ohikoenak</h2>
     <p>Hauek dira AutoFirmak macOS-en huts egiteko ohiko arrazoiak, eta nola jakin arazoa AutoFirmarena, zure txartel-irakurgailuarena edo DNIearena bera den. AutoFirmaren beraren hutsegiteetarako, iturri autorizatua bere <a href="https://firmaelectronica.gob.es/" rel="noopener">webgune ofiziala</a> da; hemen arazoa non dagoen kokatzen laguntzen dizugu.</p>
 
-    <h3>macOS-ek ez du AutoFirma irekitzen uzten (identifikatu gabeko garatzailea edo software maltzurra)</h3>
+    <h3 id="gatekeeper">macOS-ek ez du AutoFirma irekitzen uzten (identifikatu gabeko garatzailea edo software maltzurra)</h3>
     <p>Gatekeeper da, macOS-en aplikazio-kontrola, ez programaren akatsa. macOS 15 Sequoiatik aurrera, <a href="https://developer.apple.com/news/?id=saqachfa" rel="noopener">Applek ez du jada uzten blokeoa saihesten</a> aplikazioaren gainean Kontrol-klik eginez (edo eskuineko botoiarekin klik eginez) eta <em>Ireki</em> hautatuz. Saiatu behin irekitzen, joan <em>Sistemaren ezarpenak → Pribatutasuna eta segurtasuna</em> atalera, jaitsi <em>Segurtasuna</em> ataleraino eta sakatu <em>Ireki hala ere</em>: botoia ordubete inguru egoten da ikusgai saiakeraren ondoren.</p>
     <p>Idatzi saioa hasteko pasahitza, eta macOS-ek AutoFirma salbuespen gisa gordeko du; hortik aurrera klik bikoitzarekin irekitzen da, <a href="https://support.apple.com/es-es/guide/mac-help/mh40616/mac" rel="noopener">Macaren erabilera-eskuliburuak</a> azaltzen duen bezala. macOS 13 Venturan eta 14 Sonoman beste bide bat ere badago: Finderren, egin Kontrol-klik (edo eskuineko botoiarekin klik) aplikazioaren gainean, hautatu <em>Ireki</em> eta berretsi. Deskargatu AutoFirma beti Gobernuaren webgune ofizialetik, inoiz ez hirugarrenen biltegietatik.</p>
 
-    <h3>AutoFirmak ez du DNIearen ziurtagiria erakusten</h3>
+    <h3 id="no-muestra-certificado">AutoFirmak ez du DNIearen ziurtagiria erakusten</h3>
     <p>Macen ohikoena den hutsegitea da, eta hiru geruza daude hurrenez hurren baztertzeko: macOS-ek irakurgailua ezagutzea, txartela irakurtzea, eta AutoFirmak erabiltzen duen ziurtagiri-biltegiak DNIea ikustea. Lehen biak hirugarrenetik bereizteko: DNIe Mac-erako aplikazioak zure txartela irakurtzen badu eta zure datuak eta ziurtagirien egoera erakusten baditu, irakurgailua eta DNIea ondo daude, eta gainerakoa AutoFirmaren konfigurazioa da. Berak ere ikusten ez baditu, arazoa lehenago dago: irakurgailua edo txartela.</p>
 
-    <h3>Macek ez du txartel-irakurgailua ezagutzen</h3>
+    <h3 id="lector-no-reconocido">Macek ez du txartel-irakurgailua ezagutzen</h3>
     <p><a href="glosarioa.html#ccid">CCID</a> estandarra betetzen duten kontaktu-irakurgailuak macOS-en funtzionatzen dute driverrik instalatu gabe. Egiaztatu hemen: <em>Apple menua → Mac honi buruz → Informazio gehiago → Sistemaren txostena → USB</em>: irakurgailua zerrendan agertu behar da. Agertzen ez bada, probatu beste ataka edo beste kable bat, eta saihestu elikadura propiorik gabeko hub-ak. Sartu txartela txipa aurretik eta bukaeraraino. Irakurgailua aukeratzen ari bazara, edo zurea balio duen zalantza baduzu, gida osoa hemen duzu: <a href="dnie-irakurgailua-mac.html">zein DNIe irakurgailuk balio duten Mac batean</a>.</p>
 
-    <h3>macOS-ek irakurgailua ikusten du, baina AutoFirmak dio ez dagoela bat ere</h3>
+    <h3 id="lector-no-detectado">macOS-ek irakurgailua ikusten du, baina AutoFirmak dio ez dagoela bat ere</h3>
     <p>Aurreko kasutik bereiztea komeni da: irakurgailua ondo dago eta macOS-ek ezagutzen du, baina AutoFirmak barruan daraman Java ingurunea ez da hara iristen, eta aplikazioak «No se detectaron lectores de tarjetas en el sistema» edo txartelik ez dagoelako errorea idazten du. macOS-ek ikusten duela Terminalean egiaztatzen da <code>system_profiler SPSmartCardsDataType</code> aginduarekin: zure irakurgailuak <em>Readers</em> atalean agertu behar du.</p>
     <p>Hor agertzen bada eta AutoFirmak oraindik ikusten ez badu, hutsegitea ez da irakurgailuarena ez txartelarena, eta ez dago hura konpontzen duen hardware-ezarpenik: AutoFirmarena da, eta konponbidea <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a> gunearen esku dago. Hala jasotzen du AutoFirmaren kode-biltegi ofizialeko <a href="https://github.com/ctt-gob-es/clienteafirma/issues/523" rel="noopener">523 zenbakiko intzidentziak</a>. DNIe Mac-erako aplikazioa ez da Javatik pasatzen: irakurgailuarekin CryptoTokenKit bidez hitz egiten du, hau da, macOS-en txartel adimendunen geruzaren bidez.</p>
 
-    <h3>AutoFirmak Java errorea ematen du</h3>
+    <h3 id="error-java">AutoFirmak Java errorea ematen du</h3>
     <p>AutoFirmaren macOS-erako bertsio gaurkotuek beren Java exekuzio-ingurunea dakarte, beraz webgune ofizialetik bertsio berria berrinstalatzeak sistemako Javaren mendeko instalazio zahar batetik heredatutako erroreak konpondu ohi ditu. DNIe Mac-erako aplikazioak ez du Java erabiltzen: macOS-en jatorrizko aplikazioa da.</p>
 
-    <h3>AutoFirma ez da irekitzen Apple Silicon duen Mac batean (M1, M2, M3, M4, M5 edo MacBook Neo)</h3>
+    <h3 id="apple-silicon">AutoFirma ez da irekitzen Apple Silicon duen Mac batean (M1, M2, M3, M4, M5 edo MacBook Neo)</h3>
     <p>AutoFirma bi bertsiotan banatzen da Macerako, bata Intelentzat eta bestea Apple Siliconentzat. Zein instalatzen duzunaren arabera, macOS-ek <strong>Rosetta 2</strong> eska diezazuke Intelerako konpilatutako osagaiak exekutatzeko; aplikazioa irekitzen ez bada, instalatu Terminaletik <code>softwareupdate --install-rosetta</code> aginduarekin eta saiatu berriro. Applek <a href="https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes" rel="noopener">macOS 27ren bertsio-oharretan</a> ohartarazten du eguneraketak ez duela Rosetta leheneratzen, zure Macen lehendik instalatuta egon arren.</p>
     <p>Eguneratu ondoren AutoFirma jada irekitzen ez bada, exekutatu berriro agindu hori edo, hobe, instalatu AutoFirmaren Apple Siliconerako bertsioa (<a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">webgune ofizialean</a>, «para MacOS procesadores M1 y siguientes»). Ohar horietan bertan jakinarazten du Intelerako softwarea ez dela bateragarria izango macOS 28rekin, joko zaharrak izan ezik. DNIe Mac-erako aplikazioak jatorriz funtzionatzen du Apple Siliconen eta ez du Rosettarik behar.</p>
 
-    <h3>Nabigatzaileak AutoFirma irekitzen du, baina gero dio ezin duela harekin harremanetan jarri</h3>
-    <p>Ziurtagiriarenaren ondoren errepikatuena den hutsegitea da. Egoitzak <code>afirma://</code> esteka bat irekitzen du, AutoFirma bigarren planoan abiatzen da eta zerbitzari lokal txiki bat altxatzen du; nabigatzaileak <code>wss://127.0.0.1</code> bidez konektatu behar du harekin, AutoFirmaren instalatzaileak zure Macen sortu eta giltza-sortan gehitzen duen SSL ziurtagiri batekin. Ziurtagiri hori ez badago edo fidagarria ez bada, nabigatzaileak konexioa eteten du eta «No se pudo contactar con AutoFirma» ikusiko duzu, aplikazioa irekita egon arren.</p>
+    <h3 id="no-contacta">«No se ha podido conectar con AutoFirma» edo «No se pudo contactar con AutoFirma» errorea</h3>
+    <p><strong>«No se ha podido conectar con AutoFirma» mezuak («ezin izan da AutoFirmarekin konektatu») esan nahi du egoitzaren orriak AutoFirma abiarazi duela, baina ez duela lortu harekin hitz egitea.</strong> AutoFirma irekita egon daiteke, eta ondo ibili: huts egiten duena nabigatzailearen eta aplikazioaren arteko konexioa da, zure Macaren barruan bertan. Ia beti konpontzen da <em>Herramientas → Restaurar instalación</em> aukerarekin edo nabigatzailearen sare lokaleko baimena onartuta.</p>
+    <p>Mezua ez du Maceko aplikazioak idazten, egoitza bakoitzak bere webgunean txertatzen duen AutoFirmaren scriptak baizik, eta script horren bertsioarekin aldatzen da. «No se pudo contactar con AutoFirma» <a href="https://github.com/ctt-gob-es/clienteafirma/blob/v1.7.2/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">1.7.2</a> bertsiokoan dago; «No se ha podido conectar con AutoFirma», horretan eta <a href="https://github.com/ctt-gob-es/clienteafirma/blob/v1.8.3/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">1.8.3</a> bertsiokoan; <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">egungoak</a> «No es posible conectar con Autofirma debido a un problema de comunicación o de instalación del cliente» dio. 2026ko azaroaren 20an kontsultatu genituen; hirurek gauza beraz ohartarazten dute.</p>
+    <p>Zergatik gertatzen den: ziurtagiriarenaren ondoren errepikatuena den hutsegitea da. Egoitzak <code>afirma://</code> esteka bat irekitzen du, AutoFirma bigarren planoan abiatzen da eta zerbitzari lokal txiki bat altxatzen du; nabigatzaileak <code>wss://127.0.0.1</code> bidez konektatu behar du harekin, AutoFirmaren instalatzaileak zure Macen sortu eta giltza-sortan gehitzen duen SSL ziurtagiri batekin. Ziurtagiri hori ez badago edo fidagarria ez bada, nabigatzaileak konexioa eteten du eta oharra ikusiko duzu, aplikazioa irekita egon arren.</p>
     <p>Gehienei funtzionatzen diena aplikazioaren beraren konponketa-funtzioa da: <em>Herramientas → Restaurar instalación</em>. Osatzen ez bada, instalatu ziurtagiriak eskuz: ireki <code>~/Library/Application Support/AutoFirma</code>, egin klik bikoitza <code>AutoFirma_ROOT.cer</code> eta <code>autofirma.cer</code> fitxategietan, eta sistemaren giltza-sortan (Keychain Access) markatu biak beti fidagarri gisa; bigarrena «127.0.0.1» edo «localhost» izenarekin agertzen da, instalazioaren arabera.</p>
     <p>Ez bilatu 8080 bezalako ataka finkorik: AutoFirmak ataka dinamikoak irekitzen ditu eta normala da saiakera bakoitzean aldatzea. macOS Tahoen beste intzidentzia bat ere badago, <a href="https://github.com/ctt-gob-es/clienteafirma/issues/551" rel="noopener">551 zenbakikoa</a>, 2026ko uztailaren 31n irekia eta irailaren 16an oraindik itxi gabea: erabiltzaile batek dio, AutoFirma 1.9.2 eta macOS 26.5 bertsioekin eta Apple Silicon duen Mac batean, AutoFirmak ez duela lortzen komunikazio-zerbitzu lokala irekitzea. Proiektuko kolaboratzaile batek instalazioa leheneratzea, nabigatzailearen baimen-oharra onartzea eta macOS Tahoe 26.6 bertsiora eguneratzea iradoki zion.</p>
     <p>Chromen eta Edgen beste arrazoi bat dago. Nabigatzailearentzat, <code>127.0.0.1</code> helbidera (zure Mac bera) konektatzen den orri bat sare lokalera sartzen ari da, eta horrek zure baimena behar du. 2026ko apirilean argitaratutako 147 bertsiotik aurrera, <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chromek</a> eta <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edgek</a> WebSocket konexioetarako ere eskatzen dute baimen hori, eta konexio horiek dira AutoFirmaren bide nagusia.</p>
-    <p>Ez da orria blokeatzen duen leiho bat, ohar txiki bat baizik, AutoFirmaren kolaboratzaile beraren arabera goian ezkerrean agertu ohi dena. Zure gailuko beste aplikazio eta zerbitzu batzuetara sartzeko baimena eskatzen du edo, bertsio batzuetan, zure sare lokaleko gailuetara sartzekoa; testu zehatza bertsioaren eta nabigatzailearen arabera aldatzen da. Oharra alde batera uzten edo ukatzen baduzu, egoitzak ezin du AutoFirmarekin komunikatu, eta konexio-errore bat erakusten du, «No se pudo contactar con AutoFirma» adibidez, ziurtagiria ondo egon arren. Onartu oharra eta errepikatu izapidea; lehendik ukatu baduzu, berrikusi webgune horren baimenak nabigatzailearen ezarpenetan.</p>
+    <p>Ez da orria blokeatzen duen leiho bat, ohar txiki bat baizik, AutoFirmaren kolaboratzaile beraren arabera goian ezkerrean agertu ohi dena. Zure gailuko beste aplikazio eta zerbitzu batzuetara sartzeko baimena eskatzen du edo, bertsio batzuetan, zure sare lokaleko gailuetara sartzekoa; testu zehatza bertsioaren eta nabigatzailearen arabera aldatzen da. Oharra alde batera uzten edo ukatzen baduzu, egoitzak ezin du AutoFirmarekin komunikatu, eta konexio-errore hori bera erakusten du, ziurtagiria ondo egon arren. Onartu oharra eta errepikatu izapidea; lehendik ukatu baduzu, berrikusi webgune horren baimenak nabigatzailearen ezarpenetan.</p>
 
-    <h3>AutoFirmak SAF_45 errorea ematen du («ezin izan da socket bat ireki»)</h3>
+    <h3 id="saf45">AutoFirmak SAF_45 errorea ematen du («ezin izan da socket bat ireki»)</h3>
     <p>Eszenatoki bera da, AutoFirmaren aldetik ikusita: aplikazioa abiatzen da, baina ezin du zerbitzari lokala altxatu, konexio hori zifratzeko erabiltzen duen biltegia irakurtzerik ez duelako. macOS-en ikusi da instalatzaileak <code>~/Library/Application Support/AutoFirma</code> karpeta <code>root</code> jabetzarekin uzten duela, eta beraz zure erabiltzaileak ezin duela ireki. Hala jasotzen du AutoFirmaren kode-biltegi ofizialeko <a href="https://github.com/ctt-gob-es/clienteafirma/issues/488" rel="noopener">488 zenbakiko intzidentziak</a>.</p>
     <p>Egiaztatu Terminalean <code>ls -ld ~/Library/Application\ Support/AutoFirma</code> aginduarekin. Jabea <code>root</code> bada, itzuli zure erabiltzaileari <code>sudo chown -R "$(whoami):staff" ~/Library/Application\ Support/AutoFirma</code> aginduarekin eta errepikatu izapidea. Aplikazioaren erregistroak, <code>~/.afirma/AUTOFIRMA.afirma.log.xml</code> fitxategian, SAF_45 baino lehen jasotzen du socketa ezin izan duela ireki.</p>
 
-    <h3>AutoFirma ez da irekitzen ordenagailua berrabiarazi ondoren</h3>
+    <h3 id="tras-reiniciar">AutoFirma ez da irekitzen ordenagailua berrabiarazi ondoren</h3>
     <p>Bertsio berri bat aurrekoaren gainean instalatzen duzunean gertatzen da. macOS-en diskoak ez ditu maiuskulak eta minuskulak bereizten, beraz <code>AutoFirma.app</code> eta <code>Autofirma.app</code> karpeta bera dira, eta instalatzaileak bi bertsioak nahas ditzake, barruan kode-sinadura berriarekin bat ez datozen fitxategi zaharrak utziz. Berrabiarazi arte funtzionatzen du; ondoren macOS-ek baztertu egiten du eta dio ezin dela ireki. Hala jasotzen du AutoFirmaren kode-biltegi ofizialeko <a href="https://github.com/ctt-gob-es/clienteafirma/issues/524" rel="noopener">524 zenbakiko intzidentziak</a>.</p>
     <p>Terminalean egiaztatzen da <code>codesign -vv /Applications/AutoFirma.app</code> aginduarekin: «a sealed resource is missing or invalid» erantzuten badu, paketea nahastuta dago. Irtenbidea aplikazioa Zakarrontzira eramatea, hura hustea eta webgune ofizialetik berriro instalatzea da, aurreko instalazioa gorde gabe.</p>
 
-    <h3>AutoFirma 1.9 eta 1.9.1 bertsioek saioa hasteko giltza-sorta erabilezin utz zezaketen</h3>
+    <h3 id="llavero">AutoFirma 1.9 eta 1.9.1 bertsioek saioa hasteko giltza-sorta erabilezin utz zezaketen</h3>
     <p>macOS Tahoe 26.4 eta 26.4.1 bertsioetan, bertsio horiek instalatzeak edo leheneratzeak saioa hasteko giltza-sorta erabilezin utz zezakeen: sistema haren pasahitza eskatzen eta ukatzen hasten da, eta berrabiarazi ondoren giltza-sorta berri eta huts bat agertzen da. Zaharra <code>~/Library/Keychains</code> karpetan geratzen da, izenari «rename» gehituta, baina jada ez da irekitzen.</p>
     <p>Hala jasotzen du AutoFirmaren kode-biltegi ofizialeko <a href="https://github.com/ctt-gob-es/clienteafirma/issues/512" rel="noopener">512 zenbakiko intzidentziak</a>; bertan, AutoFirmaren taldeak azaltzen du hutsegitea ez dela gertatzen macOS 26.5 bertsioan eta AutoFirma 1.9.2 bertsioak utzi egin diola hura eragiten zuen eragiketa erabiltzeari. Kontuz deskargatzean: 2026ko irailaren 16an, <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">deskargen orri ofizialak</a> 1.9.1 erakusten du Macerako bertsio nagusi gisa, eta 1.9.2 beherago agertzen da, «Versiones anteriores» izenburuaren ondoren, bere «Tahoe 26.4 /26.4.1» izenburu propioaren azpian. Oraindik macOS 26.4 edo 26.4.1 bertsioan bazaude, instalatu 1.9.2 hori edo, hobe, eguneratu macOS.</p>
     <p>Galtzen direnak giltza-sorta hartan gordetako pasahitzak eta software-ziurtagiriak dira; Time Machine baduzu, <code>~/Library/Keychains/login.keychain-db</code> aurreko kopia batetik leheneratzeak berreskuratu ohi ditu. DNIearen ziurtagiriak ez daude han: txartelaren txipean bizi dira, beraz giltza-sorta hondatu batek ez ditu eramaten, eta berriro eskuragarri daude irakurgailua txartelarekin konektatu bezain laster.</p>
 
-    <h3 id="saf19">AutoFirmak «No se han encontrado certificados válidos en el almacén» dio (SAF_19 errorea)</h3>
+    <h3 id="saf19">AutoFirmak ez du ziurtagiririk aurkitzen: «No se han encontrado certificados válidos en el almacén» (SAF_19)</h3>
     <p>AutoFirmak bere ziurtagiri-zerrenda hutsik geratzen denean ematen duen oharra da: «No se han encontrado certificados válidos en el almacén. Inserte una tarjeta inteligente en el lector y pulse Recargar, o cargue un almacén externo». Edo ez du ziurtagiririk aurkitzen erabiltzen duen biltegian, edo bat ere ez da baliagarria sinadura horretarako, iraungita dagoelako edo egoitzak ziurtagiri mota jakin bat baino ez duelako eskatu.</p>
     <p>Bere erregistroan «No habia certificados validos en el almacen del usuario» gisa agertzen da, eta sinadura egoitza batek abiarazten duenean, egoitzak SAF_19 kodea jasotzen du («No hay ningun certificado válido en su almacén»), AutoFirmaren kodeko <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-core-jse-keystores/src/main/resources/certdialogmessages/certdialogmessages_es_ES.properties" rel="noopener">mezuen</a> eta <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/protocol/ProtocolInvocationLauncherErrorManager.java" rel="noopener">errore-kudeatzailearen</a> arabera. Mac batean, lehenik jakin behar da DNIearekin sinatzen duzun ala giltza-sortan instalatutako ziurtagiri batekin.</p>
     <ul>
@@ -497,14 +597,16 @@
     </ul>
     <p>DNIe Mac-erako aplikazioak ez ditu FNMTrenak bezalako software-ziurtagiriak kudeatzen: DNIearenekin lan egiten du, txartelean daudenekin.</p>
 
-    <h3>DNIearen ziurtagiria iraungi da edo PINa blokeatuta dago</h3>
+    <h3 id="caducado-bloqueado">DNIearen ziurtagiria iraungi da edo PINa blokeatuta dago</h3>
     <p>Orduan ez da AutoFirma: aplikazio batek ere ez dezake sinatu ziurtagiri iraungiarekin edo PINa blokeatuta, eta DNIeak ez du PUKik. Biak aurrez aurre konpontzen dira, doan eta zita hartu gabe, DNIearen Eguneratze Puntu batean (PAD). Urratsez urrats <a href="pin-blokeatua.html">PINa blokeatuta edo iraungita</a> gidan.</p>
 
-    <h2>DNIe Mac-erako aplikazioa AutoFirmaren alternatiba al da?</h2>
-    <p><strong>Zeure dokumentuak sinatzeko eta sinadurak balidatzeko, bai:</strong> DNIe Mac-erako aplikazioak PAdES, CAdES eta XAdES formatuetan sinatzen du, doan eta Javarik gabe. <strong>Egoitzak izapide batean AutoFirmari deitzen dionean, ez:</strong> han egoitzak zuzenean deitzen dio sinatzeko, eta hori ez da aldatzen. Biak Mac berean instalatuta egon daitezke, eta AutoFirmak bere kabuz irakurtzen jarraitzen du DNIea, JMulticard bidez. Egoitza batean identifikatzeko ere ez da AutoFirma behar: DNIe&nbsp;Prorekin, zure ziurtagiria nabigatzailearen beraren elkarrizketa-koadroan agertzen da, <a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a> gidak azaltzen duen bezala.</p>
+    <h2 id="alternativa">DNIe Mac-erako aplikazioa AutoFirmaren alternatiba al da?</h2>
+    <p><strong>Zeure dokumentuak sinatzeko eta sinadurak balidatzeko, bai:</strong> <a href="./">DNIe Mac-erako, NAN elektronikoa Macen erabiltzeko aplikazioak</a>, PAdES, CAdES eta XAdES formatuetan sinatzen du, doan eta Javarik gabe. <strong>Egoitzak izapide batean AutoFirmari deitzen dionean, ez:</strong> han egoitzak zuzenean deitzen dio sinatzeko, eta hori ez da aldatzen. Biak Mac berean instalatuta egon daitezke, eta AutoFirmak bere kabuz irakurtzen jarraitzen du DNIea, JMulticard bidez. Egoitza batean identifikatzeko ere ez da AutoFirma behar: DNIe&nbsp;Prorekin, zure ziurtagiria nabigatzailearen beraren elkarrizketa-koadroan agertzen da, <a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a> gidak azaltzen duen bezala.</p>
 
-    <h2>Noiz erabiltzen duzun bakoitza</h2>
-    <div class="compare-wrap">
+    <p>Txartel-irakurgailurik gabe, hirugarren bide bat izango da: <a href="dnie-aplikazioa-mugikorra.html">mugikorretik sinatzea DNIe NFCrekin</a>. iPhone eta Androiderako gure aplikazioa da, DNIe 3.0 eta 4.0 NFC bidez irakurtzen dituena, eta oraindik ez dago argitaratuta. Prozesua, hemen: <a href="pdf-sinatu-dnie-mugikorra.html">nola sinatu PDF bat NAN elektronikoarekin mugikorretik</a>.</p>
+
+    <h2 id="cuando">Noiz erabiltzen duzun bakoitza</h2>
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="Noiz erabiltzen duzun bakoitza">
       <table class="compare">
         <tr><th scope="col">Egoera</th><th scope="col">Zer erabiltzen duzun</th></tr>
         <tr><td>Egoitza batean Safari, Chrome edo Edgetik identifikatzea</td><td>DNIe Mac-erako aplikazioa DNIe Prorekin (jatorrizko CryptoTokenKit integrazioa) edo AutoFirma, egoitzak eskatzen duenaren arabera</td></tr>
@@ -515,8 +617,8 @@
       </table>
     </div>
 
-    <h2>AutoFirma eta DNIe Mac-erako aplikazioa, elkarren ondoan</h2>
-    <div class="compare-wrap">
+    <h2 id="comparativa">AutoFirma eta DNIe Mac-erako aplikazioa, elkarren ondoan</h2>
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="AutoFirma eta DNIe Mac-erako aplikazioa, elkarren ondoan">
       <table class="compare">
         <tr><th></th><th scope="col">AutoFirma</th><th scope="col">DNIe Mac-erako aplikazioa</th></tr>
         <tr><th scope="row">Editorea</th><td>Gobierno de España</td><td>nexoapex (produktu ez-ofiziala)</td></tr>
@@ -528,14 +630,20 @@
     </div>
     <p class="plans-foot">AutoFirmaren errenkadak bere funtzio publikoa eta kostua laburtzen ditu; gainerako ezaugarrietarako, kontsultatu iturri ofiziala <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a>-en.</p>
 
-    <h2>Hori guztirako Java instalatu behar dut?</h2>
+    <h2 id="java">Hori guztirako Java instalatu behar dut?</h2>
     <p>DNIe Mac-erako aplikazioaren kasuan, ez: macOS-en jatorrizko aplikazioa da, Javarik gabe, sistemaren konfiguraziorik eta profilik gabe. macOS 13 edo berriagoa, USB kontaktu-txartelen irakurgailu bat, zure DNIea eta zure PINa baino ez dituzu behar. Hutsetik hasten bazara, <a href="dnie-instalatu-mac.html">DNIea Mac batean instalatzeko</a> gidak bi bideak azaltzen ditu, ofiziala eta aplikazioarena.</p>
 
-    <h2>Eta Firefoxen?</h2>
+    <h2 id="firefox">Eta Firefoxen?</h2>
     <p>Firefoxek ez du txartelarekin macOS-en jatorrizko integrazioaren bidez hitz egiten, baina bai irakurtzen dituela sistemako bezero-ziurtagiriak, eta egungo bertsioetan lehenespenez aktibatuta dator. Horregatik agertzen da DNIe Mac-erako aplikazioak argitaratzen duen DNIea Firefoxen ere, <a href="glosarioa.html#pkcs11">PKCS#11 modulurik</a> kargatu gabe. Zure ekipoan agertuko ez balitz, <a href="dnie-firefox-mac.html">DNIea Firefoxen gidak</a> modulu ofizialaren bidea azaltzen du.</p>
 
     <p>Gehiago <a href="./#funciones">DNIe Mac-erako aplikazioak zer egiten duen</a> buruz, edo nola <a href="./#descargar">eskuratu</a> buruz. PIN blokeatu batekin edo iraungitako ziurtagiri batekin laguntza bila ari bazara, ikus <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a> gida.</p>
 
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Ohiko galderak</h2>
     <div class="faq">
       <details>
         <summary>AutoFirmak Rosetta 2 behar al du Apple Silicon duen Mac batean (M1etik M5era edo MacBook Neo)?</summary>
@@ -562,9 +670,9 @@
         </div>
       </details>
       <details>
-        <summary>Nabigatzaileak «No se pudo contactar con AutoFirma» dio. Zer esan nahi du?</summary>
+        <summary>Zer esan nahi du «No se ha podido conectar con AutoFirma» edo «No se pudo contactar con AutoFirma» mezuak?</summary>
         <div class="answer">
-          <p>Egoitzak afirma:// esteka bat irekitzen du, AutoFirma abiatu eta zerbitzari lokal bat altxatzen du, eta nabigatzailea wss://127.0.0.1 bidez konektatzen zaio, instalatzaileak zure Macen sortutako SSL ziurtagiri batekin. Ziurtagiri hori giltza-sortan ez badago edo fidagarria ez bada, nabigatzaileak konexioa eteten du. Probatu lehenik AutoFirmaren barruan «Herramientas → Restaurar instalación»; osatzen ez bada, instalatu eskuz AutoFirma_ROOT.cer eta autofirma.cer ~/Library/Application Support/AutoFirma karpetatik eta markatu biak beti fidagarri gisa sistemaren giltza-sortan.</p>
+          <p>Egoitzaren orriak AutoFirma abiarazi duela, baina ez duela lortu harekin hitz egitea; testua aldatu egiten da egoitza bakoitzak erabiltzen duen AutoFirmaren scriptaren bertsioaren arabera. Egoitzak afirma:// esteka bat irekitzen du, AutoFirma abiatu eta zerbitzari lokal bat altxatzen du, eta nabigatzailea wss://127.0.0.1 bidez konektatzen zaio, instalatzaileak zure Macen sortutako SSL ziurtagiri batekin. Ziurtagiri hori giltza-sortan ez badago edo fidagarria ez bada, nabigatzaileak konexioa eteten du. Probatu lehenik AutoFirmaren barruan «Herramientas → Restaurar instalación»; osatzen ez bada, instalatu eskuz AutoFirma_ROOT.cer eta autofirma.cer ~/Library/Application Support/AutoFirma karpetatik eta markatu biak beti fidagarri gisa sistemaren giltza-sortan.</p>
           <p>Ez bilatu 8080 bezalako ataka finkorik: AutoFirmak ataka dinamikoak erabiltzen ditu. Chromen eta Edgen, 147 bertsiotik aurrera, egiaztatu, gainera, ez duzula alde batera utzi edo ukatu nabigatzaileak zure gailuko aplikazioetara edo sare lokalera konektatzeko baimena eskatzen duen oharra.</p>
         </div>
       </details>
@@ -643,40 +751,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako aplikazioa ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktua, eta erakunde horiek ez dute babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
-      <ul class="foot-nav">
-        <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
-        <li><a href="nor-gara.html">Nor gara</a></li>
-        <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
-        <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
-        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
-        <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
-        <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
-        <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
-        <li><a href="glosarioa.html">Glosarioa</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
-        <li><a href="../autofirma-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/autofirma-mac.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../ca/autofirma-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../gl/autofirma-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookien hobespenak</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Gidak</p>
+          <ul class="foot-nav">
+            <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
+            <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
+            <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
+            <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
+            <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
+            <li><a href="ziurtagiri-digitala-esportatu-mac.html">Ziurtagiria esportatu (.p12)</a></li>
+            <li><a href="glosarioa.html">Glosarioa</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produktua</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe Mac-erako</a></li>
+            <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
+            <li><a href="nor-gara.html">Nor gara</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Lege-oharrak</p>
+          <ul class="foot-nav">
+            <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
+            <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Harremana eta hizkuntza</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
+            <li><a href="../autofirma-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/autofirma-mac.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/autofirma-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../gl/autofirma-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookien hobespenak</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analitika aukerakoa, lehenespenez desaktibatuta</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
-      <div class="wrap consent-inner">
-        <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

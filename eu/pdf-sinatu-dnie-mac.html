@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PDF bat DNIearekin sinatu Mac batean, doan eta Adoberik gabe</title>
+  <title>PDF bat NAN elektronikoarekin sinatu Macen, doan, Adobe gabe</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Aurrebistaren sinadura ez da sinadura elektronikoa. Nola sinatu benetan PDF bat DNIearekin macOS-en, PAdESen eta denbora-zigiluarekin, eta nola egiaztatu.">
+  <meta name="description" content="Aurrebistaren sinadura ez da sinadura elektronikoa. Nola sinatu PDF bat NAN elektronikoarekin edo ziurtagiri digitalarekin Macen, PAdESen, eta nola balidatu.">
   <link rel="canonical" href="https://macdnie.com/eu/pdf-sinatu-dnie-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/sign-pdf-dnie-mac.html">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/pdf-sinatu-dnie-mac.html">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="Nola sinatu PDF bat DNIearekin Mac batean">
+  <meta property="og:title" content="Nola sinatu PDF bat NAN elektronikoarekin (DNIe) Mac batean">
   <meta property="og:description" content="Aurrebistak marraztu egiten du; DNIeak sinatu. PDF bat DNIearekin macOS-en sinatzeko hiru bide errealak, urratsez urrats, eta emaitza nola egiaztatu.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/pdf-sinatu-dnie-mac.html#webpage",
       "url": "https://macdnie.com/eu/pdf-sinatu-dnie-mac.html",
-      "name": "PDF bat DNIearekin sinatu Mac batean, doan eta Adoberik gabe",
+      "name": "PDF bat NAN elektronikoarekin sinatu Macen, doan, Adobe gabe",
       "inLanguage": "eu",
       "isPartOf": {
         "@id": "https://macdnie.com/eu/#website"
@@ -176,7 +177,7 @@
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -198,7 +199,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "PDF bat DNIearekin sinatu Mac batean",
+          "name": "Gidak",
+          "item": "https://macdnie.com/eu/gidak.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PDF bat NAN elektronikoarekin sinatu Mac batean",
           "item": "https://macdnie.com/eu/pdf-sinatu-dnie-mac.html"
         }
       ]
@@ -206,7 +213,7 @@
     {
       "@type": "HowTo",
       "@id": "https://macdnie.com/eu/pdf-sinatu-dnie-mac.html#howto",
-      "name": "PDF bat DNIearekin sinatzea Mac batean, DNIe Mac-erako aplikazioarekin",
+      "name": "PDF bat NAN elektronikoarekin (DNIe) sinatzea Mac batean, DNIe Mac-erako aplikazioarekin",
       "inLanguage": "eu",
       "description": "PDF bat DNIearen sinadura-ziurtagiriarekin sinatzea macOS-en, PAdES formatuan eta denbora-zigiluarekin.",
       "totalTime": "PT3M",
@@ -220,26 +227,26 @@
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Ireki aplikazioa eta arrastatu PDFa",
-          "text": "Ireki aplikazioa eta arrastatu sinatu nahi duzun PDFa."
+          "name": "Ireki aplikazioa eta aukeratu «Dokumentu bat sinatu»",
+          "text": "Ireki aplikazioa eta, «Zer egin nahi duzu?» atalean, sakatu «Dokumentu bat sinatu»; edo arrastatu PDFa leihora."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Aukeratu sinadura-formatua",
-          "text": "Aukeratu PAdES artxiboak edonork ireki dezakeen PDF izaten jarraitzea nahi baduzu, eta erabaki sinadura dokumentuan ikusten den edo txertatuta baino ez doan."
+          "name": "Berrikusi sinadura-aukerak",
+          "text": "Ez da formaturik aukeratu behar: PDF bat beti PAdES formatuan sinatzen da, eta edonork ireki dezakeen PDF bat izaten jarraitzen du. «Dokumentua sinatu» panelean, bi laukiren bidez erabakitzen duzu «Sinadura ikusgai PDFan» (lehen orrian, azkenean edo guztietan) eta «Denbora-zigilua (TSA)» nahi dituzun."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Sartu PINa",
-          "text": "Sartu PINa aplikazioak eskatzen dizunean. Txipak sinatzen du; gakoa ez da inoiz txarteletik ateratzen."
+          "name": "Idatzi PINa eta sakatu «Sinatu»",
+          "text": "Idatzi DNIearen PINa panel horretan bertan eta sakatu «Sinatu». Txipak sinatzen du; gakoa ez da inoiz txarteletik ateratzen."
         },
         {
           "@type": "HowToStep",
           "position": 5,
           "name": "Gorde emaitza eta balidatu",
-          "text": "Gorde emaitza. Aplikazioak RFC-3161 denbora-zigilua gehitzen dio eta artxiboa bertan balida dezakezu, tokian bertan."
+          "text": "Aukeratu non gorde sinatutako PDFa. Aplikazioak «Dokumentua sinatuta» berresten du, formatua adierazita, eta bertan balida dezakezu, tokian bertan, «Sinadura bat egiaztatu» aukerarekin."
         }
       ]
     },
@@ -296,6 +303,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Joan edukira</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
+    <div class="wrap consent-inner">
+      <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe Mac-erako, hasiera">
@@ -317,9 +334,10 @@
     <nav class="site-nav" aria-label="Nagusia">
       <a class="nav-link" href="./#funciones">Funtzioak</a>
       <a class="nav-link" href="./#precio">Prezioa</a>
+      <a class="nav-link" href="./#laguntza">Laguntza</a>
       <a class="nav-link" href="./#faq">Galderak</a>
       <details class="lang-menu">
-        <summary aria-label="Aldatu hizkuntza">EU</summary>
+        <summary aria-label="EU, hizkuntza: euskara. Aldatu hizkuntza">EU</summary>
         <div class="lang-menu-list">
           <a href="../firmar-pdf-dnie-mac.html" hreflang="es" lang="es">Español</a>
           <a href="../en/sign-pdf-dnie-mac.html" hreflang="en" lang="en">English</a>
@@ -328,28 +346,75 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Deskargatu</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menua</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funtzioak</a>
+          <a href="./#precio">Prezioa</a>
+          <a href="./#laguntza">Laguntza</a>
+          <a href="./#faq">Galderak</a>
+          <a href="dnie-aplikazioa-mugikorra.html">Mugikorrerako aplikazioa</a>
+          <div class="nav-menu-langs">
+            <a href="../firmar-pdf-dnie-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/sign-pdf-dnie-mac.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/signar-pdf-dnie-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../gl/asinar-pdf-dnie-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Laguntza</p>
-    <h1>Nola sinatu PDF bat DNIearekin Mac batean</h1>
-    <p class="updated">Gida eguneratua: <time datetime="2026-09-16">2026ko irailaren 16a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="gidak.html">Gidak</a> · Sinatu</p>
+    <h1>Nola sinatu PDF bat NAN elektronikoarekin (DNIe) Mac batean</h1>
+    <p class="updated">Gida eguneratua: <time datetime="2026-11-20">2026ko azaroaren 20a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">«PDF bat sinatu» esaten diegu elkarren antzik ez duten bi gauzari. Bata dokumentuaren gainean <strong>zure sinadura marraztea</strong> da, Aurrebistak egiten duena. Bestea <strong>elektronikoki sinatzea</strong> da, zure DNIearen ziurtagiriarekin, erakunde publikoek eskatzen dutena. Gida honek aldea azaltzen du, eta bigarrena Mac batean egiteko hiru bide errealak. FNMTren software-ziurtagiri bat giltza-sortan instalatuta baduzu, erabili AutoFirma: DNIe Mac-erako aplikazioak DNIearekin baino ez du sinatzen.</p>
+    <p class="lead">PDF bat NAN elektronikoarekin (DNIe) Mac batean sinatzeko, USB kontaktu-irakurgailu bat, ziurtagiriak indarrean dituen DNIea eta haren PINa behar dituzu. Ireki PDFa DNIe Mac-erako aplikazioan (doan) edo AutoFirman, idatzi PINa eta gorde emaitza: PAdES formatuan sinatuta geratzen da, zure sinadura-ziurtagiriarekin. Aurrebistaren sinadura irudi bat besterik ez da, ez sinadura elektroniko bat.</p>
+    <p>«PDF bat sinatu» esaten diegu elkarren antzik ez duten bi gauzari. Bata dokumentuaren gainean <strong>zure sinadura marraztea</strong> da, Aurrebistak egiten duena. Bestea <strong>elektronikoki sinatzea</strong> da, zure DNIearen ziurtagiriarekin, erakunde publikoek eskatzen dutena. Gida honek aldea azaltzen du, eta bigarrena Mac batean egiteko hiru bide errealak. FNMTren software-ziurtagiri bat giltza-sortan instalatuta baduzu, erabili AutoFirma: DNIe Mac-erako aplikazioak DNIearekin baino ez du sinatzen.</p>
 
-    <h2>Aurrebistaren sinadura ez da sinadura elektronikoa</h2>
-    <p>Aurrebistak sinadura-tresna bat du markatze-barran, eta oso ondo betetzen du bere zeregina. Applek dokumentatzen du sinadura hiru modutan sor dezakezula: <strong>trackpadean hatzarekin</strong> idatziz, <strong>sinatutako paper bat kameraren aurrean</strong> jarriz, edo <strong>inguruko iPhone edo iPad batean</strong> sinatuz. Hiru kasuetan emaitza bera da: zure sinaduraren irudi bat, PDFaren gainean jarrita.</p>
+    <nav class="toc" aria-label="Gida honetan">
+      <p class="toc-h">Gida honetan</p>
+      <ol>
+        <li><a href="#elegir-certificado">PDF bat ziurtagiri digitalarekin sinatu Macen: aukeratu zure kasua</a></li>
+        <li><a href="#vista-previa">Aurrebistaren sinadurak balio al du sinadura elektroniko gisa?</a></li>
+        <li><a href="#que-ocurre">Zer gertatzen da benetan DNIearekin sinatzean</a></li>
+        <li><a href="#tres-formas">PDF bat DNIearekin Mac batean sinatzeko hiru moduak</a></li>
+        <li><a href="#con-dnie-para-mac">DNIe Mac-erako aplikazioarekin, urratsez urrats</a></li>
+        <li><a href="#con-autofirma">AutoFirmarekin</a></li>
+        <li><a href="#con-acrobat">Adobe Acrobat Readerrekin</a></li>
+        <li><a href="#validar">Nola balidatu PDF baten sinadura elektronikoa</a></li>
+        <li><a href="#errores">Sinatzean sortzen diren ohiko erroreak</a></li>
+        <li><a href="#faq">Ohiko galderak</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="elegir-certificado">PDF bat ziurtagiri digitalarekin sinatu Macen: aukeratu zure kasua</h2>
+    <ul>
+      <li><strong>FNMTren software-ziurtagiria (.p12/.pfx):</strong> <a href="ziurtagiri-digitala-mac.html#instalar">instalatu giltza-sortan</a> (<a href="ziurtagiri-digitala-esportatu-mac.html">beste Mac batean baduzu, esportatu .p12 formatura</a>), ireki <a href="autofirma-mac.html#instalar">AutoFirma</a>, hautatu PDFa eta aukeratu zure ziurtagiria sinatzean. DNIe Mac-erako aplikazioak ez du software-ziurtagiririk erabiltzen.</li>
+      <li><strong>DNIearen ziurtagiria, txartelean:</strong> irakurgailua eta PINa behar dituzu. Orri honetako DNIe Mac-erako aplikazioaren urratsei jarrai diezaiekezu, edo AutoFirma erabili, egoitza elektroniko batek deitzen badio.</li>
+      <li><strong>Marraztutako sinadura bat besterik ez:</strong> Aurrebistak irudi bat jartzen du PDFan; hartzaileak ziurtagiridun sinadura digitala eskatzen badu, erabili aurreko bideetako bat.</li>
+      <li><strong>Txartel-irakurgailurik gabe, mugikorrarekin:</strong> DNIe 3.0 eta 4.0 NFC bidez irakurtzen dira. Hori egingo du DNIe NFCk, iPhone eta Androiderako gure aplikazioak, oraindik argitaratu gabe dagoenak: <a href="dnie-aplikazioa-mugikorra.html#firmar">PDF bat DNIearekin sinatu mugikorretik</a>. Prozesua, urratsez urrats: <a href="pdf-sinatu-dnie-mugikorra.html">nola sinatu PDF bat NAN elektronikoarekin mugikorretik</a>.</li>
+    </ul>
+    <p>Egiazta daitekeen ziurtagiri batekin sinatutako PDF bat gordetzeko, erabili <a href="glosarioa.html#pades">PAdES</a> formatua: AutoFirmak aukeratzen uzten dizu, eta DNIe Mac-erako aplikazioak bere kabuz aplikatzen dio edozein PDFri. Ondoren, <a href="#validar">balidatu emaitza</a>: orrian sinadura bat ikusteak ez du frogatzen sinadura baliozkoa denik.</p>
+
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="vista-previa">Aurrebistaren sinadurak balio al du sinadura elektroniko gisa?</h2>
+    <p>Ez: Aurrebistak jartzen duena zure sinaduraren irudi bat da, atzean ziurtagiririk ez duena. Aurrebistak sinadura-tresna bat du markatze-barran, eta oso ondo betetzen du bere zeregina. Applek dokumentatzen du sinadura hiru modutan sor dezakezula: <strong>trackpadean hatzarekin</strong> idatziz, <strong>sinatutako paper bat kameraren aurrean</strong> jarriz, edo <strong>inguruko iPhone edo iPad batean</strong> sinatuz. Hiru kasuetan emaitza bera da: zure sinaduraren irudi bat, PDFaren gainean jarrita.</p>
     <p>Irudi horrek ez du ziurtagiririk atzean. Ez du egiaztatzen nork jarri duen, ez dago dokumentuaren edukiari lotuta eta ez da hausten norbaitek PDFa gero editatzen badu. Balio du gestoria bati inprimaki bat itzultzeko edo horrekin konformatzen den partikularren arteko kontratu baterako. Ez du balio administrazioak sinadura elektronikoa eskatzen duenean: han dokumentuak barruan eraman behar du zure ziurtagiriarekin egindako sinadura kriptografikoa.</p>
 
-    <h2>Zer gertatzen da benetan DNIearekin sinatzean</h2>
+    <h2 id="que-ocurre">Zer gertatzen da benetan DNIearekin sinatzean</h2>
     <p>Zure DNIeak bi ziurtagiri desberdin gordetzen ditu txipean. <strong>Autentifikaziokoak</strong> egoitza elektroniko batean identifikatzeko balio du; <strong>sinadurakoak</strong> dokumentuak sinatzeko. Agencia Tributariak <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/error-conexion-dni-electronico-mac-x.html" rel="noopener">Macen DNIearekin gertatzen den konexio-erroreari buruzko laguntzan</a> adierazten du: sinadura-ziurtagiria («firma») hautatu behar da, eta ez autentifikaziokoa («autenticación»). Biak nahastea da «ez dit sinatzen uzten» esaldiaren arrazoi ohikoenetako bat.</p>
     <p>Sinatzean, gako pribatua <strong>ez da inongo unetan txarteletik ateratzen</strong>. Macek dokumentuaren laburpena bidaltzen dio txipari, txipak barnean sinatzen du PINa sartu ondoren, eta sinadura itzultzen du. Horregatik behar da irakurgailu fisikoa eta horregatik blokeatzen dute txartela hiru PIN okerrek jarraian.</p>
     <p>Sinadura hori Europako hiru formatu estandarretako batean paketatzen da; <a href="glosarioa.html">glosategian</a> kontsulta ditzakezu: <a href="glosarioa.html#pades">PAdES</a> PDF bat sinatzen baduzu eta PDF arrunta izaten jarraitzea nahi baduzu, <a href="glosarioa.html#cades">CAdES</a> edozein artxibo motarako, eta <a href="glosarioa.html#xades">XAdES</a> XML dokumentuetarako. Gainera RFC-3161 <strong>denbora-zigilua</strong> gehi daiteke, data eta ordua hirugarren baten aurrean egiaztatzen dituena: hori gabe, sinaduraren data zure Macaren erlojuarena baino ez da.</p>
     <p>Eta kontuan hartu beharreko epe bat dago: DNIearen ziurtagiriak <strong>bi urtera iraungitzen dira</strong>. Ez da ohitura bat, araua baizik — DNIa arautzen duen <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">255/2025 Errege Dekretuak</a> 11.3 artikuluan ezartzen du. Oraindik badira 60 hilabeteko epea aipatzen duten laguntza ofizialak, horien artean Agencia Tributariak Macen konexio-erroreari buruz duena; indarrean dagoen epea errege-dekretuarena da. Ziurtagiriak iraungita, zure datuak irakurtzen jarrai dezakezu, baina ez sinatzen. Doan eta hitzordurik gabe berritzen dira DNIearen Eguneratze Puntu batean: <a href="pin-blokeatua.html">PIN blokeatua edo ziurtagiri iraungiak</a> gidak azaltzen du.</p>
 
-    <h2>PDF bat DNIearekin Mac batean sinatzeko hiru moduak</h2>
-    <div class="compare-wrap">
+    <h2 id="tres-formas">PDF bat DNIearekin Mac batean sinatzeko hiru moduak</h2>
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="PDF bat DNIearekin Mac batean sinatzeko hiru moduak">
       <table class="compare">
         <tr><th></th><th scope="col">DNIe Mac-erako</th><th scope="col">AutoFirma</th><th scope="col">Adobe Acrobat Reader</th></tr>
         <tr><th scope="row">Argitaratzailea</th><td>nexoapex (ez-ofiziala)</td><td>Espainiako Gobernua</td><td>Adobe</td></tr>
@@ -362,34 +427,35 @@
     </div>
     <p class="plans-foot">AutoFirmaren eta Acrobat Readerren errenkadek beren funtzio publikoa laburbiltzen dute; gainerako ezaugarrietarako, kontsultatu iturri ofizialak, <a href="https://firmaelectronica.gob.es/" rel="noopener">firmaelectronica.gob.es</a> eta Adoberen dokumentazioa.</p>
 
-    <h2>DNIe Mac-erako aplikazioarekin, urratsez urrats</h2>
+    <h2 id="con-dnie-para-mac">DNIe Mac-erako aplikazioarekin, urratsez urrats</h2>
     <p>Hasi aurretik, DNIea eta haren PINa, USB kontaktu-irakurgailu bat eta aplikazioa instalatuta behar dituzu. Hutsetik hasten bazara, ikusi lehenik <a href="dnie-instalatu-mac.html">nola instalatu DNIea Mac batean</a>.</p>
     <ol>
       <li>Konektatu USB kontaktu-irakurgailua eta sartu DNIea txipa gora begira. macOS-ek edozein <strong>CCID</strong> irakurgailu ezagutzen du ezer instalatu gabe; zalantzarik baduzu, ikusi <a href="dnie-irakurgailua-mac.html">DNIe irakurgailuen</a> gida.</li>
-      <li>Ireki aplikazioa eta arrastatu sinatu nahi duzun PDFa.</li>
-      <li>Aukeratu <strong>PAdES</strong> artxiboak edonork ireki dezakeen PDF izaten jarraitzea nahi baduzu, eta erabaki sinadura dokumentuan ikusten den edo txertatuta baino ez doan.</li>
-      <li>Sartu PINa aplikazioak eskatzen dizunean. Txipak sinatzen du; gakoa ez da inoiz txarteletik ateratzen.</li>
-      <li>Gorde emaitza. Aplikazioak RFC-3161 denbora-zigilua gehitzen dio eta artxiboa bertan balida dezakezu, tokian bertan.</li>
+      <li>Ireki aplikazioa eta, «Zer egin nahi duzu?» atalean, sakatu <strong>«Dokumentu bat sinatu»</strong>; edo arrastatu PDFa leihora.</li>
+      <li>Ez da formaturik aukeratu behar: PDF bat beti <strong>PAdES</strong> formatuan sinatzen da, eta edonork ireki dezakeen PDF bat izaten jarraitzen du. «Dokumentua sinatu» panelean, bi laukiren bidez erabakitzen duzu «Sinadura ikusgai PDFan» (lehen orrian, azkenean edo guztietan) eta «Denbora-zigilua (TSA)» nahi dituzun.</li>
+      <li>Idatzi DNIearen PINa panel horretan bertan eta sakatu «Sinatu». Txipak sinatzen du; gakoa ez da inoiz txarteletik ateratzen.</li>
+      <li>Aukeratu non gorde sinatutako PDFa. Aplikazioak «Dokumentua sinatuta» berresten du, formatua adierazita, eta bertan balida dezakezu, tokian bertan, «Sinadura bat egiaztatu» aukerarekin.</li>
     </ol>
+    <p>Fitxategia PDF bat ez bada, aplikazioak panel horretan bertan ohartarazten du, eta sinadura aparteko fitxategi batean gordetzen du, CAdES edo XAdES formatuan.</p>
     <p>Sinatzea eta balidatzea <strong>doan eta iraungitzerik gabe</strong> daude DNIe Mac-erako aplikazioan: funtzio horien gainean ez dago proba-aldirik. Ikus dezakezu <a href="./#como-funciona">nola funtzionatzen duen</a> edo <a href="./#descargar">Macera eraman</a>.</p>
 
-    <h2>AutoFirmarekin</h2>
+    <h2 id="con-autofirma">AutoFirmarekin</h2>
     <p>AutoFirma Espainiako Gobernuaren aplikazio ofiziala da, eta izapide askotan ez da aukerakoa: egoitza elektronikoak berak deitzen dio nabigatzailetik. Deskargatu <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">firmaelectronica.gob.es</a> gunetik soilik, Intel prozesadoredun Macentzat eta Apple Siliconentzat bertsio desberdinak argitaratzen baititu — dagokiona ez instalatzea arazo-iturri klasikoa da.</p>
     <p>PDF bat zeure kabuz sinatzeko: ireki AutoFirma, aukeratu artxiboa, hautatu sinadura-formatua, aukeratu DNIearen <strong>sinadura-ziurtagiria</strong> elkarrizketa-koadroan eta idatzi PINa.</p>
     <p>AutoFirmak ziurtagiria erakustera iristen ez bada, ia inoiz ez da DNIearen errua. Ohiko hamabi arrazoiak —Gatekeeper, irakurgailua, Java, Rosetta, SAF_45 errorea— <a href="autofirma-mac.html">AutoFirma Macen</a> gidan daude banatuta. Gainera, arazo ireki bat dago macOS Tahoen: <strong>AutoFirma 1.9.2 Apple Silicon duten Macetan</strong>, erabiltzaile batzuei aplikazioak ez die giltza-sortako ziurtagiririk zerrendatzen eta «No se han encontrado certificados válidos en el almacén» abisua ematen du (bere erregistroan, «No habia certificados validos en el almacen del usuario»), ziurtagiriek nabigatzaileetan funtzionatu arren. macOS 26.4.1 eta 26.5.2 bertsioetan ikusi da eta, 2026ko irailaren 16an, irekita jarraitzen du AutoFirmaren biltegi ofizialeko <a href="https://github.com/ctt-gob-es/clienteafirma/issues/520" rel="noopener">520</a> eta <a href="https://github.com/ctt-gob-es/clienteafirma/issues/548" rel="noopener">548</a> intzidentzietan. Hori gertatzen bazaizu zer egiaztatu behar duzun <a href="autofirma-mac.html#saf19">AutoFirma Macen</a> gidan azaltzen dugu.</p>
 
-    <h2>Adobe Acrobat Readerrekin</h2>
+    <h2 id="con-acrobat">Adobe Acrobat Readerrekin</h2>
     <p>Acrobat Readerrek PDFak ziurtagiriarekin sinatzen ditu, eta jende askok jada eskura duen bidea da. Ziurtagiria aplikazioarentzat ikusgai egotea behar du: DNIearenak macOS-en txartel-azpisistemaren bidez edo PKCS#11 modulu baten bidez iristen dira — <a href="dnie-firefox-mac.html">DNIea Firefoxen erabiltzeko</a> behar den modulu mota bera. Sinatzean, aukeratu «Sinatu digitalki», hautatu DNIearen sinadura-ziurtagiria, marraztu sinadura non ikusi nahi duzun laukia eta idatzi PINa.</p>
     <p>Kontuan izan Acrobat Readerrek PAdESen sinatzen duela eta PDFak baino ez. Izapideak CAdES edo XAdES eskatzen badizu, aurreko bi aukeretako bat behar duzu.</p>
 
-    <h2>Nola balidatu PDF baten sinadura elektronikoa</h2>
+    <h2 id="validar">Nola balidatu PDF baten sinadura elektronikoa</h2>
     <p>PDFak sinadura bat erakusteak ez du esan nahi sinadura baliozkoa denik. Benetan egiaztatzeko bi bide dituzu.</p>
     <ul>
       <li><strong>VALIDe</strong>, Estatuko Administrazio Orokorraren balidatzailea: <a href="https://valide.redsara.es/valide/" rel="noopener">valide.redsara.es</a> gunean, «Validar Firma» aukerak esaten dizu sinadura osoa den, zein ziurtagirirekin egin zen eta indarrean zegoen. Zerbitzu berak «Validar Certificado», «Realizar Firma», «Visualizar Firma» eta «Validar Sede Electrónica» eskaintzen ditu.</li>
       <li><strong>Tokian bertan</strong>, DNIe Mac-erako aplikazioarekin: balidazioak osotasuna, konfiantza-katea, OCSP bidezko errebokatzea eta denbora-zigilua egiaztatzen ditu dokumentua zure ekipotik atera gabe. Hori da alde garrantzitsua balidatuko duzuna nomina bat, eskritura bat edo kontratu bat bada.</li>
     </ul>
 
-    <h2>Sinatzean sortzen diren ohiko erroreak</h2>
+    <h2 id="errores">Sinatzean sortzen diren ohiko erroreak</h2>
     <ul>
       <li><strong>«Ziurtagiria ez da agertzen».</strong> Egiaztatu lehenik sinadurakoa aukeratu duzula eta ez autentifikaziokoa, eta gero iraungita ez daudela: bi urte azkar pasatzen dira.</li>
       <li><strong>«PINa ez dit onartzen».</strong> Hiru saiakera okerrek txartela blokeatzen dute, eta DNIeak <em>ez du PUKik</em>: aurrez aurre baino ez da desblokeatzen, PAD batean. <a href="pin-blokeatua.html">PIN blokeatua</a> gidak izapidea azaltzen du.</li>
@@ -398,7 +464,12 @@
       <li><strong>Sinaduraren data ez dator bat.</strong> Denbora-zigilurik gabe, data zure Macaren erlojuarena da. Aktibatu zigilatzea izapideak eperik badu.</li>
     </ul>
 
-    <h2>Ohiko galderak</h2>
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Ohiko galderak</h2>
     <div class="faq">
       <details>
         <summary>PDF bat DNIearekin sina dezaket Aurrebistatik?</summary>
@@ -437,40 +508,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako aplikazioa ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktua, eta erakunde horiek ez dute babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
-      <ul class="foot-nav">
-        <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
-        <li><a href="nor-gara.html">Nor gara</a></li>
-        <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
-        <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
-        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
-        <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
-        <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
-        <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
-        <li><a href="glosarioa.html">Glosarioa</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
-        <li><a href="../firmar-pdf-dnie-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/sign-pdf-dnie-mac.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../ca/signar-pdf-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../gl/asinar-pdf-dnie-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookien hobespenak</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Gidak</p>
+          <ul class="foot-nav">
+            <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
+            <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
+            <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
+            <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
+            <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
+            <li><a href="ziurtagiri-digitala-esportatu-mac.html">Ziurtagiria esportatu (.p12)</a></li>
+            <li><a href="glosarioa.html">Glosarioa</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produktua</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe Mac-erako</a></li>
+            <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
+            <li><a href="nor-gara.html">Nor gara</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Lege-oharrak</p>
+          <ul class="foot-nav">
+            <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
+            <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Harremana eta hizkuntza</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
+            <li><a href="../firmar-pdf-dnie-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/sign-pdf-dnie-mac.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/signar-pdf-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../gl/asinar-pdf-dnie-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookien hobespenak</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analitika aukerakoa, lehenespenez desaktibatuta</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
-      <div class="wrap consent-inner">
-        <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

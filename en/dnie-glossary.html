@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe and e-signature glossary — DNIe for Mac</title>
+  <title>Spanish DNIe glossary: NFC, CAN, PIN, PAdES, PKCS#11</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="What PAdES, CAdES, XAdES, PKCS#11, PKCS#15, CWA 14890, CCID, OCSP, PAD and AutoFirma mean. A clear glossary of DNIe and e-signature terms for Mac users.">
+  <meta name="description" content="What CAN, NFC, PIN, PAD, PAdES, CAdES, XAdES, PKCS#11, OCSP, CCID and AutoFirma mean. A clear glossary of Spanish DNIe and e-signature terms, for Mac and phone.">
   <link rel="canonical" href="https://macdnie.com/en/dnie-glossary.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-glossary.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/dnie-glossary.html">
   <meta property="og:site_name" content="DNIe for Mac">
-  <meta property="og:title" content="DNIe and e-signature glossary">
-  <meta property="og:description" content="PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD, sede electrónica, AutoFirma and more — explained clearly.">
+  <meta property="og:title" content="Spanish DNIe and e-signature glossary">
+  <meta property="og:description" content="NFC, CAN, PIN, PAdES, CAdES, XAdES, PKCS#11, OCSP, PAD, sede electrónica, AutoFirma and more — explained clearly.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/en/dnie-glossary.html#webpage",
       "url": "https://macdnie.com/en/dnie-glossary.html",
-      "name": "DNIe and e-signature glossary",
+      "name": "Spanish DNIe and e-signature glossary",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://macdnie.com/en/#website"
@@ -117,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Clear definitions of DNIe and e-signature technical terms: signature formats, smart-card standards and Spanish e-government concepts.",
+      "description": "Clear definitions of the technical terms of the Spanish DNIe (electronic ID) and e-signatures: NFC and CAN, signature formats, smart-card standards and Spanish e-government concepts.",
       "about": [
         {
           "@type": "Thing",
@@ -151,7 +152,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -166,6 +167,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guides",
+          "item": "https://macdnie.com/en/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Glossary",
           "item": "https://macdnie.com/en/dnie-glossary.html"
         }
@@ -174,7 +181,7 @@
     {
       "@type": "DefinedTermSet",
       "@id": "https://macdnie.com/en/dnie-glossary.html#glossary",
-      "name": "DNIe and e-signature glossary",
+      "name": "Spanish DNIe and e-signature glossary",
       "inLanguage": "en",
       "hasDefinedTerm": [
         {
@@ -194,6 +201,18 @@
           "@id": "https://macdnie.com/en/dnie-glossary.html#pin-puk",
           "name": "PIN and PUK",
           "description": "The PIN is the code that unlocks the DNIe chip for reading, signing in or signing. Unlike a SIM card, the DNIe has no PUK: if the PIN is blocked after 3 failed attempts, it can only be reset in person at a PAD."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/en/dnie-glossary.html#nfc",
+          "name": "NFC",
+          "description": "Near Field Communication. Very short-range wireless communication. DNIe 3.0 and 4.0 cards carry, alongside the contact chip, a contactless interface that a phone with NFC reads when you hold the card against it; earlier cards do not have it. A Mac has no NFC reader that apps can use."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/en/dnie-glossary.html#can",
+          "name": "CAN",
+          "description": "Card Access Number. The 6 digits printed on the front of the DNI 3.0 and 4.0. Apps ask for it to open the connection to the chip over NFC. It is not the PIN: it is printed in plain sight on the card and cannot be used to sign or to log in."
         },
         {
           "@type": "DefinedTerm",
@@ -287,6 +306,16 @@
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+    <div class="wrap consent-inner">
+      <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe for Mac, home">
@@ -308,9 +337,10 @@
     <nav class="site-nav" aria-label="Main">
       <a class="nav-link" href="./#features">Features</a>
       <a class="nav-link" href="./#pricing">Pricing</a>
+      <a class="nav-link" href="./#help">Help</a>
       <a class="nav-link" href="./#faq">FAQ</a>
       <details class="lang-menu">
-        <summary aria-label="Change language">EN</summary>
+        <summary aria-label="EN, language: English. Change language">EN</summary>
         <div class="lang-menu-list">
           <a href="../glosario.html" hreflang="es" lang="es">Español</a>
           <a href="../ca/glossari.html" hreflang="ca" lang="ca">Català</a>
@@ -319,24 +349,71 @@
         </div>
       </details>
       <a class="nav-cta" href="./#download">Download</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menu</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#features">Features</a>
+          <a href="./#pricing">Pricing</a>
+          <a href="./#help">Help</a>
+          <a href="./#faq">FAQ</a>
+          <a href="dnie-nfc-phone-app.html">Phone app</a>
+          <div class="nav-menu-langs">
+            <a href="../glosario.html" hreflang="es" lang="es">Español</a>
+            <a href="../ca/glossari.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../eu/glosarioa.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/glosario.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="content" class="wrap prose">
-    <p class="eyebrow">Reference</p>
+    <p class="eyebrow"><a href="guides.html">Guides</a> · Vocabulary</p>
     <h1>Understand DNIe and electronic signature terms</h1>
-    <p class="updated">Updated: <time datetime="2026-10-23">23 October 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Updated: <time datetime="2026-11-20">20 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">The technical terms that come up when reading, signing in or signing with the DNIe, explained in a sentence or two each: signature formats, smart-card standards, and concepts specific to Spain's public administration.</p>
+    <p class="lead">The technical terms that come up when reading, signing in or signing with the Spanish DNIe, on a Mac or on a phone, explained in a sentence or two each: signature formats, smart-card standards, and concepts specific to Spain's public administration.</p>
+
+    <nav class="toc toc-terms" aria-label="Terms">
+      <p class="toc-h">Terms</p>
+      <ul>
+        <li><a href="#dnie">DNIe</a></li>
+        <li><a href="#certificate">Digital certificate</a></li>
+        <li><a href="#pin-puk">PIN and PUK</a></li>
+        <li><a href="#nfc">NFC</a></li>
+        <li><a href="#can">CAN</a></li>
+        <li><a href="#pades">PAdES</a></li>
+        <li><a href="#cades">CAdES</a></li>
+        <li><a href="#xades">XAdES</a></li>
+        <li><a href="#rfc3161">Timestamp (RFC 3161)</a></li>
+        <li><a href="#ocsp">OCSP</a></li>
+        <li><a href="#pkcs11">PKCS#11</a></li>
+        <li><a href="#pkcs15">PKCS#15</a></li>
+        <li><a href="#cwa14890">CWA 14890</a></li>
+        <li><a href="#iso7816">ISO/IEC 7816-4</a></li>
+        <li><a href="#ccid">CCID</a></li>
+        <li><a href="#cryptotokenkit">CryptoTokenKit</a></li>
+        <li><a href="#pad">PAD (DNIe Update Point)</a></li>
+        <li><a href="#sede">Sede electrónica</a></li>
+        <li><a href="#autofirma">AutoFirma</a></li>
+      </ul>
+    </nav>
 
     <h2 id="dnie">DNIe</h2>
-    <p>Documento Nacional de Identidad electrónico — Spain's electronic national identity document, issued by the Dirección General de la Policía. A card with a cryptographic chip holding the holder's identity data, photograph and digital certificates.</p>
+    <p>Documento Nacional de Identidad electrónico, also called DNI electrónico — Spain's electronic national identity document, issued by the Dirección General de la Policía. A card with a cryptographic chip holding the holder's identity data, photograph and digital certificates.</p>
 
     <h2 id="certificate">Digital certificate</h2>
     <p>A cryptographic file, issued by a certification authority, that binds a public key to an identity. The DNIe carries an authentication certificate and a signing certificate; both expire every two years, before the physical card does. See <a href="dnie-pin-blocked.html">what to do once they've expired</a>.</p>
 
     <h2 id="pin-puk">PIN and PUK</h2>
-    <p>The PIN is the code that unlocks the DNIe chip for reading, signing in or signing. Unlike a SIM card, <strong>the DNIe has no PUK</strong>: if the PIN is blocked after 3 failed attempts, the only way to set a new one is in person, at a PAD. Full guide: <a href="dnie-pin-blocked.html">blocked or expired PIN</a>.</p>
+    <p>The PIN is the code that unlocks the DNIe chip for reading, signing in or signing. Unlike a SIM card, <strong>the DNIe has no PUK</strong>: if the PIN is blocked after 3 failed attempts, the only way to set a new one is in person, at a PAD. Full guide: <a href="dnie-pin-blocked.html">how to change the DNIe PIN</a> or unblock it.</p>
+
+    <h2 id="nfc">NFC</h2>
+    <p><em>Near Field Communication.</em> Very short-range wireless communication. DNIe 3.0 and 4.0 cards carry, alongside the contact chip, a contactless interface that a phone with NFC reads when you hold the card against it; earlier cards do not have it. A Mac has no NFC reader that apps can use, so on a computer you need a contact reader. More: <a href="dnie-nfc-phone-app.html#leer-nfc">how to read the DNIe over NFC</a> and <a href="dnie-nfc-not-working.html">what to do if your phone won't read it</a>.</p>
+
+    <h2 id="can">CAN</h2>
+    <p><em>Card Access Number.</em> The 6 digits printed on the front of the DNI 3.0 and 4.0. Apps ask for it to open the connection to the chip over NFC. It is not the PIN: it is printed in plain sight on the card and cannot be used to sign or to log in. Guide: <a href="dnie-can-number.html">the DNIe CAN number, where it is and what it is for</a>.</p>
 
     <h2 id="pades">PAdES</h2>
     <p><em>PDF Advanced Electronic Signatures.</em> A European standard (ETSI EN 319 142) for electronically signing PDF files while preserving their original format. How to do it: <a href="sign-pdf-dnie-mac.html">sign a PDF with the DNIe on a Mac</a>.</p>
@@ -381,45 +458,63 @@
     <p>The official e-signature application, distributed free of charge by the Government of Spain, which many e-government sites invoke directly from the browser to sign a submission on the spot. Full comparison: <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
 
     <p>Missing a term? <a href="mailto:macdnie@nexoapex.com?subject=DNIe%20for%20Mac%20—%20glossary">Write to us</a> and we'll add it.</p>
+
+    <aside class="guide-cta" aria-label="DNIe for Mac">
+      <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=en-GB" rel="noopener"><span class="two-line"><small>Download on the</small> Mac App Store</span></a>
+    </aside>
   </main>
 
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
-      <ul class="foot-nav">
-        <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
-        <li><a href="about.html">About us</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
-        <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
-        <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
-        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
-        <li><a href="dnie-glossary.html">Glossary</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
-        <li><a href="../glosario.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../ca/glossari.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../eu/glosarioa.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/glosario.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guides</p>
+          <ul class="foot-nav">
+            <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
+            <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+            <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+            <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+            <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
+            <li><a href="export-digital-certificate-mac.html">Export a certificate (.p12)</a></li>
+            <li><a href="dnie-glossary.html">Glossary</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Product</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe for Mac</a></li>
+            <li><a href="dnie-nfc-phone-app.html">DNIe phone app</a></li>
+            <li><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contact and language</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+            <li><a href="../glosario.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../ca/glossari.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../eu/glosarioa.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/glosario.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookie preferences</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
-      <div class="wrap consent-inner">
-        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The DNIe in Firefox on a Mac: the PKCS#11 module</title>
+  <title>Spanish DNIe in Firefox on a Mac: the PKCS#11 module</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
   <meta name="description" content="“No es posible añadir el módulo” (“Unable to add module”): why the DNIe fails in Firefox on macOS, which PKCS#11 module your processor needs and how to load it.">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/dnie-firefox-mac.html">
   <meta property="og:site_name" content="DNIe for Mac">
-  <meta property="og:title" content="The DNIe in Firefox on a Mac, without the module error">
+  <meta property="og:title" content="The Spanish DNIe in Firefox on a Mac, without the module error">
   <meta property="og:description" content="Firefox cannot read the DNIe by itself: it needs a PKCS#11 module. Which one to install, where it lives, and why “No es posible añadir el módulo” (“Unable to add module”) appears.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/en/dnie-firefox-mac.html#webpage",
       "url": "https://macdnie.com/en/dnie-firefox-mac.html",
-      "name": "The DNIe in Firefox on a Mac: the PKCS#11 module",
+      "name": "Spanish DNIe in Firefox on a Mac: the PKCS#11 module",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://macdnie.com/en/#website"
@@ -176,7 +177,7 @@
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -198,7 +199,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "The DNIe in Firefox on a Mac",
+          "name": "Guides",
+          "item": "https://macdnie.com/en/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Spanish DNIe in Firefox on a Mac",
           "item": "https://macdnie.com/en/dnie-firefox-mac.html"
         }
       ]
@@ -322,6 +329,16 @@
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+    <div class="wrap consent-inner">
+      <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe for Mac, home">
@@ -343,9 +360,10 @@
     <nav class="site-nav" aria-label="Main">
       <a class="nav-link" href="./#features">Features</a>
       <a class="nav-link" href="./#pricing">Pricing</a>
+      <a class="nav-link" href="./#help">Help</a>
       <a class="nav-link" href="./#faq">FAQ</a>
       <details class="lang-menu">
-        <summary aria-label="Change language">EN</summary>
+        <summary aria-label="EN, language: English. Change language">EN</summary>
         <div class="lang-menu-list">
           <a href="../dnie-firefox-mac.html" hreflang="es" lang="es">Español</a>
           <a href="../ca/dnie-firefox-mac.html" hreflang="ca" lang="ca">Català</a>
@@ -354,24 +372,60 @@
         </div>
       </details>
       <a class="nav-cta" href="./#download">Download</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menu</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#features">Features</a>
+          <a href="./#pricing">Pricing</a>
+          <a href="./#help">Help</a>
+          <a href="./#faq">FAQ</a>
+          <a href="dnie-nfc-phone-app.html">Phone app</a>
+          <div class="nav-menu-langs">
+            <a href="../dnie-firefox-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../ca/dnie-firefox-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../eu/dnie-firefox-mac.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/dnie-firefox-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="content" class="wrap prose">
-    <p class="eyebrow">Help</p>
+    <p class="eyebrow"><a href="guides.html">Guides</a> · Logging in to e-offices (sedes electrónicas)</p>
     <h1>Set up the DNIe PKCS#11 module in Firefox</h1>
-    <p class="updated">Guide updated: <time datetime="2026-10-23">23 October 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guide updated: <time datetime="2026-11-20">20 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">If Firefox behaves as though your DNIe did not exist, nothing is broken: Firefox keeps its own certificate store and, to read the card by itself, it needs a PKCS#11 module. This guide covers which one, where it lives, and why the "No es posible añadir el módulo" error ("Unable to add module" in English-language Firefox) appears.</p>
+    <p class="lead">If Firefox behaves as though your Spanish DNIe (the electronic ID card) did not exist, nothing is broken: Firefox keeps its own certificate store and, to read the card by itself, it needs a PKCS#11 module. This guide covers which one, where it lives, and why the "No es posible añadir el módulo" error ("Unable to add module" in English-language Firefox) appears.</p>
 
-    <h2>Why Firefox needs a separate module</h2>
+    <nav class="toc" aria-label="In this guide">
+      <p class="toc-h">In this guide</p>
+      <ol>
+        <li><a href="#por-que">Why Firefox needs a separate module</a></li>
+        <li><a href="#que-modulo">Which module to install (and which not)</a></li>
+        <li><a href="#instalar">Installing it and loading it into Firefox</a></li>
+        <li><a href="#certificado-raiz">Importing the root certificate</a></li>
+        <li><a href="#no-es-posible">"No es posible añadir el módulo" ("Unable to add module"): the four causes</a></li>
+        <li><a href="#comprobar">Checking that it worked</a></li>
+        <li><a href="#no-hace-falta">What you do not need</a></li>
+        <li><a href="#sin-instalar">If you would rather install nothing</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="por-que">Why Firefox needs a separate module</h2>
     <p>Safari, Chrome and Edge use the macOS keychain, and smart cards reach it through <strong>CryptoTokenKit</strong>. Apple documents that macOS <a href="https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web" rel="noopener">recognizes USB CCID-class readers and PIV cards out of the box</a>, but the DNIe is not a PIV card: for its certificate to appear in those browsers' dialog, a CryptoTokenKit extension has to publish it into the keychain, such as the one DNIe Pro turns on in DNIe for Mac.</p>
     <p>Firefox takes no part in that. It keeps its own store (NSS) and talks to cards through the <strong>PKCS#11</strong> standard, a generic interface for cryptographic devices. Without a PKCS#11 module loaded, Firefox has literally no way to see your DNIe.</p>
     <p>There is a detail that changes everything if you use an app that publishes the DNIe into the keychain: since Firefox 75 there is a preference, <a href="https://blog.mozilla.org/security/2020/04/14/expanding-client-certificates-in-firefox-75/" rel="noopener"><code>security.osclientcerts.autoload</code></a>, which loads an internal module called <em>osclientcerts</em> to read the system's client certificates on Windows and macOS. In current Firefox on macOS it is on by default (we verified it in Firefox 155 and, as of 16 September 2026, it still is in the <a href="https://github.com/mozilla-firefox/firefox/blob/release/modules/libpref/init/StaticPrefList.yaml" rel="noopener">source code of Firefox 156</a> and of ESR 140 and 153), and it is why an identity published into the keychain, such as the one DNIe for Mac publishes, shows up in Firefox with nothing to install. What it does <em>not</em> do is read the card by itself: with no app publishing it, Firefox needs the card's PKCS#11 module.</p>
 
-    <h2>Which module to install (and which not)</h2>
+    <aside class="guide-cta" aria-label="DNIe for Mac">
+      <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=en-GB" rel="noopener"><span class="two-line"><small>Download on the</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="que-modulo">Which module to install (and which not)</h2>
     <p>The official DNIe module is published by Spain's Directorate-General of the Police in the <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1113" rel="noopener">downloads area of dnielectronico.es</a>. As of 16 September 2026, the version is <strong>1.6.8</strong>, offered as four files:</p>
-    <div class="compare-wrap">
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="Which module to install (and which not)">
       <table class="compare">
         <tr><th scope="col">Mac</th><th scope="col">Files</th></tr>
         <tr><td>Intel (x64)</td><td><code>libpkcs11-dnie-1.6.8.dmg</code> · <code>libpkcs11-dnie-1.6.8.pkg</code></td></tr>
@@ -381,7 +435,7 @@
     <p>The page itself states that both cover <strong>macOS 26 Tahoe, 15 Sequoia, 14 Sonoma and 13 Ventura</strong>. It does not yet mention macOS 27, which Apple released on 14 September 2026. Choosing wrong here is the single most common mistake, and it is explained below.</p>
     <p>One classic confusion: the FNMT publishes <em>another</em> module, for its own card and the DNIe, which installs at <code>/Library/Libpkcs11-fnmtdnie/lib/libpkcs11-fnmtdnie.so</code>. Different file, different path. If you follow a tutorial whose path does not match what you installed, Firefox will load nothing.</p>
 
-    <h2>Installing it and loading it into Firefox</h2>
+    <h2 id="instalar">Installing it and loading it into Firefox</h2>
     <ol>
       <li>Download the file that matches your Mac. If you are not sure which you have: Apple menu &gt; About This Mac; if the chip name starts with "Apple", you need the <code>_arm</code> build.</li>
       <li>Open the <code>.dmg</code> and double-click the installer icon (or install the <code>.pkg</code>) and follow the assistant. Everything lands inside <code>/Library/Libpkcs11-dnie</code>.</li>
@@ -391,7 +445,7 @@
     </ol>
     <p>The official manual describes the menu as "Preferencias &gt; Avanzado &gt; Cifrado &gt; Dispositivos de seguridad": that is a Firefox layout from more than a decade ago — the document is written for Mac OS X Mountain Lion and Mavericks. Today's location is the one in step 3; the rest of loading the module works the same way.</p>
 
-    <h2>Importing the root certificate</h2>
+    <h2 id="certificado-raiz">Importing the root certificate</h2>
     <p>With the module loaded, Firefox can see your certificates but may still not trust who issued them. The 1.6.8 installer leaves the DNIe root certificate next to the module, though not at the path given in the official manual and in the guide from Spain's Tax Agency:</p>
     <ol>
       <li>In <strong>Settings &gt; Privacy and security &gt; Certificates</strong>, click <strong>Manage certificates</strong> and go to the <strong>Authorities</strong> tab.</li>
@@ -399,7 +453,7 @@
       <li>The assistant asks you to set the trust: tick <strong>every box</strong> it offers, as the help page that the official installer opens tells you to.</li>
     </ol>
 
-    <h2>"No es posible añadir el módulo" ("Unable to add module"): the four causes</h2>
+    <h2 id="no-es-posible">"No es posible añadir el módulo" ("Unable to add module"): the four causes</h2>
     <p>That message means one thing only: Firefox found the file but could not load it as a cryptographic module. On a Mac it is almost always one of these four.</p>
     <ul>
       <li><strong>Wrong architecture.</strong> Since version 84, Firefox for macOS is a universal binary and runs natively as arm64 on Apple Silicon. An arm64 process cannot load a library built for Intel: if you installed the module without the <code>_arm</code> suffix on an M1 or later Mac, this is exactly the error. Uninstall and install the right one.</li>
@@ -409,23 +463,28 @@
     </ul>
     <p>To start from scratch, uninstalling is simply <strong>deleting the <code>/Library/Libpkcs11-dnie</code> folder</strong>, which is what the official manual says.</p>
 
-    <h2>Checking that it worked</h2>
+    <h2 id="comprobar">Checking that it worked</h2>
     <p>In the <strong>Device Manager</strong> you should see the module with one slot per reader; with the DNIe inserted, the slot shows as occupied. The real test is signing in to an e-government portal: when it asks for a certificate, Firefox should offer the DNIe's and prompt for the PIN.</p>
     <p>One detail that saves grief: the official manual recommends setting the <strong>Certificates</strong> option to "Ask you every time" when a server requests your personal certificate, rather than letting Firefox pick one automatically. The DNIe carries two certificates — one for authentication and one for signing — and for signing in it is the authentication one you want.</p>
     <p>If, when you sign in with the DNIe, Firefox answers "Falló el inicio de sesión" ("Failed to Login" in English-language Firefox) after you type the PIN, the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/errores-relacionados-uso-dnie/fallo-inicio-sesion.html" rel="noopener">Tax Agency</a> lists four causes: an operating system that is not compatible with your version of the DNIe, a module that is not the latest version or is not properly linked from the Device Manager, a reader on its list of readers that cause problems with the DNIe 3.0, or a <a href="dnie-pin-blocked.html">blocked PIN</a>. If the Device Manager shows "Unnamed Slot", or the reader's manufacturer or model, instead of the DNIe, close Firefox, reconnect the card (in a different USB port if you can) and open Firefox again.</p>
 
-    <h2>What you do not need</h2>
+    <h2 id="no-hace-falta">What you do not need</h2>
     <ul>
       <li><strong>Reader drivers.</strong> macOS has supported CCID readers natively since 10.15.</li>
       <li><strong>Java.</strong> The PKCS#11 module does not use it. Java comes into play with AutoFirma, which is a different thing: see the <a href="autofirma-mac.html">AutoFirma on Mac</a> guide.</li>
       <li><strong>Configuration profiles or special permissions.</strong> If a tutorial asks you to disable SIP or install a profile, be suspicious.</li>
     </ul>
 
-    <h2>If you would rather install nothing</h2>
+    <h2 id="sin-instalar">If you would rather install nothing</h2>
     <p>All of the above is necessary <em>because</em> Firefox has nowhere to read the card from. With <strong>DNIe Pro</strong>, DNIe for Mac publishes your DNIe into the macOS keychain and Firefox reads it from there, just like Safari, Chrome or Edge, with no modules and no root certificates to import. How to turn it on, step by step: the guide to the <a href="dnie-safari-chrome-mac.html#paso-a-paso">DNIe in Safari, Chrome and Edge</a>. The <a href="./#pricing">pricing and what is free</a> are set out on the home page. If you are weighing this route against the official module, we compare the two in <a href="install-dnie-mac.html">how to install the DNIe on a Mac</a>.</p>
     <p>And if what you want is to sign a document rather than sign in, the browser plays no part at all: see <a href="sign-pdf-dnie-mac.html">how to sign a PDF with the DNIe on a Mac</a>.</p>
 
-    <h2>Frequently asked questions</h2>
+    <aside class="guide-cta" aria-label="DNIe for Mac">
+      <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=en-GB" rel="noopener"><span class="two-line"><small>Download on the</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Frequently asked questions</h2>
     <div class="faq">
       <details>
         <summary>Why does the DNIe work in Safari but not in Firefox?</summary>
@@ -470,40 +529,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
-      <ul class="foot-nav">
-        <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
-        <li><a href="about.html">About us</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
-        <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
-        <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
-        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
-        <li><a href="dnie-glossary.html">Glossary</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
-        <li><a href="../dnie-firefox-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../ca/dnie-firefox-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../eu/dnie-firefox-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/dnie-firefox-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guides</p>
+          <ul class="foot-nav">
+            <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
+            <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+            <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+            <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+            <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
+            <li><a href="export-digital-certificate-mac.html">Export a certificate (.p12)</a></li>
+            <li><a href="dnie-glossary.html">Glossary</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Product</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe for Mac</a></li>
+            <li><a href="dnie-nfc-phone-app.html">DNIe phone app</a></li>
+            <li><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contact and language</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+            <li><a href="../dnie-firefox-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../ca/dnie-firefox-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../eu/dnie-firefox-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/dnie-firefox-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookie preferences</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
-      <div class="wrap consent-inner">
-        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

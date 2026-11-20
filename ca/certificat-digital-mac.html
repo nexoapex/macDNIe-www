@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Certificat digital al Mac: instal·lar FNMT i trobar-lo</title>
+  <title>Instal·lar el certificat digital al Mac (Safari i Chrome)</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Instal·la el certificat digital FNMT .p12 al Mac, troba’l a Accés a Clauers i resol errors a Safari, Chrome i Firefox amb fonts oficials.">
+  <meta name="description" content="Instal·la el certificat digital FNMT (.p12 o .pfx) al Mac, troba’l a Accés a Clauers o al Firefox i arregla que no aparegui o que «no sigui fiable». Pas a pas.">
   <link rel="canonical" href="https://macdnie.com/ca/certificat-digital-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/certificado-digital-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/digital-certificate-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/ca/certificat-digital-mac.html">
   <meta property="og:site_name" content="DNIe per a Mac">
-  <meta property="og:title" content="Certificat digital al Mac: instal·lar FNMT i trobar-lo">
-  <meta property="og:description" content="Instal·la el certificat digital FNMT .p12 al Mac, troba’l a Accés a Clauers i resol errors a Safari, Chrome i Firefox amb fonts oficials.">
+  <meta property="og:title" content="Instal·lar el certificat digital al Mac (Safari i Chrome)">
+  <meta property="og:description" content="Instal·la el certificat digital FNMT (.p12 o .pfx) al Mac, troba’l a Accés a Clauers o al Firefox i arregla que no aparegui o que «no sigui fiable». Pas a pas.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/ca/certificat-digital-mac.html#webpage",
       "url": "https://macdnie.com/ca/certificat-digital-mac.html",
-      "name": "Certificat digital al Mac: instal·lar FNMT i trobar-lo",
+      "name": "Instal·lar el certificat digital al Mac (Safari i Chrome)",
       "inLanguage": "ca",
       "isPartOf": {
         "@id": "https://macdnie.com/ca/#website"
@@ -113,9 +114,11 @@
         "@id": "https://macdnie.com/#org"
       },
       "author": {
-        "@id": "https://macdnie.com/#org"
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
       },
-      "description": "Instal·la el certificat digital FNMT .p12 al Mac, troba’l a Accés a Clauers i resol errors a Safari, Chrome i Firefox amb fonts oficials.",
+      "description": "Instal·la el certificat digital FNMT (.p12 o .pfx) al Mac, troba’l a Accés a Clauers o al Firefox i arregla que no aparegui o que «no sigui fiable». Pas a pas.",
       "about": [
         {
           "@type": "Thing",
@@ -179,10 +182,42 @@
         {
           "@type": "WebPage",
           "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/keychain-access/kyca1083/mac"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/121672"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/126047"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/descargas/certificados-raiz-de-la-fnmt"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/deployment/depcdc9a6a3f/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/keychain-access/kyca11871/mac"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico/seleccion-certificado-google-chrome.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/verificar-estado"
         }
       ],
       "datePublished": "2026-09-29",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -204,8 +239,69 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guies",
+          "item": "https://macdnie.com/ca/guies.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Certificat digital al Mac",
           "item": "https://macdnie.com/ca/certificat-digital-mac.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/ca/certificat-digital-mac.html#faq",
+      "inLanguage": "ca",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "On es desa el certificat digital en un Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Accés a Clauers, al clauer «inici de sessió», categoria «Els meus certificats»: d'allà l'agafen Safari i Chrome. El Firefox fa servir el seu propi magatzem, a Paràmetres > Privadesa i seguretat > Certificats > Mostra els certificats > Els vostres certificats."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "On és Accés a Clauers a macOS Sequoia i Tahoe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Obre-la des de Spotlight: escriu «Accés a Clauers» i prem Retorn. És la manera que indica Apple per a macOS Sequoia 15, macOS Tahoe 26 i macOS 27. L'app Contrasenyes és una altra cosa: mostra contrasenyes, claus d'accés i codis de verificació, no certificats."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Per què el meu certificat digital surt com a «no és de confiança» al Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perquè Accés a Clauers no aconsegueix enllaçar-lo amb una autoritat arrel en què macOS confia; sol faltar-hi el certificat intermedi de la FNMT. Descarrega el de l'autoritat que va emetre el teu des de la pàgina «Certificados raíz de la FNMT» i afegeix-lo al clauer «inici de sessió». No forcis «Confia-hi sempre» al teu certificat personal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Per què Chrome no m'ofereix el certificat digital al Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chrome fa servir el clauer de macOS. Comprova que el certificat és a «inici de sessió > Els meus certificats» amb la seva clau privada i que no ha caducat; si només el vas importar al Firefox, importa'l també al clauer. Després surt de Chrome del tot i repeteix el tràmit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Serveix un fitxer .cer o .crt per identificar-me en una seu electrònica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Un .cer o .crt només conté el certificat públic, sense la clau privada. Per identificar-te o signar necessites la teva còpia personal .p12 o .pfx, protegida amb contrasenya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puc fer servir a l'iPhone el certificat digital que tinc al Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Exporta'l des d'Accés a Clauers a un fitxer .p12 amb contrasenya i passa'l a l'iPhone per AirDrop o amb l'app Fitxers. En obrir-lo, iOS permet afegir-lo al dispositiu i demana la contrasenya de la còpia."
+          }
         }
       ]
     }
@@ -215,6 +311,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Salta al contingut</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe per a Mac, inici">
@@ -236,9 +342,10 @@
     <nav class="site-nav" aria-label="Principal">
       <a class="nav-link" href="./#funciones">Funcions</a>
       <a class="nav-link" href="./#precio">Preu</a>
+      <a class="nav-link" href="./#ajuda">Ajuda</a>
       <a class="nav-link" href="./#faq">Preguntes</a>
       <details class="lang-menu">
-        <summary aria-label="Canviar d'idioma">CA</summary>
+        <summary aria-label="CA, idioma: català. Canviar d'idioma">CA</summary>
         <div class="lang-menu-list">
           <a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
           <a href="../en/digital-certificate-mac.html" hreflang="en" lang="en">English</a>
@@ -247,19 +354,53 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Descarrega</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funcions</a>
+          <a href="./#precio">Preu</a>
+          <a href="./#ajuda">Ajuda</a>
+          <a href="./#faq">Preguntes</a>
+          <a href="app-dnie-mobil.html">App per a mòbil</a>
+          <div class="nav-menu-langs">
+            <a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/digital-certificate-mac.html" hreflang="en" lang="en">English</a>
+            <a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Ajuda</p>
+    <p class="eyebrow"><a href="guies.html">Guies</a> · Certificat digital</p>
     <h1>Certificat digital al Mac: com instal·lar-lo i on trobar-lo</h1>
-    <p class="updated">Guia actualitzada: <time datetime="2026-10-23">23 d’octubre de 2026</time> · per <a href="qui-som.html">nexoapex</a></p>
+    <p class="updated">Guia actualitzada: <time datetime="2026-11-20">20 de novembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Per instal·lar una còpia del teu certificat digital FNMT en un Mac, importa el fitxer .p12 o .pfx a Accés a Clauers: així el podran utilitzar Safari i Chrome. Si el que tens és el DNI electrònic, segueix la <a href="installar-dnie-mac.html">guia del DNIe</a>: la seva clau privada roman a la targeta. Són dues maneres diferents d'identificar-te i signar.</p>
 
+    <nav class="toc" aria-label="En aquesta guia">
+      <p class="toc-h">En aquesta guia</p>
+      <ol>
+        <li><a href="#elegir">Tens un fitxer o una targeta?</a></li>
+        <li><a href="#instalar">Com instal·lar el certificat digital a Safari i Chrome</a></li>
+        <li><a href="#donde-esta">On és el certificat digital al Mac?</a></li>
+        <li><a href="#acceso-a-llaveros">On és Accés a Clauers a macOS Sequoia, Tahoe i macOS 27</a></li>
+        <li><a href="#no-funciona">Està instal·lat, però no funciona: què has de comprovar</a></li>
+        <li><a href="#no-fiable">El certificat «no és fiable» o «no és de confiança»</a></li>
+        <li><a href="#chrome">Chrome no mostra el certificat al Mac</a></li>
+        <li><a href="#obtener-con-dnie">Puc obtenir el certificat FNMT amb el DNIe al Mac?</a></li>
+        <li><a href="#copia">Com faig una còpia per a un altre equip?</a></li>
+        <li><a href="#iphone">Passar el certificat digital del Mac a l'iPhone</a></li>
+        <li><a href="#macdnie">Quan necessites DNIe per a Mac?</a></li>
+        <li><a href="#faq">Preguntes freqüents</a></li>
+      </ol>
+    </nav>
+
     <h2 id="elegir">Tens un fitxer o una targeta?</h2>
     <p>Abans d'instal·lar res, identifica què tens. Aquesta diferència determina quines instruccions necessites:</p>
-    <div class="compare-wrap"><table class="compare">
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="Tens un fitxer o una targeta?"><table class="compare">
       <thead><tr><th scope="col">Què tens</th><th scope="col">Pas següent</th></tr></thead>
       <tbody>
         <tr><th scope="row">Còpia personal .p12 o .pfx</th><td><a href="#instalar">Importa-la al Mac</a> amb la contrasenya de la còpia.</td></tr>
@@ -283,13 +424,35 @@
     <p>Per a Safari i Chrome, mira a Accés a Clauers, inici de sessió, Els meus certificats. Si el vas importar al Firefox, revisa també el seu propi magatzem: <strong>Paràmetres &gt; Privadesa i seguretat &gt; Certificats &gt; Mostra els certificats &gt; Els vostres certificats</strong>.</p>
     <p>Per importar-lo directament al Firefox, prem <strong>Importa</strong> en aquesta pestanya i tria la còpia .p12 o .pfx. La <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-mozilla-firefox.html" rel="noopener">guia de l'AEAT per al Firefox</a> detalla la contrasenya de la còpia de seguretat. No confonguis aquest pas amb carregar el <a href="dnie-firefox-mac.html">mòdul PKCS#11 del DNIe</a>.</p>
 
+    <h2 id="acceso-a-llaveros">On és Accés a Clauers a macOS Sequoia, Tahoe i macOS 27</h2>
+    <p>Obre-la des de Spotlight: prem ⌘ i la barra espaiadora, escriu «Accés a Clauers» i prem Retorn. És el que indica <a href="https://support.apple.com/es-es/guide/keychain-access/kyca1083/mac" rel="noopener">Apple al manual de l'aplicació</a> per a macOS Sequoia 15, macOS Tahoe 26 i macOS 27, de manera que no cal buscar-la per les carpetes del Finder. L'ajuda de l'AEAT, en castellà, encara remet a <em>Finder → Aplicaciones → Utilidades</em>; si no l'hi veus, fes servir Spotlight.</p>
+    <p>Des de Sequoia hi ha, a més, una app anomenada <strong>Contrasenyes</strong>, i és fàcil confondre-les. Segons el mateix manual, Contrasenyes mostra les teves contrasenyes, claus d'accés i codis de verificació; els certificats es continuen gestionant a Accés a Clauers. Un cop a dins, el teu certificat personal és al clauer <em>inici de sessió</em>, a la categoria <em>Els meus certificats</em>.</p>
+
     <h2 id="no-funciona">Està instal·lat, però no funciona: què has de comprovar</h2>
     <ul>
       <li><strong>No apareix quan entres en una seu electrònica:</strong> comprova que has importat una identitat amb clau privada al magatzem que utilitza el navegador. Un .cer tot sol no és suficient.</li>
       <li><strong>Ha caducat:</strong> tornar a importar la mateixa còpia no en renova la vigència. Revisa'n l'estat amb l'entitat emissora. L'<a href="https://www3.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico.html" rel="noopener">AEAT explica com localitzar certificats caducats</a>.</li>
-      <li><strong>Entres en la seu, però falla en signar:</strong> la identificació i la signatura són passos diferents. Si la seu obre AutoFirma, consulta els <a href="autofirma-mac.html">errors d'AutoFirma al Mac</a>.</li>
+      <li><strong>Entres en la seu, però falla en signar:</strong> la identificació i la signatura són passos diferents. Si la seu obre AutoFirma, consulta els <a href="autofirma-mac.html">errors d'AutoFirma al Mac</a>; si el que passa és que <a href="autofirma-mac.html#saf19">AutoFirma no troba certificats</a>, comença per aquell apartat.</li>
       <li><strong>És el certificat del DNIe:</strong> segueix les comprovacions de <a href="dnie-safari-chrome-mac.html">DNIe a Safari i Chrome</a> i <a href="pin-bloquejat.html">PIN i certificats del DNIe</a>. No intentis convertir-lo en un fitxer .p12.</li>
     </ul>
+
+    <h2 id="no-fiable">El certificat «no és fiable» o «no és de confiança»</h2>
+    <p>Accés a Clauers mostra aquest avís (amb el Mac en castellà, «no es fiable» o «no es de confianza») quan no aconsegueix enllaçar el teu certificat amb una autoritat arrel en què macOS confia. Parla de la cadena de confiança al teu Mac, no de la caducitat. Obre el teu certificat i mira qui l'emet: els de persona física de la FNMT surten d'una autoritat intermèdia, que al seu torn depèn d'una arrel de la FNMT. L'arrel «AC RAIZ FNMT-RCM» ve amb el sistema: figura a les llistes de certificats arrel d'Apple per a <a href="https://support.apple.com/es-es/121672" rel="noopener">macOS 15</a> i <a href="https://support.apple.com/es-es/126047" rel="noopener">macOS 26</a>. La intermèdia pot no ser al teu clauer.</p>
+    <ol>
+      <li>Obre la pàgina <a href="https://www.sede.fnmt.gob.es/descargas/certificados-raiz-de-la-fnmt" rel="noopener">«Certificados raíz de la FNMT»</a> i descarrega el certificat de l'autoritat que va emetre el teu: hi ha, entre d'altres, «AC FNMT Usuarios» i «AC Usuarios G2».</li>
+      <li>Fes doble clic al fitxer descarregat i afegeix-lo al clauer <em>inici de sessió</em>. És el procediment que <a href="https://support.apple.com/es-es/guide/deployment/depcdc9a6a3f/web" rel="noopener">Apple descriu per instal·lar certificats a mà en un Mac</a>.</li>
+      <li>Torna a obrir el teu certificat personal: amb la cadena completa, macOS ja la pot comprovar.</li>
+    </ol>
+    <p>No ho arreglis forçant <em>Confia-hi sempre</em> al teu certificat personal. Apple explica <a href="https://support.apple.com/es-es/guide/keychain-access/kyca11871/mac" rel="noopener">com es canvia la configuració de confiança</a>, però a AutoFirma 1.8.3 i 1.8.4 aquest ajust feia que l'aplicació deixés de veure el certificat, com expliquem a la <a href="autofirma-mac.html#saf19">guia d'AutoFirma</a>. I recorda que l'avís és del teu Mac: la seu comprova el certificat pel seu compte. Si és ella qui el rebutja, <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/verificar-estado" rel="noopener">verifica'n l'estat a la FNMT</a>.</p>
+
+    <h2 id="chrome">Chrome no mostra el certificat al Mac</h2>
+    <p>Chrome no té un magatzem propi al Mac: fa servir el de macOS, igual que Safari. L'<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-google-chrome.html" rel="noopener">AEAT</a> ho indica així: amb Chrome en un Mac, el certificat ha d'estar instal·lat a Accés a Clauers. Si Chrome no te l'ofereix, revisa això per ordre:</p>
+    <ol>
+      <li><strong>Que sigui al clauer.</strong> Busca'l a <em>inici de sessió → Els meus certificats</em>. Si només el vas importar al Firefox, Chrome no el veu: <a href="#instalar">importa'l també al clauer</a>.</li>
+      <li><strong>Que sigui una identitat completa i vigent.</strong> Ha de conservar la clau privada i no estar caducada. Un .cer tot sol no serveix per identificar-te.</li>
+      <li><strong>Que Chrome torni a preguntar.</strong> Si abans vas cancel·lar la finestra o vas triar un altre certificat, surt de Chrome del tot (⌘Q, no n'hi ha prou de tancar la finestra) i repeteix el tràmit. És el que indica l'<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico/seleccion-certificado-google-chrome.html" rel="noopener">AEAT quan Chrome no deixa triar el certificat</a>.</li>
+    </ol>
+    <p>Si tampoc no apareix a Safari, el problema no és de Chrome: torna a <a href="#no-funciona">què has de comprovar</a>.</p>
 
     <h2 id="obtener-con-dnie">Puc obtenir el certificat FNMT amb el DNIe al Mac?</h2>
     <p>La <a href="https://www.sede.fnmt.gob.es/es/certificados/persona-fisica/obtener-certificado-con-dnie" rel="noopener">FNMT permet sol·licitar un certificat amb un DNIe vàlid i no revocat</a>, sense anar a una oficina per acreditar la identitat. S'emet un altre certificat: no s'exporta la clau privada de la targeta.</p>
@@ -303,48 +466,110 @@
     <h2 id="copia">Com faig una còpia per a un altre equip?</h2>
     <p>A Accés a Clauers, selecciona el teu certificat personal i utilitza <strong>Arxiu &gt; Exportar ítems</strong>. Tria .p12 i protegeix la còpia amb una contrasenya. L'<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">AEAT documenta la còpia des del Mac</a>. Si .p12 no està disponible, revisa que tinguis la clau privada; exportar només el certificat públic no crea una còpia que es pugui utilitzar per signar. <a href="exportar-certificat-digital-mac.html">Consulta la guia per exportar el certificat digital.</a></p>
 
+    <h2 id="iphone">Passar el certificat digital del Mac a l'iPhone</h2>
+    <p>Serveix el mateix fitxer. <a href="exportar-certificat-digital-mac.html">Exporta el certificat a un .p12 amb contrasenya</a> i passa'l a l'iPhone per AirDrop o amb l'app Fitxers, millor que per correu. Segons la <a href="https://support.apple.com/es-es/guide/deployment/depcdc9a6a3f/web" rel="noopener">documentació d'Apple</a>, quan reps un certificat a l'iPhone el toques per veure'n el contingut i el tornes a tocar per afegir-lo al dispositiu; si és un certificat d'identitat, et demana la contrasenya que el protegeix.</p>
+    <p>Hi haurà una altra via: DNIe NFC, la nostra app per a iPhone i Android, permetrà <a href="app-dnie-mobil.html#sedes">fer servir el teu certificat .p12 a l'iPhone o a Android</a> des del seu propi navegador, per entrar a les seus electròniques. L'app encara no està publicada.</p>
+
     <h2 id="macdnie">Quan necessites DNIe per a Mac?</h2>
     <p>Per utilitzar la targeta DNIe. L'app permet llegir-la i signar documents amb ella; DNIe Pro hi afegeix la integració amb el navegador. <strong>No importa ni gestiona certificats de programari FNMT .p12/.pfx.</strong> Si ja en tens un, segueix les instruccions anteriors; per signar-hi, consulta <a href="autofirma-mac.html">AutoFirma</a>. Per utilitzar la teva targeta, comença per <a href="installar-dnie-mac.html">instal·lar el DNIe al Mac</a>.</p>
 
+
+    <aside class="guide-cta" aria-label="DNIe per a Mac">
+      <p><strong>DNIe per a Mac</strong> llegeix el teu DNIe, hi signa PDF i valida signatures, gratis. Necessites macOS 13 o posterior i un lector de targetes USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=ca" rel="noopener"><span class="two-line"><small>Descarrega'l a la</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntes freqüents</h2>
+    <div class="faq">
+      <details>
+        <summary>On es desa el certificat digital en un Mac?</summary>
+        <div class="answer">
+          <p>A Accés a Clauers, al clauer «inici de sessió», categoria «Els meus certificats»: d'allà l'agafen Safari i Chrome. El Firefox fa servir el seu propi magatzem, a Paràmetres &gt; Privadesa i seguretat &gt; Certificats &gt; Mostra els certificats &gt; Els vostres certificats.</p>
+        </div>
+      </details>
+      <details>
+        <summary>On és Accés a Clauers a macOS Sequoia i Tahoe?</summary>
+        <div class="answer">
+          <p>Obre-la des de Spotlight: escriu «Accés a Clauers» i prem Retorn. És la manera que indica Apple per a macOS Sequoia 15, macOS Tahoe 26 i macOS 27. L'app Contrasenyes és una altra cosa: mostra contrasenyes, claus d'accés i codis de verificació, no certificats.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Per què el meu certificat digital surt com a «no és de confiança» al Mac?</summary>
+        <div class="answer">
+          <p>Perquè Accés a Clauers no aconsegueix enllaçar-lo amb una autoritat arrel en què macOS confia; sol faltar-hi el certificat intermedi de la FNMT. Descarrega el de l'autoritat que va emetre el teu des de la pàgina «Certificados raíz de la FNMT» i afegeix-lo al clauer «inici de sessió». No forcis «Confia-hi sempre» al teu certificat personal.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Per què Chrome no m'ofereix el certificat digital al Mac?</summary>
+        <div class="answer">
+          <p>Chrome fa servir el clauer de macOS. Comprova que el certificat és a «inici de sessió &gt; Els meus certificats» amb la seva clau privada i que no ha caducat; si només el vas importar al Firefox, importa'l també al clauer. Després surt de Chrome del tot i repeteix el tràmit.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Serveix un fitxer .cer o .crt per identificar-me en una seu electrònica?</summary>
+        <div class="answer">
+          <p>No. Un .cer o .crt només conté el certificat públic, sense la clau privada. Per identificar-te o signar necessites la teva còpia personal .p12 o .pfx, protegida amb contrasenya.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Puc fer servir a l'iPhone el certificat digital que tinc al Mac?</summary>
+        <div class="answer">
+          <p>Sí. Exporta'l des d'Accés a Clauers a un fitxer .p12 amb contrasenya i passa'l a l'iPhone per AirDrop o amb l'app Fitxers. En obrir-lo, iOS permet afegir-lo al dispositiu i demana la contrasenya de la còpia.</p>
+        </div>
+      </details>
+    </div>
   </main>
 
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Producte no oficial.</strong> DNIe per a Mac no està afiliat ni avalat per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. Tot el tractament del DNIe té lloc al teu dispositiu; no es transmet cap dada personal.</p>
-      <ul class="foot-nav">
-        <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
-        <li><a href="qui-som.html">Qui som</a></li>
-        <li><a href="privadesa.html">Política de privadesa</a></li>
-        <li><a href="condicions.html">Condicions d'ús</a></li>
-        <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
-        <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
-        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
-        <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
-        <li><a href="glossari.html">Glossari</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
-        <li><a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/digital-certificate-mac.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Preferències de cookies</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guies</p>
+          <ul class="foot-nav">
+            <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
+            <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
+            <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
+            <li><a href="exportar-certificat-digital-mac.html">Exportar un certificat (.p12)</a></li>
+            <li><a href="glossari.html">Glossari</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Producte</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe per a Mac</a></li>
+            <li><a href="app-dnie-mobil.html">App DNIe per a mòbil</a></li>
+            <li><a href="qui-som.html">Qui som</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privadesa.html">Política de privadesa</a></li>
+            <li><a href="condicions.html">Condicions d'ús</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacte i idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+            <li><a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/digital-certificate-mac.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Preferències de cookies</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada per defecte</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
-      <div class="wrap consent-inner">
-        <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>
