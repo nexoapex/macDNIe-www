@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guías del DNI electrónico en Mac, iPhone y Android</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="Todas nuestras guías del DNI electrónico: instalarlo en un Mac, usarlo en el iPhone y en Android por NFC, firmar un PDF, AutoFirma, el PIN y los certificados.">
+  <link rel="canonical" href="https://macdnie.com/guias.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/guias.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/guides.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/guies.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/gidak.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/guias.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/guias.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/guias.html">
+  <meta property="og:site_name" content="DNIe para Mac">
+  <meta property="og:title" content="Guías para usar el DNI electrónico">
+  <meta property="og:description" content="El DNI electrónico en Mac, iPhone y Android, guía a guía: instalar, leer por NFC, firmar, identificarte y arreglar lo que falla.">
+  <meta property="og:image" content="https://macdnie.com/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="eu_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://macdnie.com/og.png">
+  <meta name="twitter:image:alt" content="DNIe para Mac — lector y firmador del DNIe para macOS">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="assets/site.min.css?v=2">
+  <script defer src="assets/site.min.js?v=2"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "alternateName": "Nexo Apex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/#website",
+      "url": "https://macdnie.com/",
+      "name": "DNIe para Mac",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/guias.html#webpage",
+      "url": "https://macdnie.com/guias.html",
+      "name": "Guías del DNI electrónico en Mac, iPhone y Android",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://macdnie.com/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "Todas nuestras guías del DNI electrónico: instalarlo en un Mac, usarlo en el iPhone y en Android por NFC, firmar un PDF, AutoFirma, el PIN y los certificados.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        }
+      ],
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://macdnie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://macdnie.com/guias.html"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://macdnie.com/guias.html#lista",
+      "name": "Guías para usar el DNI electrónico",
+      "numberOfItems": 16,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Cómo instalar y usar el DNIe (DNI electrónico) en un Mac",
+          "url": "https://macdnie.com/instalar-dnie-mac.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Lector de DNIe para Mac: cuál sirve y cuál no",
+          "url": "https://macdnie.com/lector-dnie-mac.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo usar el DNI electrónico sin lector de tarjetas",
+          "url": "https://macdnie.com/dnie-sin-lector.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Cómo usar el DNI electrónico en el iPhone por NFC",
+          "url": "https://macdnie.com/dnie-iphone.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Número CAN del DNI electrónico: dónde está y para qué sirve",
+          "url": "https://macdnie.com/can-dnie.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "El móvil no lee el DNI electrónico por NFC: qué comprobar",
+          "url": "https://macdnie.com/dnie-nfc-no-funciona.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Cómo firmar un PDF con el DNIe en un Mac",
+          "url": "https://macdnie.com/firmar-pdf-dnie-mac.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Cómo firmar un PDF con el DNI electrónico desde el móvil",
+          "url": "https://macdnie.com/firmar-pdf-dnie-movil.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "El DNIe en Safari, Chrome y Edge en un Mac",
+          "url": "https://macdnie.com/dnie-safari-chrome-mac.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Configurar el módulo PKCS#11 del DNIe en Firefox",
+          "url": "https://macdnie.com/dnie-firefox-mac.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Certificado digital en Mac: cómo instalarlo y dónde está",
+          "url": "https://macdnie.com/certificado-digital-mac.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Cómo exportar un certificado digital desde un Mac",
+          "url": "https://macdnie.com/exportar-certificado-digital-mac.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Cómo resolver los fallos de AutoFirma en tu Mac",
+          "url": "https://macdnie.com/autofirma-mac.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "PIN del DNIe bloqueado u olvidado y certificados caducados",
+          "url": "https://macdnie.com/pin-bloqueado.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Términos para entender el DNIe y la firma electrónica",
+          "url": "https://macdnie.com/glosario.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Leer el DNI electrónico con el móvil: la app DNIe NFC para iPhone y Android",
+          "url": "https://macdnie.com/app-dnie-movil.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Esta web usa <strong>Google Analytics</strong>, pero solo con tu permiso: hasta que lo des, no se carga ningún recurso de Google ni se guarda ninguna cookie de analítica. Puedes cambiar de opinión cuando quieras. Más información en la <a href="privacidad.html#analitica">política de privacidad</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rechazar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe para Mac, inicio">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe</span> para Mac</b>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a class="nav-link" href="./#funciones">Funciones</a>
+      <a class="nav-link" href="./#precio">Precio</a>
+      <a class="nav-link" href="./#ayuda">Ayuda</a>
+      <a class="nav-link" href="./#faq">Preguntas</a>
+      <details class="lang-menu">
+        <summary aria-label="ES, idioma: español. Cambiar idioma">ES</summary>
+        <div class="lang-menu-list">
+          <a href="en/guides.html" hreflang="en" lang="en">English</a>
+          <a href="ca/guies.html" hreflang="ca" lang="ca">Català</a>
+          <a href="eu/gidak.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="gl/guias.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#descargar">Descargar</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funciones</a>
+          <a href="./#precio">Precio</a>
+          <a href="./#ayuda">Ayuda</a>
+          <a href="./#faq">Preguntas</a>
+          <a href="app-dnie-movil.html">App para móvil</a>
+          <div class="nav-menu-langs">
+            <a href="en/guides.html" hreflang="en" lang="en">English</a>
+            <a href="ca/guies.html" hreflang="ca" lang="ca">Català</a>
+            <a href="eu/gidak.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="gl/guias.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main id="contenido" class="wrap prose">
+    <p class="eyebrow">Ayuda</p>
+    <h1>Guías para usar el DNI electrónico</h1>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">Estas son todas nuestras guías para usar el DNI electrónico: en un Mac, con un lector de tarjetas, y en el iPhone o en un Android, por NFC. Están ordenadas por lo que quieres hacer y por dispositivo. Cada una cita sus fuentes oficiales y lleva la fecha de su última revisión.</p>
+
+    <h2 id="por-tarea">Por lo que quieres hacer</h2>
+
+    <h3>Empezar</h3>
+    <ul>
+      <li><a href="instalar-dnie-mac.html">Instalar el DNI electrónico en un Mac</a>: qué lector y qué software hacen falta, la vía oficial y la app.</li>
+      <li><a href="lector-dnie-mac.html">Lector de DNIe para Mac</a>: cuál sirve, cuál no y cómo comprobarlo.</li>
+      <li><a href="dnie-sin-lector.html">Usar el DNI electrónico sin lector de tarjetas</a>: con el móvil, por NFC, y qué se puede hacer en un PC o en un Mac.</li>
+    </ul>
+
+    <h3>En el móvil</h3>
+    <ul>
+      <li><a href="dnie-iphone.html">DNI electrónico en el iPhone</a>: qué iPhone y qué DNIe necesitas, dónde va la tarjeta y cómo leerla.</li>
+      <li><a href="can-dnie.html">Número CAN del DNI</a>: dónde está, para qué lo piden las apps y por qué no es el PIN.</li>
+      <li><a href="dnie-nfc-no-funciona.html">El móvil no lee el DNI por NFC</a>: las causas, una por una, y qué significa cada mensaje.</li>
+    </ul>
+
+    <h3>Firmar</h3>
+    <ul>
+      <li><a href="firmar-pdf-dnie-mac.html">Firmar un PDF con el DNIe en un Mac</a>: por qué la firma de Vista Previa no vale y las tres vías reales.</li>
+      <li><a href="firmar-pdf-dnie-movil.html">Firmar un PDF con el DNI electrónico desde el móvil</a>: paso a paso, qué es gratis y cómo comprobar la firma.</li>
+    </ul>
+
+    <h3>Identificarte en las sedes electrónicas</h3>
+    <ul>
+      <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari, Chrome y Edge en un Mac</a>: por qué no ven la tarjeta y cómo hacer que aparezca el certificado.</li>
+      <li><a href="dnie-firefox-mac.html">DNIe en Firefox en un Mac</a>: el módulo PKCS#11 y el error «No es posible añadir el módulo».</li>
+    </ul>
+
+    <h3>Certificado digital</h3>
+    <ul>
+      <li><a href="certificado-digital-mac.html">Certificado digital en Mac</a>: instalar el .p12 de la FNMT, encontrarlo y usarlo.</li>
+      <li><a href="exportar-certificado-digital-mac.html">Exportar el certificado digital desde un Mac</a>: sacar una copia .p12 con su clave privada.</li>
+    </ul>
+
+    <h3>Cuando algo falla</h3>
+    <ul>
+      <li><a href="autofirma-mac.html">AutoFirma en Mac</a>: instalarla y resolver sus fallos habituales.</li>
+      <li><a href="pin-bloqueado.html">PIN del DNIe bloqueado u olvidado</a>: cómo se desbloquea, qué es un PAD y qué hacer con los certificados caducados.</li>
+    </ul>
+
+    <h3>Vocabulario</h3>
+    <ul>
+      <li><a href="glosario.html">Glosario del DNIe y la firma electrónica</a>: PAdES, CAdES, PKCS#11, OCSP, PAD y el resto de siglas.</li>
+    </ul>
+
+    <h2 id="por-dispositivo">Por dispositivo</h2>
+
+    <h3>Mac</h3>
+    <p>En un Mac el DNIe se lee con un lector USB de contacto. Empieza por <a href="instalar-dnie-mac.html">cómo instalarlo</a> y por <a href="lector-dnie-mac.html">qué lector elegir</a>; después, según el navegador, <a href="dnie-safari-chrome-mac.html">Safari, Chrome y Edge</a> o <a href="dnie-firefox-mac.html">Firefox</a>. Para firmar: <a href="firmar-pdf-dnie-mac.html">un PDF con el DNIe</a> y <a href="autofirma-mac.html">AutoFirma</a>. Si usas un certificado de software: <a href="certificado-digital-mac.html">instalarlo</a> y <a href="exportar-certificado-digital-mac.html">exportarlo</a>.</p>
+
+    <h3>iPhone</h3>
+    <p>Con iOS 17 o posterior y un DNIe 3.0 o 4.0, por NFC: <a href="dnie-iphone.html">el DNI electrónico en el iPhone</a>, <a href="can-dnie.html">el número CAN</a>, <a href="firmar-pdf-dnie-movil.html">firmar un PDF</a> y, si no lo lee, <a href="dnie-nfc-no-funciona.html">qué comprobar</a>.</p>
+
+    <h3>Android</h3>
+    <p>Con Android 8.0 o posterior y NFC: <a href="can-dnie.html">dónde está el CAN</a>, <a href="firmar-pdf-dnie-movil.html">firmar un PDF desde el móvil</a>, <a href="dnie-nfc-no-funciona.html">qué hacer si no lee la tarjeta</a> y <a href="dnie-sin-lector.html">el móvil como lector de un PC</a>.</p>
+
+    <h3>Cualquiera</h3>
+    <p>El PIN y los certificados son los mismos uses el aparato que uses: <a href="pin-bloqueado.html">PIN bloqueado u olvidado y certificados caducados</a>.</p>
+
+    <h2 id="apps">Las dos apps</h2>
+    <p><a href="./">DNIe para Mac</a> lee el DNIe con un lector USB, firma documentos y lleva el certificado a los navegadores del Mac. <a href="app-dnie-movil.html">DNIe NFC</a> lo lee con el iPhone o con un Android, sin lector; a 19 de noviembre de 2026 todavía no se puede descargar: la versión para iPhone está en revisión en el App Store y la de Android está pendiente de publicación. Son apps independientes de NEXO APEX S.L., no oficiales, y se compran por separado.</p>
+
+    <h2 id="como-las-hacemos">Cómo hacemos las guías</h2>
+    <p>Lo que una guía afirma sobre el DNIe, los certificados o un trámite lleva enlazada su fuente oficial: la Policía Nacional, la FNMT, la Agencia Tributaria, el BOE o el fabricante. Lo que afirma sobre nuestras apps sale de las propias apps. Cuando un dato puede cambiar, lleva la fecha en que lo comprobamos. Si encuentras un error, escríbenos a <a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a>. Quién está detrás: <a href="quienes-somos.html">quiénes somos</a>.</p>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Producto no oficial.</strong> DNIe para Mac no está afiliado ni respaldado por la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Documento Nacional de Identidad electrónico, expedido por la Dirección General de la Policía. Todo el tratamiento del DNIe ocurre en tu dispositivo; no se transmite ningún dato personal.</p>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guías</p>
+          <ul class="foot-nav">
+            <li><a href="instalar-dnie-mac.html">Instalar el DNIe en Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari y Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
+            <li><a href="firmar-pdf-dnie-mac.html">Firmar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloqueado.html">PIN bloqueado o caducado</a></li>
+            <li><a href="certificado-digital-mac.html">Certificado digital en Mac</a></li>
+            <li><a href="exportar-certificado-digital-mac.html">Exportar un certificado (.p12)</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Producto</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe para Mac</a></li>
+            <li><a href="app-dnie-movil.html">App DNIe para móvil</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="condiciones.html">Condiciones de uso</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacto e idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+            <li><a href="en/guides.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="ca/guies.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="eu/gidak.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="gl/guias.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Preferencias de cookies</button></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada por defecto</p>
+    </div>
+  </footer>
+    <script defer src="assets/consent.min.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asinar un PDF co DNI electrónico desde o móbil</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="Asina un PDF co teu DNI electrónico desde o iPhone ou o Android, por NFC e sen lector: sinatura PAdES gratis, selo visible e como comprobar que é válida.">
+  <link rel="canonical" href="https://macdnie.com/gl/asinar-pdf-dnie-mobil.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-movil.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/sign-pdf-dnie-phone.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/signar-pdf-dnie-mobil.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/asinar-pdf-dnie-mobil.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/firmar-pdf-dnie-movil.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/gl/asinar-pdf-dnie-mobil.html">
+  <meta property="og:site_name" content="DNIe para Mac">
+  <meta property="og:title" content="Como asinar un PDF co DNI electrónico desde o móbil">
+  <meta property="og:description" content="Escolles o PDF, escribes o PIN e achegas o DNIe ao móbil. Pasos en iPhone e Android, que é gratis, que engaden Plus e Pro e como validar a sinatura.">
+  <meta property="og:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Icona da app DNIe NFC: un chip dourado con ondas NFC">
+  <meta property="og:locale" content="gl_ES">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="eu_ES">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
+  <meta name="twitter:image:alt" content="Icona da app DNIe NFC: un chip dourado con ondas NFC">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="../assets/site.min.css?v=2">
+  <script defer src="../assets/site.min.js?v=2"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "alternateName": "Nexo Apex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/gl/#website",
+      "url": "https://macdnie.com/gl/",
+      "name": "DNIe para Mac",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/gl/asinar-pdf-dnie-mobil.html#webpage",
+      "url": "https://macdnie.com/gl/asinar-pdf-dnie-mobil.html",
+      "name": "Asinar un PDF co DNI electrónico desde o móbil",
+      "inLanguage": "gl",
+      "isPartOf": {
+        "@id": "https://macdnie.com/gl/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "Asina un PDF co teu DNI electrónico desde o iPhone ou o Android, por NFC e sen lector: sinatura PAdES gratis, selo visible e como comprobar que é válida.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Electronic signature",
+          "sameAs": "https://en.wikipedia.org/wiki/Electronic_signature"
+        },
+        {
+          "@type": "Thing",
+          "name": "PDF",
+          "sameAs": "https://en.wikipedia.org/wiki/PDF"
+        },
+        {
+          "@type": "Thing",
+          "name": "NFC",
+          "sameAs": "https://en.wikipedia.org/wiki/Near-field_communication"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://valide.redsara.es/valide/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/descargas.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://apps.apple.com/es/app/cliente-firma-movil/id627410001"
+        }
+      ],
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://macdnie.com/gl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://macdnie.com/gl/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Asinar un PDF desde o móbil",
+          "item": "https://macdnie.com/gl/asinar-pdf-dnie-mobil.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://macdnie.com/gl/asinar-pdf-dnie-mobil.html#howto",
+      "name": "Asinar un PDF co DNI electrónico desde o móbil con DNIe NFC",
+      "inLanguage": "gl",
+      "description": "Asinar un PDF en formato PAdES co certificado de sinatura do DNIe 3.0 ou 4.0, por NFC, desde un iPhone ou un Android.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Abre «Asinar un documento»",
+          "text": "Está na pantalla de inicio, baixo «Que queres facer?». Se aínda non gardaches o CAN do teu DNIe, a app pídecho antes."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Escolle o PDF",
+          "text": "No iPhone, con «Escoller en Ficheiros»; tamén podes abrilo desde outra app con Compartir. En Android, no selector de ficheiros que se abre."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Revisa as opcións da sinatura",
+          "text": "«Sinatura visible no PDF» pon un selo na páxina que escollas: primeira, última ou todas. Vai abaixo á dereita. Con Plus ou Pro podes activar «Escoller onde vai o selo», «Engadir a miña rúbrica» e «Sinatura lonxeva (LTV)»."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Escribe o PIN do DNIe e preme «Asinar»",
+          "text": "O PIN úsase para esta sinatura e nunca se garda."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Achega o DNIe e non o movas",
+          "text": "A app amosa «Verificando o PIN…» e «Asinando co teu DNIe…». Cando indique que rematou, xa podes retirar a tarxeta."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Garda ou comparte o PDF asinado",
+          "text": "En «Documento asinado», usa «Gardar en Ficheiros» ou «Compartir»; en Android, «Gardar…» ou «Compartir». Se saes sen gardalo, terás que volver asinar."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/gl/asinar-pdf-dnie-mobil.html#faq",
+      "inLanguage": "gl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Pódese asinar un PDF co DNI electrónico desde o móbil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si, cun móbil con NFC, un DNIe 3.0 ou 4.0 e o seu PIN. O chip da tarxeta fai a sinatura mentres está apoiada no móbil, e o resultado é un PDF asinado en formato PAdES."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É gratis asinar un PDF con DNIe NFC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si: a sinatura básica de PDF co DNIe está no plan Gratis, que ten anuncios, nunca nas pantallas do PIN ou da sinatura. Colocar o selo, engadir a rúbrica, a sinatura lonxeva e asinar cun .p12 son de Plus (12,99 €/ano) e Pro (19,99 €/ano)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que validez ten un PDF asinado co DNIe desde o móbil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A sinatura xéraa o chip co teu certificado de sinatura, igual que cun lector nun ordenador, e é unha sinatura electrónica cualificada. O único que cambia é como se comunica a tarxeta: por NFC en vez de por contacto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Teño que achegar o DNI cada vez que asino?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si. A clave de sinatura non sae do chip, así que cada sinatura precisa a tarxeta apoiada no móbil e o PIN. Se o achegamento falla, non hai que volver escribilo: a app lémbrao na memoria uns minutos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Podo asinar un documento de Word ou unha imaxe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si, pero non como PDF asinado: os ficheiros que non son PDF reciben unha sinatura CAdES nun ficheiro .csig á parte. Se quen o recibe espera un PDF asinado, converte antes o documento a PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que non me deixa asinar co DNIe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As causas habituais son os certificados caducados, que se renovan cada dous anos nun Punto de Actualización do DNIe; un PIN incorrecto ou bloqueado; e que a tarxeta se mova durante a sinatura. Repasa que comprobar se o móbil non le o DNI."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar ao contido</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Esta web usa <strong>Google Analytics</strong>, pero só co teu permiso: ata que o des, non se carga ningún recurso de Google nin se garda ningunha cookie de analítica. Podes cambiar de opinión cando queiras. Máis información na <a href="privacidade.html#analitica">política de privacidade</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rexeitar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe para Mac, inicio">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe para Mac</span></b>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a class="nav-link" href="./#funciones">Funcións</a>
+      <a class="nav-link" href="./#precio">Prezo</a>
+      <a class="nav-link" href="./#axuda">Axuda</a>
+      <a class="nav-link" href="./#faq">Preguntas</a>
+      <details class="lang-menu">
+        <summary aria-label="GL, idioma: galego. Cambiar de idioma">GL</summary>
+        <div class="lang-menu-list">
+          <a href="../firmar-pdf-dnie-movil.html" hreflang="es" lang="es">Español</a>
+          <a href="../en/sign-pdf-dnie-phone.html" hreflang="en" lang="en">English</a>
+          <a href="../ca/signar-pdf-dnie-mobil.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../eu/pdf-sinatu-dnie-mugikorra.html" hreflang="eu" lang="eu">Euskara</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#descargar">Descargar</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funcións</a>
+          <a href="./#precio">Prezo</a>
+          <a href="./#axuda">Axuda</a>
+          <a href="./#faq">Preguntas</a>
+          <a href="app-dnie-mobil.html">App para móbil</a>
+          <div class="nav-menu-langs">
+            <a href="../firmar-pdf-dnie-movil.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/sign-pdf-dnie-phone.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/signar-pdf-dnie-mobil.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../eu/pdf-sinatu-dnie-mugikorra.html" hreflang="eu" lang="eu">Euskara</a>
+          </div>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main id="contenido" class="wrap prose">
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Asinar</p>
+    <h1>Como asinar un PDF co DNI electrónico desde o móbil</h1>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de novembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">Para asinar un PDF co DNI electrónico desde o móbil precisas un iPhone ou un Android con NFC, un DNIe 3.0 ou 4.0 cos certificados vixentes, o seu CAN e o teu PIN. Escolles o PDF, escribes o PIN e achegas a tarxeta: a sinatura faina o chip e o resultado é un PDF en formato PAdES.</p>
+
+    <h2 id="firma-de-verdad">Asinar co DNIe non é debuxar a sinatura</h2>
+    <p>Moitas apps «asinan» un PDF pegándolle enriba a imaxe da túa rúbrica. Esa imaxe non leva ningún certificado: non acredita quen asinou nin detecta se o documento cambia despois. A sinatura co DNIe é outra cousa: faina o chip co teu certificado de sinatura, queda dentro do PDF e calquera pode verificala. A diferenza, con máis detalle, en <a href="asinar-pdf-dnie-mac.html">como asinar un PDF co DNIe nun Mac</a>.</p>
+    <p>DNIe NFC lémbracho antes de cada sinatura: a sinatura co certificado de sinatura do DNIe é unha sinatura electrónica cualificada, así que revisa o documento antes de asinar.</p>
+
+    <h2 id="que-necesitas">Que precisas</h2>
+    <ul>
+      <li>Un iPhone con iOS 17 ou posterior, ou un móbil Android con Android 8.0 ou posterior e NFC.</li>
+      <li>Un DNIe 3.0 ou 4.0 co certificado de sinatura vixente.</li>
+      <li>O <a href="can-dnie.html">CAN</a> da tarxeta e o teu PIN.</li>
+      <li>O PDF no móbil.</li>
+      <li>Conexión a Internet, só se engades selo de tempo ou sinatura lonxeva.</li>
+    </ul>
+
+    <h2 id="paso-a-paso">Asinar un PDF con DNIe NFC, paso a paso</h2>
+    <!-- PHONE-APP AVAILABILITY · START. The apps are not in the stores yet (iPhone: in App Store review; Android: pending), so this block stands in for the store buttons. -->
+    <div class="availability" id="descarga">
+      <p class="soon-badge">Proximamente</p>
+      <p><strong>DNIe NFC aínda non se pode descargar.</strong> A versión para iPhone está en revisión de Apple e a de Android publicarase despois en Google Play. Estado a 19 de novembro de 2026.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="mailto:macdnie@nexoapex.com?subject=Avis%C3%A1deme%20cando%20saia%20DNIe%20NFC&amp;body=Quero%20que%20me%20avisedes%20cando%20DNIe%20NFC%20estea%20dispo%C3%B1ible.%20O%20meu%20m%C3%B3bil%20%C3%A9%3A%20iPhone%20/%20Android.">Avísame por correo</a>
+      </div>
+      <p class="availability-note">Escribirémosche unha soa vez, cando a app estea dispoñible para o teu móbil. Tes un Mac? <a href="./#descargar">DNIe para Mac xa está dispoñible</a>.</p>
+    </div>
+    <!-- PHONE-APP AVAILABILITY · END -->
+    <p>Que fará a app e canto custará: <a href="app-dnie-mobil.html">DNIe NFC para iPhone e Android</a>.</p>
+    <ol>
+      <li><strong>Abre «Asinar un documento».</strong> Está na pantalla de inicio, baixo «Que queres facer?». Se aínda non gardaches o CAN do teu DNIe, a app pídecho antes.</li>
+      <li><strong>Escolle o PDF.</strong> No iPhone, con «Escoller en Ficheiros»; tamén podes abrilo desde outra app con Compartir. En Android, no selector de ficheiros que se abre.</li>
+      <li><strong>Revisa as opcións da sinatura.</strong> «Sinatura visible no PDF» pon un selo na páxina que escollas: primeira, última ou todas. Vai abaixo á dereita. Con Plus ou Pro podes activar «Escoller onde vai o selo», «Engadir a miña rúbrica» e «Sinatura lonxeva (LTV)».</li>
+      <li><strong>Escribe o PIN do DNIe e preme «Asinar».</strong> O PIN úsase para esta sinatura e nunca se garda.</li>
+      <li><strong>Achega o DNIe e non o movas.</strong> A app amosa «Verificando o PIN…» e «Asinando co teu DNIe…». Cando indique que rematou, xa podes retirar a tarxeta.</li>
+      <li><strong>Garda ou comparte o PDF asinado.</strong> En «Documento asinado», usa «Gardar en Ficheiros» ou «Compartir»; en Android, «Gardar…» ou «Compartir». Se saes sen gardalo, terás que volver asinar.</li>
+    </ol>
+    <div class="shots phones">
+      <figure class="shot"><img src="../assets/movil-gl-home.webp" width="540" height="960" loading="lazy" decoding="async" alt="Pantalla de inicio de DNIe NFC en Android cunha tarxeta de demostración: certificados vixentes e os accesos Asinar un documento e Comprobar unha sinatura"><figcaption>O teu DNIe, listo cun toque</figcaption></figure>
+      <figure class="shot"><img src="../assets/movil-gl-sign.webp" width="540" height="960" loading="lazy" decoding="async" alt="Asinar documento en DNIe NFC: un PDF de exemplo co selo de sinatura dourado colocado na páxina e a opción de sinatura manuscrita"><figcaption>Asina PDF e coloca o teu selo</figcaption></figure>
+    </div>
+    <p>Capturas reais da app en Android, cunha tarxeta de demostración.</p>
+
+    <h2 id="gratis-y-de-pago">Que é gratis e que é de Plus ou Pro</h2>
+    <ul>
+      <li><strong>Gratis, con anuncios</strong>: asinar PDF co DNIe, co selo visible na súa posición estándar, e comprobar sinaturas.</li>
+      <li><strong>Plus</strong> (12,99&nbsp;€/ano, con anuncios) e <strong>Pro</strong> (19,99&nbsp;€/ano, sen anuncios e con 3 días de proba gratuíta): colocar o selo onde queiras e cambiar o seu tamaño, engadir a túa rúbrica debuxada xunto ao selo, a sinatura lonxeva (LTV) con comprobación de revogación antes de asinar, e asinar cun certificado .p12 importado.</li>
+    </ul>
+    <p>Os anuncios nunca aparecen nas pantallas do PIN, da lectura do DNIe nin da sinatura. Todo o que inclúe cada plan: <a href="app-dnie-mobil.html#planes">plans e prezo de DNIe NFC</a>.</p>
+
+    <h2 id="resultado">Que obtés: PAdES, selo de tempo e sinatura lonxeva</h2>
+    <p>O ficheiro asinado é un PDF normal coa sinatura dentro, en formato <a href="glosario.html#pades">PAdES</a>: ábrese con calquera lector de PDF e, se escolliches sinatura visible, leva o teu selo na páxina.</p>
+    <ul>
+      <li><strong>Selo de tempo.</strong> Unha autoridade externa certifica a data e a hora da sinatura; sen el, a data é a do reloxo do móbil. A app engádeo ao rematar, xa sen a tarxeta, e precisa conexión. Se o servidor de selado non responde, déixache asinar sen selo de tempo.</li>
+      <li><strong>Sinatura lonxeva (LTV).</strong> Antes de asinar comproba que o teu certificado non estea revogado e garda esa proba dentro do PDF, xunto cun selo de tempo, para que a sinatura siga podendo verificarse dentro de anos. Convén en contratos e en documentos que vaias conservar. É de Plus e Pro.</li>
+    </ul>
+
+    <h2 id="comprobar">Como comprobar que a sinatura é válida</h2>
+    <p>Que se vexa un selo na páxina non demostra nada: o que conta é a validación.</p>
+    <ul>
+      <li><strong>Na app</strong>, gratis: «Comprobar unha sinatura» analiza un PDF asinado no propio móbil, sen DNIe e sen enviar o documento a ningures. Indica se a sinatura é válida, quen asinou, a data, o emisor do certificado e se a sinatura cobre todo o documento.</li>
+      <li><strong>En VALIDe</strong>, o servizo da Administración Xeral do Estado: en <a href="https://valide.redsara.es/valide/" rel="noopener">valide.redsara.es</a>, coa opción «Validar Firma».</li>
+    </ul>
+
+    <h2 id="otros-archivos">Ficheiros que non son PDF</h2>
+    <p>Se escolles un ficheiro que non é un PDF, a app avísate: «Non é un PDF: a sinatura gardarase nun ficheiro á parte (CAdES, .csig)». O resultado é unha sinatura <a href="glosario.html#cades">CAdES</a> separada: un ficheiro .csig que acompaña o orixinal, así que hai que entregar os dous. «Comprobar unha sinatura» só valida PDF asinados.</p>
+
+    <h2 id="certificado-software">Cun certificado dixital no canto do DNIe</h2>
+    <p>DNIe NFC tamén asina cun certificado de software, como o da FNMT. En «Certificados» importas o ficheiro .p12 ou .pfx co seu contrasinal. Importalo e ver a súa caducidade é gratis; asinar con el é de Plus e Pro. A clave queda no almacén seguro do móbil e non se pode volver exportar, así que conserva a túa copia do ficheiro. Se o certificado está nun Mac: <a href="exportar-certificado-dixital-mac.html">como exportalo a .p12</a>.</p>
+    <p>A vía oficial para asinar cun certificado desde o móbil é Autofirma App, do Goberno de España, para iPhone e Android (<a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">firmaelectronica.gob.es</a>).</p>
+
+    <h2 id="autofirma">Cando a sede esixe AutoFirma</h2>
+    <p>Hai dúas situacións distintas. Se o que tes que entregar é un documento xa asinado, podes asinalo como se explica aquí e subilo. Se é a propia sede a que lanza a sinatura dentro do trámite, faina o programa que ela invoca: no móbil, Autofirma App, nos trámites web compatibles con ela; nun ordenador, AutoFirma. DNIe NFC non a substitúe nese caso. Para o ordenador: <a href="autofirma-mac.html">AutoFirma en Mac</a>.</p>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
+    <div class="faq">
+      <details>
+        <summary>Pódese asinar un PDF co DNI electrónico desde o móbil?</summary>
+        <div class="answer">
+          <p>Si, cun móbil con NFC, un DNIe 3.0 ou 4.0 e o seu PIN. O chip da tarxeta fai a sinatura mentres está apoiada no móbil, e o resultado é un PDF asinado en formato PAdES.</p>
+        </div>
+      </details>
+      <details>
+        <summary>É gratis asinar un PDF con DNIe NFC?</summary>
+        <div class="answer">
+          <p>Si: a sinatura básica de PDF co DNIe está no plan Gratis, que ten anuncios, nunca nas pantallas do PIN ou da sinatura. Colocar o selo, engadir a rúbrica, a sinatura lonxeva e asinar cun .p12 son de Plus (12,99&nbsp;€/ano) e Pro (19,99&nbsp;€/ano).</p>
+        </div>
+      </details>
+      <details>
+        <summary>Que validez ten un PDF asinado co DNIe desde o móbil?</summary>
+        <div class="answer">
+          <p>A sinatura xéraa o chip co teu certificado de sinatura, igual que cun lector nun ordenador, e é unha sinatura electrónica cualificada. O único que cambia é como se comunica a tarxeta: por NFC en vez de por contacto.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Teño que achegar o DNI cada vez que asino?</summary>
+        <div class="answer">
+          <p>Si. A clave de sinatura non sae do chip, así que cada sinatura precisa a tarxeta apoiada no móbil e o PIN. Se o achegamento falla, non hai que volver escribilo: a app lémbrao na memoria uns minutos.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Podo asinar un documento de Word ou unha imaxe?</summary>
+        <div class="answer">
+          <p>Si, pero non como PDF asinado: os ficheiros que non son PDF reciben unha sinatura CAdES nun ficheiro .csig á parte. Se quen o recibe espera un PDF asinado, converte antes o documento a PDF.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Por que non me deixa asinar co DNIe?</summary>
+        <div class="answer">
+          <p>As causas habituais son os certificados caducados, que se renovan cada dous anos nun Punto de Actualización do DNIe; un PIN incorrecto ou bloqueado; e que a tarxeta se mova durante a sinatura. Repasa <a href="dnie-nfc-non-funciona.html">que comprobar se o móbil non le o DNI</a>.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2 id="sigue">Segue con</h2>
+    <ul>
+      <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF co DNIe nun Mac</a>: con lector de tarxetas.</li>
+      <li><a href="dnie-nfc-non-funciona.html">O móbil non le o DNI por NFC</a>: se a sinatura se corta.</li>
+      <li><a href="dnie-iphone.html">DNI electrónico no iPhone</a>: requisitos e pasos.</li>
+    </ul>
+
+    <p><strong>App non oficial.</strong> «DNIe NFC: sinatura e trámites» é unha app independente de NEXO APEX S.L. Non está afiliada nin avalada pola Policía Nacional, a FNMT, a Axencia Tributaria nin ningunha outra administración pública. Os trámites fanse directamente nas sedes de cada organismo.</p>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Produto non oficial.</strong> DNIe para Mac non está afiliado nin respaldado pola Dirección General de la Policía, o Ministerio del Interior nin o Gobierno de España. «DNIe» designa o Documento Nacional de Identidad electrónico, expedido pola Dirección General de la Policía. Todo o tratamento do DNIe ocorre no teu dispositivo; non se transmite ningún dato persoal.</p>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guías</p>
+          <ul class="foot-nav">
+            <li><a href="instalar-dnie-mac.html">Instalar o DNIe en Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
+            <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloqueado.html">PIN bloqueado ou caducado</a></li>
+            <li><a href="certificado-dixital-mac.html">Certificado dixital en Mac</a></li>
+            <li><a href="exportar-certificado-dixital-mac.html">Exportar un certificado (.p12)</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produto</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe para Mac</a></li>
+            <li><a href="app-dnie-mobil.html">App DNIe para móbil</a></li>
+            <li><a href="quen-somos.html">Quen somos</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacidade.html">Política de privacidade</a></li>
+            <li><a href="condicions.html">Condicións de uso</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacto e idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canle de Telegram</a></li>
+            <li><a href="../firmar-pdf-dnie-movil.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/sign-pdf-dnie-phone.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/signar-pdf-dnie-mobil.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../eu/pdf-sinatu-dnie-mugikorra.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><button type="button" class="consent-reopen">Preferencias de cookies</button></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada por defecto</p>
+    </div>
+  </footer>
+    <script defer src="../assets/consent.min.js?v=2"></script>
+</body>
+</html>
