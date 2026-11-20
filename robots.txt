@@ -9,6 +9,14 @@
 User-agent: *
 Allow: /
 
+# Search engines. Already covered by the rule above; named so the intent is
+# plain to anyone reading this file.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 # AI / answer-engine crawlers are explicitly welcome.
 User-agent: GPTBot
 Allow: /
@@ -23,6 +31,9 @@ User-agent: PerplexityBot
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: Google-Extended

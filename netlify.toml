@@ -13,3 +13,27 @@
 # links must match it.
 [build.processing.html]
   pretty_urls = false
+
+# NOT ENABLED — an owner decision, left here ready to switch on.
+#
+# The repository root is the publish directory, so the repository-only files
+# (README.md, AGENTS.md, CLAUDE.md, docs/, scripts/) are deployed with the
+# site. _redirects answers their addresses with the 404 page and _headers marks
+# them noindex, but that hides addresses, not files: Netlify matches a redirect
+# rule against the exact path and serves files in any letter case and with
+# trailing whitespace. Measured on the live site on 2026-11-19 with the forced
+# rule "/autofirma-mac -> /autofirma-mac.html": /AUTOFIRMA-MAC and
+# /autofirma-mac%20 both skip the rule and get the page. The same will hold for
+# /readme.md-style spellings that the 404 block does not list.
+#
+# The complete fix is to keep those files out of the deploy. The smallest way,
+# with the repository layout unchanged, is to delete them from Netlify's own
+# checkout before it publishes:
+#
+#   [build]
+#     publish = "."
+#     command = "rm -rf README.md AGENTS.md CLAUDE.md docs scripts"
+#
+# That gives the site a build command (README.md says it has none), so try it
+# on a deploy preview first: there, /README.md, /readme.md and
+# /scripts/audit.py must return 404 and the home page 200.
