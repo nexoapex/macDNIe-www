@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIearen eta sinadura elektronikoaren glosarioa</title>
+  <title>NAN elektronikoaren glosarioa: NFC, CAN, PIN, PAdES, PKCS#11</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Zer diren PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD eta AutoFirma. DNIearen eta sinadura elektronikoaren terminoen glosario argia, macOS-en.">
+  <meta name="description" content="Zer diren CAN, NFC, PIN, PAD, PAdES, CAdES, XAdES, PKCS#11, OCSP, CCID eta AutoFirma. NAN elektronikoaren eta sinadura elektronikoaren glosario argia.">
   <link rel="canonical" href="https://macdnie.com/eu/glosarioa.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-glossary.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/glosarioa.html">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="DNIearen eta sinadura elektronikoaren glosarioa">
-  <meta property="og:description" content="PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD, egoitza elektronikoa, AutoFirma eta gehiago — argi azalduta.">
+  <meta property="og:title" content="NAN elektronikoaren (DNIe) eta sinadura elektronikoaren glosarioa">
+  <meta property="og:description" content="NFC, CAN, PIN, PAdES, CAdES, XAdES, PKCS#11, OCSP, PAD, egoitza elektronikoa, AutoFirma eta gehiago — argi azalduta.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/glosarioa.html#webpage",
       "url": "https://macdnie.com/eu/glosarioa.html",
-      "name": "DNIearen eta sinadura elektronikoaren glosarioa",
+      "name": "NAN elektronikoaren (DNIe) eta sinadura elektronikoaren glosarioa",
       "inLanguage": "eu",
       "isPartOf": {
         "@id": "https://macdnie.com/eu/#website"
@@ -118,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "DNIearen eta sinadura elektronikoaren termino teknikoen definizio argiak: sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren kontzeptuak.",
+      "description": "NAN elektronikoaren (DNIe) eta sinadura elektronikoaren termino teknikoen definizio argiak: NFC eta CAN, sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren kontzeptuak.",
       "about": [
         {
           "@type": "Thing",
@@ -152,7 +152,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -167,6 +167,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Gidak",
+          "item": "https://macdnie.com/eu/gidak.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Glosarioa",
           "item": "https://macdnie.com/eu/glosarioa.html"
         }
@@ -175,7 +181,7 @@
     {
       "@type": "DefinedTermSet",
       "@id": "https://macdnie.com/eu/glosarioa.html#glossary",
-      "name": "DNIearen eta sinadura elektronikoaren glosarioa",
+      "name": "NAN elektronikoaren (DNIe) eta sinadura elektronikoaren glosarioa",
       "inLanguage": "eu",
       "hasDefinedTerm": [
         {
@@ -195,6 +201,18 @@
           "@id": "https://macdnie.com/eu/glosarioa.html#pin-puk",
           "name": "PINa eta PUKa",
           "description": "PINa DNIearen txipa desblokeatzen duen kodea da, erabili ahal izateko. SIM txartel batekin alderatuta, DNIeak ez du PUKrik: PINa 3 saiakera hutsen ondoren blokeatzen bada, aurrez aurre bakarrik berrezar daiteke, PAD batean."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/eu/glosarioa.html#nfc",
+          "name": "NFC",
+          "description": "Near Field Communication. Oso irismen laburreko haririk gabeko komunikazioa. DNIe 3.0 eta 4.0 txartelek, kontaktu-txipaz gain, kontakturik gabeko interfaze bat dute, eta NFCa duen mugikor batek irakurtzen du txartela hurbiltzean; aurrekoek ez dute. Mac batek ez du aplikazioek erabil dezaketen NFC irakurgailurik."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/eu/glosarioa.html#can",
+          "name": "CAN",
+          "description": "Card Access Number, txartelerako sarbide-zenbakia. DNIe 3.0 eta 4.0 txartelen aurrealdean inprimatutako 6 digituak dira. Aplikazioek eskatzen dute, txiparekiko komunikazioa NFC bidez irekitzeko. Ez da PINa: txartelean bistan doa, eta ez du balio sinatzeko ez identifikatzeko."
         },
         {
           "@type": "DefinedTerm",
@@ -351,11 +369,11 @@
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Erreferentzia</p>
+    <p class="eyebrow"><a href="gidak.html">Gidak</a> · Hiztegia</p>
     <h1>DNIea eta sinadura elektronikoa ulertzeko terminoak</h1>
-    <p class="updated">Eguneratua: <time datetime="2026-11-19">2026ko azaroaren 19a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Eguneratua: <time datetime="2026-11-20">2026ko azaroaren 20a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">DNIearekin irakurtzean, identifikatzean edo sinatzean agertzen diren termino teknikoak, bakoitza esaldi batean azalduta: sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren berezko kontzeptuak.</p>
+    <p class="lead">NAN elektronikoa (DNIe) irakurtzean, edo harekin identifikatzean edo sinatzean, agertzen diren termino teknikoak, Macen nahiz mugikorrean, bakoitza esaldi batean azalduta: sinadura-formatuak, txartel adimendunen estandarrak eta Espainiako Administrazioaren berezko kontzeptuak.</p>
 
     <nav class="toc toc-terms" aria-label="Terminoak">
       <p class="toc-h">Terminoak</p>
@@ -363,6 +381,8 @@
         <li><a href="#dnie">DNIe</a></li>
         <li><a href="#certificado">Ziurtagiri digitala</a></li>
         <li><a href="#pin-puk">PINa eta PUKa</a></li>
+        <li><a href="#nfc">NFC</a></li>
+        <li><a href="#can">CAN</a></li>
         <li><a href="#pades">PAdES</a></li>
         <li><a href="#cades">CAdES</a></li>
         <li><a href="#xades">XAdES</a></li>
@@ -381,13 +401,19 @@
     </nav>
 
     <h2 id="dnie">DNIe</h2>
-    <p>Espainiako nortasun-agiri elektroniko ofiziala (jatorrizko izenez, Documento Nacional de Identidad electrónico), Dirección General de la Policíak emana. Titularraren filiazioa, argazkia eta ziurtagiri digitalak dituen txip kriptografiko bat daukan txartela da.</p>
+    <p>Espainiako nortasun-agiri elektroniko ofiziala, edo NAN elektronikoa (jatorrizko izenez, Documento Nacional de Identidad electrónico), Dirección General de la Policíak emana. Titularraren filiazioa, argazkia eta ziurtagiri digitalak dituen txip kriptografiko bat daukan txartela da.</p>
 
     <h2 id="certificado">Ziurtagiri digitala</h2>
     <p>Ziurtapen-autoritate batek emandako fitxategi kriptografikoa da, gako publiko bat identitate batekin lotzen duena. DNIeak autentifikazio-ziurtagiri bat eta sinadura-ziurtagiri bat ditu; biak bi urtean behin iraungitzen dira, txartel fisikoa baino lehen. Ikus <a href="pin-blokeatua.html">iraungi badira zer egin</a>.</p>
 
     <h2 id="pin-puk">PINa eta PUKa</h2>
-    <p>PINa DNIearen txipa desblokeatzen duen kodea da, irakurtzeko, harekin identifikatzeko edo sinatzeko. SIM txartel batekin alderatuta, <strong>DNIeak ez du PUKrik</strong>: PINa 3 saiakera hutsen ondoren blokeatzen bada, PIN berri bat ezartzeko modu bakarra aurrez aurrekoa da, PAD batean. Gida osoa: <a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a>.</p>
+    <p>PINa DNIearen txipa desblokeatzen duen kodea da, irakurtzeko, harekin identifikatzeko edo sinatzeko. SIM txartel batekin alderatuta, <strong>DNIeak ez du PUKrik</strong>: PINa 3 saiakera hutsen ondoren blokeatzen bada, PIN berri bat ezartzeko modu bakarra aurrez aurrekoa da, PAD batean. Gida osoa: <a href="pin-blokeatua.html">nola aldatu NAN elektronikoaren PINa</a> edo nola desblokeatu.</p>
+
+    <h2 id="nfc">NFC</h2>
+    <p><em>Near Field Communication.</em> Oso irismen laburreko haririk gabeko komunikazioa. DNIe 3.0 eta 4.0 txartelek, kontaktu-txipaz gain, kontakturik gabeko interfaze bat dute, eta NFCa duen mugikor batek irakurtzen du txartela hurbiltzean; aurrekoek ez dute. Mac batek ez du aplikazioek erabil dezaketen NFC irakurgailurik; beraz, ordenagailuan kontaktu-irakurgailu bat behar da. Gehiago: <a href="dnie-aplikazioa-mugikorra.html#leer-nfc">nola irakurri DNIea NFC bidez</a> eta <a href="dnie-nfc-ez-dabil.html">zer egin mugikorrak irakurtzen ez badu</a>.</p>
+
+    <h2 id="can">CAN</h2>
+    <p><em>Card Access Number</em>, txartelerako sarbide-zenbakia. DNIe 3.0 eta 4.0 txartelen aurrealdean inprimatutako 6 digituak dira. Aplikazioek eskatzen dute, txiparekiko komunikazioa NFC bidez irekitzeko. Ez da PINa: txartelean bistan doa, eta ez du balio sinatzeko ez identifikatzeko. Gida: <a href="dnie-can-zenbakia.html">NANaren CAN zenbakia, non dagoen eta zertarako balio duen</a>.</p>
 
     <h2 id="pades">PAdES</h2>
     <p><em>PDF Advanced Electronic Signatures.</em> PDF fitxategiak jatorrizko formatua mantenduz elektronikoki sinatzeko Europako estandarra (ETSI EN 319 142). Nola egin: <a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin sinatu Mac batean</a>.</p>

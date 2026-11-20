@@ -419,13 +419,60 @@ from 18 seeds; these are demand proxies, **not monthly search volumes**. New
 content cites AEAT, FNMT and Apple. The two previously unpublished installation
 and browser pillars receive their actual first-publication date on this release.
 
+## November 2026 audit: what changed, and the rules it adds
+
+A six-area audit (security, UX, design, SEO/content, GEO, webmastering) was
+run on 19 November 2026 and its fixes landed together. The audit reports are
+kept OUT of this repository on purpose (the repo root is the publish
+directory); ask the maintainer for them.
+
+- **Internal files are not site content.** `README.md`, `AGENTS.md`,
+  `CLAUDE.md`, `docs/` and `scripts/` get a forced 404 in `_redirects` and
+  `X-Robots-Tag: noindex` in `_headers`, and `scripts/audit.py` fails if a new
+  non-site entry in the root lacks both. Known limit: Netlify still serves
+  case and whitespace variants of those paths (`/ReadMe.md`). The complete
+  fix is the build command left commented out in `netlify.toml`, which removes
+  the files from the deploy; enable it once it has been tried on a deploy.
+- **Asset URLs carry a version** (`site.min.css?v=2`, `site.min.js?v=2`,
+  `consent.min.js?v=2`). Assets are cached for 7 days, so bump `?v=` on every
+  page whenever one of them changes.
+- **`site.min.js` is on every page** (it closes the phone menu and the
+  language menu), not only where the hero animation runs.
+- **Nine index pages use root-absolute links** (the four language homes and
+  the five phone-help indexes) so that slashless URLs such as `/en` keep
+  working. They no longer preview correctly from `file://`; use a local server.
+- **The phone apps are not downloadable yet.** The five landing pages show an
+  availability block between `PHONE-APP AVAILABILITY · START/END` comments and
+  keep the real store buttons in a comment right below it. On launch day:
+  remove the availability block, uncomment the buttons (leave out a store that
+  is not live), put the price FAQ back in the present tense (visible text and
+  FAQPage), change the header button «Avísame» back to «Descargar» on the 20
+  phone-app pages, update the home pages' phone section and the phone-help
+  leads, move the dates, and update `llms.txt` / `llms-full.txt`.
+- **The Mac app's store name is «DNIe: lector y firma digital»** (ca «DNIe:
+  signatura digital», en "DNIe: Spanish ID card reader"), linked as
+  `https://apps.apple.com/es/app/id6790735098` (`?l=ca`, `?l=en-GB`). The home
+  download note keeps one "formerly" mention per language.
+- **Six new page families** (30 files): a guides hub and five phone-app guides
+  (DNIe on iPhone, the CAN number, DNIe without a reader, NFC not reading,
+  signing a PDF from a phone). They are in `sitemap.xml`, both llms files and
+  the `_redirects` alias list. Their Catalan, Galician and Basque texts have
+  not had a full native read.
+- **`scripts/audit.py` gained two checks**: the internal-files rule above, and
+  that every sitemap URL appears in both llms files (and every page URL those
+  files give exists).
+- **`SoftwareApplication` structured data stays out** until the apps have
+  ratings: the audit script rejects it without a rating or review, by design.
+- **After every deploy** that adds or changes pages:
+  `python3 scripts/indexnow.py --since <date of the oldest unsent change>`
+  (nothing was sent between 29 September and this audit).
+
 ## TODOs
 
-- **Mac App Store badge artwork**: the app is live (listed as *DNIe - Firma y
-  autenticación*, `id6790735098`) and every download button in the five index
-  pages links to
-  `https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12`
-  (the `/en/` page adds `l=en-GB` so the listing renders in English). The
+- **Mac App Store badge artwork**: the app is live (listed as *DNIe: lector y
+  firma digital*, `id6790735098`) and every download button links to
+  `https://apps.apple.com/es/app/id6790735098` (the `/en/` pages add
+  `?l=en-GB`, the Catalan ones `?l=ca`). The
   buttons use the site's own type-based styling, not Apple's badge artwork —
   swap in the official badge if/when it is worth hosting locally (the CSP
   forbids remote images).
