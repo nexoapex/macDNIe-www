@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Glossari del DNIe i la signatura electrònica al Mac</title>
+  <title>Glossari del DNI electrònic: NFC, CAN, PIN, PAdES, PKCS#11</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Què són PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD i AutoFirma. Glossari clar dels termes del DNIe i la signatura electrònica a macOS.">
+  <meta name="description" content="Què volen dir CAN, NFC, PIN, PAD, PAdES, CAdES, XAdES, PKCS#11, OCSP, CCID o AutoFirma. Glossari clar del DNI electrònic i la signatura electrònica.">
   <link rel="canonical" href="https://macdnie.com/ca/glossari.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-glossary.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/ca/glossari.html">
   <meta property="og:site_name" content="DNIe per a Mac">
-  <meta property="og:title" content="Glossari del DNIe i la signatura electrònica">
-  <meta property="og:description" content="PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD, seu electrònica, AutoFirma i més — explicat clar.">
+  <meta property="og:title" content="Glossari del DNI electrònic (DNIe) i la signatura electrònica">
+  <meta property="og:description" content="NFC, CAN, PIN, PAdES, CAdES, XAdES, PKCS#11, OCSP, PAD, seu electrònica, AutoFirma i més, explicat clar.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/ca/glossari.html#webpage",
       "url": "https://macdnie.com/ca/glossari.html",
-      "name": "Glossari del DNIe i la signatura electrònica",
+      "name": "Glossari del DNI electrònic (DNIe) i la signatura electrònica",
       "inLanguage": "ca",
       "isPartOf": {
         "@id": "https://macdnie.com/ca/#website"
@@ -118,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Definicions clares dels termes tècnics del DNIe i la signatura electrònica: formats de signatura, estàndards de targeta i conceptes de l'Administració espanyola.",
+      "description": "Definicions clares dels termes tècnics del DNI electrònic (DNIe) i la signatura electrònica: NFC i CAN, formats de signatura, estàndards de targeta i conceptes de l'Administració espanyola.",
       "about": [
         {
           "@type": "Thing",
@@ -152,7 +152,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -167,6 +167,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guies",
+          "item": "https://macdnie.com/ca/guies.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Glossari",
           "item": "https://macdnie.com/ca/glossari.html"
         }
@@ -175,7 +181,7 @@
     {
       "@type": "DefinedTermSet",
       "@id": "https://macdnie.com/ca/glossari.html#glossary",
-      "name": "Glossari del DNIe i la signatura electrònica",
+      "name": "Glossari del DNI electrònic (DNIe) i la signatura electrònica",
       "inLanguage": "ca",
       "hasDefinedTerm": [
         {
@@ -195,6 +201,18 @@
           "@id": "https://macdnie.com/ca/glossari.html#pin-puk",
           "name": "PIN i PUK",
           "description": "El PIN és el codi que desbloqueja el xip del DNIe per utilitzar-lo. A diferència d'una targeta SIM, el DNIe no té PUK: si el PIN es bloqueja després de 3 intents fallits, només es restableix en persona en un PAD."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#nfc",
+          "name": "NFC",
+          "description": "Near Field Communication. Comunicació sense fil de molt curt abast. Els DNIe 3.0 i 4.0 porten, a més del xip de contacte, una interfície sense contacte que un mòbil amb NFC llegeix quan s'hi acosta la targeta; els anteriors no en tenen. Un Mac no té cap lector NFC que puguin fer servir les aplicacions."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/ca/glossari.html#can",
+          "name": "CAN",
+          "description": "Card Access Number, número d'accés a la targeta. Són les 6 xifres impreses a l'anvers del DNI 3.0 i del 4.0. Les apps el demanen per obrir la comunicació amb el xip per NFC. No és el PIN: va a la vista a la targeta i no serveix per signar ni per identificar-te."
         },
         {
           "@type": "DefinedTerm",
@@ -351,11 +369,11 @@
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Referència</p>
+    <p class="eyebrow"><a href="guies.html">Guies</a> · Vocabulari</p>
     <h1>Termes per entendre el DNIe i la signatura electrònica</h1>
-    <p class="updated">Actualitzat: <time datetime="2026-11-19">19 de novembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Actualitzat: <time datetime="2026-11-20">20 de novembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">Els termes tècnics que apareixen en llegir, identificar-te o signar amb el DNIe, explicats en una frase cadascun: formats de signatura, estàndards de targeta intel·ligent i conceptes propis de l'Administració espanyola.</p>
+    <p class="lead">Els termes tècnics que apareixen en llegir, identificar-te o signar amb el DNI electrònic (DNIe), al Mac o al mòbil, explicats en una frase cadascun: formats de signatura, estàndards de targeta intel·ligent i conceptes propis de l'Administració espanyola.</p>
 
     <nav class="toc toc-terms" aria-label="Termes">
       <p class="toc-h">Termes</p>
@@ -363,6 +381,8 @@
         <li><a href="#dnie">DNIe</a></li>
         <li><a href="#certificado">Certificat digital</a></li>
         <li><a href="#pin-puk">PIN i PUK</a></li>
+        <li><a href="#nfc">NFC</a></li>
+        <li><a href="#can">CAN</a></li>
         <li><a href="#pades">PAdES</a></li>
         <li><a href="#cades">CAdES</a></li>
         <li><a href="#xades">XAdES</a></li>
@@ -381,13 +401,19 @@
     </nav>
 
     <h2 id="dnie">DNIe</h2>
-    <p>Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. És una targeta amb un xip criptogràfic que conté la filiació del titular, la seva fotografia i certificats digitals.</p>
+    <p>Document Nacional d'Identitat electrònic, o DNI electrònic, expedit per la Dirección General de la Policía. És una targeta amb un xip criptogràfic que conté la filiació del titular, la seva fotografia i certificats digitals.</p>
 
     <h2 id="certificado">Certificat digital</h2>
     <p>Fitxer criptogràfic, emès per una autoritat de certificació, que vincula una clau pública a una identitat. El DNIe inclou un certificat d'autenticació i un altre de signatura; tots dos caduquen cada dos anys, abans que la targeta física. Vegeu <a href="pin-bloquejat.html">què fer si han caducat</a>.</p>
 
     <h2 id="pin-puk">PIN i PUK</h2>
-    <p>El PIN és el codi que desbloqueja el xip del DNIe per llegir-lo, identificar-te o signar-hi. A diferència d'una targeta SIM, <strong>el DNIe no té PUK</strong>: si el PIN es bloqueja després de 3 intents fallits, l'única manera de fixar-ne un de nou és en persona, en un PAD. Guia completa: <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>.</p>
+    <p>El PIN és el codi que desbloqueja el xip del DNIe per llegir-lo, identificar-te o signar-hi. A diferència d'una targeta SIM, <strong>el DNIe no té PUK</strong>: si el PIN es bloqueja després de 3 intents fallits, l'única manera de fixar-ne un de nou és en persona, en un PAD. Guia completa: <a href="pin-bloquejat.html">com canviar el PIN del DNI electrònic</a> o desbloquejar-lo.</p>
+
+    <h2 id="nfc">NFC</h2>
+    <p><em>Near Field Communication.</em> Comunicació sense fil de molt curt abast. Els DNIe 3.0 i 4.0 porten, a més del xip de contacte, una interfície sense contacte que un mòbil amb NFC llegeix quan s'hi acosta la targeta; els anteriors no en tenen. Un Mac no té cap lector NFC que puguin fer servir les aplicacions, de manera que a l'ordinador cal un lector de contacte. Més: <a href="app-dnie-mobil.html#leer-nfc">com llegir el DNIe per NFC</a> i <a href="dnie-nfc-no-funciona.html">què fer si el mòbil no el llegeix</a>.</p>
+
+    <h2 id="can">CAN</h2>
+    <p><em>Card Access Number</em>, número d'accés a la targeta. Són les 6 xifres impreses a l'anvers del DNI 3.0 i del 4.0. Les apps el demanen per obrir la comunicació amb el xip per NFC. No és el PIN: va a la vista a la targeta i no serveix per signar ni per identificar-te. Guia: <a href="can-dnie.html">el número CAN del DNI, on és i per a què serveix</a>.</p>
 
     <h2 id="pades">PAdES</h2>
     <p><em>PDF Advanced Electronic Signatures.</em> Estàndard europeu (ETSI EN 319 142) per signar electrònicament fitxers PDF conservant-ne el format original. Com fer-ho: <a href="signar-pdf-dnie-mac.html">signar un PDF amb el DNIe en un Mac</a>.</p>

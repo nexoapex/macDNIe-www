@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe in Safari, Chrome and Edge on a Mac: how to use it</title>
+  <title>Spanish DNIe in Safari and Chrome on a Mac: how to use it</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
   <meta name="description" content="Safari, Chrome and Edge can't see the Spanish DNIe on a Mac by themselves. Why, how to make the certificate appear, and what to do if a portal rejects it.">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/dnie-safari-chrome-mac.html">
   <meta property="og:site_name" content="DNIe for Mac">
-  <meta property="og:title" content="The DNIe in Safari, Chrome and Edge on a Mac">
+  <meta property="og:title" content="The Spanish DNIe in Safari, Chrome and Edge on a Mac">
   <meta property="og:description" content="macOS has no built-in support for the DNIe, and the official module is for Firefox. What it takes for the certificate to appear in Safari, Chrome and Edge.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/en/dnie-safari-chrome-mac.html#webpage",
       "url": "https://macdnie.com/en/dnie-safari-chrome-mac.html",
-      "name": "DNIe in Safari, Chrome and Edge on a Mac: how to use it",
+      "name": "Spanish DNIe in Safari and Chrome on a Mac: how to use it",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://macdnie.com/en/#website"
@@ -244,7 +244,7 @@
         }
       ],
       "datePublished": "2026-09-29",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -266,7 +266,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "The DNIe in Safari, Chrome and Edge on a Mac",
+          "name": "Guides",
+          "item": "https://macdnie.com/en/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Spanish DNIe in Safari, Chrome and Edge on a Mac",
           "item": "https://macdnie.com/en/dnie-safari-chrome-mac.html"
         }
       ]
@@ -438,11 +444,11 @@
   </header>
 
   <main id="content" class="wrap prose">
-    <p class="eyebrow">Help</p>
-    <h1>The DNIe in Safari, Chrome and Edge on a Mac</h1>
-    <p class="updated">Guide updated: <time datetime="2026-11-19">19 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guides.html">Guides</a> · Logging in to e-offices (sedes electrónicas)</p>
+    <h1>The Spanish DNIe in Safari, Chrome and Edge on a Mac</h1>
+    <p class="updated">Guide updated: <time datetime="2026-11-20">20 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">Yes, the DNIe (Spain's electronic national ID card) works in Safari, Chrome and Edge on a Mac, but not on its own: those browsers take certificates from the macOS keychain, and the DNIe only gets there if an app publishes it, such as DNIe for Mac with DNIe Pro. The official, free route is Firefox with the PKCS#11 module.</p>
+    <p class="lead">Yes, the Spanish DNIe (the electronic national ID card) works in Safari, Chrome and Edge on a Mac, but not on its own: those browsers take certificates from the macOS keychain, and the DNIe only gets there if an app publishes it, such as DNIe for Mac with DNIe Pro. The official, free route is Firefox with the PKCS#11 module.</p>
 
     <nav class="toc" aria-label="In this guide">
       <p class="toc-h">In this guide</p>
@@ -528,7 +534,7 @@
     <h2 id="autofirma">When the portal asks for AutoFirma</h2>
     <p>Signing in and signing a submission are two different things. To sign in, the browser only needs to see your certificate, but to sign, many portals call AutoFirma, which doesn't use the certificate DNIe Pro publishes into the keychain. According to its <a href="https://firmaelectronica.gob.es/content/dam/firmaelectronica/ciudadanos/descargas/pdf/AF-manual-instalacion-usuarios-ES%20v1-9.pdf" rel="noopener">installation manual</a>, it reads the DNIe with JMulticard, its Java driver, which is enabled by default.</p>
     <p>DNIe for Mac and AutoFirma can both be installed on the same Mac, but those submissions still need AutoFirma. Its usual failures, such as <a href="autofirma-mac.html#saf19">"No se han encontrado certificados válidos en el almacén"</a> (no valid certificates were found in the store), are covered in <a href="autofirma-mac.html">AutoFirma on Mac</a>.</p>
-    <p>The portal talks to AutoFirma over a WebSocket connection to 127.0.0.1, which is your own Mac, and since <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome 147</a> (7 April 2026) and <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge 147</a> (9 April 2026) that connection needs your permission. If you ignore or deny the prompt, the portal can't communicate with AutoFirma. How to recognize it and what to do: <a href="autofirma-mac.html#problemas">AutoFirma isn't working on your Mac</a>.</p>
+    <p>The portal talks to AutoFirma over a WebSocket connection to 127.0.0.1, which is your own Mac, and since <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome 147</a> (7 April 2026) and <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge 147</a> (9 April 2026) that connection needs your permission. If you ignore or deny the prompt, the portal can't communicate with AutoFirma and shows an error such as <a href="autofirma-mac.html#no-contacta">"<span lang="es">No se ha podido conectar con AutoFirma</span>"</a> (it could not connect to AutoFirma). How to recognize it and what to do: <a href="autofirma-mac.html#problemas">AutoFirma isn't working on your Mac</a>.</p>
     <p>To sign your own documents you need neither a browser nor AutoFirma: <a href="sign-pdf-dnie-mac.html">signing a PDF with the DNIe</a> is free with DNIe for Mac. You can see <a href="./#how-it-works">how the app works</a> or <a href="./#download">download DNIe for Mac</a>.</p>
 
     <aside class="guide-cta" aria-label="DNIe for Mac">

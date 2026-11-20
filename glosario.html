@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Glosario del DNIe y la firma electrónica — DNIe para Mac</title>
+  <title>Glosario del DNI electrónico: NFC, CAN, PIN, PAdES, PKCS#11</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Qué son PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD y AutoFirma. Glosario claro de los términos del DNIe y la firma electrónica en macOS.">
+  <meta name="description" content="Qué significan CAN, NFC, PIN, PAD, PAdES, CAdES, XAdES, PKCS#11, OCSP, CCID o AutoFirma. Glosario claro del DNI electrónico y la firma electrónica.">
   <link rel="canonical" href="https://macdnie.com/glosario.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-glossary.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/glosario.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="Glosario del DNIe y la firma electrónica">
-  <meta property="og:description" content="PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD, sede electrónica, AutoFirma y más — explicado claro.">
+  <meta property="og:title" content="Glosario del DNI electrónico (DNIe) y la firma electrónica">
+  <meta property="og:description" content="NFC, CAN, PIN, PAdES, CAdES, XAdES, PKCS#11, OCSP, PAD, sede electrónica, AutoFirma y más, explicado claro.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/glosario.html#webpage",
       "url": "https://macdnie.com/glosario.html",
-      "name": "Glosario del DNIe y la firma electrónica",
+      "name": "Glosario del DNI electrónico (DNIe) y la firma electrónica",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://macdnie.com/#website"
@@ -118,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Definiciones claras de los términos técnicos del DNIe y la firma electrónica: formatos de firma, estándares de tarjeta y conceptos de la Administración española.",
+      "description": "Definiciones claras de los términos técnicos del DNI electrónico (DNIe) y la firma electrónica: NFC y CAN, formatos de firma, estándares de tarjeta y conceptos de la Administración española.",
       "about": [
         {
           "@type": "Thing",
@@ -152,7 +152,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -167,6 +167,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guías",
+          "item": "https://macdnie.com/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Glosario",
           "item": "https://macdnie.com/glosario.html"
         }
@@ -175,7 +181,7 @@
     {
       "@type": "DefinedTermSet",
       "@id": "https://macdnie.com/glosario.html#glossary",
-      "name": "Glosario del DNIe y la firma electrónica",
+      "name": "Glosario del DNI electrónico (DNIe) y la firma electrónica",
       "inLanguage": "es",
       "hasDefinedTerm": [
         {
@@ -195,6 +201,18 @@
           "@id": "https://macdnie.com/glosario.html#pin-puk",
           "name": "PIN y PUK",
           "description": "El PIN es el código que desbloquea el chip del DNIe para usarlo. A diferencia de una tarjeta SIM, el DNIe no tiene PUK: si el PIN se bloquea tras 3 intentos fallidos, solo se restablece en persona en un PAD."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#nfc",
+          "name": "NFC",
+          "description": "Near Field Communication. Comunicación inalámbrica de muy corto alcance. Los DNIe 3.0 y 4.0 llevan, además del chip de contacto, una interfaz sin contacto que un móvil con NFC lee al acercar la tarjeta; los anteriores no la tienen. Un Mac no tiene un lector NFC que puedan usar las aplicaciones."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/glosario.html#can",
+          "name": "CAN",
+          "description": "Card Access Number, número de acceso a la tarjeta. Son las 6 cifras impresas en el anverso del DNI 3.0 y del 4.0. Las apps lo piden para abrir la comunicación con el chip por NFC. No es el PIN: va a la vista en la tarjeta y no sirve para firmar ni para identificarte."
         },
         {
           "@type": "DefinedTerm",
@@ -351,11 +369,11 @@
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Referencia</p>
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Vocabulario</p>
     <h1>Términos para entender el DNIe y la firma electrónica</h1>
-    <p class="updated">Actualizado: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Actualizado: <time datetime="2026-11-20">20 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">Los términos técnicos que aparecen al leer, identificarte o firmar con el DNIe, explicados en una frase cada uno: formatos de firma, estándares de tarjeta inteligente y conceptos propios de la Administración española.</p>
+    <p class="lead">Los términos técnicos que aparecen al leer, identificarte o firmar con el DNI electrónico (DNIe), en el Mac o en el móvil, explicados en una frase cada uno: formatos de firma, estándares de tarjeta inteligente y conceptos propios de la Administración española.</p>
 
     <nav class="toc toc-terms" aria-label="Términos">
       <p class="toc-h">Términos</p>
@@ -363,6 +381,8 @@
         <li><a href="#dnie">DNIe</a></li>
         <li><a href="#certificado">Certificado digital</a></li>
         <li><a href="#pin-puk">PIN y PUK</a></li>
+        <li><a href="#nfc">NFC</a></li>
+        <li><a href="#can">CAN</a></li>
         <li><a href="#pades">PAdES</a></li>
         <li><a href="#cades">CAdES</a></li>
         <li><a href="#xades">XAdES</a></li>
@@ -381,13 +401,19 @@
     </nav>
 
     <h2 id="dnie">DNIe</h2>
-    <p>Documento Nacional de Identidad electrónico, expedido por la Dirección General de la Policía. Es una tarjeta con un chip criptográfico que contiene la filiación del titular, su fotografía y certificados digitales.</p>
+    <p>Documento Nacional de Identidad electrónico, o DNI electrónico, expedido por la Dirección General de la Policía. Es una tarjeta con un chip criptográfico que contiene la filiación del titular, su fotografía y certificados digitales.</p>
 
     <h2 id="certificado">Certificado digital</h2>
     <p>Fichero criptográfico, emitido por una autoridad de certificación, que vincula una clave pública a una identidad. El DNIe incluye un certificado de autenticación y otro de firma; ambos caducan cada dos años, antes que la tarjeta física. Ver <a href="pin-bloqueado.html">qué hacer si han caducado</a>.</p>
 
     <h2 id="pin-puk">PIN y PUK</h2>
-    <p>El PIN es el código que desbloquea el chip del DNIe para leerlo, identificarte o firmar con él. A diferencia de una tarjeta SIM, <strong>el DNIe no tiene PUK</strong>: si el PIN se bloquea tras 3 intentos fallidos, la única forma de fijar uno nuevo es en persona, en un PAD. Guía completa: <a href="pin-bloqueado.html">PIN bloqueado o caducado</a>.</p>
+    <p>El PIN es el código que desbloquea el chip del DNIe para leerlo, identificarte o firmar con él. A diferencia de una tarjeta SIM, <strong>el DNIe no tiene PUK</strong>: si el PIN se bloquea tras 3 intentos fallidos, la única forma de fijar uno nuevo es en persona, en un PAD. Guía completa: <a href="pin-bloqueado.html">cómo cambiar el PIN del DNI electrónico</a> o desbloquearlo.</p>
+
+    <h2 id="nfc">NFC</h2>
+    <p><em>Near Field Communication.</em> Comunicación inalámbrica de muy corto alcance. Los DNIe 3.0 y 4.0 llevan, además del chip de contacto, una interfaz sin contacto que un móvil con NFC lee al acercar la tarjeta; los anteriores no la tienen. Un Mac no tiene un lector NFC que puedan usar las aplicaciones, así que en el ordenador hace falta un lector de contacto. Más: <a href="app-dnie-movil.html#leer-nfc">cómo leer el DNIe por NFC</a> y <a href="dnie-nfc-no-funciona.html">qué hacer si el móvil no lo lee</a>.</p>
+
+    <h2 id="can">CAN</h2>
+    <p><em>Card Access Number</em>, número de acceso a la tarjeta. Son las 6 cifras impresas en el anverso del DNI 3.0 y del 4.0. Las apps lo piden para abrir la comunicación con el chip por NFC. No es el PIN: va a la vista en la tarjeta y no sirve para firmar ni para identificarte. Guía: <a href="can-dnie.html">el número CAN del DNI, dónde está y para qué sirve</a>.</p>
 
     <h2 id="pades">PAdES</h2>
     <p><em>PDF Advanced Electronic Signatures.</em> Estándar europeo (ETSI EN 319 142) para firmar electrónicamente archivos PDF conservando su formato original. Cómo hacerlo: <a href="firmar-pdf-dnie-mac.html">firmar un PDF con el DNIe en un Mac</a>.</p>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe en Firefox en un Mac: el módulo PKCS#11</title>
+  <title>DNI electrónico en Firefox en Mac: el módulo PKCS#11</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
   <meta name="description" content="«No es posible añadir el módulo»: por qué falla el DNIe en Firefox en macOS, qué módulo PKCS#11 instalar según tu procesador y cómo cargarlo bien.">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/dnie-firefox-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="El DNIe en Firefox en un Mac, sin el error del módulo">
+  <meta property="og:title" content="El DNI electrónico en Firefox en un Mac, sin el error del módulo">
   <meta property="og:description" content="Firefox no lee el DNIe por su cuenta: necesita un módulo PKCS#11. Cuál instalar, dónde queda y por qué sale «No es posible añadir el módulo».">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/dnie-firefox-mac.html#webpage",
       "url": "https://macdnie.com/dnie-firefox-mac.html",
-      "name": "DNIe en Firefox en un Mac: el módulo PKCS#11",
+      "name": "DNI electrónico en Firefox en Mac: el módulo PKCS#11",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://macdnie.com/#website"
@@ -177,7 +177,7 @@
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -199,7 +199,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "DNIe en Firefox en un Mac",
+          "name": "Guías",
+          "item": "https://macdnie.com/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "DNI electrónico en Firefox en un Mac",
           "item": "https://macdnie.com/dnie-firefox-mac.html"
         }
       ]
@@ -386,11 +392,11 @@
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Ayuda</p>
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Identificarte en las sedes electrónicas</p>
     <h1>Configurar el módulo PKCS#11 del DNIe en Firefox</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-20">20 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">Si Firefox se comporta como si tu DNIe no existiera, no está roto nada: Firefox tiene su propio almacén de certificados y, para leer la tarjeta por su cuenta, necesita un módulo PKCS#11. Esta guía explica cuál, dónde está y por qué aparece el error «No es posible añadir el módulo».</p>
+    <p class="lead">Si Firefox se comporta como si tu DNI electrónico (DNIe) no existiera, no está roto nada: Firefox tiene su propio almacén de certificados y, para leer la tarjeta por su cuenta, necesita un módulo PKCS#11. Esta guía explica cuál, dónde está y por qué aparece el error «No es posible añadir el módulo».</p>
 
     <nav class="toc" aria-label="En esta guía">
       <p class="toc-h">En esta guía</p>

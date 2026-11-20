@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sign a PDF with the DNIe on a Mac, free and without Adobe</title>
+  <title>Sign a PDF with the Spanish DNIe on a Mac, free, no Adobe</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Preview's signature is not an electronic signature. How to really sign a PDF with the Spanish DNIe on macOS, in PAdES with a timestamp, and how to verify it.">
+  <meta name="description" content="Preview's signature is not an electronic signature. How to sign a PDF with the Spanish DNIe or a digital certificate on a Mac, in PAdES, and how to verify it.">
   <link rel="canonical" href="https://macdnie.com/en/sign-pdf-dnie-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/sign-pdf-dnie-mac.html">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/sign-pdf-dnie-mac.html">
   <meta property="og:site_name" content="DNIe for Mac">
-  <meta property="og:title" content="How to sign a PDF with the DNIe on a Mac">
+  <meta property="og:title" content="How to sign a PDF with the Spanish DNIe on a Mac">
   <meta property="og:description" content="Preview draws; the DNIe signs. The three real ways to sign a PDF with the Spanish electronic ID on macOS, step by step, and how to verify the result.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/en/sign-pdf-dnie-mac.html#webpage",
       "url": "https://macdnie.com/en/sign-pdf-dnie-mac.html",
-      "name": "Sign a PDF with the DNIe on a Mac, free and without Adobe",
+      "name": "Sign a PDF with the Spanish DNIe on a Mac, free, no Adobe",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://macdnie.com/en/#website"
@@ -177,7 +177,7 @@
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -199,7 +199,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Sign a PDF with the DNIe on a Mac",
+          "name": "Guides",
+          "item": "https://macdnie.com/en/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sign a PDF with the Spanish DNIe on a Mac",
           "item": "https://macdnie.com/en/sign-pdf-dnie-mac.html"
         }
       ]
@@ -207,7 +213,7 @@
     {
       "@type": "HowTo",
       "@id": "https://macdnie.com/en/sign-pdf-dnie-mac.html#howto",
-      "name": "Signing a PDF with the DNIe on a Mac using DNIe for Mac",
+      "name": "Signing a PDF with the Spanish DNIe on a Mac using DNIe for Mac",
       "inLanguage": "en",
       "description": "Signing a PDF with the DNIe's signing certificate on macOS, in PAdES format and with a timestamp.",
       "totalTime": "PT3M",
@@ -221,26 +227,26 @@
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Open the app and drag in the PDF",
-          "text": "Open the app and drag in the PDF you want to sign."
+          "name": "Open the app and choose \"Firmar un documento\" (Sign a document)",
+          "text": "Open the app and, under \"¿Qué quieres hacer?\" (What do you want to do?), click \"Firmar un documento\" (Sign a document); or drag the PDF onto the window."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Choose the signature format",
-          "text": "Choose PAdES if you want the file to remain a PDF anyone can open, and decide whether the signature is visible in the document or only embedded."
+          "name": "Review the signing options",
+          "text": "There is no format to choose: a PDF is always signed in PAdES and stays a PDF anyone can open. In the \"Firmar documento\" (Sign document) sheet, two checkboxes decide whether you want \"Firma visible en el PDF\" (Visible signature on the PDF), on the first page, the last page or every page, and \"Sello de tiempo (TSA)\" (Timestamp, TSA)."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Type the PIN",
-          "text": "Type the PIN when the app asks. The chip signs; the key never leaves the card."
+          "name": "Type the PIN and click \"Firmar\" (Sign)",
+          "text": "Type the DNIe PIN in that same sheet and click \"Firmar\" (Sign). The chip signs; the key never leaves the card."
         },
         {
           "@type": "HowToStep",
           "position": 5,
           "name": "Save the result and validate it",
-          "text": "Save the result. The app adds the RFC-3161 timestamp, and you can validate the file right there, locally."
+          "text": "Choose where to save the signed PDF. The app confirms \"Documento firmado\" (Document signed), with its format, and you can validate it right there, locally, with \"Comprobar una firma\" (Check a signature)."
         }
       ]
     },
@@ -360,9 +366,9 @@
   </header>
 
   <main id="content" class="wrap prose">
-    <p class="eyebrow">Help</p>
-    <h1>How to sign a PDF with the DNIe on a Mac</h1>
-    <p class="updated">Guide updated: <time datetime="2026-11-19">19 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guides.html">Guides</a> · Signing</p>
+    <h1>How to sign a PDF with the Spanish DNIe on a Mac</h1>
+    <p class="updated">Guide updated: <time datetime="2026-11-20">20 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">To sign a PDF with the Spanish DNIe on a Mac you need a USB contact card reader, your DNIe with valid certificates, and its PIN. Open the PDF in DNIe for Mac (free) or in AutoFirma, type the PIN and save the result: it is signed in PAdES format with your signing certificate. Preview's signature is only an image, not an electronic signature.</p>
     <p>Two completely different things get called "signing a PDF". One is <strong>drawing your mark</strong> on top of the document, which is what Preview does. The other is <strong>signing it electronically</strong> with your DNIe's certificate, which is what Spanish public bodies ask for. This guide explains the difference, and the three real ways to do the second one on a Mac. If what you have is an FNMT software certificate installed in the keychain, use AutoFirma: DNIe for Mac signs only with the DNIe.</p>
@@ -385,11 +391,12 @@
 
     <h2 id="choose-certificate">How to sign a PDF document electronically on a Mac</h2>
     <ul>
-      <li><strong>FNMT software certificate (.p12/.pfx):</strong> <a href="digital-certificate-mac.html#instalar">import it into the keychain</a>, open <a href="autofirma-mac.html#install">AutoFirma</a>, select the PDF and choose your certificate when signing. DNIe for Mac does not use software certificates.</li>
+      <li><strong>FNMT software certificate (.p12/.pfx):</strong> <a href="digital-certificate-mac.html#instalar">import it into the keychain</a> (<a href="export-digital-certificate-mac.html">if it is on another Mac, export it to a .p12 file first</a>), open <a href="autofirma-mac.html#install">AutoFirma</a>, select the PDF and choose your certificate when signing. DNIe for Mac does not use software certificates.</li>
       <li><strong>Certificate on your DNIe card:</strong> you need a card reader and PIN. Follow the DNIe for Mac steps below, or use AutoFirma when a government website invokes it.</li>
       <li><strong>Only a visible handwritten mark:</strong> Preview can place an image on the PDF. If the recipient requires a digital signature backed by a certificate, use one of the routes above.</li>
+      <li><strong>No card reader, with your phone:</strong> DNIe 3.0 and 4.0 cards can be read over NFC. That is what DNIe NFC, our app for iPhone and Android, will do; it has not been released yet: <a href="dnie-nfc-phone-app.html#firmar">signing a PDF with the DNIe from your phone</a>. The process, step by step, is in <a href="sign-pdf-dnie-phone.html">how to sign a PDF with the Spanish DNIe on your phone</a>.</li>
     </ul>
-    <p>For a signed PDF that can be checked with a certificate, choose <a href="dnie-glossary.html#pades">PAdES</a> when the app offers a format choice. Then <a href="#validate">validate the result</a>; a visible mark alone does not prove the signature is valid.</p>
+    <p>For a signed PDF that can be checked with a certificate, use the <a href="dnie-glossary.html#pades">PAdES</a> format: AutoFirma lets you choose it, and DNIe for Mac applies it by itself to any PDF. Then <a href="#validate">validate the result</a>; a visible mark alone does not prove the signature is valid.</p>
 
     <aside class="guide-cta" aria-label="DNIe for Mac">
       <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
@@ -424,11 +431,12 @@
     <p>Before you start you need the DNIe and its PIN, a USB contact reader and the app installed. If you are starting from scratch, see <a href="install-dnie-mac.html">how to install the DNIe on a Mac</a> first.</p>
     <ol>
       <li>Connect the USB contact reader and insert the DNIe chip-side up. macOS recognizes any <strong>CCID</strong> reader with nothing to install; if you are unsure about yours, see the <a href="dnie-card-reader-mac.html">card reader guide</a>.</li>
-      <li>Open the app and drag in the PDF you want to sign.</li>
-      <li>Choose <strong>PAdES</strong> if you want the file to remain a PDF anyone can open, and decide whether the signature is visible in the document or only embedded.</li>
-      <li>Type the PIN when the app asks. The chip signs; the key never leaves the card.</li>
-      <li>Save the result. The app adds the RFC-3161 timestamp, and you can validate the file right there, locally.</li>
+      <li>Open the app and, under "<span lang="es">¿Qué quieres hacer?</span>" (What do you want to do?), click <strong>"<span lang="es">Firmar un documento</span>"</strong> (Sign a document); or drag the PDF onto the window.</li>
+      <li>There is no format to choose: a PDF is always signed in <strong>PAdES</strong> and stays a PDF anyone can open. In the "<span lang="es">Firmar documento</span>" (Sign document) sheet, two checkboxes decide whether you want "<span lang="es">Firma visible en el PDF</span>" (Visible signature on the PDF), on the first page, the last page or every page, and "<span lang="es">Sello de tiempo (TSA)</span>" (Timestamp, TSA).</li>
+      <li>Type the DNIe PIN in that same sheet and click "<span lang="es">Firmar</span>" (Sign). The chip signs; the key never leaves the card.</li>
+      <li>Choose where to save the signed PDF. The app confirms "<span lang="es">Documento firmado</span>" (Document signed), with its format, and you can validate it right there, locally, with "<span lang="es">Comprobar una firma</span>" (Check a signature).</li>
     </ol>
+    <p>If the file is not a PDF, the app says so in that same sheet and saves the signature in a separate file, in CAdES or XAdES.</p>
     <p>Signing and validating are <strong>free and never expire</strong> in DNIe for Mac — there is no trial period counting down on them. See <a href="./#how-it-works">how it works</a> or <a href="./#download">get it on your Mac</a>.</p>
 
     <h2 id="con-autofirma">With AutoFirma</h2>

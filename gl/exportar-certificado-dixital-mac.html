@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Exportar certificado dixital en Mac: copia .p12</title>
+  <title>Exportar o certificado dixital en Mac a .p12 (e ao iPhone)</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Aprende a exportar o certificado dixital FNMT desde Acceso a Chaveiros no Mac, protexer a copia .p12 e entender por que pode faltar a opción de exportar.">
+  <meta name="description" content="Exporta o teu certificado dixital FNMT desde Acceso a Chaveiros ou Firefox en Mac a un .p12 con clave privada, e que facer se «Exportar ítems» sae desactivado.">
   <link rel="canonical" href="https://macdnie.com/gl/exportar-certificado-dixital-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/exportar-certificado-digital-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/export-digital-certificate-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/gl/exportar-certificado-dixital-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="Exportar certificado dixital en Mac: copia .p12">
-  <meta property="og:description" content="Aprende a exportar o certificado dixital FNMT desde Acceso a Chaveiros no Mac, protexer a copia .p12 e entender por que pode faltar a opción de exportar.">
+  <meta property="og:title" content="Exportar o certificado dixital en Mac a .p12 (e ao iPhone)">
+  <meta property="og:description" content="Exporta o teu certificado dixital FNMT desde Acceso a Chaveiros ou Firefox en Mac a un .p12 con clave privada, e que facer se «Exportar ítems» sae desactivado.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/gl/exportar-certificado-dixital-mac.html#webpage",
       "url": "https://macdnie.com/gl/exportar-certificado-dixital-mac.html",
-      "name": "Exportar certificado dixital en Mac: copia .p12",
+      "name": "Exportar o certificado dixital en Mac a .p12 (e ao iPhone)",
       "inLanguage": "gl",
       "isPartOf": {
         "@id": "https://macdnie.com/gl/#website"
@@ -114,9 +114,11 @@
         "@id": "https://macdnie.com/#org"
       },
       "author": {
-        "@id": "https://macdnie.com/#org"
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
       },
-      "description": "Aprende a exportar o certificado dixital FNMT desde Acceso a Chaveiros no Mac, protexer a copia .p12 e entender por que pode faltar a opción de exportar.",
+      "description": "Exporta o teu certificado dixital FNMT desde Acceso a Chaveiros ou Firefox en Mac a un .p12 con clave privada, e que facer se «Exportar ítems» sae desactivado.",
       "about": [
         {
           "@type": "Thing",
@@ -144,10 +146,18 @@
         {
           "@type": "WebPage",
           "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/deployment/depcdc9a6a3f/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/windows-importar-copia-certificado-google-chrome.html"
         }
       ],
       "datePublished": "2026-10-23",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -169,6 +179,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guías",
+          "item": "https://macdnie.com/gl/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Exportar certificado dixital",
           "item": "https://macdnie.com/gl/exportar-certificado-dixital-mac.html"
         }
@@ -243,9 +259,9 @@
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Axuda</p>
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Certificado dixital</p>
     <h1>Como exportar un certificado dixital desde un Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de novembro de 2026</time> · por <a href="quen-somos.html">nexoapex</a></p>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-20">20 de novembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Para exportar un certificado dixital da FNMT desde un Mac, abre Acceso a Chaveiros, selecciona a identidade en <strong>inicio de sesión → Os meus certificados</strong> e usa <strong>Ficheiro → Exportar ítems</strong>. Garda un ficheiro .p12 protexido con contrasinal. O certificado do DNIe é distinto: a súa clave privada permanece dentro da tarxeta e non se pode exportar.</p>
     <nav class="toc" aria-label="Nesta guía">
@@ -255,6 +271,7 @@
         <li><a href="#pasos">Exportar o certificado a .p12, paso a paso</a></li>
         <li><a href="#no-puedo">Se non aparece .p12 ou «Exportar ítems» está desactivado</a></li>
         <li><a href="#firefox">E se o certificado está en Firefox?</a></li>
+        <li><a href="#iphone-windows">Exportalo para o iPhone ou para Windows</a></li>
         <li><a href="#proteger">Protexe a copia e distingue o DNIe</a></li>
       </ol>
     </nav>
@@ -274,6 +291,14 @@
     <p>Asegúrate de seleccionar a identidade completa en <em>Os meus certificados</em>, non só o certificado público. Apple indica que «Exportar ítems» queda desactivado cando algún dos ítems seleccionados non se pode exportar. Se a clave privada non está dispoñible, cambiarlle o nome a un .cer por .p12 non a recupera. A Axencia Tributaria sinala que, se non podes exportar o certificado ou non funciona, terás que obter outro certificado.</p>
     <h2 id="firefox">E se o certificado está en Firefox?</h2>
     <p>Firefox pode gardar a identidade no seu propio almacén, separado de Acceso a Chaveiros. Revísao nos axustes de Firefox, no apartado de privacidade e seguridade, na lista dos teus certificados. Se só está alí, fai a copia desde Firefox; a <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html" rel="noopener">Axencia Tributaria explica esa ruta</a>. Para usar despois a copia en Safari ou Chrome, <a href="certificado-dixital-mac.html#instalar">impórtaa no chaveiro do Mac</a>.</p>
+    <h2 id="iphone-windows">Exportalo para o iPhone ou para Windows</h2>
+    <p>O ficheiro é o mesmo nos tres casos: un .p12 co teu certificado e a súa clave privada, protexido con contrasinal. O que cambia é como o levas ao outro equipo e onde o importas.</p>
+    <ul>
+      <li><strong>iPhone.</strong> Pásao por AirDrop ou coa app Ficheiros («Archivos», co iPhone en castelán), mellor que por correo. Segundo a <a href="https://support.apple.com/es-es/guide/deployment/depcdc9a6a3f/web" rel="noopener">documentación de Apple</a>, ao recibilo tócalo para ver o seu contido e volves tocar para engadilo ao dispositivo, que che pide o contrasinal da copia. DNIe NFC, a nosa app para iPhone e Android, aínda sen publicar, permitirá ademais <a href="app-dnie-mobil.html#sedes">importar ese .p12 para entrar nas sedes electrónicas</a>.</li>
+      <li><strong>Windows.</strong> Lévao nunha memoria USB e ábreo no PC: a Axencia Tributaria explica <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/windows-importar-copia-certificado-google-chrome.html" rel="noopener">como importar a copia en Windows</a>. Non hai que converter nada: .p12 e .pfx son dúas extensións do mesmo formato, PKCS #12.</li>
+      <li><strong>Outro Mac.</strong> <a href="certificado-dixital-mac.html#instalar">Impórtao en Acceso a Chaveiros</a> co contrasinal da copia.</li>
+    </ul>
+    <p>Cando remates, borra o ficheiro de Descargas, da memoria USB ou de onde quedase polo camiño.</p>
     <h2 id="proteger">Protexe a copia e distingue o DNIe</h2>
     <p>O ficheiro .p12 contén a identidade e a súa clave privada: quen teña o ficheiro e o contrasinal podería usalo. Gárdao nun lugar seguro, evita envialo por correo e bórrao de cartafoles compartidos cando remates. Esta exportación serve para certificados de software; o <a href="instalar-dnie-mac.html">DNIe físico</a> asina dentro do seu chip e non entrega a súa clave privada. Se o que queres é <a href="asinar-pdf-dnie-mac.html">asinar un PDF co DNIe</a>, usa a tarxeta e un lector.</p>
 

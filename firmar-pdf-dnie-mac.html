@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Firmar un PDF con el DNIe en un Mac, gratis y sin Adobe</title>
+  <title>Firmar un PDF con DNI electrónico en Mac, gratis y sin Adobe</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="La firma de Vista Previa no es una firma electrónica. Cómo firmar de verdad un PDF con el DNIe en macOS, en PAdES y con sello de tiempo, y cómo comprobarla.">
+  <meta name="description" content="La firma de Vista Previa no es una firma electrónica. Cómo firmar un PDF con el DNI electrónico o un certificado digital en Mac, en PAdES, y cómo validarlo.">
   <link rel="canonical" href="https://macdnie.com/firmar-pdf-dnie-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/sign-pdf-dnie-mac.html">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/firmar-pdf-dnie-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="Cómo firmar un PDF con el DNIe en un Mac">
+  <meta property="og:title" content="Cómo firmar un PDF con el DNI electrónico (DNIe) en un Mac">
   <meta property="og:description" content="Vista Previa dibuja; el DNIe firma. Las tres vías reales para firmar un PDF con el DNIe en macOS, paso a paso, y cómo verificar el resultado.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/firmar-pdf-dnie-mac.html#webpage",
       "url": "https://macdnie.com/firmar-pdf-dnie-mac.html",
-      "name": "Firmar un PDF con el DNIe en un Mac, gratis y sin Adobe",
+      "name": "Firmar un PDF con DNI electrónico en Mac, gratis y sin Adobe",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://macdnie.com/#website"
@@ -177,7 +177,7 @@
         }
       ],
       "datePublished": "2026-08-21",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -199,7 +199,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Firmar un PDF con el DNIe en un Mac",
+          "name": "Guías",
+          "item": "https://macdnie.com/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Firmar un PDF con el DNI electrónico en un Mac",
           "item": "https://macdnie.com/firmar-pdf-dnie-mac.html"
         }
       ]
@@ -207,7 +213,7 @@
     {
       "@type": "HowTo",
       "@id": "https://macdnie.com/firmar-pdf-dnie-mac.html#howto",
-      "name": "Firmar un PDF con el DNIe en un Mac usando DNIe para Mac",
+      "name": "Firmar un PDF con el DNI electrónico (DNIe) en un Mac usando DNIe para Mac",
       "inLanguage": "es",
       "description": "Firmar un PDF con el certificado de firma del DNIe en macOS, en formato PAdES y con sello de tiempo.",
       "totalTime": "PT3M",
@@ -221,26 +227,26 @@
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Abre la app y arrastra el PDF",
-          "text": "Abre la app y arrastra el PDF que quieres firmar."
+          "name": "Abre la app y elige «Firmar un documento»",
+          "text": "Abre la app y, en «¿Qué quieres hacer?», pulsa «Firmar un documento»; o arrastra el PDF a la ventana."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Elige el formato de firma",
-          "text": "Elige PAdES si quieres que el archivo siga siendo un PDF que cualquiera pueda abrir, y decide si la firma se ve en el documento o solo va incrustada."
+          "name": "Revisa las opciones de firma",
+          "text": "No hay que elegir formato: un PDF se firma siempre en PAdES y sigue siendo un PDF que cualquiera puede abrir. En la hoja «Firmar documento» decides con dos casillas si quieres «Firma visible en el PDF» (en la primera página, en la última o en todas) y «Sello de tiempo (TSA)»."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Introduce el PIN",
-          "text": "Introduce el PIN cuando la app lo pida. El chip firma; la clave nunca sale de la tarjeta."
+          "name": "Introduce el PIN y pulsa «Firmar»",
+          "text": "Escribe el PIN del DNIe en esa misma hoja y pulsa «Firmar». El chip firma; la clave nunca sale de la tarjeta."
         },
         {
           "@type": "HowToStep",
           "position": 5,
           "name": "Guarda el resultado y valídalo",
-          "text": "Guarda el resultado. La app le añade el sello de tiempo RFC-3161 y puedes validar el archivo ahí mismo, en local."
+          "text": "Elige dónde guardar el PDF firmado. La app confirma «Documento firmado», con su formato, y puedes validarlo ahí mismo, en local, con «Comprobar una firma»."
         }
       ]
     },
@@ -360,11 +366,11 @@
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Ayuda</p>
-    <h1>Cómo firmar un PDF con el DNIe en un Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Firmar</p>
+    <h1>Cómo firmar un PDF con el DNI electrónico (DNIe) en un Mac</h1>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-20">20 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">Para firmar un PDF con el DNIe en un Mac necesitas un lector USB de contacto, tu DNIe con los certificados vigentes y su PIN. Abre el PDF en DNIe para Mac (gratis) o en AutoFirma, escribe el PIN y guarda el resultado: queda firmado en formato PAdES con tu certificado de firma. La firma de Vista Previa es solo una imagen, no una firma electrónica.</p>
+    <p class="lead">Para firmar un PDF con el DNI electrónico (DNIe) en un Mac necesitas un lector USB de contacto, tu DNIe con los certificados vigentes y su PIN. Abre el PDF en DNIe para Mac (gratis) o en AutoFirma, escribe el PIN y guarda el resultado: queda firmado en formato PAdES con tu certificado de firma. La firma de Vista Previa es solo una imagen, no una firma electrónica.</p>
     <p>En español llamamos «firmar un PDF» a dos cosas que no se parecen en nada. Una es <strong>dibujar tu rúbrica</strong> encima del documento, que es lo que hace Vista Previa. La otra es <strong>firmarlo electrónicamente</strong> con el certificado de tu DNIe, que es lo que piden los organismos públicos. Esta guía explica la diferencia y las tres formas reales de hacer la segunda en un Mac. Si lo que tienes es un certificado de software de la FNMT instalado en el llavero, usa AutoFirma: DNIe para Mac firma solo con el DNIe.</p>
 
     <nav class="toc" aria-label="En esta guía">
@@ -385,11 +391,12 @@
 
     <h2 id="elegir-certificado">Firmar un PDF con certificado digital en Mac: elige tu caso</h2>
     <ul>
-      <li><strong>Certificado FNMT de software (.p12/.pfx):</strong> <a href="certificado-digital-mac.html#instalar">instálalo en el llavero</a>, abre <a href="autofirma-mac.html#instalar">AutoFirma</a>, selecciona el PDF y elige tu certificado al firmar. DNIe para Mac no utiliza certificados de software.</li>
+      <li><strong>Certificado FNMT de software (.p12/.pfx):</strong> <a href="certificado-digital-mac.html#instalar">instálalo en el llavero</a> (<a href="exportar-certificado-digital-mac.html">si lo tienes en otro Mac, expórtalo a .p12</a>), abre <a href="autofirma-mac.html#instalar">AutoFirma</a>, selecciona el PDF y elige tu certificado al firmar. DNIe para Mac no utiliza certificados de software.</li>
       <li><strong>Certificado del DNIe en la tarjeta:</strong> necesitas lector y PIN. Puedes seguir los pasos de DNIe para Mac de esta página o utilizar AutoFirma si una sede electrónica la invoca.</li>
       <li><strong>Solo una rúbrica visible:</strong> Vista Previa coloca una imagen en el PDF; si el destinatario exige una firma digital con certificado, usa una de las rutas anteriores.</li>
+      <li><strong>Sin lector de tarjetas, con el móvil:</strong> los DNIe 3.0 y 4.0 se leen por NFC. Es lo que hará DNIe NFC, nuestra app para iPhone y Android, que aún no está publicada: <a href="app-dnie-movil.html#firmar">firmar un PDF con el DNIe desde el móvil</a>. El proceso, paso a paso, en <a href="firmar-pdf-dnie-movil.html">cómo firmar un PDF con el DNI electrónico desde el móvil</a>.</li>
     </ul>
-    <p>Para conservar un PDF firmado con un certificado verificable, usa el formato <a href="glosario.html#pades">PAdES</a> cuando la aplicación te deje elegir. Después <a href="#validar">valida el resultado</a>; ver una rúbrica en la página no demuestra que la firma sea válida.</p>
+    <p>Para conservar un PDF firmado con un certificado verificable, usa el formato <a href="glosario.html#pades">PAdES</a>: AutoFirma te deja elegirlo y DNIe para Mac lo aplica por sí sola a cualquier PDF. Después <a href="#validar">valida el resultado</a>; ver una rúbrica en la página no demuestra que la firma sea válida.</p>
 
     <aside class="guide-cta" aria-label="DNIe para Mac">
       <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
@@ -424,11 +431,12 @@
     <p>Antes de empezar necesitas el DNIe y su PIN, un lector USB de contacto y la app instalada. Si partes de cero, mira primero <a href="instalar-dnie-mac.html">cómo instalar el DNIe en un Mac</a>.</p>
     <ol>
       <li>Conecta el lector USB de contacto e inserta el DNIe con el chip hacia arriba. macOS reconoce cualquier lector <strong>CCID</strong> sin instalar nada; si dudas del tuyo, mira la guía de <a href="lector-dnie-mac.html">lectores de DNIe</a>.</li>
-      <li>Abre la app y arrastra el PDF que quieres firmar.</li>
-      <li>Elige <strong>PAdES</strong> si quieres que el archivo siga siendo un PDF que cualquiera pueda abrir, y decide si la firma se ve en el documento o solo va incrustada.</li>
-      <li>Introduce el PIN cuando la app lo pida. El chip firma; la clave nunca sale de la tarjeta.</li>
-      <li>Guarda el resultado. La app le añade el sello de tiempo RFC-3161 y puedes validar el archivo ahí mismo, en local.</li>
+      <li>Abre la app y, en «¿Qué quieres hacer?», pulsa <strong>«Firmar un documento»</strong>; o arrastra el PDF a la ventana.</li>
+      <li>No hay que elegir formato: un PDF se firma siempre en <strong>PAdES</strong> y sigue siendo un PDF que cualquiera puede abrir. En la hoja «Firmar documento» decides con dos casillas si quieres «Firma visible en el PDF» (en la primera página, en la última o en todas) y «Sello de tiempo (TSA)».</li>
+      <li>Escribe el PIN del DNIe en esa misma hoja y pulsa «Firmar». El chip firma; la clave nunca sale de la tarjeta.</li>
+      <li>Elige dónde guardar el PDF firmado. La app confirma «Documento firmado», con su formato, y puedes validarlo ahí mismo, en local, con «Comprobar una firma».</li>
     </ol>
+    <p>Si el archivo no es un PDF, la app lo avisa en esa misma hoja y guarda la firma en un archivo aparte, en CAdES o XAdES.</p>
     <p>Firmar y validar son <strong>gratis y sin caducidad</strong> en DNIe para Mac: no hay periodo de prueba sobre esas funciones. Puedes ver <a href="./#como-funciona">cómo funciona</a> o <a href="./#descargar">llevártelo al Mac</a>.</p>
 
     <h2 id="con-autofirma">Con AutoFirma</h2>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AutoFirma en Mac: por qué falla y cómo encaja DNIe para Mac</title>
+  <title>AutoFirma en Mac: descargar, instalar y solucionar errores</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Por qué AutoFirma falla en macOS (Gatekeeper, lector, certificado, Java), cómo saber dónde está el problema y en qué se complementa con DNIe para Mac.">
+  <meta name="description" content="Descarga e instala AutoFirma en Mac (Intel y Apple Silicon) y arregla sus 12 fallos típicos: no abre, no conecta, SAF_19, no encuentra el certificado o el DNIe.">
   <link rel="canonical" href="https://macdnie.com/autofirma-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/autofirma-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/autofirma-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="AutoFirma en Mac: por qué falla y cómo encaja DNIe para Mac">
-  <meta property="og:description" content="Por qué AutoFirma falla en el Mac, cómo localizar el problema y en qué se complementa con DNIe para Mac.">
+  <meta property="og:title" content="AutoFirma en Mac: descargar, instalar y solucionar errores">
+  <meta property="og:description" content="Cómo descargar, instalar y actualizar AutoFirma en el Mac, por qué falla y cómo resolver cada error, uno por uno.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/autofirma-mac.html#webpage",
       "url": "https://macdnie.com/autofirma-mac.html",
-      "name": "AutoFirma en Mac: por qué falla y cómo encaja DNIe para Mac",
+      "name": "AutoFirma en Mac: descargar, instalar y solucionar errores",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://macdnie.com/#website"
@@ -118,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Por qué AutoFirma falla en macOS y cómo distinguir un problema de Gatekeeper, del lector de tarjetas, del certificado del DNIe o de Java. Incluye qué es AutoFirma, cuándo hace falta en un Mac y cómo DNIe para Mac la complementa.",
+      "description": "Cómo descargar, instalar y actualizar AutoFirma en un Mac, por qué falla en macOS y cómo distinguir un problema de Gatekeeper, del lector de tarjetas, del certificado del DNIe o de Java. Incluye qué significa «No se ha podido conectar con AutoFirma», cuándo hace falta AutoFirma en un Mac y cómo DNIe para Mac la complementa.",
       "about": [
         {
           "@type": "Thing",
@@ -226,10 +226,18 @@
         {
           "@type": "WebPage",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/updater/Updater.java"
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -251,6 +259,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guías",
+          "item": "https://macdnie.com/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "AutoFirma en Mac",
           "item": "https://macdnie.com/autofirma-mac.html"
         }
@@ -295,10 +309,10 @@
         },
         {
           "@type": "Question",
-          "name": "El navegador dice «No se pudo contactar con AutoFirma». ¿Qué significa?",
+          "name": "¿Qué significa «No se ha podido conectar con AutoFirma» o «No se pudo contactar con AutoFirma»?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La sede abre un enlace afirma://, AutoFirma arranca y levanta un servidor local, y el navegador se conecta a él por wss://127.0.0.1 usando un certificado SSL que el instalador genera en tu Mac. Si ese certificado no está en el llavero o no es de confianza, el navegador corta la conexión. Prueba primero Herramientas → Restaurar instalación dentro de AutoFirma; si no se completa, instala a mano AutoFirma_ROOT.cer y autofirma.cer desde ~/Library/Application Support/AutoFirma y márcalos como «Confiar siempre» en Acceso a Llaveros. No busques un puerto fijo como el 8080: AutoFirma usa puertos dinámicos. En Chrome y Edge, desde la versión 147, comprueba también que no has ignorado ni rechazado el aviso con el que el navegador pide permiso para conectarse a las aplicaciones de tu dispositivo o a tu red local."
+            "text": "Que la página de la sede ha lanzado AutoFirma pero no ha logrado hablar con ella; el texto cambia según la versión del script de AutoFirma que use cada sede. La sede abre un enlace afirma://, AutoFirma arranca y levanta un servidor local, y el navegador se conecta a él por wss://127.0.0.1 usando un certificado SSL que el instalador genera en tu Mac. Si ese certificado no está en el llavero o no es de confianza, el navegador corta la conexión. Prueba primero Herramientas → Restaurar instalación dentro de AutoFirma; si no se completa, instala a mano AutoFirma_ROOT.cer y autofirma.cer desde ~/Library/Application Support/AutoFirma y márcalos como «Confiar siempre» en Acceso a Llaveros. No busques un puerto fijo como el 8080: AutoFirma usa puertos dinámicos. En Chrome y Edge, desde la versión 147, comprueba también que no has ignorado ni rechazado el aviso con el que el navegador pide permiso para conectarse a las aplicaciones de tu dispositivo o a tu red local."
           }
         },
         {
@@ -460,13 +474,13 @@
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Ayuda</p>
-    <h1>Cómo resolver los fallos de AutoFirma en tu Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Cuando algo falla</p>
+    <h1>AutoFirma en Mac: instalarla y resolver sus fallos</h1>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-20">20 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">Si AutoFirma no funciona en tu Mac, el fallo está casi siempre en una de estas cinco capas: macOS no deja abrirla, el lector no se reconoce, AutoFirma no ve el certificado, el navegador no logra conectar con ella, o el certificado del DNIe ha caducado o el PIN está bloqueado. Esta guía explica cómo saber en cuál estás y cómo solucionarlo.</p>
 
-    <p>Cada capa tiene sus síntomas: Gatekeeper, Apple Silicon o una instalación mezclada si no arranca; «No se han encontrado certificados válidos en el almacén» si no ve el certificado; «No se pudo contactar con AutoFirma» o el error SAF_45 si falla la conexión con el navegador. Abajo, <a href="#problemas">cómo distinguir cada caso</a>.</p>
+    <p>Cada capa tiene sus síntomas: Gatekeeper, Apple Silicon o una instalación mezclada si no arranca; «No se han encontrado certificados válidos en el almacén» si no ve el certificado; «No se ha podido conectar con AutoFirma» (o «No se pudo contactar con AutoFirma») o el error SAF_45 si falla la conexión con el navegador. Abajo, <a href="#problemas">cómo distinguir cada caso</a>.</p>
 
     <p>AutoFirma es la aplicación oficial de firma electrónica del Gobierno de España, y muchas sedes electrónicas la invocan directamente para firmar. DNIe para Mac no la sustituye a la fuerza: es interoperable con ella, y además cubre por su cuenta la identificación en el navegador, con DNIe&nbsp;Pro, y la firma de documentos sueltos, sin salir de tu Mac.</p>
 
@@ -475,6 +489,7 @@
       <ol>
         <li><a href="#que-es">¿Qué es AutoFirma?</a></li>
         <li><a href="#instalar">Descargar e instalar AutoFirma en Mac</a></li>
+        <li><a href="#actualizar">Actualizar AutoFirma en Mac</a></li>
         <li><a href="#problemas">AutoFirma no funciona en tu Mac: los fallos más comunes</a>
           <ul>
             <li><a href="#gatekeeper">macOS no deja abrir AutoFirma (desarrollador no identificado o software malicioso)</a></li>
@@ -483,11 +498,11 @@
             <li><a href="#lector-no-detectado">macOS ve el lector pero AutoFirma dice que no hay ninguno</a></li>
             <li><a href="#error-java">AutoFirma da un error de Java</a></li>
             <li><a href="#apple-silicon">AutoFirma no abre en un Mac con Apple Silicon (M1, M2, M3, M4, M5 o MacBook Neo)</a></li>
-            <li><a href="#no-contacta">El navegador abre AutoFirma pero después dice que no puede contactar con ella</a></li>
+            <li><a href="#no-contacta">«No se ha podido conectar con AutoFirma» o «No se pudo contactar con AutoFirma»</a></li>
             <li><a href="#saf45">AutoFirma da el error SAF_45 («no se pudo abrir un socket»)</a></li>
             <li><a href="#tras-reiniciar">AutoFirma deja de abrirse después de reiniciar el Mac</a></li>
             <li><a href="#llavero">AutoFirma 1.9 y 1.9.1 podían dejar inaccesible el llavero de inicio de sesión</a></li>
-            <li><a href="#saf19">AutoFirma dice «No se han encontrado certificados válidos en el almacén» (error SAF_19)</a></li>
+            <li><a href="#saf19">AutoFirma no encuentra certificados: «No se han encontrado certificados válidos en el almacén» (SAF_19)</a></li>
             <li><a href="#caducado-bloqueado">El certificado del DNIe ha caducado o el PIN está bloqueado</a></li>
           </ul>
         </li>
@@ -516,6 +531,16 @@
     </ol>
     <p>La página oficial publica también el manual de instalación y las versiones disponibles. Consulta allí la versión actual antes de actualizar AutoFirma o reinstalarla.</p>
 
+    <h2 id="actualizar">Actualizar AutoFirma en Mac</h2>
+    <p>AutoFirma no se actualiza sola ni a través del Mac App Store. Al arrancar comprueba, como mucho una vez al día y si no has desactivado esa búsqueda en sus preferencias, si hay una versión nueva; si la hay, te pregunta y abre la web de descargas. No descarga ni instala nada por su cuenta, como se ve en el <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/updater/Updater.java" rel="noopener">código de su actualizador</a>. Actualizar es instalar la versión nueva a mano:</p>
+    <ol>
+      <li>Mira qué versión tienes: en el Finder, selecciona AutoFirma en la carpeta Aplicaciones y elige <em>Archivo → Obtener información</em>. Compárala con la que publica la <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">página oficial de descargas</a>.</li>
+      <li>Si guardas certificados de software en el llavero, <a href="exportar-certificado-digital-mac.html">haz antes una copia .p12</a>. Es una precaución barata: instalar AutoFirma 1.9 o 1.9.1 en macOS Tahoe 26.4 y 26.4.1 <a href="#llavero">podía dejar inaccesible el llavero</a>.</li>
+      <li>Cierra AutoFirma y arrastra la aplicación antigua a la Papelera. Instalar una versión encima de otra puede mezclarlas y hacer que <a href="#tras-reiniciar">AutoFirma deje de abrirse al reiniciar</a>.</li>
+      <li>Descarga el instalador de tu procesador, Intel o Apple Silicon, e instálalo como la primera vez.</li>
+      <li>Abre AutoFirma una vez antes de volver a la sede. Si después el navegador no conecta con ella, usa <em>Herramientas → Restaurar instalación</em>: lo explicamos en <a href="#no-contacta">«No se ha podido conectar con AutoFirma»</a>.</li>
+    </ol>
+
     <h2 id="problemas">AutoFirma no funciona en tu Mac: los fallos más comunes</h2>
     <p>Estos son los motivos por los que AutoFirma suele fallar en macOS y cómo saber si el problema está en AutoFirma, en tu lector de tarjetas o en el propio DNIe. Para los fallos de AutoFirma en sí, la fuente autorizada es su <a href="https://firmaelectronica.gob.es/" rel="noopener">web oficial</a>; aquí te ayudamos a localizar dónde está el problema.</p>
 
@@ -542,14 +567,16 @@
     <p>Apple avisa en las <a href="https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes" rel="noopener">notas de la versión de macOS 27</a> de que la actualización no restaura Rosetta aunque ya estuviera en tu Mac. Si AutoFirma deja de abrirse después de actualizar, vuelve a ejecutar ese comando o, mejor, instala la versión de AutoFirma para Apple Silicon (en la <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">web oficial</a>, «para MacOS procesadores M1 y siguientes»).</p>
     <p>En esas mismas notas advierte que el software para Intel dejará de ser compatible con macOS 28, salvo los juegos antiguos. DNIe para Mac funciona de forma nativa en Apple Silicon y no necesita Rosetta.</p>
 
-    <h3 id="no-contacta">El navegador abre AutoFirma pero después dice que no puede contactar con ella</h3>
-    <p>Es el fallo más repetido después del certificado. La sede abre un enlace <code>afirma://</code>, AutoFirma arranca en segundo plano y levanta un pequeño servidor local; el navegador tiene que conectarse a él por <code>wss://127.0.0.1</code> con un certificado SSL que el instalador de AutoFirma genera en tu Mac y añade al llavero. Si ese certificado no está o no es de confianza, el navegador corta la conexión y verás «No se pudo contactar con AutoFirma» aunque la aplicación esté abierta.</p>
+    <h3 id="no-contacta">«No se ha podido conectar con AutoFirma» o «No se pudo contactar con AutoFirma»</h3>
+    <p><strong>«No se ha podido conectar con AutoFirma» significa que la página de la sede ha lanzado AutoFirma pero no ha conseguido hablar con ella.</strong> AutoFirma puede estar abierta y funcionar: lo que falla es la conexión entre el navegador y la aplicación, dentro de tu propio Mac. Casi siempre se arregla con <em>Herramientas → Restaurar instalación</em> o aceptando el permiso de red local del navegador.</p>
+    <p>El mensaje no lo escribe la aplicación del Mac, sino el script de AutoFirma que cada sede integra en su web, y cambia con la versión de ese script. «No se pudo contactar con AutoFirma» está en el de la <a href="https://github.com/ctt-gob-es/clienteafirma/blob/v1.7.2/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">1.7.2</a>; «No se ha podido conectar con AutoFirma», en ese y en el de la <a href="https://github.com/ctt-gob-es/clienteafirma/blob/v1.8.3/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">1.8.3</a>; el <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">actual</a> dice «No es posible conectar con Autofirma debido a un problema de comunicación o de instalación del cliente». Los consultamos el 20 de noviembre de 2026; los tres avisan de lo mismo.</p>
+    <p>Por qué ocurre: es el fallo más repetido después del certificado. La sede abre un enlace <code>afirma://</code>, AutoFirma arranca en segundo plano y levanta un pequeño servidor local; el navegador tiene que conectarse a él por <code>wss://127.0.0.1</code> con un certificado SSL que el instalador de AutoFirma genera en tu Mac y añade al llavero. Si ese certificado no está o no es de confianza, el navegador corta la conexión y verás el aviso aunque la aplicación esté abierta.</p>
     <p>Lo que funciona a la mayoría es la propia función de reparación: <em>Herramientas → Restaurar instalación</em> dentro de AutoFirma. Si no llega a completarse, instala los certificados a mano: abre <code>~/Library/Application Support/AutoFirma</code>, haz doble clic en <code>AutoFirma_ROOT.cer</code> y en <code>autofirma.cer</code>, y en <em>Acceso a Llaveros → Sistema → Certificados</em> pon los dos en <em>Confiar siempre</em> (el segundo aparece como «127.0.0.1» o como «localhost», según la instalación).</p>
     <p>No busques un puerto fijo como el 8080: AutoFirma abre puertos dinámicos y es normal que cambien en cada intento. En macOS Tahoe hay además una incidencia, la <a href="https://github.com/ctt-gob-es/clienteafirma/issues/551" rel="noopener">551</a>, abierta el 31 de julio de 2026 y sin cerrar a 16 de septiembre: un usuario de AutoFirma 1.9.2 en macOS 26.5, en un Mac con Apple Silicon, informa de que AutoFirma no llega a abrir su servicio de comunicación local.</p>
     <p>Un colaborador del proyecto le sugirió restaurar la instalación, aceptar el aviso de permiso del navegador y actualizar a macOS Tahoe 26.6.</p>
     <p>En Chrome y Edge hay otra causa. Para el navegador, una página que se conecta a <code>127.0.0.1</code> (tu propio Mac) está accediendo a la red local, y eso necesita tu permiso. Desde la versión 147, publicada en abril de 2026, <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome</a> y <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge</a> lo piden también para las conexiones WebSocket, que son la vía principal de AutoFirma.</p>
     <p>No es una ventana que bloquee la página, sino un aviso pequeño que, según ese mismo colaborador de AutoFirma, suele salir arriba a la izquierda. Pide acceso a otras aplicaciones y servicios de tu dispositivo o, en algunas versiones, a los dispositivos de tu red local; el texto exacto cambia según la versión y el navegador.</p>
-    <p>Si lo ignoras o lo rechazas, la sede no puede comunicarse con AutoFirma y muestra un error de conexión, como «No se pudo contactar con AutoFirma», aunque el certificado esté bien. Acéptalo y repite el trámite; si ya lo rechazaste, revisa los permisos de esa web en los ajustes del navegador.</p>
+    <p>Si lo ignoras o lo rechazas, la sede no puede comunicarse con AutoFirma y muestra ese mismo error de conexión aunque el certificado esté bien. Acéptalo y repite el trámite; si ya lo rechazaste, revisa los permisos de esa web en los ajustes del navegador.</p>
 
     <h3 id="saf45">AutoFirma da el error SAF_45 («no se pudo abrir un socket»)</h3>
     <p>Es el mismo escenario visto desde AutoFirma: la aplicación arranca, pero no consigue levantar el servidor local porque no puede leer el almacén con el que cifra esa conexión. En macOS se ha visto que el instalador deja la carpeta <code>~/Library/Application Support/AutoFirma</code> con <code>root</code> como propietario, de modo que tu usuario no puede abrirla. Lo recoge la <a href="https://github.com/ctt-gob-es/clienteafirma/issues/488" rel="noopener">incidencia 488</a> del repositorio oficial de AutoFirma.</p>
@@ -564,7 +591,7 @@
     <p>Lo recoge la <a href="https://github.com/ctt-gob-es/clienteafirma/issues/512" rel="noopener">incidencia 512</a> del repositorio oficial de AutoFirma, donde su equipo explica que el fallo no se produce en macOS 26.5 y que AutoFirma 1.9.2 deja de usar la operación que lo provocaba. Ojo al descargarla: a 16 de septiembre de 2026, la <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">página de descargas oficial</a> muestra la 1.9.1 como versión principal para Mac, y la 1.9.2 aparece más abajo, después de «Versiones anteriores», bajo su propio rótulo «Tahoe 26.4 /26.4.1». Si sigues en macOS 26.4 o 26.4.1, instala esa 1.9.2 o, mejor, actualiza macOS.</p>
     <p>Lo que se pierde son las contraseñas guardadas y los certificados de software que hubiera en ese llavero; si tienes Time Machine, restaurar <code>~/Library/Keychains/login.keychain-db</code> desde una copia anterior suele recuperarlos. Los certificados del DNIe no están ahí: viven en el chip de la tarjeta, así que un llavero dañado no se los lleva y vuelven a estar disponibles en cuanto conectas el lector con la tarjeta dentro.</p>
 
-    <h3 id="saf19">AutoFirma dice «No se han encontrado certificados válidos en el almacén» (error SAF_19)</h3>
+    <h3 id="saf19">AutoFirma no encuentra certificados: «No se han encontrado certificados válidos en el almacén» (SAF_19)</h3>
     <p>Es el aviso de AutoFirma cuando su lista de certificados sale vacía: «No se han encontrado certificados válidos en el almacén. Inserte una tarjeta inteligente en el lector y pulse Recargar, o cargue un almacén externo». O no encuentra ningún certificado en el almacén que usa, o ninguno sirve para esa firma, porque ha caducado o porque la sede ha pedido solo un tipo concreto de certificado.</p>
     <p>En su registro aparece como «No habia certificados validos en el almacen del usuario» y, cuando la firma la lanza una sede, esta recibe el código SAF_19 («No hay ningun certificado válido en su almacén»), según los <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-core-jse-keystores/src/main/resources/certdialogmessages/certdialogmessages_es_ES.properties" rel="noopener">mensajes</a> y el <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/protocol/ProtocolInvocationLauncherErrorManager.java" rel="noopener">gestor de errores</a> del código de AutoFirma. En un Mac, lo primero es saber si firmas con el DNIe o con un certificado instalado en el llavero.</p>
     <ul>
@@ -578,8 +605,10 @@
     <p>Entonces no es AutoFirma: ninguna aplicación puede firmar con un certificado caducado ni con el PIN bloqueado, y el DNIe no tiene PUK. Las dos cosas se resuelven en persona, gratis y sin cita previa, en un Punto de Actualización del DNIe (PAD). Te lo contamos paso a paso en la guía de <a href="pin-bloqueado.html">PIN bloqueado o caducado</a>.</p>
 
     <h2 id="alternativa">¿Es DNIe para Mac una alternativa a AutoFirma?</h2>
-    <p><strong>Para firmar tus propios documentos y validar firmas, sí:</strong> DNIe para Mac firma en PAdES, CAdES y XAdES, gratis y sin Java. <strong>Para los trámites en los que la sede invoca AutoFirma, no:</strong> ahí la sede la llama directamente para firmar, y eso no cambia.</p>
+    <p><strong>Para firmar tus propios documentos y validar firmas, sí:</strong> <a href="./">DNIe para Mac, la app para usar el DNI electrónico en Mac</a>, firma en PAdES, CAdES y XAdES, gratis y sin Java. <strong>Para los trámites en los que la sede invoca AutoFirma, no:</strong> ahí la sede la llama directamente para firmar, y eso no cambia.</p>
     <p>Las dos pueden estar instaladas en el mismo Mac, y AutoFirma sigue leyendo el DNIe por su cuenta, con JMulticard. Para identificarte en una sede tampoco hace falta AutoFirma: con DNIe&nbsp;Pro, tu certificado aparece en el propio diálogo del navegador, como explica la guía del <a href="dnie-safari-chrome-mac.html">DNIe en Safari y Chrome</a>.</p>
+
+    <p>Sin lector de tarjetas habrá una tercera vía: <a href="app-dnie-movil.html">firmar desde el móvil con DNIe NFC</a>, nuestra app para iPhone y Android, que lee el DNIe 3.0 y 4.0 por NFC y todavía no está publicada. El proceso, en <a href="firmar-pdf-dnie-movil.html">cómo firmar un PDF con el DNI electrónico desde el móvil</a>.</p>
 
     <h2 id="cuando">Cuándo usas cada una</h2>
     <div class="compare-wrap" tabindex="0" role="region" aria-label="Cuándo usas cada una">
@@ -646,9 +675,9 @@
         </div>
       </details>
       <details>
-        <summary>El navegador dice «No se pudo contactar con AutoFirma». ¿Qué significa?</summary>
+        <summary>¿Qué significa «No se ha podido conectar con AutoFirma» o «No se pudo contactar con AutoFirma»?</summary>
         <div class="answer">
-          <p>La sede abre un enlace afirma://, AutoFirma arranca y levanta un servidor local, y el navegador se conecta a él por wss://127.0.0.1 usando un certificado SSL que el instalador genera en tu Mac. Si ese certificado no está en el llavero o no es de confianza, el navegador corta la conexión.</p>
+          <p>Que la página de la sede ha lanzado AutoFirma pero no ha logrado hablar con ella; el texto cambia según la versión del script de AutoFirma que use cada sede. La sede abre un enlace afirma://, AutoFirma arranca y levanta un servidor local, y el navegador se conecta a él por wss://127.0.0.1 usando un certificado SSL que el instalador genera en tu Mac. Si ese certificado no está en el llavero o no es de confianza, el navegador corta la conexión.</p>
           <p>Prueba primero Herramientas → Restaurar instalación dentro de AutoFirma; si no se completa, instala a mano AutoFirma_ROOT.cer y autofirma.cer desde ~/Library/Application Support/AutoFirma y márcalos como «Confiar siempre» en Acceso a Llaveros. No busques un puerto fijo como el 8080: AutoFirma usa puertos dinámicos. En Chrome y Edge, desde la versión 147, comprueba también que no has ignorado ni rechazado el aviso con el que el navegador pide permiso para conectarse a las aplicaciones de tu dispositivo o a tu red local.</p>
         </div>
       </details>

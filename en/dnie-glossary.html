@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe and e-signature glossary — DNIe for Mac</title>
+  <title>Spanish DNIe glossary: NFC, CAN, PIN, PAdES, PKCS#11</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="What PAdES, CAdES, XAdES, PKCS#11, PKCS#15, CWA 14890, CCID, OCSP, PAD and AutoFirma mean. A clear glossary of DNIe and e-signature terms for Mac users.">
+  <meta name="description" content="What CAN, NFC, PIN, PAD, PAdES, CAdES, XAdES, PKCS#11, OCSP, CCID and AutoFirma mean. A clear glossary of Spanish DNIe and e-signature terms, for Mac and phone.">
   <link rel="canonical" href="https://macdnie.com/en/dnie-glossary.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/glosario.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-glossary.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/dnie-glossary.html">
   <meta property="og:site_name" content="DNIe for Mac">
-  <meta property="og:title" content="DNIe and e-signature glossary">
-  <meta property="og:description" content="PAdES, CAdES, XAdES, PKCS#11, CWA 14890, OCSP, PAD, sede electrónica, AutoFirma and more — explained clearly.">
+  <meta property="og:title" content="Spanish DNIe and e-signature glossary">
+  <meta property="og:description" content="NFC, CAN, PIN, PAdES, CAdES, XAdES, PKCS#11, OCSP, PAD, sede electrónica, AutoFirma and more — explained clearly.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/en/dnie-glossary.html#webpage",
       "url": "https://macdnie.com/en/dnie-glossary.html",
-      "name": "DNIe and e-signature glossary",
+      "name": "Spanish DNIe and e-signature glossary",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://macdnie.com/en/#website"
@@ -118,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Clear definitions of DNIe and e-signature technical terms: signature formats, smart-card standards and Spanish e-government concepts.",
+      "description": "Clear definitions of the technical terms of the Spanish DNIe (electronic ID) and e-signatures: NFC and CAN, signature formats, smart-card standards and Spanish e-government concepts.",
       "about": [
         {
           "@type": "Thing",
@@ -152,7 +152,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -167,6 +167,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guides",
+          "item": "https://macdnie.com/en/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Glossary",
           "item": "https://macdnie.com/en/dnie-glossary.html"
         }
@@ -175,7 +181,7 @@
     {
       "@type": "DefinedTermSet",
       "@id": "https://macdnie.com/en/dnie-glossary.html#glossary",
-      "name": "DNIe and e-signature glossary",
+      "name": "Spanish DNIe and e-signature glossary",
       "inLanguage": "en",
       "hasDefinedTerm": [
         {
@@ -195,6 +201,18 @@
           "@id": "https://macdnie.com/en/dnie-glossary.html#pin-puk",
           "name": "PIN and PUK",
           "description": "The PIN is the code that unlocks the DNIe chip for reading, signing in or signing. Unlike a SIM card, the DNIe has no PUK: if the PIN is blocked after 3 failed attempts, it can only be reset in person at a PAD."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/en/dnie-glossary.html#nfc",
+          "name": "NFC",
+          "description": "Near Field Communication. Very short-range wireless communication. DNIe 3.0 and 4.0 cards carry, alongside the contact chip, a contactless interface that a phone with NFC reads when you hold the card against it; earlier cards do not have it. A Mac has no NFC reader that apps can use."
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://macdnie.com/en/dnie-glossary.html#can",
+          "name": "CAN",
+          "description": "Card Access Number. The 6 digits printed on the front of the DNI 3.0 and 4.0. Apps ask for it to open the connection to the chip over NFC. It is not the PIN: it is printed in plain sight on the card and cannot be used to sign or to log in."
         },
         {
           "@type": "DefinedTerm",
@@ -351,11 +369,11 @@
   </header>
 
   <main id="content" class="wrap prose">
-    <p class="eyebrow">Reference</p>
+    <p class="eyebrow"><a href="guides.html">Guides</a> · Vocabulary</p>
     <h1>Understand DNIe and electronic signature terms</h1>
-    <p class="updated">Updated: <time datetime="2026-11-19">19 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Updated: <time datetime="2026-11-20">20 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">The technical terms that come up when reading, signing in or signing with the DNIe, explained in a sentence or two each: signature formats, smart-card standards, and concepts specific to Spain's public administration.</p>
+    <p class="lead">The technical terms that come up when reading, signing in or signing with the Spanish DNIe, on a Mac or on a phone, explained in a sentence or two each: signature formats, smart-card standards, and concepts specific to Spain's public administration.</p>
 
     <nav class="toc toc-terms" aria-label="Terms">
       <p class="toc-h">Terms</p>
@@ -363,6 +381,8 @@
         <li><a href="#dnie">DNIe</a></li>
         <li><a href="#certificate">Digital certificate</a></li>
         <li><a href="#pin-puk">PIN and PUK</a></li>
+        <li><a href="#nfc">NFC</a></li>
+        <li><a href="#can">CAN</a></li>
         <li><a href="#pades">PAdES</a></li>
         <li><a href="#cades">CAdES</a></li>
         <li><a href="#xades">XAdES</a></li>
@@ -381,13 +401,19 @@
     </nav>
 
     <h2 id="dnie">DNIe</h2>
-    <p>Documento Nacional de Identidad electrónico — Spain's electronic national identity document, issued by the Dirección General de la Policía. A card with a cryptographic chip holding the holder's identity data, photograph and digital certificates.</p>
+    <p>Documento Nacional de Identidad electrónico, also called DNI electrónico — Spain's electronic national identity document, issued by the Dirección General de la Policía. A card with a cryptographic chip holding the holder's identity data, photograph and digital certificates.</p>
 
     <h2 id="certificate">Digital certificate</h2>
     <p>A cryptographic file, issued by a certification authority, that binds a public key to an identity. The DNIe carries an authentication certificate and a signing certificate; both expire every two years, before the physical card does. See <a href="dnie-pin-blocked.html">what to do once they've expired</a>.</p>
 
     <h2 id="pin-puk">PIN and PUK</h2>
-    <p>The PIN is the code that unlocks the DNIe chip for reading, signing in or signing. Unlike a SIM card, <strong>the DNIe has no PUK</strong>: if the PIN is blocked after 3 failed attempts, the only way to set a new one is in person, at a PAD. Full guide: <a href="dnie-pin-blocked.html">blocked or expired PIN</a>.</p>
+    <p>The PIN is the code that unlocks the DNIe chip for reading, signing in or signing. Unlike a SIM card, <strong>the DNIe has no PUK</strong>: if the PIN is blocked after 3 failed attempts, the only way to set a new one is in person, at a PAD. Full guide: <a href="dnie-pin-blocked.html">how to change the DNIe PIN</a> or unblock it.</p>
+
+    <h2 id="nfc">NFC</h2>
+    <p><em>Near Field Communication.</em> Very short-range wireless communication. DNIe 3.0 and 4.0 cards carry, alongside the contact chip, a contactless interface that a phone with NFC reads when you hold the card against it; earlier cards do not have it. A Mac has no NFC reader that apps can use, so on a computer you need a contact reader. More: <a href="dnie-nfc-phone-app.html#leer-nfc">how to read the DNIe over NFC</a> and <a href="dnie-nfc-not-working.html">what to do if your phone won't read it</a>.</p>
+
+    <h2 id="can">CAN</h2>
+    <p><em>Card Access Number.</em> The 6 digits printed on the front of the DNI 3.0 and 4.0. Apps ask for it to open the connection to the chip over NFC. It is not the PIN: it is printed in plain sight on the card and cannot be used to sign or to log in. Guide: <a href="dnie-can-number.html">the DNIe CAN number, where it is and what it is for</a>.</p>
 
     <h2 id="pades">PAdES</h2>
     <p><em>PDF Advanced Electronic Signatures.</em> A European standard (ETSI EN 319 142) for electronically signing PDF files while preserving their original format. How to do it: <a href="sign-pdf-dnie-mac.html">sign a PDF with the DNIe on a Mac</a>.</p>

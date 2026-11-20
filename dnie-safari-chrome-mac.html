@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe en Safari, Chrome y Edge en un Mac: cómo usarlo</title>
+  <title>DNI electrónico en Safari y Chrome en Mac: cómo usarlo</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Safari, Chrome y Edge no ven el DNIe por sí solos en un Mac. Por qué pasa, cómo hacer que el certificado aparezca y qué hacer si la sede lo rechaza.">
+  <meta name="description" content="Safari, Chrome y Edge no ven el DNI electrónico por sí solos en un Mac. Por qué pasa, cómo hacer que aparezca el certificado y qué hacer si la sede lo rechaza.">
   <link rel="canonical" href="https://macdnie.com/dnie-safari-chrome-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-safari-chrome-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-safari-chrome-mac.html">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/dnie-safari-chrome-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="El DNIe en Safari, Chrome y Edge en un Mac">
+  <meta property="og:title" content="El DNI electrónico (DNIe) en Safari, Chrome y Edge en un Mac">
   <meta property="og:description" content="macOS no trae soporte para el DNIe y el módulo oficial es para Firefox. Qué hace falta para que el certificado aparezca en Safari, Chrome y Edge.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/dnie-safari-chrome-mac.html#webpage",
       "url": "https://macdnie.com/dnie-safari-chrome-mac.html",
-      "name": "DNIe en Safari, Chrome y Edge en un Mac: cómo usarlo",
+      "name": "DNI electrónico en Safari y Chrome en Mac: cómo usarlo",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://macdnie.com/#website"
@@ -244,7 +244,7 @@
         }
       ],
       "datePublished": "2026-09-29",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -266,7 +266,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "DNIe en Safari, Chrome y Edge en un Mac",
+          "name": "Guías",
+          "item": "https://macdnie.com/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "DNI electrónico en Safari, Chrome y Edge en un Mac",
           "item": "https://macdnie.com/dnie-safari-chrome-mac.html"
         }
       ]
@@ -438,11 +444,11 @@
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Ayuda</p>
-    <h1>El DNIe en Safari, Chrome y Edge en un Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-11-19">19 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Identificarte en las sedes electrónicas</p>
+    <h1>El DNI electrónico (DNIe) en Safari, Chrome y Edge en un Mac</h1>
+    <p class="updated">Guía actualizada: <time datetime="2026-11-20">20 de noviembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">Sí, el DNIe (DNI electrónico) funciona en Safari, Chrome y Edge en un Mac, pero no por sí solo: esos navegadores toman los certificados del llavero de macOS, y el DNIe solo llega ahí si una app lo publica, como DNIe para Mac con DNIe Pro. La vía oficial y gratuita es Firefox con el módulo PKCS#11.</p>
+    <p class="lead">Sí, el DNI electrónico (DNIe) funciona en Safari, Chrome y Edge en un Mac, pero no por sí solo: esos navegadores toman los certificados del llavero de macOS, y el DNIe solo llega ahí si una app lo publica, como DNIe para Mac con DNIe Pro. La vía oficial y gratuita es Firefox con el módulo PKCS#11.</p>
 
     <nav class="toc" aria-label="En esta guía">
       <p class="toc-h">En esta guía</p>
@@ -528,7 +534,7 @@
     <h2 id="autofirma">Cuando la sede pide AutoFirma</h2>
     <p>Identificarte y firmar un trámite son cosas distintas. Para entrar basta con que el navegador vea tu certificado, pero para firmar muchas sedes invocan AutoFirma, que no usa el certificado que DNIe Pro publica en el llavero. Según su <a href="https://firmaelectronica.gob.es/content/dam/firmaelectronica/ciudadanos/descargas/pdf/AF-manual-instalacion-usuarios-ES%20v1-9.pdf" rel="noopener">manual de instalación</a>, lee el DNIe con JMulticard, su controlador Java, activado de serie.</p>
     <p>DNIe para Mac y AutoFirma pueden estar instaladas en el mismo Mac, pero esos trámites siguen necesitando AutoFirma. Sus fallos habituales, como <a href="autofirma-mac.html#saf19">«No se han encontrado certificados válidos en el almacén»</a>, están en <a href="autofirma-mac.html">AutoFirma en Mac</a>.</p>
-    <p>La sede habla con AutoFirma por una conexión WebSocket con 127.0.0.1, tu propio Mac, y desde <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome 147</a> (7 de abril de 2026) y <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge 147</a> (9 de abril de 2026) esa conexión necesita tu permiso. Si ignoras o rechazas el aviso, la sede no puede comunicarse con AutoFirma. Cómo reconocerlo y qué hacer: <a href="autofirma-mac.html#problemas">AutoFirma no funciona en tu Mac</a>.</p>
+    <p>La sede habla con AutoFirma por una conexión WebSocket con 127.0.0.1, tu propio Mac, y desde <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome 147</a> (7 de abril de 2026) y <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge 147</a> (9 de abril de 2026) esa conexión necesita tu permiso. Si ignoras o rechazas el aviso, la sede no puede comunicarse con AutoFirma y muestra un error como <a href="autofirma-mac.html#no-contacta">«No se ha podido conectar con AutoFirma»</a>. Cómo reconocerlo y qué hacer: <a href="autofirma-mac.html#problemas">AutoFirma no funciona en tu Mac</a>.</p>
     <p>Para firmar tus propios documentos no hace falta ni navegador ni AutoFirma: <a href="firmar-pdf-dnie-mac.html">firmar un PDF con el DNIe</a> es gratis con DNIe para Mac. Puedes ver <a href="./#como-funciona">cómo funciona la app</a> o <a href="./#descargar">descargar DNIe para Mac</a>.</p>
 
     <aside class="guide-cta" aria-label="DNIe para Mac">

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AutoFirma on Mac: why it fails and where DNIe for Mac fits</title>
+  <title>AutoFirma not working on Mac? Install it and fix 12 errors</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Why AutoFirma fails on macOS (Gatekeeper, card reader, certificate, Java), how to tell where the problem is, and how DNIe for Mac complements it.">
+  <meta name="description" content="AutoFirma on Mac, explained in English: download and install it on Intel or Apple Silicon and fix its 12 common failures, from Gatekeeper to SAF_19.">
   <link rel="canonical" href="https://macdnie.com/en/autofirma-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/autofirma-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/autofirma-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/autofirma-mac.html">
   <meta property="og:site_name" content="DNIe for Mac">
-  <meta property="og:title" content="AutoFirma on Mac: why it fails and where DNIe for Mac fits">
-  <meta property="og:description" content="Why AutoFirma fails on a Mac, how to pin down the problem, and how DNIe for Mac complements it.">
+  <meta property="og:title" content="AutoFirma not working on Mac? Install it and fix 12 errors">
+  <meta property="og:description" content="How to download, install and update AutoFirma on a Mac, why it fails and how to fix each error, one by one.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -105,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/en/autofirma-mac.html#webpage",
       "url": "https://macdnie.com/en/autofirma-mac.html",
-      "name": "AutoFirma on Mac: why it fails and where DNIe for Mac fits",
+      "name": "AutoFirma not working on Mac? Install it and fix 12 errors",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://macdnie.com/en/#website"
@@ -118,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Why AutoFirma fails on macOS and how to tell a Gatekeeper problem from a card-reader, DNIe-certificate or Java problem. Also covers what AutoFirma is, when you need it on a Mac, and how DNIe for Mac complements it.",
+      "description": "How to download, install and update AutoFirma on a Mac, why it fails on macOS and how to tell a Gatekeeper problem from a card-reader, DNIe-certificate or Java problem. Also covers what \"No se ha podido conectar con AutoFirma\" (it could not connect to AutoFirma) means, when you need AutoFirma on a Mac, and how DNIe for Mac complements it.",
       "about": [
         {
           "@type": "Thing",
@@ -226,10 +226,18 @@
         {
           "@type": "WebPage",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/updater/Updater.java"
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-20",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -251,6 +259,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guides",
+          "item": "https://macdnie.com/en/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "AutoFirma on Mac",
           "item": "https://macdnie.com/en/autofirma-mac.html"
         }
@@ -295,10 +309,10 @@
         },
         {
           "@type": "Question",
-          "name": "The browser says \"No se pudo contactar con AutoFirma\" (could not contact AutoFirma). What does that mean?",
+          "name": "What does \"No se ha podido conectar con AutoFirma\" or \"No se pudo contactar con AutoFirma\" (could not connect to AutoFirma) mean?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The government site opens an afirma:// link, AutoFirma starts and opens a local server, and the browser connects to it over wss://127.0.0.1 using an SSL certificate the installer generated on your Mac. If that certificate isn't in the keychain or isn't trusted, the browser drops the connection. Try Herramientas → Restaurar instalación (Tools → Restore installation) inside AutoFirma first; if that doesn't complete, install AutoFirma_ROOT.cer and autofirma.cer by hand from ~/Library/Application Support/AutoFirma and set both to Always Trust in Keychain Access. Don't look for a fixed port such as 8080: AutoFirma uses dynamic ports. In Chrome and Edge, since version 147, also check that you haven't ignored or denied the notice in which the browser asks permission to connect to apps on your device or to your local network."
+            "text": "That the government site's page launched AutoFirma but could not talk to it; the wording changes with the version of the AutoFirma script each site uses. The government site opens an afirma:// link, AutoFirma starts and opens a local server, and the browser connects to it over wss://127.0.0.1 using an SSL certificate the installer generated on your Mac. If that certificate isn't in the keychain or isn't trusted, the browser drops the connection. Try Herramientas → Restaurar instalación (Tools → Restore installation) inside AutoFirma first; if that doesn't complete, install AutoFirma_ROOT.cer and autofirma.cer by hand from ~/Library/Application Support/AutoFirma and set both to Always Trust in Keychain Access. Don't look for a fixed port such as 8080: AutoFirma uses dynamic ports. In Chrome and Edge, since version 147, also check that you haven't ignored or denied the notice in which the browser asks permission to connect to apps on your device or to your local network."
           }
         },
         {
@@ -460,13 +474,13 @@
   </header>
 
   <main id="content" class="wrap prose">
-    <p class="eyebrow">Help</p>
-    <h1>Troubleshoot AutoFirma on your Mac</h1>
-    <p class="updated">Guide updated: <time datetime="2026-11-19">19 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guides.html">Guides</a> · When something goes wrong</p>
+    <h1>AutoFirma on a Mac: install it and fix its failures</h1>
+    <p class="updated">Guide updated: <time datetime="2026-11-20">20 November 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">If AutoFirma isn't working on your Mac, the fault is almost always in one of five layers: macOS won't let it open, the card reader isn't recognized, AutoFirma can't see the certificate, the browser can't connect to it, or the DNIe certificate has expired or the PIN is blocked. This guide explains how to tell which one you are in and how to fix it.</p>
 
-    <p>Each layer has its own symptoms: Gatekeeper, Apple Silicon or a merged install when it won't start; "<span lang="es">No se han encontrado certificados válidos en el almacén</span>" (no valid certificates were found) when it can't see the certificate; "<span lang="es">No se pudo contactar con AutoFirma</span>" (it could not contact AutoFirma) or error SAF_45 when the browser connection fails. Below, <a href="#problemas">how to tell each case apart</a>.</p>
+    <p>Each layer has its own symptoms: Gatekeeper, Apple Silicon or a merged install when it won't start; "<span lang="es">No se han encontrado certificados válidos en el almacén</span>" (no valid certificates were found) when it can't see the certificate; "<span lang="es">No se ha podido conectar con AutoFirma</span>" (it could not connect to AutoFirma; some sites word it "<span lang="es">No se pudo contactar con AutoFirma</span>") or error SAF_45 when the browser connection fails. Below, <a href="#problemas">how to tell each case apart</a>.</p>
 
     <p>AutoFirma is the Spanish government's official e-signature application, and many government sites invoke it directly to sign a submission. DNIe for Mac doesn't force it out: it's interoperable with AutoFirma, and it also handles browser sign-in (with DNIe&nbsp;Pro) and standalone document signing on its own, without leaving your Mac.</p>
 
@@ -475,6 +489,7 @@
       <ol>
         <li><a href="#que-es">What is AutoFirma?</a></li>
         <li><a href="#install">Download and install AutoFirma on a Mac</a></li>
+        <li><a href="#actualizar">Update AutoFirma on a Mac</a></li>
         <li><a href="#problemas">AutoFirma isn't working on your Mac: the most common failures</a>
           <ul>
             <li><a href="#gatekeeper">macOS won't let AutoFirma open (unidentified developer or malicious software)</a></li>
@@ -483,11 +498,11 @@
             <li><a href="#lector-no-detectado">macOS sees the reader but AutoFirma says there is none</a></li>
             <li><a href="#error-java">AutoFirma throws a Java error</a></li>
             <li><a href="#apple-silicon">AutoFirma won't open on an Apple Silicon Mac (M1, M2, M3, M4, M5 or MacBook Neo)</a></li>
-            <li><a href="#no-contacta">The browser launches AutoFirma, then says it can't reach it</a></li>
+            <li><a href="#no-contacta">"No se ha podido conectar con AutoFirma" or "No se pudo contactar con AutoFirma" (could not connect to AutoFirma)</a></li>
             <li><a href="#saf45">AutoFirma reports error SAF_45 (could not open a socket)</a></li>
             <li><a href="#tras-reiniciar">AutoFirma stops opening after you restart the Mac</a></li>
             <li><a href="#llavero">AutoFirma 1.9 and 1.9.1 could leave the login keychain unusable</a></li>
-            <li><a href="#saf19">AutoFirma says "No se han encontrado certificados válidos en el almacén" (error SAF_19)</a></li>
+            <li><a href="#saf19">AutoFirma finds no certificates: "No se han encontrado certificados válidos en el almacén" (SAF_19)</a></li>
             <li><a href="#caducado-bloqueado">The DNIe certificate has expired, or the PIN is blocked</a></li>
           </ul>
         </li>
@@ -516,6 +531,16 @@
     </ol>
     <p>The official page also provides the installation manual and available versions. Check it for the current release before upgrading or reinstalling AutoFirma.</p>
 
+    <h2 id="actualizar">Update AutoFirma on a Mac</h2>
+    <p>AutoFirma does not update itself, and it does not update through the Mac App Store. When it starts it checks, at most once a day and only if you have not switched that check off in its preferences, whether there is a new version; if there is, it asks you and opens the downloads page. It downloads and installs nothing by itself, as the <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/updater/Updater.java" rel="noopener">code of its updater</a> shows. Updating means installing the new version by hand:</p>
+    <ol>
+      <li>See which version you have: in the Finder, select AutoFirma in the Applications folder and choose <em>File → Get Info</em>. Compare it with the one on the <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">official downloads page</a>.</li>
+      <li>If you keep software certificates in the keychain, <a href="export-digital-certificate-mac.html">make a .p12 backup first</a>. It is a cheap precaution: installing AutoFirma 1.9 or 1.9.1 on macOS Tahoe 26.4 and 26.4.1 <a href="#llavero">could leave the keychain unusable</a>.</li>
+      <li>Quit AutoFirma and drag the old app to the Trash. Installing one version on top of another can merge the two and make <a href="#tras-reiniciar">AutoFirma stop opening after a restart</a>.</li>
+      <li>Download the installer for your processor, Intel or Apple Silicon, and install it as you did the first time.</li>
+      <li>Open AutoFirma once before you go back to the government site. If the browser then can't connect to it, use <em>Herramientas → Restaurar instalación</em> (Tools → Restore installation): we explain it under <a href="#no-contacta">"No se ha podido conectar con AutoFirma"</a>.</li>
+    </ol>
+
     <h2 id="problemas">AutoFirma isn't working on your Mac: the most common failures</h2>
     <p>These are the usual reasons AutoFirma fails on macOS, and how to tell whether the problem is AutoFirma itself, your card reader, or the DNIe card. For faults in AutoFirma proper, the authoritative source is its <a href="https://firmaelectronica.gob.es/" rel="noopener">official site</a>; what follows helps you locate where the problem actually is.</p>
 
@@ -541,13 +566,16 @@
     <p>AutoFirma ships in two Mac builds, one for Intel and one for Apple Silicon. Depending on which one you install, macOS may ask for <strong>Rosetta 2</strong> to run Intel-compiled components; if the app never opens, install it from Terminal with <code>softwareupdate --install-rosetta</code> and try again.</p>
     <p>Apple warns in the <a href="https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes" rel="noopener">macOS 27 release notes</a> that the upgrade doesn't restore Rosetta, even if it was already on your Mac. If AutoFirma stops opening after the upgrade, run that command again or, better, install the Apple Silicon build of AutoFirma (on the <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">official site</a>, "para MacOS procesadores M1 y siguientes", for M1 and later processors). The same notes warn that Intel-based software will no longer be compatible with macOS 28, except legacy games. DNIe for Mac runs natively on Apple Silicon and needs no Rosetta.</p>
 
-    <h3 id="no-contacta">The browser launches AutoFirma, then says it can't reach it</h3>
-    <p>After the certificate problem, this is the most frequently reported failure. The government site opens an <code>afirma://</code> link, AutoFirma starts in the background and opens a small local server; the browser then has to connect to it over <code>wss://127.0.0.1</code> using an SSL certificate that the AutoFirma installer generates on your Mac and adds to the keychain. If that certificate is missing or untrusted, the browser drops the connection and you get "No se pudo contactar con AutoFirma" (could not contact AutoFirma) even though the app is open.</p>
+    <h3 id="no-contacta">"No se ha podido conectar con AutoFirma" or "No se pudo contactar con AutoFirma" (could not connect to AutoFirma)</h3>
+    <p><strong>"<span lang="es">No se ha podido conectar con AutoFirma</span>" (it could not connect to AutoFirma) means that the government site's page launched AutoFirma but could not talk to it.</strong> AutoFirma may be open and working: what fails is the connection between the browser and the app, inside your own Mac. It is almost always fixed with <em>Herramientas → Restaurar instalación</em> (Tools → Restore installation) or by accepting the browser's local-network permission.</p>
+    <p>The message is not written by the Mac app but by the AutoFirma script each government site embeds in its pages, and it changes with the version of that script. "<span lang="es">No se pudo contactar con AutoFirma</span>" (AutoFirma could not be contacted) is in the script of version <a href="https://github.com/ctt-gob-es/clienteafirma/blob/v1.7.2/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">1.7.2</a>; "<span lang="es">No se ha podido conectar con AutoFirma</span>" is in that one and in <a href="https://github.com/ctt-gob-es/clienteafirma/blob/v1.8.3/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">1.8.3</a>.</p>
+    <p>The <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js" rel="noopener">current script</a> says "<span lang="es">No es posible conectar con Autofirma debido a un problema de comunicación o de instalación del cliente</span>" (Autofirma cannot be reached because of a communication problem or a problem with the client's installation). We read the three on 20 November 2026; they all report the same thing.</p>
+    <p>Why it happens: after the certificate problem, this is the most frequently reported failure. The government site opens an <code>afirma://</code> link, AutoFirma starts in the background and opens a small local server; the browser then has to connect to it over <code>wss://127.0.0.1</code> using an SSL certificate that the AutoFirma installer generates on your Mac and adds to the keychain. If that certificate is missing or untrusted, the browser drops the connection and you get that message even though the app is open.</p>
     <p>What works for most people is AutoFirma's own repair function: <em>Herramientas → Restaurar instalación</em> (Tools → Restore installation). If that doesn't complete, install the certificates by hand: open <code>~/Library/Application Support/AutoFirma</code>, double-click <code>AutoFirma_ROOT.cer</code> and <code>autofirma.cer</code>, then in <em>Keychain Access → System → Certificates</em> set both to <em>Always Trust</em> (the second one shows up as "127.0.0.1" or as "localhost", depending on the install).</p>
     <p>Don't go looking for a fixed port such as 8080: AutoFirma opens dynamic ports and they change on every attempt. On macOS Tahoe there is also an issue, <a href="https://github.com/ctt-gob-es/clienteafirma/issues/551" rel="noopener">551</a>, opened on 31 July 2026 and still open on 16 September: a user of AutoFirma 1.9.2 on macOS 26.5, on an Apple Silicon Mac, reports that AutoFirma never opens its local communication service. A project contributor suggested restoring the installation, accepting the browser's permission prompt and updating to macOS Tahoe 26.6.</p>
     <p>Chrome and Edge add one more cause. To the browser, a page that connects to <code>127.0.0.1</code> (your own Mac) is reaching into the local network, and that needs your permission. Since version 147, released in April 2026, <a href="https://developer.chrome.com/release-notes/147" rel="noopener">Chrome</a> and <a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/147" rel="noopener">Edge</a> also ask for it on WebSocket connections, which are AutoFirma's main channel.</p>
     <p>It isn't a window that blocks the page but a small notice that, according to that same AutoFirma contributor, usually shows up in the top-left corner. It asks for access to other apps and services on your device or, in some versions, to devices on your local network; the exact wording depends on the version and the browser.</p>
-    <p>If you ignore or deny it, the government site can't talk to AutoFirma and shows a connection error, such as "No se pudo contactar con AutoFirma", even though the certificate is fine. Accept it and retry the submission; if you already denied it, check that site's permissions in the browser settings.</p>
+    <p>If you ignore or deny it, the government site can't talk to AutoFirma and shows that same connection error even though the certificate is fine. Accept it and retry the submission; if you already denied it, check that site's permissions in the browser settings.</p>
 
     <h3 id="saf45">AutoFirma reports error SAF_45 (could not open a socket)</h3>
     <p>Same scenario, seen from AutoFirma's side: the app starts but can't start its local server, because it can't read the key store it uses to encrypt that connection. On macOS this has been traced to the installer leaving <code>~/Library/Application Support/AutoFirma</code> owned by <code>root</code>, so your own user can't open it. It's reported in <a href="https://github.com/ctt-gob-es/clienteafirma/issues/488" rel="noopener">issue 488</a> of AutoFirma's official repository.</p>
@@ -562,7 +590,7 @@
     <p>It's reported in <a href="https://github.com/ctt-gob-es/clienteafirma/issues/512" rel="noopener">issue 512</a> of AutoFirma's official repository, where its team explains that the failure doesn't occur on macOS 26.5 and that AutoFirma 1.9.2 stops using the operation that caused it. Watch out when you download it: as of 16 September 2026, the <a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">official downloads page</a> shows 1.9.1 as the main Mac version, and 1.9.2 appears further down, after "Versiones anteriores" (previous versions), under its own "Tahoe 26.4 /26.4.1" label. If you're still on macOS 26.4 or 26.4.1, install that 1.9.2 or, better, update macOS.</p>
     <p>What you lose are the stored passwords and any software certificates that lived in that keychain; if you have Time Machine, restoring <code>~/Library/Keychains/login.keychain-db</code> from an earlier backup usually brings them back. DNIe certificates aren't there: they live on the card's chip, so a damaged keychain doesn't take them with it, and they're available again as soon as you plug in the reader with the card in it.</p>
 
-    <h3 id="saf19">AutoFirma says "No se han encontrado certificados válidos en el almacén" (error SAF_19)</h3>
+    <h3 id="saf19">AutoFirma finds no certificates: "No se han encontrado certificados válidos en el almacén" (SAF_19)</h3>
     <p>This is what AutoFirma shows when its certificate list comes up empty: "No se han encontrado certificados válidos en el almacén. Inserte una tarjeta inteligente en el lector y pulse Recargar, o cargue un almacén externo" (no valid certificates were found in the store; insert a smart card in the reader and press Reload, or load an external store).</p>
     <p>Either it finds no certificate in the store it uses, or none of them is valid for that signature, because it has expired or because the government site asked for one specific type of certificate only.</p>
     <p>Its log records it as "No habia certificados validos en el almacen del usuario" and, when a government site launches the signature, the site receives code SAF_19 ("No hay ningun certificado válido en su almacén", there is no valid certificate in your store), according to the <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-ui-core-jse-keystores/src/main/resources/certdialogmessages/certdialogmessages_es_ES.properties" rel="noopener">messages</a> and the <a href="https://github.com/ctt-gob-es/clienteafirma/blob/master/afirma-simple/src/main/java/es/gob/afirma/standalone/protocol/ProtocolInvocationLauncherErrorManager.java" rel="noopener">error handler</a> in AutoFirma's source code. On a Mac, the first thing to establish is whether you sign with the DNIe or with a certificate installed in the keychain.</p>
@@ -577,8 +605,10 @@
     <p>Then it isn't AutoFirma: no application can sign with an expired certificate or a blocked PIN, and the DNIe has no PUK. Both are fixed in person, free and without an appointment, at a DNIe Update Point (PAD). Step by step in our <a href="dnie-pin-blocked.html">blocked or expired PIN</a> guide.</p>
 
     <h2 id="alternativa">Is DNIe for Mac an alternative to AutoFirma?</h2>
-    <p><strong>For signing your own documents and validating signatures, yes:</strong> DNIe for Mac signs in PAdES, CAdES and XAdES, free and without Java. <strong>For submissions where the government site invokes AutoFirma, no:</strong> there the site calls it directly to sign, and that doesn't change. Both can be installed on the same Mac, and AutoFirma still reads the DNIe on its own, with JMulticard.</p>
+    <p><strong>For signing your own documents and validating signatures, yes:</strong> <a href="./">DNIe for Mac, the app for using the Spanish DNIe on a Mac</a>, signs in PAdES, CAdES and XAdES, free and without Java. <strong>For submissions where the government site invokes AutoFirma, no:</strong> there the site calls it directly to sign, and that doesn't change. Both can be installed on the same Mac, and AutoFirma still reads the DNIe on its own, with JMulticard.</p>
     <p>Signing in to a government site doesn't need AutoFirma either: with DNIe&nbsp;Pro, your certificate appears in the browser's own dialog, as the <a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a> guide explains.</p>
+
+    <p>Without a card reader there will be a third route: <a href="dnie-nfc-phone-app.html">signing from your phone with DNIe NFC</a>, our app for iPhone and Android, which reads the DNIe 3.0 and 4.0 over NFC and has not been released yet. The process is in <a href="sign-pdf-dnie-phone.html">how to sign a PDF with the Spanish DNIe on your phone</a>.</p>
 
     <h2 id="cuando">When you use which</h2>
     <div class="compare-wrap" tabindex="0" role="region" aria-label="When you use which">
@@ -645,9 +675,9 @@
         </div>
       </details>
       <details>
-        <summary>The browser says "No se pudo contactar con AutoFirma" (could not contact AutoFirma). What does that mean?</summary>
+        <summary>What does "No se ha podido conectar con AutoFirma" or "No se pudo contactar con AutoFirma" (could not connect to AutoFirma) mean?</summary>
         <div class="answer">
-          <p>The government site opens an afirma:// link, AutoFirma starts and opens a local server, and the browser connects to it over wss://127.0.0.1 using an SSL certificate the installer generated on your Mac. If that certificate isn't in the keychain or isn't trusted, the browser drops the connection.</p>
+          <p>That the government site's page launched AutoFirma but could not talk to it; the wording changes with the version of the AutoFirma script each site uses. The government site opens an afirma:// link, AutoFirma starts and opens a local server, and the browser connects to it over wss://127.0.0.1 using an SSL certificate the installer generated on your Mac. If that certificate isn't in the keychain or isn't trusted, the browser drops the connection.</p>
           <p>Try Herramientas → Restaurar instalación (Tools → Restore installation) inside AutoFirma first; if that doesn't complete, install AutoFirma_ROOT.cer and autofirma.cer by hand from ~/Library/Application Support/AutoFirma and set both to Always Trust in Keychain Access. Don't look for a fixed port such as 8080: AutoFirma uses dynamic ports. In Chrome and Edge, since version 147, also check that you haven't ignored or denied the notice in which the browser asks permission to connect to apps on your device or to your local network.</p>
         </div>
       </details>
