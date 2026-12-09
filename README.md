@@ -455,3 +455,5 @@ and browser pillars receive their actual first-publication date on this release.
 - **og.png** exists (generated); if the tagline changes, edit
   `assets/og-source.svg` and re-render.
 
+
+<!-- Redeploy 2026-12-09: Android source index without unreachable SEPE, VALIDe and INE links. -->
