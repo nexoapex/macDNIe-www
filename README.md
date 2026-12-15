@@ -13,7 +13,7 @@ their minified counterparts before committing:
 npm exec --yes --package=esbuild@0.25.12 -- esbuild assets/site.css assets/site.js assets/consent.js --minify --outdir=assets --out-extension:.css=.min.css --out-extension:.js=.min.js
 ```
 
-This pinned tool is only needed when editing assets. Netlify still deploys the
+This pinned tool is only needed when editing assets. Netlify  still deploys the
 repository root directly, with no install or build command.
 
 ## Deploy
@@ -455,3 +455,5 @@ and browser pillars receive their actual first-publication date on this release.
 - **og.png** exists (generated); if the tagline changes, edit
   `assets/og-source.svg` and re-render.
 
+
+<!-- Redeploy 2026-12-09: Android source index without unreachable SEPE, VALIDe and INE links. -->
