@@ -457,3 +457,5 @@ and browser pillars receive their actual first-publication date on this release.
 
 
 <!-- Redeploy 2026-12-09: Android source index without unreachable SEPE, VALIDe and INE links. -->
+
+<!-- Redeploy to verify the DNIe NFC AdMob publisher file. -->
