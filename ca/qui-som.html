@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Qui som — NEXO APEX, l'estudi darrere de DNIe per a Mac</title>
+  <title>Qui som: NEXO APEX, l'estudi de DNIe per a Mac i DNIe NFC</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="David Pelayo, NEXO APEX S.L.">
-  <meta name="description" content="Qui fa DNIe per a Mac: NEXO APEX S.L., estudi de programari al Vendrell (Tarragona) dirigit per David Pelayo. Com i per què construïm l'aplicació.">
+  <meta name="description" content="Qui fa DNIe per a Mac i DNIe NFC: NEXO APEX S.L., estudi de programari al Vendrell (Tarragona) dirigit per David Pelayo. Com i per què les construïm.">
   <link rel="canonical" href="https://macdnie.com/ca/qui-som.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/quienes-somos.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/about.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/ca/qui-som.html">
   <meta property="og:site_name" content="DNIe per a Mac">
-  <meta property="og:title" content="Qui som — NEXO APEX, l'estudi darrere de DNIe per a Mac">
-  <meta property="og:description" content="NEXO APEX S.L., estudi de programari al Vendrell dirigit per David Pelayo. Per què i com fem DNIe per a Mac.">
+  <meta property="og:title" content="Qui som: NEXO APEX, l'estudi de DNIe per a Mac i DNIe NFC">
+  <meta property="og:description" content="NEXO APEX S.L., estudi de programari al Vendrell dirigit per David Pelayo. Per què i com fem DNIe per a Mac i DNIe NFC, l'app per a mòbil.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -99,7 +100,7 @@
       "@type": "AboutPage",
       "@id": "https://macdnie.com/ca/qui-som.html#webpage",
       "url": "https://macdnie.com/ca/qui-som.html",
-      "name": "Qui som — NEXO APEX, l'estudi darrere de DNIe per a Mac",
+      "name": "Qui som: NEXO APEX, l'estudi de DNIe per a Mac i DNIe NFC",
       "inLanguage": "ca",
       "isPartOf": {
         "@id": "https://macdnie.com/ca/#website"
@@ -110,9 +111,9 @@
       "about": {
         "@id": "https://macdnie.com/#org"
       },
-      "description": "Qui hi ha darrere de DNIe per a Mac: NEXO APEX S.L. (NIF B55467146), un estudi de programari amb seu al Vendrell, Tarragona, dirigit per David Pelayo. Per què existeix l'aplicació, com es construeix i quins principis segueix.",
+      "description": "Qui hi ha darrere de DNIe per a Mac: NEXO APEX S.L. (NIF B55467146), un estudi de programari amb seu al Vendrell, Tarragona, dirigit per David Pelayo. Per què existeix l'aplicació, com es construeix, quins principis segueix i quins altres productes fa l'estudi, entre els quals DNIe NFC, l'app del DNI electrònic per a iPhone i Android.",
       "datePublished": "2026-07-28",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-12-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -155,6 +156,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Salta al contingut</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe per a Mac, inici">
@@ -176,9 +187,10 @@
     <nav class="site-nav" aria-label="Principal">
       <a class="nav-link" href="./#funciones">Funcions</a>
       <a class="nav-link" href="./#precio">Preu</a>
+      <a class="nav-link" href="./#ajuda">Ajuda</a>
       <a class="nav-link" href="./#faq">Preguntes</a>
       <details class="lang-menu">
-        <summary aria-label="Canviar d'idioma">CA</summary>
+        <summary aria-label="CA, idioma: català. Canviar d'idioma">CA</summary>
         <div class="lang-menu-list">
           <a href="../quienes-somos.html" hreflang="es" lang="es">Español</a>
           <a href="../en/about.html" hreflang="en" lang="en">English</a>
@@ -187,19 +199,35 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Descarrega</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funcions</a>
+          <a href="./#precio">Preu</a>
+          <a href="./#ajuda">Ajuda</a>
+          <a href="./#faq">Preguntes</a>
+          <a href="app-dnie-mobil.html">App per a mòbil</a>
+          <div class="nav-menu-langs">
+            <a href="../quienes-somos.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/about.html" hreflang="en" lang="en">English</a>
+            <a href="../eu/nor-gara.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/quen-somos.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">Qui som</p>
     <h1>Qui som: l'estudi darrere de DNIe per a Mac</h1>
-    <p class="updated">Pàgina actualitzada: <time datetime="2026-09-16">16 de setembre de 2026</time></p>
+    <p class="updated">Pàgina actualitzada: <time datetime="2026-12-21">21 de desembre de 2026</time></p>
 
     <p class="lead">DNIe per a Mac el fa <strong>NEXO APEX S.L.</strong>, un estudi de programari petit amb seu al Vendrell (Tarragona) i dirigit per <strong>David Pelayo</strong>. Construïm productes petits, enfocats i respectuosos amb la privadesa; aquest n'és un. No som l'Administració: DNIe per a Mac és un producte no oficial, no afiliat ni avalat per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España.</p>
 
     <h2>Per què existeix DNIe per a Mac</h2>
     <p>El DNIe es va pensar per a Windows. En un Mac, fer-lo servir ha significat durant anys barallar-se amb instal·ladors, amb Java, amb certificats que no apareixen al navegador i amb guies escrites per a un altre sistema operatiu. El nostre punt de partida va ser simple: que llegir el DNIe, identificar-se en una seu electrònica i signar un document se sentin com una aplicació de Mac, no com un tràmit.</p>
-    <p>D'aquí surt també la resta del lloc: guies sobre <a href="installar-dnie-mac.html">com instal·lar el DNIe en un Mac</a>, l'<a href="autofirma-mac.html">AutoFirma al Mac</a>, els <a href="lector-dnie-mac.html">lectors de DNIe</a>, <a href="signar-pdf-dnie-mac.html">com signar un PDF amb el DNIe</a>, què fer amb un <a href="pin-bloquejat.html">PIN bloquejat o certificats caducats</a> i com fer servir el <a href="dnie-firefox-mac.html">DNIe al Firefox</a> o al <a href="dnie-safari-chrome-mac.html">Safari i al Chrome</a>, a més d'un <a href="glossari.html">glossari</a>. Existeixen perquè són les preguntes que la gent es fa de debò abans d'instal·lar res, i gairebé mai no estan respostes en un sol lloc.</p>
+    <p>D'aquí surt també la resta del lloc: guies sobre <a href="installar-dnie-mac.html">com instal·lar el DNIe en un Mac</a>, l'<a href="autofirma-mac.html">AutoFirma al Mac</a>, els <a href="lector-dnie-mac.html">lectors de DNIe</a>, <a href="signar-pdf-dnie-mac.html">com signar un PDF amb el DNIe</a>, què fer amb un <a href="pin-bloquejat.html">PIN bloquejat o certificats caducats</a> i com fer servir el <a href="dnie-firefox-mac.html">DNIe al Firefox</a> o al <a href="dnie-safari-chrome-mac.html">Safari i al Chrome</a>, a més de les guies del <a href="certificat-digital-mac.html">certificat digital</a> i un <a href="glossari.html">glossari</a>. Les trobaràs totes aplegades a <a href="guies.html">les guies del DNI electrònic</a>. Existeixen perquè són les preguntes que la gent es fa de debò abans d'instal·lar res, i gairebé mai no estan respostes en un sol lloc.</p>
 
     <h2>Com treballem</h2>
     <ul>
@@ -214,6 +242,7 @@
     <p>DNIe per a Mac és un <strong>producte no oficial</strong>. No està afiliat, avalat ni patrocinat per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España, i no emetem certificats ni prestem serveis de confiança. El teu DNIe i els seus certificats sí que són oficials —els emet la Policia—; la nostra app només és l'eina amb què els fas servir al teu Mac.</p>
 
     <h2>Altres productes de l'estudi</h2>
+    <p>El DNI electrònic també es pot llegir sense lector de targetes, per NFC, amb un telèfon. Per això hem publicat <a href="app-dnie-mobil.html">DNIe NFC: signatura i tràmits</a>, una app per a iPhone i Android que llegeix el DNIe 3.0 i 4.0, signa PDF i t'identifica a les seus electròniques, amb la mateixa regla que la del Mac: la targeta i el PIN es processen al teu dispositiu. Ja està disponible a l’App Store i a Google Play.</p>
     <p>També fem <a href="https://anonymizemyid.com/" rel="noopener">Anonymize my ID</a>, que emmascara els documents d'identitat que et demanen hotels, lloguers de cotxes o formularis de visat — amb la mateixa idea de fons: els documents sensibles es processen al teu dispositiu, no a la bústia d'un desconegut.</p>
 
     <h2>Com contactar-nos</h2>
@@ -245,40 +274,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Producte no oficial.</strong> DNIe per a Mac no està afiliat ni avalat per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. Tot el tractament del DNIe té lloc al teu dispositiu; no es transmet cap dada personal.</p>
-      <ul class="foot-nav">
-        <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
-        <li><a href="qui-som.html">Qui som</a></li>
-        <li><a href="privadesa.html">Política de privadesa</a></li>
-        <li><a href="condicions.html">Condicions d'ús</a></li>
-        <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
-        <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
-        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
-        <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
-        <li><a href="glossari.html">Glossari</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
-        <li><a href="../quienes-somos.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/about.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../eu/nor-gara.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/quen-somos.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Preferències de cookies</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guies</p>
+          <ul class="foot-nav">
+            <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
+            <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
+            <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
+            <li><a href="exportar-certificat-digital-mac.html">Exportar un certificat (.p12)</a></li>
+            <li><a href="glossari.html">Glossari</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Producte</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe per a Mac</a></li>
+            <li><a href="app-dnie-mobil.html">App DNIe per a mòbil</a></li>
+            <li><a href="qui-som.html">Qui som</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privadesa.html">Política de privadesa</a></li>
+            <li><a href="condicions.html">Condicions d'ús</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacte i idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+            <li><a href="../quienes-somos.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/about.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../eu/nor-gara.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/quen-somos.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Preferències de cookies</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada per defecte</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
-      <div class="wrap consent-inner">
-        <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

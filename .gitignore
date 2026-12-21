@@ -5,3 +5,6 @@ Thumbs.db
 
 # local tooling
 node_modules/
+
+# Generated Netlify deploy artifact
+.publish/

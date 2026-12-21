@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DNI electrònic sense lector de targetes: què pots fer</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="Fer servir el DNI electrònic sense lector? Al mòbil sí, per NFC. A l'ordinador depèn: DNIeRemote només a Windows i Linux. Opcions reals per a PC i Mac.">
+  <link rel="canonical" href="https://macdnie.com/ca/dnie-sense-lector.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-sin-lector.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-without-card-reader.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/dnie-sense-lector.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/dnie-irakurgailurik-gabe.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/dnie-sen-lector.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/dnie-sin-lector.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/ca/dnie-sense-lector.html">
+  <meta property="og:site_name" content="DNIe per a Mac">
+  <meta property="og:title" content="Com fer servir el DNI electrònic sense lector de targetes">
+  <meta property="og:description" content="Sense lector, el DNIe només es llegeix per NFC: amb un mòbil. Què pots fer des de l'iPhone o un Android, en un PC amb DNIeRemote i per què en un Mac no.">
+  <meta property="og:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Icona de l&#x27;app DNIe NFC: un xip daurat amb ones NFC">
+  <meta property="og:locale" content="ca_ES">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="eu_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
+  <meta name="twitter:image:alt" content="Icona de l&#x27;app DNIe NFC: un xip daurat amb ones NFC">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "alternateName": "Nexo Apex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/ca/#website",
+      "url": "https://macdnie.com/ca/",
+      "name": "DNIe per a Mac",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/ca/dnie-sense-lector.html#webpage",
+      "url": "https://macdnie.com/ca/dnie-sense-lector.html",
+      "name": "DNI electrònic sense lector de targetes: què pots fer",
+      "inLanguage": "ca",
+      "isPartOf": {
+        "@id": "https://macdnie.com/ca/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "Fer servir el DNI electrònic sense lector? Al mòbil sí, per NFC. A l'ordinador depèn: DNIeRemote només a Windows i Linux. Opcions reals per a PC i Mac.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "NFC",
+          "sameAs": "https://en.wikipedia.org/wiki/Near-field_communication"
+        },
+        {
+          "@type": "Thing",
+          "name": "Card reader",
+          "sameAs": "https://en.wikipedia.org/wiki/Card_reader"
+        },
+        {
+          "@type": "Thing",
+          "name": "Smartphone",
+          "sameAs": "https://en.wikipedia.org/wiki/Smartphone"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/certificado-con-dispositivo-movil"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-con-dnie"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/descargas.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/iphone/iphe3fa5df43/17.0/ios/17.0"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330"
+        }
+      ],
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-12-21",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inici",
+          "item": "https://macdnie.com/ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guies",
+          "item": "https://macdnie.com/ca/guies.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "DNI electrònic sense lector",
+          "item": "https://macdnie.com/ca/dnie-sense-lector.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://macdnie.com/ca/dnie-sense-lector.html#howto",
+      "name": "Fer servir el DNI electrònic sense lector de targetes, amb el mòbil",
+      "inLanguage": "ca",
+      "description": "Comprovar que el DNIe i el mòbil tenen NFC i fer servir la targeta des del mòbil per signar, identificar-se o demanar un certificat.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Comprova que el teu DNIe té NFC",
+          "text": "Mira l'anvers: si a baix a la dreta hi ha un número de 6 xifres, el CAN, és un DNIe 3.0 o 4.0 i té NFC. On és el CAN."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Comprova que el teu mòbil té NFC",
+          "text": "Tots els iPhone amb iOS 17 o posterior en tenen. A Android, busca «NFC» a la configuració: si hi apareix, activa'l; si no hi apareix, aquest mòbil no pot llegir el DNIe."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Tingues el PIN a mà",
+          "text": "Llegir els certificats no el demana; signar, identificar-te o veure les teves dades, sí. Si no el recordes, no vagis provant: al tercer intent fallit seguit es bloqueja."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Tria l'app segons el que vulguis fer",
+          "text": "DNIe NFC per signar PDF i entrar a les seus; Certificado digital FNMT per obtenir un certificat de programari; Autofirma App quan la signatura la demana un tràmit web que hi és compatible."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Acosta el DNIe al darrere del mòbil",
+          "text": "A l'iPhone, a dalt, al costat de les càmeres; a Android, al centre o a la meitat superior. Sense funda gruixuda i sense moure'l fins que acabi."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/ca/dnie-sense-lector.html#faq",
+      "inLanguage": "ca",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "El Mac llegeix el DNI per NFC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Els Mac no tenen cap lector NFC que puguin fer servir les aplicacions, així que a macOS la targeta es llegeix amb un lector USB de contacte. Sense lector, l'alternativa és fer el tràmit al mòbil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Serveix l'iPhone com a lector del DNIe per al Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. DNIeRemote, l'aplicació oficial que fa servir el mòbil com a lector, només existeix per a Android i per a ordinadors amb Windows o Linux. DNIe NFC no converteix l'iPhone en lector d'un altre equip: signa i t'identifica al mateix iPhone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puc fer servir el DNI electrònic en un PC sense lector?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Windows o Linux, sí: amb un mòbil Android amb NFC i DNIeRemote, de la Policia Nacional, que fa de lector. Una altra opció és obtenir amb el mòbil un certificat de programari de la FNMT i instal·lar-lo al PC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puc activar el DNI electrònic sense lector?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El DNIe no s'activa a casa. Els certificats es graven en expedir-lo, i si han caducat o has oblidat el PIN, es renoven o es canvia en un Punt d'Actualització del DNIe, en persona, gratis i sense cita prèvia. Per fer-lo servir després sense lector n'hi ha prou amb un mòbil amb NFC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quin DNI es pot fer servir sense lector?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El DNIe 3.0 i el 4.0, que porten xip sense contacte. Es reconeixen pel CAN, un número de 6 xifres a la cantonada inferior dreta de l'anvers. Els anteriors només funcionen amb un lector de contacte."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Salta al contingut</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe per a Mac, inici">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe per a Mac</span></b>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a class="nav-link" href="./#funciones">Funcions</a>
+      <a class="nav-link" href="./#precio">Preu</a>
+      <a class="nav-link" href="./#ajuda">Ajuda</a>
+      <a class="nav-link" href="./#faq">Preguntes</a>
+      <details class="lang-menu">
+        <summary aria-label="CA, idioma: català. Canviar d'idioma">CA</summary>
+        <div class="lang-menu-list">
+          <a href="../dnie-sin-lector.html" hreflang="es" lang="es">Español</a>
+          <a href="../en/dnie-without-card-reader.html" hreflang="en" lang="en">English</a>
+          <a href="../eu/dnie-irakurgailurik-gabe.html" hreflang="eu" lang="eu">Euskara</a>
+          <a href="../gl/dnie-sen-lector.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#descargar">Descarrega</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funcions</a>
+          <a href="./#precio">Preu</a>
+          <a href="./#ajuda">Ajuda</a>
+          <a href="./#faq">Preguntes</a>
+          <a href="app-dnie-mobil.html">App per a mòbil</a>
+          <div class="nav-menu-langs">
+            <a href="../dnie-sin-lector.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/dnie-without-card-reader.html" hreflang="en" lang="en">English</a>
+            <a href="../eu/dnie-irakurgailurik-gabe.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/dnie-sen-lector.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main id="contenido" class="wrap prose">
+    <p class="eyebrow"><a href="guies.html">Guies</a> · Per començar</p>
+    <h1>Com fer servir el DNI electrònic sense lector de targetes</h1>
+    <p class="updated">Guia actualitzada: <time datetime="2026-12-21">21 de desembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">Sense lector de targetes, el DNI electrònic només es pot llegir per NFC, i això vol dir un mòbil: un iPhone o un Android amb NFC i un DNIe 3.0 o 4.0. Des del mòbil pots signar un PDF, identificar-te a les seus o demanar un certificat de la FNMT. En un Mac, sense lector no es pot.</p>
+
+    <h2 id="tabla">Què pots fer sense lector, segons el que necessitis</h2>
+    <div class="compare-wrap">
+      <table class="compare">
+        <tr><th scope="col">Vols…</th><th scope="col">Sense lector? · Com</th></tr>
+        <tr><th scope="row">Signar un PDF</th><td><strong>Sí, al mòbil.</strong> Amb DNIe NFC, gratis la signatura bàsica: <a href="signar-pdf-dnie-mobil.html">signar un PDF des del mòbil</a>.</td></tr>
+        <tr><th scope="row">Entrar a una seu electrònica</th><td><strong>Sí, al mòbil.</strong> Al Navegador DNIe de DNIe NFC, amb els plans Plus o Pro.</td></tr>
+        <tr><th scope="row">Obtenir el certificat de la FNMT</th><td><strong>Sí, al mòbil.</strong> Amb l'app oficial Certificado digital FNMT, opció «Lectura de DNIe».</td></tr>
+        <tr><th scope="row">Fer servir el DNIe en un PC amb Windows o Linux</th><td><strong>Sí, amb un Android com a lector.</strong> Amb DNIeRemote, de la Policia Nacional.</td></tr>
+        <tr><th scope="row">Fer servir el DNIe en un Mac</th><td><strong>No.</strong> Cal un lector USB de contacte. L'alternativa és fer el tràmit al mòbil.</td></tr>
+        <tr><th scope="row">Fer servir un DNIe anterior al 3.0</th><td><strong>No.</strong> No té NFC: només funciona amb un lector de contacte.</td></tr>
+      </table>
+    </div>
+
+    <h2 id="pasos">Fer servir el DNIe amb el mòbil, pas a pas</h2>
+    <ol>
+      <li><strong>Comprova que el teu DNIe té NFC.</strong> Mira l'anvers: si a baix a la dreta hi ha un número de 6 xifres, el CAN, és un DNIe 3.0 o 4.0 i té NFC. <a href="can-dnie.html">On és el CAN</a>.</li>
+      <li><strong>Comprova que el teu mòbil té NFC.</strong> Tots els iPhone amb iOS 17 o posterior en tenen. A Android, busca «NFC» a la configuració: si hi apareix, activa'l; si no hi apareix, aquest mòbil no pot llegir el DNIe.</li>
+      <li><strong>Tingues el PIN a mà.</strong> Llegir els certificats no el demana; signar, identificar-te o veure les teves dades, sí. Si no el recordes, no vagis provant: al tercer intent fallit seguit es bloqueja.</li>
+      <li><strong>Tria l'app segons el que vulguis fer.</strong> DNIe NFC per signar PDF i entrar a les seus; Certificado digital FNMT per obtenir un certificat de programari; Autofirma App quan la signatura la demana un tràmit web que hi és compatible.</li>
+      <li><strong>Acosta el DNIe al darrere del mòbil.</strong> A l'iPhone, a dalt, al costat de les càmeres; a Android, al centre o a la meitat superior. Sense funda gruixuda i sense moure'l fins que acabi.</li>
+    </ol>
+
+    <h2 id="desde-el-movil">Fer-ho tot des del mòbil</h2>
+    <p>És la via més curta: el mòbil no fa de lector per a un altre aparell, sinó que tot el tràmit es fa al mateix mòbil. DNIe NFC llegeix la targeta, signa un PDF i, amb Plus o Pro, entra a les seus des del seu Navegador DNIe. Funciona en un iPhone amb iOS 17 o posterior (<a href="dnie-iphone.html">guia per a iPhone</a>) i en un Android amb Android 8.0 o posterior i NFC.</p>
+    <div class="availability" id="descarga">
+      <p><strong>Ja disponible per a iPhone a l’App Store i per a Android a Google Play.</strong></p>
+      <div class="cta-row">
+        <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6833098745" rel="noopener"><span class="two-line"><small>Descarrega-la a l’</small> App Store (iPhone)</span></a>
+        <a class="btn btn-appstore btn-ghost" href="https://play.google.com/store/apps/details?id=com.nexoapex.dnie" rel="noopener"><span class="two-line"><small>Disponible a</small> Google Play (Android)</span></a>
+      </div>
+    </div>
+    <p>Funcions i preus: <a href="app-dnie-mobil.html">DNIe NFC per a iPhone i Android</a>.</p>
+    <div class="shots phones">
+      <figure class="shot"><img src="../assets/movil-ca-home.webp" width="540" height="960" loading="lazy" decoding="async" alt="Pantalla d'inici de DNIe NFC a Android amb una targeta de demostració: certificats vigents i els accessos Signar un document i Comprovar una signatura"><figcaption>El teu DNIe, a punt amb un toc</figcaption></figure>
+      <figure class="shot"><img src="../assets/movil-ca-browser.webp" width="540" height="960" loading="lazy" decoding="async" alt="Navegador DNIe de l'app en una seu de demostració, amb la sessió iniciada amb certificat electrònic"><figcaption>Entra a les seus amb el DNIe</figcaption></figure>
+    </div>
+    <p>Captures reals de l'app a Android, amb una targeta de demostració.</p>
+
+    <h2 id="dnieremote">El mòbil com a lector d'un ordinador: DNIeRemote</h2>
+    <p>DNIeRemote és l'aplicació de la Policia Nacional que converteix un mòbil Android amb NFC en lector del DNIe 3.0 per a un ordinador. A 19 de novembre de 2026, la seva <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">pàgina de descàrrega</a> publica el programa d'escriptori per a Windows i per a Linux, en 32 i 64 bits. No hi ha versió per a Mac ni per a iPhone.</p>
+    <p>Si el fas servir per demanar el certificat de la FNMT des de l'ordinador, la FNMT indica que amb un Android amb NFC com a lector cal fer servir el navegador Firefox (<a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-con-dnie" rel="noopener">seu de la FNMT</a>).</p>
+    <p>En un Mac no hi ha cap equivalent: macOS no ofereix cap lector NFC a les aplicacions, i DNIe NFC no passa la targeta a l'ordinador. El que sí que pots fer és acabar el tràmit al mòbil.</p>
+
+    <h2 id="certificado-fnmt">Fer servir el DNIe una vegada per obtenir un certificat de programari</h2>
+    <p>Un certificat de programari de la FNMT és un fitxer (.p12 o .pfx) que s'instal·la a l'ordinador o al mòbil i funciona sense targeta ni lector. El pots demanar acreditant la teva identitat amb el DNIe, sense anar a una oficina:</p>
+    <ul>
+      <li><strong>Des del mòbil</strong>, amb l'app oficial <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/certificado-con-dispositivo-movil" rel="noopener">Certificado digital FNMT</a>: «Solicitud Certificado Digital» i després «Lectura de DNIe». Llegeix el DNIe per NFC i, segons la FNMT, emet el certificat gratis i al moment. Necessites el DNIe amb els certificats actius i el seu PIN.</li>
+      <li><strong>Des d'un ordinador</strong>, a la seu de la FNMT: allà sí que cal lector. En un Mac ho expliquem a <a href="certificat-digital-mac.html#obtener-con-dnie">com obtenir el certificat de la FNMT amb el DNIe</a>.</li>
+    </ul>
+    <p>Aquest certificat s'instal·la després al Mac (<a href="certificat-digital-mac.html">certificat digital al Mac</a>) o s'importa a DNIe NFC per signar i entrar a les seus, amb Plus o Pro. No és una còpia del DNIe: és un altre certificat, emès per la FNMT.</p>
+
+    <h2 id="cuando-lector">Quan continua sortint a compte un lector</h2>
+    <ul>
+      <li><strong>El teu DNIe és anterior al 3.0.</strong> No té NFC.</li>
+      <li><strong>Fas servir el DNIe sovint en un Mac o en un PC.</strong> Amb un lector USB de contacte, la targeta funciona al mateix ordinador. En un Mac serveix qualsevol lector CCID: <a href="lector-dnie-mac.html">quin lector de DNIe triar</a>. <a href="./">DNIe per a Mac</a> és la nostra app per a macOS.</li>
+      <li><strong>El teu mòbil no té NFC o no aconsegueix llegir el DNIe.</strong> Abans de comprar res, repassa <a href="dnie-nfc-no-funciona.html">què cal comprovar si el mòbil no llegeix el DNI</a>.</li>
+    </ul>
+
+    <h2 id="faq">Preguntes freqüents</h2>
+    <div class="faq">
+      <details>
+        <summary>El Mac llegeix el DNI per NFC?</summary>
+        <div class="answer">
+          <p>No. Els Mac no tenen cap lector NFC que puguin fer servir les aplicacions, així que a macOS la targeta es llegeix amb un lector USB de contacte. Sense lector, l'alternativa és fer el tràmit al mòbil.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Serveix l'iPhone com a lector del DNIe per al Mac?</summary>
+        <div class="answer">
+          <p>No. DNIeRemote, l'aplicació oficial que fa servir el mòbil com a lector, només existeix per a Android i per a ordinadors amb Windows o Linux. DNIe NFC no converteix l'iPhone en lector d'un altre equip: signa i t'identifica al mateix iPhone.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Puc fer servir el DNI electrònic en un PC sense lector?</summary>
+        <div class="answer">
+          <p>A Windows o Linux, sí: amb un mòbil Android amb NFC i DNIeRemote, de la Policia Nacional, que fa de lector. Una altra opció és obtenir amb el mòbil un certificat de programari de la FNMT i instal·lar-lo al PC.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Puc activar el DNI electrònic sense lector?</summary>
+        <div class="answer">
+          <p>El DNIe no s'activa a casa. Els certificats es graven en expedir-lo, i si han caducat o has oblidat el PIN, es renoven o es canvia en un Punt d'Actualització del DNIe, en persona, gratis i sense cita prèvia. Per fer-lo servir després sense lector n'hi ha prou amb un mòbil amb NFC.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Quin DNI es pot fer servir sense lector?</summary>
+        <div class="answer">
+          <p>El DNIe 3.0 i el 4.0, que porten xip sense contacte. Es reconeixen pel CAN, un número de 6 xifres a la cantonada inferior dreta de l'anvers. Els anteriors només funcionen amb un lector de contacte.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2 id="sigue">Continua amb</h2>
+    <ul>
+      <li><a href="dnie-iphone.html">DNI electrònic a l'iPhone</a>: requisits i passos.</li>
+      <li><a href="signar-pdf-dnie-mobil.html">Signar un PDF amb el DNI electrònic des del mòbil</a>: gratis, per NFC.</li>
+      <li><a href="lector-dnie-mac.html">Lector de DNIe per a Mac</a>: si al final en necessites un.</li>
+    </ul>
+
+    <p><strong>App no oficial.</strong> «DNIe NFC: signatura i tràmits» és una app independent de NEXO APEX S.L. No està afiliada ni avalada per la Policia Nacional, la FNMT, l'Agència Tributària ni cap altra administració pública. Els tràmits es fan directament a les seus de cada organisme.</p>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Producte no oficial.</strong> DNIe per a Mac no està afiliat ni avalat per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. Tot el tractament del DNIe té lloc al teu dispositiu; no es transmet cap dada personal.</p>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guies</p>
+          <ul class="foot-nav">
+            <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
+            <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
+            <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
+            <li><a href="exportar-certificat-digital-mac.html">Exportar un certificat (.p12)</a></li>
+            <li><a href="glossari.html">Glossari</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Producte</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe per a Mac</a></li>
+            <li><a href="app-dnie-mobil.html">App DNIe per a mòbil</a></li>
+            <li><a href="qui-som.html">Qui som</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privadesa.html">Política de privadesa</a></li>
+            <li><a href="condicions.html">Condicions d'ús</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacte i idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+            <li><a href="../dnie-sin-lector.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/dnie-without-card-reader.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../eu/dnie-irakurgailurik-gabe.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/dnie-sen-lector.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Preferències de cookies</button></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada per defecte</p>
+    </div>
+  </footer>
+    <script defer src="../assets/consent.min.js?v=2"></script>
+</body>
+</html>

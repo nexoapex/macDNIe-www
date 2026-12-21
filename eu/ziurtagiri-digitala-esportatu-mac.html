@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ziurtagiri digitala Mac-ean esportatu: .p12 kopia</title>
+  <title>Ziurtagiri digitala Mac-etik .p12ra esportatu (eta iPhonera)</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Ikasi FNMT ziurtagiri digitala Mac-eko giltza-sortatik .p12 fitxategi babestu batera esportatzen, eta zergatik ezin den batzuetan esportatu.">
+  <meta name="description" content="Esportatu FNMT ziurtagiri digitala Mac-eko giltza-sortatik edo Firefoxetik .p12 batera, gako pribatuarekin. Zer egin «Esportatu elementuak» desgaituta badago.">
   <link rel="canonical" href="https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/exportar-certificado-digital-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/export-digital-certificate-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="Ziurtagiri digitala Mac-ean esportatu: .p12 kopia">
-  <meta property="og:description" content="Ikasi FNMT ziurtagiri digitala Mac-eko giltza-sortatik .p12 fitxategi babestu batera esportatzen, eta zergatik ezin den batzuetan esportatu.">
+  <meta property="og:title" content="Ziurtagiri digitala Mac-etik .p12ra esportatu (eta iPhonera)">
+  <meta property="og:description" content="Esportatu FNMT ziurtagiri digitala Mac-eko giltza-sortatik edo Firefoxetik .p12 batera, gako pribatuarekin. Zer egin «Esportatu elementuak» desgaituta badago.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html#webpage",
       "url": "https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html",
-      "name": "Ziurtagiri digitala Mac-ean esportatu: .p12 kopia",
+      "name": "Ziurtagiri digitala Mac-etik .p12ra esportatu (eta iPhonera)",
       "inLanguage": "eu",
       "isPartOf": {
         "@id": "https://macdnie.com/eu/#website"
@@ -113,9 +114,11 @@
         "@id": "https://macdnie.com/#org"
       },
       "author": {
-        "@id": "https://macdnie.com/#org"
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
       },
-      "description": "Ikasi FNMT ziurtagiri digitala Mac-eko giltza-sortatik .p12 fitxategi babestu batera esportatzen, eta zergatik ezin den batzuetan esportatu.",
+      "description": "Esportatu FNMT ziurtagiri digitala Mac-eko giltza-sortatik edo Firefoxetik .p12 batera, gako pribatuarekin. Zer egin «Esportatu elementuak» desgaituta badago.",
       "about": [
         {
           "@type": "Thing",
@@ -143,10 +146,18 @@
         {
           "@type": "WebPage",
           "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/deployment/depcdc9a6a3f/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/windows-importar-copia-certificado-google-chrome.html"
         }
       ],
       "datePublished": "2026-10-23",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -168,6 +179,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Gidak",
+          "item": "https://macdnie.com/eu/gidak.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Ziurtagiri digitala esportatu",
           "item": "https://macdnie.com/eu/ziurtagiri-digitala-esportatu-mac.html"
         }
@@ -179,6 +196,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Joan edukira</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
+    <div class="wrap consent-inner">
+      <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe Mac-erako, hasiera">
@@ -200,78 +227,137 @@
     <nav class="site-nav" aria-label="Nagusia">
       <a class="nav-link" href="./#funciones">Funtzioak</a>
       <a class="nav-link" href="./#precio">Prezioa</a>
+      <a class="nav-link" href="./#laguntza">Laguntza</a>
       <a class="nav-link" href="./#faq">Galderak</a>
       <details class="lang-menu">
-        <summary aria-label="Aldatu hizkuntza">EU</summary>
+        <summary aria-label="EU, hizkuntza: euskara. Aldatu hizkuntza">EU</summary>
         <div class="lang-menu-list">
-          <a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
-          <a href="../en/digital-certificate-mac.html" hreflang="en" lang="en">English</a>
-          <a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
-          <a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
+          <a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+          <a href="../en/export-digital-certificate-mac.html" hreflang="en" lang="en">English</a>
+          <a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../gl/exportar-certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Deskargatu</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menua</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funtzioak</a>
+          <a href="./#precio">Prezioa</a>
+          <a href="./#laguntza">Laguntza</a>
+          <a href="./#faq">Galderak</a>
+          <a href="dnie-aplikazioa-mugikorra.html">Mugikorrerako aplikazioa</a>
+          <div class="nav-menu-langs">
+            <a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/export-digital-certificate-mac.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../gl/exportar-certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Laguntza</p>
+    <p class="eyebrow"><a href="gidak.html">Gidak</a> · Ziurtagiri digitala</p>
     <h1>Nola esportatu ziurtagiri digitala Mac batetik</h1>
-    <p class="updated">Gida eguneratua: <time datetime="2026-10-23">2026ko urriaren 23a</time> · egilea: <a href="nor-gara.html">nexoapex</a></p>
+    <p class="updated">Gida eguneratua: <time datetime="2026-12-21">2026ko abenduaren 21a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">FNMT ziurtagiri digitala Mac batetik esportatzeko, ireki Giltza-sortarako Sarbidea, hautatu identitatea <strong>saio-hasiera → Nire ziurtagiriak</strong> atalean eta erabili <strong>Fitxategia → Esportatu elementuak</strong>. Gorde .p12 kopia pasahitzarekin. DNIearen gako pribatua txartelean geratzen da eta ezin da esportatu.</p>
-    <h2>Egiaztatu gako pribatua</h2>
-    <p>.cer edo .crt fitxategiak ziurtagiri publikoa baino ez du; sinatzeko gako pribatua ere behar da. .p12 edo .pfx kopia baduzu, ikusi <a href="ziurtagiri-digitala-mac.html#instalar">nola instalatu Mac-ean</a>.</p>
-    <h2 id="pasos">.p12 kopia egiteko urratsak</h2>
+    <p class="lead">FNMTren ziurtagiri digital bat Mac batetik esportatzeko, ireki Giltza-sortarako Sarbidea, hautatu identitatea <strong>saio-hasiera → Nire ziurtagiriak</strong> atalean eta erabili <strong>Fitxategia → Esportatu elementuak</strong>. Gorde pasahitzez babestutako .p12 fitxategi bat. DNIearen ziurtagiria desberdina da: haren gako pribatua txartelaren barruan geratzen da eta ezin da esportatu.</p>
+    <nav class="toc" aria-label="Gida honetan">
+      <p class="toc-h">Gida honetan</p>
+      <ol>
+        <li><a href="#antes">Hasi aurretik: egiaztatu gako pribatua baduzula</a></li>
+        <li><a href="#pasos">Ziurtagiria .p12 formatura esportatu, urratsez urrats</a></li>
+        <li><a href="#no-puedo">.p12 agertzen ez bada edo «Esportatu elementuak» desgaituta badago</a></li>
+        <li><a href="#firefox">Eta ziurtagiria Firefoxen badago?</a></li>
+        <li><a href="#iphone-windows">iPhonerako edo Windowserako esportatu</a></li>
+        <li><a href="#proteger">Babestu kopia eta bereizi DNIea</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="antes">Hasi aurretik: egiaztatu gako pribatua baduzula</h2>
+    <p>Giltza-sortarako Sarbidean, bilatu zure identitatea <em>saio-hasiera</em> giltza-sortaren <em>Nire ziurtagiriak</em> atalean. .cer edo .crt fitxategi bat besterik ez baduzu, ziurtagiri publikoa duzu, baina ez sinatzeko behar den gako pribatua. Erabil daitekeen kopia pertsonala .p12 edo .pfx fitxategi bat izan ohi da. Oraindik inportatu ez baduzu, jarraitu <a href="ziurtagiri-digitala-mac.html#instalar">ziurtagiri digitala Macen instalatzeko gida</a>.</p>
+    <h2 id="pasos">Ziurtagiria .p12 formatura esportatu, urratsez urrats</h2>
     <ol>
       <li>Ireki <strong>Giltza-sortarako Sarbidea</strong> Spotlight bidez.</li>
-      <li>Aukeratu <strong>saio-hasiera → Nire ziurtagiriak</strong> eta zure identitatea.</li>
-      <li>Hautatu <strong>Fitxategia → Esportatu elementuak</strong> eta <strong>Informazio pertsonalaren trukea (.p12)</strong> formatua.</li>
-      <li>Gorde fitxategia, jarri pasahitza eta gorde pasahitza bereizita.</li>
-    </ol><p>Urrats horiek <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">Zerga Agentziaren</a> eta <a href="https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac" rel="noopener">Appleren</a> jarraibideetan oinarritzen dira.</p>
-    <h2 id="no-puedo">.p12 aukera ez da agertzen?</h2>
-    <p>Hautatu identitate osoa, ez ziurtagiri publikoa bakarrik. Appleren arabera, ezin da esportatu hautatutako elementuetako bat esportagarria ez bada. .cer fitxategiari izena aldatzeak ez du gako pribatua berreskuratzen. Esportatu ezin bada, beste ziurtagiri bat lortu behar dela dio Zerga Agentziak.</p>
-    <h2>Firefox eta DNIea</h2>
-    <p>Firefoxek bere ziurtagiri-biltegia izan dezake; identitatea han bakarrik badago, egin kopia bertatik. <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html" rel="noopener">Zerga Agentziak urratsak azaltzen ditu</a>. Prozedura hau ez da <a href="dnie-instalatu-mac.html">DNIe txartelarentzat</a>: haren gako pribatua txiparen barruan dago.</p>
+      <li>Hautatu <strong>saio-hasiera → Nire ziurtagiriak</strong> eta markatu zure ziurtagiri pertsonala.</li>
+      <li>Aukeratu <strong>Fitxategia → Esportatu elementuak</strong>. Formatuan, hautatu <strong>Informazio pertsonalaren trukea (.p12)</strong>.</li>
+      <li>Aukeratu izen bat eta kokaleku bat, sakatu Gorde eta sortu pasahitz bat kopia babesteko.</li>
+      <li>Egiaztatu .p12 fitxategia sortu dela beste ekipo batera eraman aurretik. Gorde pasahitza bereizita.</li>
+    </ol>
+    <p>Urrats hauek <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">Zerga Agentziak Safari/Mac-en kopia egiteko ematen dituen jarraibideetan</a> eta <a href="https://support.apple.com/es-es/guide/keychain-access/kyca35961/mac" rel="noopener">giltza-sortako elementuak esportatzeko Appleren gidan</a> oinarritzen dira.</p>
+    <h2 id="no-puedo">.p12 agertzen ez bada edo «Esportatu elementuak» desgaituta badago</h2>
+    <p>Ziurtatu identitate osoa hautatzen duzula <em>Nire ziurtagiriak</em> atalean, ez ziurtagiri publikoa bakarrik. Applek dioenez, «Esportatu elementuak» desgaituta geratzen da hautatutako elementuren bat ezin denean esportatu. Gako pribatua eskuragarri ez badago, .cer fitxategi bati .p12 izena jartzeak ez du berreskuratzen. Zerga Agentziak adierazten du, ziurtagiria esportatu ezin baduzu edo funtzionatzen ez badu, beste ziurtagiri bat lortu beharko duzula.</p>
+    <h2 id="firefox">Eta ziurtagiria Firefoxen badago?</h2>
+    <p>Firefoxek identitatea bere biltegian gorde dezake, Giltza-sortarako Sarbidetik bereizita. Begiratu Firefoxen ezarpenetan, pribatutasun eta segurtasun atalean, zure ziurtagirien zerrendan. Han bakarrik badago, egin kopia Firefoxetik; <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-mozilla-firefox.html" rel="noopener">Zerga Agentziak bide hori azaltzen du</a>. Kopia gero Safarin edo Chromen erabiltzeko, <a href="ziurtagiri-digitala-mac.html#instalar">inportatu Macen giltza-sortan</a>.</p>
+    <h2 id="iphone-windows">iPhonerako edo Windowserako esportatu</h2>
+    <p>Fitxategia bera da hiru kasuetan: zure ziurtagiria eta haren gako pribatua dituen .p12 bat, pasahitzez babestua. Aldatzen dena da beste ekipora nola eramaten duzun eta non inportatzen duzun.</p>
+    <ul>
+      <li><strong>iPhone.</strong> Pasatu AirDrop bidez edo Fitxategiak (Archivos) aplikazioarekin, posta elektronikoz baino hobeto. <a href="https://support.apple.com/es-es/guide/deployment/depcdc9a6a3f/web" rel="noopener">Appleren dokumentazioaren</a> arabera, jasotzean sakatu egiten duzu edukia ikusteko, eta berriro sakatu gailura gehitzeko; gailuak kopiaren pasahitza eskatzen dizu. Gainera, DNIe NFCk, iPhone eta Androiderako gure aplikazioak, <a href="dnie-aplikazioa-mugikorra.html#sedes">.p12 hori inportatzeko aukera ematen du, egoitza elektronikoetan sartzeko</a>.</li>
+      <li><strong>Windows.</strong> Eraman USB memoria batean eta ireki PCan: Zerga Agentziak azaltzen du <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/windows-importar-copia-certificado-google-chrome.html" rel="noopener">kopia Windowsen nola inportatu</a>. Ez dago ezer bihurtu beharrik: .p12 eta .pfx formatu beraren bi luzapen dira, PKCS #12.</li>
+      <li><strong>Beste Mac bat.</strong> <a href="ziurtagiri-digitala-mac.html#instalar">Inportatu Giltza-sortarako Sarbidean</a>, kopiaren pasahitzarekin.</li>
+    </ul>
+    <p>Amaitzean, ezabatu fitxategia Deskargak karpetatik, USB memoriatik edo bidean geratu den beste edozein lekutatik.</p>
+    <h2 id="proteger">Babestu kopia eta bereizi DNIea</h2>
+    <p>.p12 fitxategiak identitatea eta haren gako pribatua ditu: fitxategia eta pasahitza dituenak erabil lezake. Gorde leku seguru batean, ez bidali posta elektronikoz eta ezabatu karpeta partekatuetatik amaitzean. Esportazio honek software-ziurtagirietarako balio du; <a href="dnie-instalatu-mac.html">DNIe fisikoak</a> bere txiparen barruan sinatzen du eta ez du gako pribatua ematen. <a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin sinatu</a> nahi baduzu, erabili txartela eta irakurgailu bat.</p>
+
+    <aside class="guide-cta" aria-label="DNIe Mac-erako">
+      <p><strong>DNIe Mac-erako</strong> aplikazioak zure DNIea irakurtzen du, harekin PDFak sinatzen ditu eta sinadurak balidatzen ditu, doan. macOS 13 edo berriagoa eta USB txartel-irakurgailu bat behar dituzu.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> Mac App Store</span></a>
+    </aside>
   </main>
 
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako aplikazioa ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktua, eta erakunde horiek ez dute babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
-      <ul class="foot-nav">
-        <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
-        <li><a href="nor-gara.html">Nor gara</a></li>
-        <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
-        <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
-        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
-        <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
-        <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
-        <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
-        <li><a href="glosarioa.html">Glosarioa</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
-        <li><a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/digital-certificate-mac.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookien hobespenak</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Gidak</p>
+          <ul class="foot-nav">
+            <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
+            <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
+            <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
+            <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
+            <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
+            <li><a href="ziurtagiri-digitala-esportatu-mac.html">Ziurtagiria esportatu (.p12)</a></li>
+            <li><a href="glosarioa.html">Glosarioa</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produktua</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe Mac-erako</a></li>
+            <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
+            <li><a href="nor-gara.html">Nor gara</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Lege-oharrak</p>
+          <ul class="foot-nav">
+            <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
+            <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Harremana eta hizkuntza</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
+            <li><a href="../exportar-certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/export-digital-certificate-mac.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/exportar-certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../gl/exportar-certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookien hobespenak</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analitika aukerakoa, lehenespenez desaktibatuta</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
-      <div class="wrap consent-inner">
-        <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

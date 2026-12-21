@@ -2,17 +2,24 @@
 # (Other hosts: replicate via vercel.json, .htaccess, nginx, etc.)
 # All resources are same-origin except Google Analytics (loaded only post-consent,
 # see assets/consent.js) — explicitly allowlisted below, nothing else cross-origin.
-# JSON-LD is non-executable data (exempt from script-src).
+# The policy also assumes what the pages are today: no inline script or style,
+# no style="" attributes, no data: images, no <base>, no forms, no frames and no
+# workers. JSON-LD is non-executable data (exempt from script-src).
+# HSTS carries "preload", which makes the domain eligible for the browsers'
+# preload list: every subdomain has to stay HTTPS-only from here on.
+# Cross-Origin-Resource-Policy is left unset on purpose, so og.png and the icons
+# can still be shown by the sites and apps that link here.
 
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
-  Permissions-Policy: geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()
-  Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' https://www.google-analytics.com https://*.google-analytics.com; style-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Cross-Origin-Opener-Policy: same-origin
+  Permissions-Policy: accelerometer=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), hid=(), idle-detection=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), xr-spatial-tracking=()
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com/gtag/; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' https://*.google-analytics.com; style-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
   Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://macdnie.com/license.xml>; rel="license"; type="application/rsl+xml"
+  Link: <https://macdnie.com/license.xml>; rel="license"; type="application/rsl+xml", <https://macdnie.com/llms.txt>; rel="describedby"; type="text/plain"
 
 # Static assets (filenames not content-hashed) — cache a week, override the default above.
 /assets/*
@@ -44,6 +51,22 @@
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=86400
 
-# Internal research artifacts are accessible for review, not search landing pages.
-/docs/seo/*
+# Repository-only files (not part of the site). _redirects answers their URLs
+# with a 404; this is the second layer, in case a request gets past those
+# rules: keep whatever is served out of search indexes. Header paths match in
+# any letter case, and the trailing * also covers a path with characters added
+# after the file name. Keep this list in step with the 404 block in _redirects.
+/README.md*
+  X-Robots-Tag: noindex
+
+/AGENTS.md*
+  X-Robots-Tag: noindex
+
+/CLAUDE.md*
+  X-Robots-Tag: noindex
+
+/docs/*
+  X-Robots-Tag: noindex
+
+/scripts/*
   X-Robots-Tag: noindex

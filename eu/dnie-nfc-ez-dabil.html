@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mugikorrak ez du NANa NFC bidez irakurtzen: nola konpondu</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="iPhoneak edo Androidak NAN elektronikoa NFC bidez irakurtzen ez badu, berrikusi kokapena, zorroa, CANa eta NANak NFCa duen. Diagnostikoa, urratsez urrats.">
+  <link rel="canonical" href="https://macdnie.com/eu/dnie-nfc-ez-dabil.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/dnie-nfc-no-funciona.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-nfc-not-working.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/dnie-nfc-no-funciona.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/dnie-nfc-ez-dabil.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/dnie-nfc-non-funciona.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/dnie-nfc-no-funciona.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/eu/dnie-nfc-ez-dabil.html">
+  <meta property="og:site_name" content="DNIe Mac-erako">
+  <meta property="og:title" content="Mugikorrak ez du NAN elektronikoa NFC bidez irakurtzen: zer egiaztatu">
+  <meta property="og:description" content="Txartelaren kokapena, zorroa, NFCa desaktibatuta, CANa gaizki idatzita edo NFCrik gabeko NANa. Nola baztertu arrazoi bakoitza iPhonean eta Androiden, eta zer esan nahi duen mezu bakoitzak.">
+  <meta property="og:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="DNIe NFC aplikazioaren ikonoa: urrezko txip bat NFC uhinekin">
+  <meta property="og:locale" content="eu_ES">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
+  <meta name="twitter:image:alt" content="DNIe NFC aplikazioaren ikonoa: urrezko txip bat NFC uhinekin">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "alternateName": "Nexo Apex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/eu/#website",
+      "url": "https://macdnie.com/eu/",
+      "name": "DNIe Mac-erako",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/eu/dnie-nfc-ez-dabil.html#webpage",
+      "url": "https://macdnie.com/eu/dnie-nfc-ez-dabil.html",
+      "name": "Mugikorrak ez du NANa NFC bidez irakurtzen: nola konpondu",
+      "inLanguage": "eu",
+      "isPartOf": {
+        "@id": "https://macdnie.com/eu/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "iPhoneak edo Androidak NAN elektronikoa NFC bidez irakurtzen ez badu, berrikusi kokapena, zorroa, CANa eta NANak NFCa duen. Diagnostikoa, urratsez urrats.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "NFC",
+          "sameAs": "https://en.wikipedia.org/wiki/Near-field_communication"
+        },
+        {
+          "@type": "Thing",
+          "name": "Smartphone",
+          "sameAs": "https://en.wikipedia.org/wiki/Smartphone"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_103&id_menu=1"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_110&id_menu=1"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PDFs/uso_nfc.pdf"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&id_menu=7"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/es-es/guide/iphone/iphe3fa5df43/17.0/ios/17.0"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/certificado-con-dispositivo-movil"
+        }
+      ],
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-12-21",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Hasiera",
+          "item": "https://macdnie.com/eu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Gidak",
+          "item": "https://macdnie.com/eu/gidak.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mugikorrak ez du NANa NFC bidez irakurtzen",
+          "item": "https://macdnie.com/eu/dnie-nfc-ez-dabil.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://macdnie.com/eu/dnie-nfc-ez-dabil.html#howto",
+      "name": "Mugikorrak NAN elektronikoa NFC bidez zergatik ez duen irakurtzen egiaztatzea",
+      "inLanguage": "eu",
+      "description": "Sei egiaztapen, azkarrenetik motelenera, DNIea NFC bidez irakurtzen ez duen iPhone edo Android baterako.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Begiratu zure NANak CANa duen",
+          "text": "6 digitu dira, aurrealdeko beheko eskuineko izkinan. Ez baditu, 3.0 baino lehenagokoa da, eta ezin da NFC bidez irakurri."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Kendu zorroa eta aldendu beste txartelak",
+          "text": "Zorro lodiek edo metalezkoek, eta gertu dauden banku-txartelek edo garraio-txartelek, irakurketa oztopatzen dute."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Androiden, aktibatu NFCa",
+          "text": "Bilatu mugikorraren ezarpenetan. iPhonean ez dago ezer aktibatu beharrik."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Jarri DNIea lau antenaren gunean",
+          "text": "iPhonean, goian, kameren ondoan. Androiden, atzealdearen erdian edo goiko erdian; erantzuten ez badu, irristatu poliki zentimetro batzuk."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Ez mugitu amaitu arte",
+          "text": "Irakurketak segundo batzuk irauten du. Eteten bada, jarri berriro."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Berrikusi CANa",
+          "text": "Alderatu aplikazioan gordetako 6 digituak txartelekoekin."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/eu/dnie-nfc-ez-dabil.html#faq",
+      "inLanguage": "eu",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Zergatik ez du iPhoneak nire NAN elektronikoa irakurtzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Egiaztatu hiru gauza: NANak CANa duela, 3.0 baino lehenagokoek ez baitute NFCrik; txartela goian jarrita dagoela, kameren ondoan, zorro lodirik gabe; eta gordetako CANa txartel horrena dela. iPhonean ez dago aktibatu beharreko NFC ezarpenik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Non jarri behar dut NANa mugikorrean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Atzealdean. iPhonean, goiko aldean, kameren ondoan. Androiden modeloaren araberakoa da: probatu erdian edo goiko erdian eta, erantzuten ez badu, irristatu poliki zentimetro batzuk gora edo behera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zorroak eragozten du NANa NFC bidez irakurtzea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eragotz dezake, lodia edo metalezkoa bada: irakurketak huts egiten duenean, hori da kentzea komeni den lehen gauza. Atera NANa karteratik edo txartel-zorrotik ere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zenbat denbora behar da NANa NFC bidez irakurtzeko?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Segundo batzuk, txartela geldi dagoela. Sinatzeak edo egoitza batean sartzeak pixka bat gehiago behar du, txipak eragiketa gehiago egiten dituelako: txartelak jarrita jarraitu behar du, aplikazioak amaitu duela adierazi arte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NANa blokea dezaket irakurketak askotan huts egiten badu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ez. Huts egindako irakurketa batek edo gaizki idatzitako CAN batek ez dute PINaren saiakerarik gastatzen. Blokeatzen den gauza bakarra PINa da, jarraian hirugarren PIN okerra sartzean, eta DNIe NFC aplikazioak ez du inoiz PIN oker bat bere kabuz berriro probatzen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "FNMTren aplikazioak ere ez du nire NANa irakurtzen: gauza bera da?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Egiaztapen fisikoak berberak dira edozein aplikaziorentzat: DNIe 3.0 edo 4.0, txartelaren kokapena, zorroa eta, Androiden, NFCa aktibatuta. Gainera, Certificado digital FNMT aplikazioak DNIearen ziurtagiriak aktibo egotea eta PINa jakitea eskatzen du."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Joan edukira</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
+    <div class="wrap consent-inner">
+      <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe Mac-erako, hasiera">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe</span> Mac-erako</b>
+    </a>
+    <nav class="site-nav" aria-label="Nagusia">
+      <a class="nav-link" href="./#funciones">Funtzioak</a>
+      <a class="nav-link" href="./#precio">Prezioa</a>
+      <a class="nav-link" href="./#laguntza">Laguntza</a>
+      <a class="nav-link" href="./#faq">Galderak</a>
+      <details class="lang-menu">
+        <summary aria-label="EU, hizkuntza: euskara. Aldatu hizkuntza">EU</summary>
+        <div class="lang-menu-list">
+          <a href="../dnie-nfc-no-funciona.html" hreflang="es" lang="es">Español</a>
+          <a href="../en/dnie-nfc-not-working.html" hreflang="en" lang="en">English</a>
+          <a href="../ca/dnie-nfc-no-funciona.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../gl/dnie-nfc-non-funciona.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#descargar">Deskargatu</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menua</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funtzioak</a>
+          <a href="./#precio">Prezioa</a>
+          <a href="./#laguntza">Laguntza</a>
+          <a href="./#faq">Galderak</a>
+          <a href="dnie-aplikazioa-mugikorra.html">Mugikorrerako aplikazioa</a>
+          <div class="nav-menu-langs">
+            <a href="../dnie-nfc-no-funciona.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/dnie-nfc-not-working.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/dnie-nfc-no-funciona.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../gl/dnie-nfc-non-funciona.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main id="contenido" class="wrap prose">
+    <p class="eyebrow"><a href="gidak.html">Gidak</a> · Mugikorrean</p>
+    <h1>Mugikorrak ez du NAN elektronikoa NFC bidez irakurtzen: zer egiaztatu</h1>
+    <p class="updated">Gida eguneratua: <time datetime="2026-12-21">2026ko abenduaren 21a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">Mugikorrak NAN elektronikoa NFC bidez irakurtzen ez duenean, komeni da lehenik hauek baztertzea: txartelaren kokapena, zorroa, gaizki idatzitako CAN bat, Androiden NFCa desaktibatuta egotea, eta 3.0 baino lehenagoko NAN bat izatea, horrek ez baitu kontakturik gabeko txiparik. Egiaztapen hauek DNIea irakurtzen duen edozein aplikaziorako balio dute.</p>
+
+    <h2 id="comprobacion">Egiaztapen azkarra</h2>
+    <ol>
+      <li><strong>Begiratu zure NANak CANa duen.</strong> 6 digitu dira, aurrealdeko beheko eskuineko izkinan. Ez baditu, 3.0 baino lehenagokoa da, eta ezin da NFC bidez irakurri.</li>
+      <li><strong>Kendu zorroa eta aldendu beste txartelak.</strong> Zorro lodiek edo metalezkoek, eta gertu dauden banku-txartelek edo garraio-txartelek, irakurketa oztopatzen dute.</li>
+      <li><strong>Androiden, aktibatu NFCa.</strong> Bilatu mugikorraren ezarpenetan. iPhonean ez dago ezer aktibatu beharrik.</li>
+      <li><strong>Jarri DNIea lau antenaren gunean.</strong> iPhonean, goian, kameren ondoan. Androiden, atzealdearen erdian edo goiko erdian; erantzuten ez badu, irristatu poliki zentimetro batzuk.</li>
+      <li><strong>Ez mugitu amaitu arte.</strong> Irakurketak segundo batzuk irauten du. Eteten bada, jarri berriro.</li>
+      <li><strong>Berrikusi CANa.</strong> Alderatu aplikazioan gordetako 6 digituak txartelekoekin.</li>
+    </ol>
+
+    <h2 id="sin-nfc">NANak ez du NFCrik</h2>
+    <p>DNIe 3.0 eta 4.0 txartelek bakarrik dute kontakturik gabeko txipa. CANa dutelako bereizten dira, aurrealdeko beheko eskuineko izkinan inprimatutako 6 digituak: <a href="dnie-can-zenbakia.html">non dagoen CANa</a>. Lehenagoko DNIe batek ez dio mugikorrari erantzuten. DNIe NFC aplikazioak «DNIe hau ezin da NFC bidez irakurri» mezuarekin adierazten du (Androiden, «DNIe hau ezin da NFC bidez erabili»). Kontaktu-irakurgailu batekin, ordea, badabil: <a href="dnie-irakurgailurik-gabe.html">zer egin daitekeen irakurgailuarekin eta irakurgailurik gabe</a>.</p>
+
+    <h2 id="posicion">Kokapena eta mugimendua</h2>
+    <figure class="shot">
+      <svg viewBox="0 0 700 360" width="700" height="360" role="img" aria-labelledby="fig-ant-t fig-ant-d" xmlns="http://www.w3.org/2000/svg">
+        <title id="fig-ant-t">Non jarri DNIea iPhone batean eta Android batean</title>
+        <desc id="fig-ant-d">Bi mugikorren atzealdearen marrazkia, DNIe bana gainean jarrita. iPhonean, txartela goian doa, kameren ondoan. Androiden, erdian edo goiko erdian doa, eta gezi batek adierazten du gora edo behera irrista daitekeela.</desc>
+        <text x="175" y="28" text-anchor="middle" font-size="21" font-weight="700" fill="var(--ink)">iPhone</text>
+        <rect x="100" y="44" width="150" height="304" rx="28" fill="var(--raise)" stroke="var(--line)" stroke-width="2"/>
+        <rect x="112" y="56" width="66" height="66" rx="18" fill="var(--sink)" stroke="var(--line)" stroke-width="2"/>
+        <circle cx="132" cy="76" r="11" fill="var(--bg)" stroke="var(--ink-faint)" stroke-width="2"/>
+        <circle cx="158" cy="102" r="11" fill="var(--bg)" stroke="var(--ink-faint)" stroke-width="2"/>
+        <circle cx="158" cy="74" r="4" fill="var(--ink-faint)"/>
+        <rect x="80" y="62" width="190" height="120" rx="11" fill="var(--gold)" fill-opacity="0.14" stroke="var(--gold)" stroke-width="3"/>
+        <text x="96" y="166" font-size="17" font-weight="700" fill="var(--gold-text)">DNIe</text>
+        <path d="M203 115 a 13 13 0 0 1 0 18" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M211 107 a 24 24 0 0 1 0 34" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M219 99 a 35 35 0 0 1 0 50" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+        <text x="525" y="28" text-anchor="middle" font-size="21" font-weight="700" fill="var(--ink)">Android</text>
+        <rect x="450" y="44" width="150" height="304" rx="22" fill="var(--raise)" stroke="var(--line)" stroke-width="2"/>
+        <rect x="505" y="58" width="40" height="72" rx="20" fill="var(--sink)" stroke="var(--line)" stroke-width="2"/>
+        <circle cx="525" cy="78" r="10" fill="var(--bg)" stroke="var(--ink-faint)" stroke-width="2"/>
+        <circle cx="525" cy="108" r="10" fill="var(--bg)" stroke="var(--ink-faint)" stroke-width="2"/>
+        <rect x="430" y="124" width="190" height="120" rx="11" fill="var(--gold)" fill-opacity="0.14" stroke="var(--gold)" stroke-width="3"/>
+        <text x="446" y="228" font-size="17" font-weight="700" fill="var(--gold-text)">DNIe</text>
+        <path d="M553 177 a 13 13 0 0 1 0 18" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M561 169 a 24 24 0 0 1 0 34" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M569 161 a 35 35 0 0 1 0 50" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M648 136 v 96" fill="none" stroke="var(--ink-soft)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 7"/>
+        <path d="M640 140 l 8 -11 l 8 11 z" fill="var(--ink-soft)"/>
+        <path d="M640 228 l 8 11 l 8 -11 z" fill="var(--ink-soft)"/>
+      </svg>
+      <figcaption>iPhone: goian, kameren ondoan. Android: erdian edo goiko erdian; erantzuten ez badu, irristatu poliki.</figcaption>
+    </figure>
+    <p>Mugikorraren antena txikia da, eta txartelarena ere bai: bata bestearen gainean geratu behar dute.</p>
+    <ul>
+      <li><strong>iPhone</strong>: atzealdean, goian, kameren ondoan. Jarri DNIea irakurketa-abisua agertu bezain laster; berandutzen bazara, aplikazioak «Ez da DNIea garaiz detektatu» mezua erakusten du.</li>
+      <li><strong>Android</strong>: modeloaren arabera aldatzen da. Probatu atzealdearen erdian edo goiko erdian, kameratik gertu, eta erantzuten ez badu, irristatu txartela poliki zentimetro batzuk gora edo behera.</li>
+      <li><strong>Bietan</strong>: txartela lau eta geldi. Sinatzeak edo egoitza batean sartzeak irakurketa soil batek baino denbora gehiago behar du; txartela garaia baino lehen aldentzen baduzu, «DNIearekiko konexioa galdu da» mezua ikusiko duzu (Androiden, «Konexioa galdu da»).</li>
+    </ul>
+
+    <h2 id="funda">Zorroa, kartera eta beste txartelak</h2>
+    <p>Kendu zorroa lodia edo metalezkoa bada, eta atera NANa karteratik edo txartel-zorrotik. Kontakturik gabeko beste txartel bat itsatsita badago, banku-txartel bat edo garraio-txartel bat adibidez, mugikorrak hura detekta dezake DNIearen ordez. iPhonean «Txartel bat baino gehiago dago gertu. Utzi DNIea bakarrik» mezua agertzen da eta, bestea irakurtzera iristen bada, «Ez da DNIe bat» (Androiden, «Txartel hau ez da DNIe bat»).</p>
+
+    <h2 id="nfc-desactivado">NFCa desaktibatuta edo NFCrik gabeko mugikorra</h2>
+    <p>Androiden NFCa itzali egin daiteke. DNIe NFC aplikazioak hori detektatzen du, «NFCa desaktibatuta dago» mezua erakusten du eta «Ireki NFC ezarpenak» botoia eskaintzen du. Mugikorraren ezarpenetan NFC izeneko aukerarik ez badago, mugikor horrek ez du NFCrik («Mugikor honek ez du NFCrik»), eta ezin du DNIea irakurri.</p>
+    <p>iPhonean ez dago ezer aktibatu beharrik: aplikazioak NFC irakurketa behar denean irekitzen du. iOS 17 onartzen duten iPhone guztiek dute NFCa.</p>
+
+    <h2 id="can">CANa ez dator bat</h2>
+    <p>Gordetako zenbakia txartel horrena ez bada, irakurketa ez da hasi ere egiten, eta aplikazioak «CANa ez dator bat» mezua erakusten du. Sakatu «Zuzendu CANa» eta alderatu aurrealdeko 6 digituekin. Txartela aldatzean gertatu ohi da, NANa berritu delako edo beste pertsona batena erabili delako, eta CANa PINarekin nahastean. <a href="dnie-can-zenbakia.html">Zer den CANa eta non dagoen</a>.</p>
+
+    <h2 id="se-corta">Irakurketa hasi eta eten egiten da</h2>
+    <p>Kontaktua galdu da: txartela mugitu edo aldendu egin da. Jarri berriro, eta itxaron aplikazioak amaitu duela adierazi arte. DNIe NFC aplikazioan ez duzu PINa berriro idatzi beharrik errepikatzeko: minutu batzuez memorian gogoratzen du («PINa gogoratuta»), eta ez du inoiz gordetzen. Beti puntu berean eteten bada, probatu zorrorik gabe eta txartela pixka bat gorago edo beherago jarrita.</p>
+    <p>Egoitza elektroniko batean sartzean, txartelak jarrita jarraitu behar du orria kargatu arte: «Eutsi DNIea mugikorrean orria kargatu arte».</p>
+
+    <h2 id="pin">PIN okerra edo blokeatua: beste arazo bat da</h2>
+    <p>Aplikazioa PINa eskatzera eta egiaztatzera iritsi bada, NFCa badabil. «PIN okerra» mezuak zenbat saiakera geratzen diren adierazten du. Jarraian hirugarren aldiz huts egitean, txartela blokeatu egiten da («PINa blokeatuta»), eta ez dago hura desblokea dezakeen aplikaziorik, DNIeak ez baitu PUKrik. PIN berri bat ezartzen da zure hatz-markarekin, DNIe Eguneratzeko Gune batean: <a href="pin-blokeatua.html">DNIearen PINa blokeatuta edo ahaztuta</a>.</p>
+
+    <h2 id="certificados">Txartela irakurtzen du, baina ez du sinatzen edo sartzen uzten</h2>
+    <p>DNIearen ziurtagiriak bi urtean behin iraungitzen dira (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">255/2025 Errege Dekretuaren</a> 11.3 artikulua). Iraungita daudela, mugikorrak txartela irakurtzen jarraitzen du, baina ezin duzu sinatu, ezta identifikatu ere. DNIe NFC aplikazioak ziurtagiri bakoitzak noiz arte balio duen erakusten du DNIea irakurtzean eta, «Abisatu iraungi aurretik» aukerarekin, 60, 30 eta 7 egun lehenago abisatzen dizu. DNIe Eguneratzeko Gune batean berritzen dira, doan eta aldez aurretiko hitzordurik gabe: <a href="pin-blokeatua.html">ziurtagiri iraungiak</a>.</p>
+    <p>Abisua «Ziurtagiri ezeztatua» bada (Androiden, «Ziurtagiria baliogabetuta dago»), ziurtapen-agintariak ziurtagiri hori baliogabetu du, eta aplikazioak ez du ezer sinatzen. Hori ere ziurtagiri berriak sortuta konpontzen da, Eguneratzeko Gune batean.</p>
+
+    <h2 id="chip">DNIeak errore batekin erantzuten du</h2>
+    <p>Mezua «Txartelak errore batekin erantzun du» bada (Androiden, «DNIeak errore batekin erantzun du»), saiatu berriro. Errepikatzen bada, probatu beste mugikor batekin, ahal baduzu: Androiden, modelo batzuek ez dituzte onartzen DNIeak behar dituen mezu luzeak. Guztietan huts egiten badu, baliteke txipa edo ziurtagiriak DNIe Eguneratzeko Gune batean berrikusi behar izatea, <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&amp;id_menu=7" rel="noopener">NANa jaulkitzeko bulego</a> batean.</p>
+
+    <h2 id="mensajes">DNIe NFC aplikazioaren mezuak, eta zer egin bakoitzarekin</h2>
+    <div class="availability" id="descarga">
+      <p><strong>Orain eskuragarri iPhonerako App Store-n eta Androiderako Google Play-n.</strong></p>
+      <div class="cta-row">
+        <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6833098745" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> App Store (iPhone)</span></a>
+        <a class="btn btn-appstore btn-ghost" href="https://play.google.com/store/apps/details?id=com.nexoapex.dnie" rel="noopener"><span class="two-line"><small>Eskuragarri hemen:</small> Google Play (Android)</span></a>
+      </div>
+    </div>
+    <p>Aplikazioaren funtzioak eta prezioak: <a href="dnie-aplikazioa-mugikorra.html">DNIe NFC iPhone eta Androiderako</a>.</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <tr><th scope="col">Mezua</th><th scope="col">Zer gertatzen den · Zer egin</th></tr>
+        <tr><th scope="row">«CANa ez dator bat»</th><td>Gordetako 6 digituak ez dira txartel honenak.<br>«Zuzendu CANa», eta aurrealdearekin alderatu.</td></tr>
+        <tr><th scope="row">«DNIearekiko konexioa galdu da»<br>Android: «Konexioa galdu da»</th><td>Txartela mugitu edo aldendu egin da amaitu aurretik.<br>Berriro jarri, eta ez mugitu.</td></tr>
+        <tr><th scope="row">«Ez da DNIea garaiz detektatu»</th><td>iPhonean, ez zegoen txartelik irakurketa ireki zenean.<br>Abisua agertu bezain laster jarri.</td></tr>
+        <tr><th scope="row">«Ez da DNIe bat»<br>Android: «Txartel hau ez da DNIe bat»</th><td>Kontakturik gabeko beste txartel bat irakurri da.<br>DNIea bakarrik utzi mugikorraren ondoan.</td></tr>
+        <tr><th scope="row">«DNIe hau ezin da NFC bidez irakurri»<br>Android: «DNIe hau ezin da NFC bidez erabili»</th><td>3.0 baino lehenagoko DNIe bat da edo, Androiden, DNIearen mezu luzeak onartzen ez dituen mugikor bat.<br>Kontaktu-irakurgailu bat edo beste mugikor bat erabili.</td></tr>
+        <tr><th scope="row">«Txartelak errore batekin erantzun du»<br>Android: «DNIeak errore batekin erantzun du»</th><td>Txipak eragiketa baztertu du.<br>Berriro saiatu; errepikatzen bada, Eguneratzeko Gune batera joan.</td></tr>
+        <tr><th scope="row">«PIN okerra»</th><td>PINa ez da txartelarena.<br>Gogoratzen ez baduzu, ez jarraitu probatzen.</td></tr>
+        <tr><th scope="row">«PINa blokeatuta»</th><td>Hiru PIN oker jarraian.<br>PIN berri bat ezarri Eguneratzeko Gune batean.</td></tr>
+        <tr><th scope="row">«NFCa desaktibatuta dago»</th><td>Androiden, NFCa itzalita dago.<br>«Ireki NFC ezarpenak», eta aktibatu.</td></tr>
+      </table>
+    </div>
+    <p>Oraindik ez du irakurtzen? Idatz iezaguzu <a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a> helbidera, mugikorraren modeloa eta mezu zehatza adierazita. Erosketak, harpidetza eta harremana: <a href="mugikorra/">DNIe NFC aplikazioaren laguntza</a>.</p>
+
+    <h2 id="faq">Ohiko galderak</h2>
+    <div class="faq">
+      <details>
+        <summary>Zergatik ez du iPhoneak nire NAN elektronikoa irakurtzen?</summary>
+        <div class="answer">
+          <p>Egiaztatu hiru gauza: NANak CANa duela, 3.0 baino lehenagokoek ez baitute NFCrik; txartela goian jarrita dagoela, kameren ondoan, zorro lodirik gabe; eta gordetako CANa txartel horrena dela. iPhonean ez dago aktibatu beharreko NFC ezarpenik.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Non jarri behar dut NANa mugikorrean?</summary>
+        <div class="answer">
+          <p>Atzealdean. iPhonean, goiko aldean, kameren ondoan. Androiden modeloaren araberakoa da: probatu erdian edo goiko erdian eta, erantzuten ez badu, irristatu poliki zentimetro batzuk gora edo behera.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Zorroak eragozten du NANa NFC bidez irakurtzea?</summary>
+        <div class="answer">
+          <p>Eragotz dezake, lodia edo metalezkoa bada: irakurketak huts egiten duenean, hori da kentzea komeni den lehen gauza. Atera NANa karteratik edo txartel-zorrotik ere.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Zenbat denbora behar da NANa NFC bidez irakurtzeko?</summary>
+        <div class="answer">
+          <p>Segundo batzuk, txartela geldi dagoela. Sinatzeak edo egoitza batean sartzeak pixka bat gehiago behar du, txipak eragiketa gehiago egiten dituelako: txartelak jarrita jarraitu behar du, aplikazioak amaitu duela adierazi arte.</p>
+        </div>
+      </details>
+      <details>
+        <summary>NANa blokea dezaket irakurketak askotan huts egiten badu?</summary>
+        <div class="answer">
+          <p>Ez. Huts egindako irakurketa batek edo gaizki idatzitako CAN batek ez dute PINaren saiakerarik gastatzen. Blokeatzen den gauza bakarra PINa da, jarraian hirugarren PIN okerra sartzean, eta DNIe NFC aplikazioak ez du inoiz PIN oker bat bere kabuz berriro probatzen.</p>
+        </div>
+      </details>
+      <details>
+        <summary>FNMTren aplikazioak ere ez du nire NANa irakurtzen: gauza bera da?</summary>
+        <div class="answer">
+          <p>Egiaztapen fisikoak berberak dira edozein aplikaziorentzat: DNIe 3.0 edo 4.0, txartelaren kokapena, zorroa eta, Androiden, NFCa aktibatuta. Gainera, Certificado digital FNMT aplikazioak DNIearen ziurtagiriak aktibo egotea eta PINa jakitea eskatzen du.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2 id="sigue">Jarraitu irakurtzen</h2>
+    <ul>
+      <li><a href="dnie-can-zenbakia.html">NANaren CAN zenbakia</a>: non dagoen eta zertarako balio duen.</li>
+      <li><a href="dnie-iphone.html">NAN elektronikoa iPhonean</a>: baldintzak eta urratsak.</li>
+      <li><a href="pin-blokeatua.html">DNIearen PINa blokeatuta edo ahaztuta</a>: eta ziurtagiri iraungiak.</li>
+    </ul>
+
+    <p><strong>Aplikazio ez-ofiziala.</strong> «DNIe NFC: sinadura, izapideak» NEXO APEX S.L.-ren aplikazio independentea da. Ez dago Polizia Nazionalarekin, FNMTrekin, Zerga Agentziarekin edo beste inongo administrazio publikorekin lotuta, ezta haien babesik ere. Izapideak erakunde bakoitzaren egoitzan egiten dira zuzenean.</p>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako aplikazioa ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktua, eta erakunde horiek ez dute babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Gidak</p>
+          <ul class="foot-nav">
+            <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
+            <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
+            <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
+            <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
+            <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
+            <li><a href="ziurtagiri-digitala-esportatu-mac.html">Ziurtagiria esportatu (.p12)</a></li>
+            <li><a href="glosarioa.html">Glosarioa</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produktua</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe Mac-erako</a></li>
+            <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
+            <li><a href="nor-gara.html">Nor gara</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Lege-oharrak</p>
+          <ul class="foot-nav">
+            <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
+            <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Harremana eta hizkuntza</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
+            <li><a href="../dnie-nfc-no-funciona.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/dnie-nfc-not-working.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/dnie-nfc-no-funciona.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../gl/dnie-nfc-non-funciona.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookien hobespenak</button></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · analitika aukerakoa, lehenespenez desaktibatuta</p>
+    </div>
+  </footer>
+    <script defer src="../assets/consent.min.js?v=2"></script>
+</body>
+</html>

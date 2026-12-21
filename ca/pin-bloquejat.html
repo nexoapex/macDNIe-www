@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PIN del DNIe oblidat, bloquejat o caducat: què fer</title>
+  <title>PIN del DNI electrònic: bloquejat, oblidat o canviar-lo</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Has oblidat el PIN del DNIe, s'ha bloquejat o n'han caducat els certificats? No hi ha PUK ni canvi per Internet: s'arregla en un PAD, sense cita prèvia.">
+  <meta name="description" content="PIN del DNI electrònic bloquejat o oblidat? No hi ha PUK ni canvi per Internet: es desbloqueja o es canvia gratis i sense cita en un PAD. Passos i què cal dur.">
   <link rel="canonical" href="https://macdnie.com/ca/pin-bloquejat.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/pin-bloqueado.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-pin-blocked.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/ca/pin-bloquejat.html">
   <meta property="og:site_name" content="DNIe per a Mac">
-  <meta property="og:title" content="PIN del DNIe oblidat, bloquejat o caducat: què fer">
-  <meta property="og:description" content="El DNIe no té PUK: el desbloqueig i la renovació de certificats només es fan en persona, en un PAD, gratis i sense cita prèvia.">
+  <meta property="og:title" content="PIN del DNI electrònic: bloquejat, oblidat o canviar-lo">
+  <meta property="og:description" content="El DNI electrònic no té PUK: el PIN es desbloqueja o es canvia en persona, en un PAD, gratis i sense cita prèvia. Els certificats caducats es renoven allà mateix.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/ca/pin-bloquejat.html#webpage",
       "url": "https://macdnie.com/ca/pin-bloquejat.html",
-      "name": "PIN del DNIe oblidat, bloquejat o caducat: què fer",
+      "name": "PIN del DNI electrònic: bloquejat, oblidat o canviar-lo",
       "inLanguage": "ca",
       "isPartOf": {
         "@id": "https://macdnie.com/ca/#website"
@@ -161,7 +162,7 @@
         }
       ],
       "datePublished": "2026-07-20",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-12-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -183,7 +184,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "PIN bloquejat o caducat",
+          "name": "Guies",
+          "item": "https://macdnie.com/ca/guies.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PIN del DNI electrònic bloquejat o oblidat",
           "item": "https://macdnie.com/ca/pin-bloquejat.html"
         }
       ]
@@ -191,7 +198,7 @@
     {
       "@type": "HowTo",
       "@id": "https://macdnie.com/ca/pin-bloquejat.html#howto-unblock",
-      "name": "Com desbloquejar el PIN del DNIe",
+      "name": "Com desbloquejar el PIN del DNI electrònic (DNIe)",
       "inLanguage": "ca",
       "description": "El DNIe no té PUK: un PIN bloquejat només es restableix en persona, en un Punt d'Actualització del DNIe (PAD), sense cita prèvia.",
       "totalTime": "PT15M",
@@ -277,6 +284,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Salta al contingut</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe per a Mac, inici">
@@ -298,9 +315,10 @@
     <nav class="site-nav" aria-label="Principal">
       <a class="nav-link" href="./#funciones">Funcions</a>
       <a class="nav-link" href="./#precio">Preu</a>
+      <a class="nav-link" href="./#ajuda">Ajuda</a>
       <a class="nav-link" href="./#faq">Preguntes</a>
       <details class="lang-menu">
-        <summary aria-label="Canviar d'idioma">CA</summary>
+        <summary aria-label="CA, idioma: català. Canviar d'idioma">CA</summary>
         <div class="lang-menu-list">
           <a href="../pin-bloqueado.html" hreflang="es" lang="es">Español</a>
           <a href="../en/dnie-pin-blocked.html" hreflang="en" lang="en">English</a>
@@ -309,23 +327,65 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Descarrega</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funcions</a>
+          <a href="./#precio">Preu</a>
+          <a href="./#ajuda">Ajuda</a>
+          <a href="./#faq">Preguntes</a>
+          <a href="app-dnie-mobil.html">App per a mòbil</a>
+          <div class="nav-menu-langs">
+            <a href="../pin-bloqueado.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/dnie-pin-blocked.html" hreflang="en" lang="en">English</a>
+            <a href="../eu/pin-blokeatua.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/pin-bloqueado.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Ajuda</p>
-    <h1>PIN del DNIe bloquejat o oblidat i certificats caducats</h1>
-    <p class="updated">Guia actualitzada: <time datetime="2026-09-16">16 de setembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guies.html">Guies</a> · Quan alguna cosa falla</p>
+    <h1>PIN del DNI electrònic bloquejat o oblidat: com desbloquejar-lo o canviar-lo</h1>
+    <p class="updated">Guia actualitzada: <time datetime="2026-12-21">21 de desembre de 2026</time> · per <a href="qui-som.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">El DNIe (DNI electrònic) no té PUK. Si el PIN es bloqueja després de 3 intents fallits, o si el certificat ha caducat (una cosa que passa cada dos anys, abans que la targeta física), l'única solució és presencial: un Punt d'Actualització del DNIe (PAD), amb la teva empremta dactilar, gratis i sense cita prèvia. No hi ha manera d'arreglar-ho per Internet ni per telèfon.</p>
+    <p class="lead">El DNI electrònic (DNIe) no té PUK. Si el PIN es bloqueja després de 3 intents fallits, o si el certificat ha caducat (una cosa que passa cada dos anys, abans que la targeta física), l'única solució és presencial: un Punt d'Actualització del DNIe (PAD), amb la teva empremta dactilar, gratis i sense cita prèvia. No hi ha manera d'arreglar-ho per Internet ni per telèfon.</p>
 
-    <h2>Per què es bloqueja el PIN del DNIe?</h2>
-    <p>És una mesura de seguretat del mateix xip, igual que en una targeta SIM: després de <strong>3 intents seguits</strong> amb un PIN incorrecte, el DNIe es bloqueja automàticament per impedir que algú el provi per força bruta. La diferència amb una SIM és que el DNIe <strong>no té un codi PUK</strong> amb què revertir el bloqueig tu mateix des de casa. Si algun programa t'avisa que «la targeta intel·ligent està bloquejada» (en castellà, «la tarjeta inteligente está bloqueada»), el més probable és que es tracti d'aquest mateix bloqueig.</p>
+    <nav class="toc" aria-label="En aquesta guia">
+      <p class="toc-h">En aquesta guia</p>
+      <ol>
+        <li><a href="#por-que">Per què es bloqueja el PIN del DNIe?</a></li>
+        <li><a href="#olvidado">Què faig si he oblidat el PIN del DNIe?</a></li>
+        <li><a href="#desbloquear">Com desbloquejar el PIN del DNIe, pas a pas</a>
+          <ul>
+            <li><a href="#tarjeta-bloqueada">«La tarjeta inteligente está bloqueada»: què vol dir</a></li>
+          </ul>
+        </li>
+        <li><a href="#por-internet">Com canviar el PIN del DNI electrònic (i per què no es pot fer per Internet)</a></li>
+        <li><a href="#pad">Què és un PAD (Punt d'Actualització del DNIe)?</a></li>
+        <li><a href="#caducados">Certificats caducats: la targeta continua servint</a></li>
+        <li><a href="#renovar">Com renovar els certificats del DNIe</a></li>
+        <li><a href="#revocado">Certificat del DNIe revocat: què vol dir i què cal fer</a></li>
+        <li><a href="#tarjeta-caducada">I si a més ha caducat la targeta física, no només el certificat?</a></li>
+        <li><a href="#dnie-para-mac">Com t'ajuda DNIe per a Mac</a></li>
+        <li><a href="#faq">Preguntes freqüents</a></li>
+      </ol>
+    </nav>
 
-    <h2>Què faig si he oblidat el PIN del DNIe?</h2>
+    <h2 id="por-que">Per què es bloqueja el PIN del DNIe?</h2>
+    <p>És una mesura de seguretat del mateix xip, igual que en una targeta SIM: després de <strong>3 intents seguits</strong> amb un PIN incorrecte, el DNIe es bloqueja automàticament per impedir que algú el provi per força bruta. La diferència amb una SIM és que el DNIe <strong>no té un codi PUK</strong> amb què revertir el bloqueig tu mateix des de casa. Si algun programa t'avisa que «la targeta intel·ligent està bloquejada» (en castellà, «la tarjeta inteligente está bloqueada»), gairebé sempre es tracta d'aquest mateix bloqueig: <a href="#tarjeta-bloqueada">què vol dir aquest avís</a>. I no confonguis el PIN amb el CAN, el número de 6 xifres imprès al DNI 3.0 i 4.0 que demanen les apps de mòbil: <a href="can-dnie.html">què és el CAN del DNI i on és</a>.</p>
+
+    <aside class="guide-cta" aria-label="DNIe per a Mac">
+      <p><strong>DNIe per a Mac</strong> llegeix el teu DNIe, hi signa PDF i valida signatures, gratis. Necessites macOS 13 o posterior i un lector de targetes USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=ca" rel="noopener"><span class="two-line"><small>Descarrega'l a la</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="olvidado">Què faig si he oblidat el PIN del DNIe?</h2>
     <p>La via oficial és canviar-lo per un de nou. El PIN inicial es genera a l'atzar en expedir el DNIe i es lliura en un sobre tancat, el <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">«sobre ciego»</a>. Si l'has oblidat o has perdut el sobre, acudeix a un Punt d'Actualització del DNIe (PAD) d'una Oficina de Expedición, sense cita prèvia. Allà tria «He olvidado mi contraseña», posa al lector d'empremtes el dit que t'indiqui la pantalla, prem «Cambiar contraseña» i defineix el PIN nou. Així ho descriu el <a href="https://www.dnielectronico.es/PDFs/CAMBIO_PIN_SIN_CONTRA.pdf" rel="noopener">manual oficial de la Policia</a>. No malgastis intents fent proves: al tercer error seguit la targeta es bloqueja, i el remei és el mateix.</p>
 
-    <h2>Com desbloquejar el PIN del DNIe, pas a pas</h2>
+    <h2 id="desbloquear">Com desbloquejar el PIN del DNIe, pas a pas</h2>
     <ol>
       <li><strong>Acudeix a una Oficina de Expedición del DNIe</strong> — qualsevol comissaria que tingui aquest servei, amb la targeta a sobre.</li>
       <li><strong>Busca el Punt d'Actualització del DNIe (PAD)</strong> — és un quiosc d'autoservei dins de la mateixa oficina; no cal demanar cita ni passar per finestreta.</li>
@@ -333,31 +393,41 @@
     </ol>
     <p>DNIe per a Mac detecta el bloqueig tan bon punt introdueixes el PIN i et mostra aquests mateixos passos dins de l'app, amb un enllaç per localitzar la teva oficina.</p>
 
-    <h2>Es pot canviar o desbloquejar el PIN del DNIe per Internet?</h2>
-    <p><strong>No.</strong> La Policia ho diu expressament: «Por motivos de seguridad NO ES POSIBLE cambiar el PIN a través de Internet» (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">dnielectronico.es</a>). Ni per canviar un PIN que recordes ni per desbloquejar-ne un de bloquejat: totes dues coses es fan en persona, en un PAD. Si recordes el PIN, n'hi ha prou de teclejar-lo; si l'has oblidat o està bloquejat, t'identifiques amb la teva empremta dactilar. Tampoc no es pot fer per telèfon. Desconfia de qualsevol servei, app o «gestoria» que ofereixi desbloquejar el teu DNIe online: no és un tràmit que existeixi.</p>
+    <h3 id="tarjeta-bloqueada">«La tarjeta inteligente está bloqueada»: què vol dir</h3>
+    <p>«La tarjeta inteligente está bloqueada» («la targeta intel·ligent està bloquejada») és l'avís genèric amb què alguns programes indiquen que la targeta ha rebutjat el PIN perquè està bloquejat: el més habitual és que s'hagin esgotat els tres intents. DNIe per a Mac el mostra com a «PIN bloquejat». El bloqueig és al xip, no a l'ordinador: no es treu reinstal·lant el programa, canviant de lector ni provant-ho en un altre equip, i continuar teclejant PIN no serveix de res. La solució és la dels passos anteriors: un PAD, la teva empremta dactilar i un PIN nou.</p>
 
-    <h2>Què és un PAD (Punt d'Actualització del DNIe)?</h2>
+    <h2 id="por-internet">Com canviar el PIN del DNI electrònic (i per què no es pot fer per Internet)</h2>
+    <p>El PIN del DNI electrònic es canvia en un Punt d'Actualització del DNIe (PAD), amb la targeta: si recordes el PIN actual, el tecleges i en tries un de nou; si l'has oblidat o està bloquejat, t'identifiques amb la teva empremta dactilar. És gratis i no cal cita prèvia.</p>
+    <p><strong>Per Internet, no.</strong> La Policia ho diu expressament: «Por motivos de seguridad NO ES POSIBLE cambiar el PIN a través de Internet» (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">dnielectronico.es</a>). Ni per canviar un PIN que recordes ni per desbloquejar-ne un de bloquejat: totes dues coses es fan en persona, en un PAD. Si recordes el PIN, n'hi ha prou de teclejar-lo; si l'has oblidat o està bloquejat, t'identifiques amb la teva empremta dactilar. Tampoc no es pot fer per telèfon. Desconfia de qualsevol servei, app o «gestoria» que ofereixi desbloquejar el teu DNIe online: no és un tràmit que existeixi.</p>
+
+    <h2 id="pad">Què és un PAD (Punt d'Actualització del DNIe)?</h2>
     <p>Un <strong>Punt d'Actualització del DNIe</strong> és un quiosc d'autoservei instal·lat a les Oficinas de Expedición (comissaries). Serveix per canviar o desbloquejar el PIN i per renovar certificats caducats. Per desbloquejar el PIN o renovar els certificats t'identifiques amb la teva empremta dactilar, no necessites cita prèvia i el servei és gratuït.</p>
     <p>On és el PAD més proper? No totes les comissaries expedeixen el DNIe: consulta el llistat oficial d'<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_400&amp;id_menu=7" rel="noopener">oficines d'expedició del DNIe</a> de la Dirección General de la Policía i tria la més pròxima. Emporta't la targeta; no cal res més.</p>
 
-    <h2>Certificats caducats: la targeta continua servint</h2>
+    <h2 id="caducados">Certificats caducats: la targeta continua servint</h2>
     <p>Els certificats del DNIe caduquen cada <strong>dos anys</strong>, molt abans que el document físic (que dura uns quants anys més). No és un costum administratiu: ho fixa l'article 11.3 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Reial decret 255/2025</a>, que regula el DNI — «el plazo de validez de los certificados electrónicos contenidos en el Documento Nacional de Identidad será de dos años». Amb els certificats caducats pots continuar <strong>llegint</strong> les teves dades amb normalitat, però cap seu electrònica et deixarà <strong>identificar-te</strong> ni <strong>signar</strong> fins que els renovis.</p>
     <p>Com saber quan caduquen o si ja han caducat? Si vas donar una adreça de correu electrònic quan et van expedir el DNI, la Policia t'avisa a aquesta adreça un mes abans que caduquin els certificats (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028" rel="noopener">dnielectronico.es</a>). En llegir la targeta, DNIe per a Mac marca gratis cada certificat com a «Vigent», «Caducat» o «Revocat»; per saber si continua vigent o està revocat consulta el servei OCSP, així que necessita connexió a Internet.</p>
 
-    <h2>Com renovar els certificats del DNIe</h2>
-    <p>Gairebé igual que el desbloqueig del PIN: en un PAD de qualsevol Oficina de Expedición, amb el teu PIN i la teva empremta dactilar, gratis i sense cita prèvia. El quiosc genera certificats nous sobre la mateixa targeta física — no cal una targeta nova ni existeix renovació per Internet. DNIe per a Mac t'avisa de la caducitat tan bon punt llegeix la teva targeta.</p>
+    <h2 id="renovar">Com renovar els certificats del DNIe</h2>
+    <p>Gairebé igual que el desbloqueig del PIN: en un PAD de qualsevol Oficina de Expedición, amb el teu PIN i la teva empremta dactilar, gratis i sense cita prèvia. El quiosc genera certificats nous sobre la mateixa targeta física — no cal una targeta nova ni existeix renovació per Internet. DNIe per a Mac t'avisa de la caducitat tan bon punt llegeix la teva targeta. <a href="app-dnie-mobil.html">DNIe NFC, la nostra app per a mòbil</a>, també avisa abans que caduquin.</p>
 
-    <h2>Certificat del DNIe revocat: què vol dir i què cal fer</h2>
+    <h2 id="revocado">Certificat del DNIe revocat: què vol dir i què cal fer</h2>
     <p>Un certificat revocat s'ha anul·lat abans de caducar: cap seu electrònica no l'accepta per identificar-te ni per signar, i la revocació és definitiva. Passa, entre altres casos, quan es denuncia la pèrdua o el robatori del DNIe, a petició del titular o quan s'expedeix un DNI nou, perquè els certificats de la targeta anterior queden anul·lats. Ho detalla la <a href="https://www.dnielectronico.es/PDFs/Politicas_de_certificacion_v3.4.pdf" rel="noopener">Declaración de Prácticas y Políticas de Certificación</a> del DNIe.</p>
     <p>Si la targeta continua en el teu poder i és vigent, la solució és generar certificats nous a la mateixa targeta, en un PAD, amb el teu PIN i la teva empremta dactilar. La Policia preveu expressament renovar el certificat de signatura revocat a petició del titular (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1028" rel="noopener">dnielectronico.es</a>). Si el PIN està bloquejat, desbloqueja'l abans al mateix PAD. Si el teu DNIe s'ha substituït per un altre, fes servir el més recent. Res d'això no es pot fer per Internet.</p>
 
-    <h2>I si a més ha caducat la targeta física, no només el certificat?</h2>
+    <h2 id="tarjeta-caducada">I si a més ha caducat la targeta física, no només el certificat?</h2>
     <p>Això és un cas diferent. Si el que ha vençut és el document en si (no només el certificat), el PAD no serveix: cal demanar cita prèvia a <a href="https://www.citapreviadnie.es/" rel="noopener">citapreviadnie.es</a> perquè t'expedeixin un DNIe nou.</p>
 
-    <h2>Com t'ajuda DNIe per a Mac</h2>
-    <p>En llegir la teva targeta, DNIe per a Mac detecta si els certificats han caducat o estan revocats; si el PIN està bloquejat, ho detecta tan bon punt l'introdueixes. En tots dos casos t'ho explica sense errors críptics, amb aquesta mateixa guia integrada a l'app. DNIe per a Mac és un <a href="condicions.html">producte no oficial</a> de nexoapex: no gestiona el bloqueig ni la renovació — això només ho pot fer la Policia en un PAD —, però t'estalvia anar a cegues. Més sobre <a href="./#como-funciona">com funciona DNIe per a Mac</a> o <a href="./#descargar">com aconseguir-lo</a>.</p>
+    <h2 id="dnie-para-mac">Com t'ajuda DNIe per a Mac</h2>
+    <p>En llegir la teva targeta, <a href="./">DNIe per a Mac, l'app per fer servir el DNI electrònic al Mac</a>, detecta si els certificats han caducat o estan revocats; si el PIN està bloquejat, ho detecta tan bon punt l'introdueixes. En tots dos casos t'ho explica sense errors críptics, amb aquesta mateixa guia integrada a l'app. DNIe per a Mac és un <a href="condicions.html">producte no oficial</a> de nexoapex: no gestiona el bloqueig ni la renovació — això només ho pot fer la Policia en un PAD —, però t'estalvia anar a cegues. Més sobre <a href="./#como-funciona">com funciona DNIe per a Mac</a> o <a href="./#descargar">com aconseguir-lo</a>.</p>
     <p>Si la targeta està bé però el Mac no la llegeix, mira <a href="lector-dnie-mac.html">quin lector de DNIe serveix en un Mac</a>; si el que falla és l'AutoFirma, repassa <a href="autofirma-mac.html">les errades de l'AutoFirma al Mac</a>.</p>
 
+    <aside class="guide-cta" aria-label="DNIe per a Mac">
+      <p><strong>DNIe per a Mac</strong> llegeix el teu DNIe, hi signa PDF i valida signatures, gratis. Necessites macOS 13 o posterior i un lector de targetes USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=ca" rel="noopener"><span class="two-line"><small>Descarrega'l a la</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntes freqüents</h2>
     <div class="faq">
       <details>
         <summary>Com puc saber quin és el PIN del meu DNIe?</summary>
@@ -401,40 +471,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Producte no oficial.</strong> DNIe per a Mac no està afiliat ni avalat per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. Tot el tractament del DNIe té lloc al teu dispositiu; no es transmet cap dada personal.</p>
-      <ul class="foot-nav">
-        <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
-        <li><a href="qui-som.html">Qui som</a></li>
-        <li><a href="privadesa.html">Política de privadesa</a></li>
-        <li><a href="condicions.html">Condicions d'ús</a></li>
-        <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
-        <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
-        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
-        <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
-        <li><a href="glossari.html">Glossari</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
-        <li><a href="../pin-bloqueado.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/dnie-pin-blocked.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../eu/pin-blokeatua.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/pin-bloqueado.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Preferències de cookies</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guies</p>
+          <ul class="foot-nav">
+            <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
+            <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
+            <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
+            <li><a href="exportar-certificat-digital-mac.html">Exportar un certificat (.p12)</a></li>
+            <li><a href="glossari.html">Glossari</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Producte</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe per a Mac</a></li>
+            <li><a href="app-dnie-mobil.html">App DNIe per a mòbil</a></li>
+            <li><a href="qui-som.html">Qui som</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privadesa.html">Política de privadesa</a></li>
+            <li><a href="condicions.html">Condicions d'ús</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacte i idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+            <li><a href="../pin-bloqueado.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/dnie-pin-blocked.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../eu/pin-blokeatua.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/pin-bloqueado.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Preferències de cookies</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada per defecte</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
-      <div class="wrap consent-inner">
-        <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

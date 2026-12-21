@@ -1,7 +1,8 @@
 # macdnie.com — marketing website
 
-Static, hand-written HTML + shared CSS/JS. **No build step, no dependencies**
-(no CDNs, no web fonts, no build tooling). The one deliberate third-party
+Static, hand-written HTML + shared CSS/JS. **No runtime dependencies**
+(no CDNs or web fonts). A Python standard-library build copies public files
+into `.publish/` for deployment. The one deliberate third-party
 exception is Google Analytics, loaded only after explicit cookie-banner
 consent — see `privacidad.html` §6 and `assets/consent.js`.
 
@@ -13,12 +14,11 @@ their minified counterparts before committing:
 npm exec --yes --package=esbuild@0.25.12 -- esbuild assets/site.css assets/site.js assets/consent.js --minify --outdir=assets --out-extension:.css=.min.css --out-extension:.js=.min.js
 ```
 
-This pinned tool is only needed when editing assets. Netlify  still deploys the
-repository root directly, with no install or build command.
+This pinned tool is only needed when editing assets. Netlify runs a standard-library Python copy step and publishes `.publish/`.
 
 ## Deploy
 
-Upload the contents of this repository's root to any static host — GitHub
+Run `python3 scripts/build-site.py` and upload the contents of `.publish/` to a static host — GitHub
 Pages, Cloudflare Pages, Netlify, an S3 bucket + CloudFront, or a plain nginx
 `root`. There is nothing to compile. Older docs, such as `docs/app-store.md` in
 `macDNIe-app` and the `check-links.py` docstring, still call this directory
@@ -29,8 +29,8 @@ Pages, Cloudflare Pages, Netlify, an S3 bucket + CloudFront, or a plain nginx
 - **404**: configure the host to serve `404.html` for missing paths (GitHub
   Pages and Netlify pick it up automatically). It uses root-absolute URLs, so
   it works from any depth.
-- Everything else uses relative URLs, so the site also works from a subpath or
-  straight from `file://` for local preview.
+- Preview over HTTP (`python3 -m http.server`); root-absolute navigation links
+  expect the site to be served at the domain root.
 
 ## File map
 
@@ -419,13 +419,52 @@ from 18 seeds; these are demand proxies, **not monthly search volumes**. New
 content cites AEAT, FNMT and Apple. The two previously unpublished installation
 and browser pillars receive their actual first-publication date on this release.
 
+## November 2026 audit: what changed, and the rules it adds
+
+A six-area audit (security, UX, design, SEO/content, GEO, webmastering) was
+run on 19 November 2026 and its fixes landed together. The audit reports are
+kept outside this repository; ask the maintainer for them.
+
+- **Internal files are not site content.** `README.md`, `AGENTS.md`,
+  `CLAUDE.md`, `docs/` and `scripts/` get a forced 404 in `_redirects` and
+  `X-Robots-Tag: noindex` in `_headers`, and `scripts/audit.py` fails if a new
+  non-site entry in the root lacks both. The build also excludes repository-only
+  files from `.publish/`, preventing case or whitespace URL variants from
+  exposing them.
+- **Asset URLs carry a version** (`site.min.css?v=3`, `site.min.js?v=2`,
+  `consent.min.js?v=2`). Assets are cached for 7 days, so bump `?v=` on every
+  page whenever one of them changes.
+- **`site.min.js` is on every page** (it closes the phone menu and the
+  language menu), not only where the hero animation runs.
+- **Nine index pages use root-absolute links** (the four language homes and
+  the five phone-help indexes) so that slashless URLs such as `/en` keep
+  working. They no longer preview correctly from `file://`; use a local server.
+- **Both phone apps are live (21 December 2026).** Keep the App Store and Google Play download links visible in all five languages, including the home-page notice, phone guides and both llms files. Android package: `com.nexoapex.dnie`; iPhone App Store ID: `6833098745`. Update visible copy and JSON-LD together.
+
+- **The Mac app's store name is «DNIe: lector y firma digital»** (ca «DNIe:
+  signatura digital», en "DNIe: Spanish ID card reader"), linked as
+  `https://apps.apple.com/es/app/id6790735098` (`?l=ca`, `?l=en-GB`). The home
+  download note keeps one "formerly" mention per language.
+- **Six new page families** (30 files): a guides hub and five phone-app guides
+  (DNIe on iPhone, the CAN number, DNIe without a reader, NFC not reading,
+  signing a PDF from a phone). They are in `sitemap.xml`, both llms files and
+  the `_redirects` alias list. Their Catalan, Galician and Basque texts have
+  not had a full native read.
+- **`scripts/audit.py` gained two checks**: the internal-files rule above, and
+  that every sitemap URL appears in both llms files (and every page URL those
+  files give exists).
+- **`SoftwareApplication` structured data stays out** until the apps have
+  ratings: the audit script rejects it without a rating or review, by design.
+- **After every deploy** that adds or changes pages:
+  `python3 scripts/indexnow.py --since <date of the oldest unsent change>`
+  (nothing was sent between 29 September and this audit).
+
 ## TODOs
 
-- **Mac App Store badge artwork**: the app is live (listed as *DNIe - Firma y
-  autenticación*, `id6790735098`) and every download button in the five index
-  pages links to
-  `https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12`
-  (the `/en/` page adds `l=en-GB` so the listing renders in English). The
+- **Mac App Store badge artwork**: the app is live (listed as *DNIe: lector y
+  firma digital*, `id6790735098`) and every download button links to
+  `https://apps.apple.com/es/app/id6790735098` (the `/en/` pages add
+  `?l=en-GB`, the Catalan ones `?l=ca`). The
   buttons use the site's own type-based styling, not Apple's badge artwork —
   swap in the official badge if/when it is worth hosting locally (the CSP
   forbids remote images).
@@ -459,3 +498,20 @@ and browser pillars receive their actual first-publication date on this release.
 <!-- Redeploy 2026-12-09: Android source index without unreachable SEPE, VALIDe and INE links. -->
 
 <!-- Redeploy to verify the DNIe NFC AdMob publisher file. -->
+
+## Production build and discovery checks
+
+Netlify runs `python3 scripts/build-site.py` and publishes `.publish/`.
+The build copies public pages, assets, discovery files, app-ads.txt and the
+IndexNow key; repository-only files are excluded, without deleting source files.
+Run `python3 scripts/audit.py` and `python3 scripts/check-links.py` before
+building. The Android source directory is Spanish-only, so it declares only
+its real language variant rather than fictional translations.
+
+`llms.txt` is a curated map and `llms-full.txt` a longer factual reference.
+Keep both aligned with visible pages and link to official download listings.
+They are supplementary discovery formats, not a Google ranking requirement
+or a promise of AI citations. Standard crawlable HTML, canonical URLs,
+hreflang, sitemap coverage and accurate content remain the foundation.
+After verifying a production deployment, submit changed URLs with
+`python3 scripts/indexnow.py --since YYYY-MM-DD`.

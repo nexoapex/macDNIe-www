@@ -1,7 +1,7 @@
 # Netlify configuration for macdnie.com.
 #
 # Headers and redirects live in _headers / _redirects (portable to Cloudflare
-# Pages); this file exists for one reason: to turn OFF "Pretty URLs" asset
+# Pages); this file also turns OFF "Pretty URLs" asset
 # post-processing.
 #
 # With it on, Netlify rewrote every internal <a href="privacidad.html"> in the
@@ -13,3 +13,9 @@
 # links must match it.
 [build.processing.html]
   pretty_urls = false
+
+# Build a separate public directory. Repository instructions, tooling and
+# audit notes never reach the CDN, including mixed-case URL variants.
+[build]
+  command = "python3 scripts/build-site.py"
+  publish = ".publish"

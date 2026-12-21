@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lector de DNIe para Mac: cal mercar e como comprobalo</title>
+  <title>Lector de DNI electrónico para Mac: cal mercar e cal non</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Calquera lector USB de contacto de clase CCID, tamén USB-C, le o DNIe nun Mac sen drivers. Como escollelo, comprobalo e que facer se non funciona.">
+  <meta name="description" content="Calquera lector USB de contacto CCID, tamén USB-C, le o DNI electrónico nun Mac sen drivers. Como escollelo, comprobalo e que facer se o Mac non o ve.">
   <link rel="canonical" href="https://macdnie.com/gl/lector-dnie-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/lector-dnie-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-card-reader-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/gl/lector-dnie-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="Lector de DNIe para Mac: cal mercar e como comprobalo">
-  <meta property="og:description" content="Calquera lector USB de clase CCID funciona co DNIe en macOS sen instalar drivers. Como comprobalo antes de mercar.">
+  <meta property="og:title" content="Lector de DNI electrónico para Mac: cal mercar e cal non">
+  <meta property="og:description" content="Calquera lector USB de clase CCID funciona co DNI electrónico en macOS sen instalar drivers. Como comprobalo antes de mercar.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/gl/lector-dnie-mac.html#webpage",
       "url": "https://macdnie.com/gl/lector-dnie-mac.html",
-      "name": "Lector de DNIe para Mac: cal mercar e como comprobalo",
+      "name": "Lector de DNI electrónico para Mac: cal mercar e cal non",
       "inLanguage": "gl",
       "isPartOf": {
         "@id": "https://macdnie.com/gl/#website"
@@ -117,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Calquera lector USB de clase CCID funciona co DNIe en macOS sen instalar drivers. Como comprobalo antes de mercar.",
+      "description": "Calquera lector USB de clase CCID funciona co DNI electrónico en macOS sen instalar drivers. Como comprobalo antes de mercar.",
       "about": [
         {
           "@type": "Thing",
@@ -167,7 +168,7 @@
         }
       ],
       "datePublished": "2026-08-01",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-12-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -189,7 +190,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Lector de DNIe para Mac",
+          "name": "Guías",
+          "item": "https://macdnie.com/gl/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lector de DNI electrónico para Mac",
           "item": "https://macdnie.com/gl/lector-dnie-mac.html"
         }
       ]
@@ -228,7 +235,7 @@
           "name": "Podo ler o DNIe no Mac por NFC, sen lector?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Non. Aínda que o DNIe 3.0 e 4.0 teñen interface NFC, os Mac non expoñen un lector NFC ás aplicacións. En macOS a única vía é un lector de contacto por USB."
+            "text": "Non. Aínda que o DNIe 3.0 e 4.0 teñen interface NFC, os Mac non expoñen un lector NFC ás aplicacións. En macOS a única vía é un lector de contacto por USB. Cun móbil si que se len por NFC: é o que fai a app DNIe NFC para iPhone e Android."
           }
         },
         {
@@ -263,6 +270,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar ao contido</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Esta web usa <strong>Google Analytics</strong>, pero só co teu permiso: ata que o des, non se carga ningún recurso de Google nin se garda ningunha cookie de analítica. Podes cambiar de opinión cando queiras. Máis información na <a href="privacidade.html#analitica">política de privacidade</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rexeitar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe para Mac, inicio">
@@ -284,9 +301,10 @@
     <nav class="site-nav" aria-label="Principal">
       <a class="nav-link" href="./#funciones">Funcións</a>
       <a class="nav-link" href="./#precio">Prezo</a>
+      <a class="nav-link" href="./#axuda">Axuda</a>
       <a class="nav-link" href="./#faq">Preguntas</a>
       <details class="lang-menu">
-        <summary aria-label="Cambiar de idioma">GL</summary>
+        <summary aria-label="GL, idioma: galego. Cambiar de idioma">GL</summary>
         <div class="lang-menu-list">
           <a href="../lector-dnie-mac.html" hreflang="es" lang="es">Español</a>
           <a href="../en/dnie-card-reader-mac.html" hreflang="en" lang="en">English</a>
@@ -295,21 +313,58 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Descargar</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funcións</a>
+          <a href="./#precio">Prezo</a>
+          <a href="./#axuda">Axuda</a>
+          <a href="./#faq">Preguntas</a>
+          <a href="app-dnie-mobil.html">App para móbil</a>
+          <div class="nav-menu-langs">
+            <a href="../lector-dnie-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/dnie-card-reader-mac.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/lector-dnie-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../eu/dnie-irakurgailua-mac.html" hreflang="eu" lang="eu">Euskara</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Axuda</p>
-    <h1>Lector de DNIe para Mac: cal serve e cal non</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-09-16">16 de setembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Comezar</p>
+    <h1>Lector de DNI electrónico para Mac: cal serve e cal non</h1>
+    <p class="updated">Guía actualizada: <time datetime="2026-12-21">21 de decembro de 2026</time> · por <a href="quen-somos.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">O DNIe (DNI electrónico) é unha tarxeta de contacto: para lela nun Mac fai falta un lector físico. A boa noticia é que <strong>macOS trae o driver de serie</strong>. Desde macOS 10.15, calquera lector USB que cumpra a clase <strong>CCID</strong> funciona sen instalar absolutamente nada — e case todos os lectores de DNIe que se venden en España cúmprena.</p>
+    <p class="lead">O DNI electrónico (DNIe) é unha tarxeta de contacto: para lela nun Mac fai falta un lector físico. A boa noticia é que <strong>macOS trae o driver de serie</strong>. Desde macOS 10.15, calquera lector USB que cumpra a clase <strong>CCID</strong> funciona sen instalar absolutamente nada — e case todos os lectores de DNIe que se venden en España cúmprena.</p>
 
-    <h2>Que significa «compatible con Mac» de verdade</h2>
+    <nav class="toc" aria-label="Nesta guía">
+      <p class="toc-h">Nesta guía</p>
+      <ol>
+        <li><a href="#compatible">Que significa «compatible con Mac» de verdade</a></li>
+        <li><a href="#ccid">Como saber se un lector é CCID antes de mercalo</a></li>
+        <li><a href="#no-detecta">O Mac non detecta o lector de DNIe: como comprobalo</a></li>
+        <li><a href="#alimentacion">Alimentación: o fallo parvo máis frecuente</a></li>
+        <li><a href="#nfc">E o NFC? O DNIe 3.0 e 4.0 lévano, pero o Mac non</a></li>
+        <li><a href="#no-lee">O lector funciona, pero non le o DNIe</a></li>
+        <li><a href="#comprobar-dnie">Comprobar que o DNIe funciona, non só o lector</a></li>
+        <li><a href="#comprar">Que mirar ao mercar, resumido</a></li>
+        <li><a href="#dnie-para-mac">Onde encaixa DNIe para Mac</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="compatible">Que significa «compatible con Mac» de verdade</h2>
     <p>A etiqueta da caixa poucas veces axuda: moitos lectores perfectamente válidos só mencionan Windows, e algúns que anuncian «compatible con Mac» só engaden un instalador que non precisas. O que de verdade importa é unha soa cousa: que o lector sexa <strong>CCID</strong> («Chip Card Interface Device»), a clase estándar de USB para lectores de tarxetas intelixentes.</p>
     <p>Apple documenta que macOS inclúe <a href="https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web" rel="noopener">soporte nativo para lectores USB de clase CCID</a> a través de CryptoTokenKit, sen software adicional. É dicir: se o lector é CCID, conéctalo e o sistema xa o recoñece. Se o fabricante che pide instalar un driver para macOS, case sempre é que quere ofrecerche a súa propia utilidade, non que o lector o precise.</p>
 
-    <h2>Como saber se un lector é CCID antes de mercalo</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> le o teu DNIe, asina PDF con el e valida sinaturas, gratis. Precisas macOS 13 ou posterior e un lector de tarxetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgao no</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="ccid">Como saber se un lector é CCID antes de mercalo</h2>
     <ul>
       <li>Busca na ficha do produto as siglas <strong>CCID</strong>, ou a frase «driverless» / «sen drivers».</li>
       <li>Busca <strong>ISO 7816</strong>: é a norma das tarxetas de contacto, e o DNIe cúmprea. Un lector que menciona ISO 7816 e CCID vai funcionar.</li>
@@ -318,7 +373,7 @@
     </ul>
     <p>Non fai falta gastar moito. Un lector de contacto básico cumpre exactamente igual ca un caro; o que pagas de máis adoita ser formato (encaixable, con teclado) ou certificacións que o uso doméstico non precisa.</p>
 
-    <h2>O Mac non detecta o lector de DNIe: como comprobalo</h2>
+    <h2 id="no-detecta">O Mac non detecta o lector de DNIe: como comprobalo</h2>
     <p>Antes de dar por perdido un lector que xa tes, comproba se o sistema o detecta. Co lector conectado:</p>
     <ol>
       <li>Abre <strong>Información do Sistema</strong> (mantén premida a tecla <kbd>⌥</kbd> e escolle <em>Menú Apple &gt; Información do Sistema</em>).</li>
@@ -327,14 +382,15 @@
     </ol>
     <p>Se prefires o Terminal, <code>system_profiler SPUSBDataType</code> imprime o mesmo. <strong>Que apareza aí significa que o Mac ve o hardware</strong>. Se aparece o lector pero ningunha aplicación atopa a tarxeta, o problema está máis arriba — e case sempre é a tarxeta, non o lector: mírao en <a href="pin-bloqueado.html">PIN bloqueado ou certificado caducado</a>.</p>
 
-    <h2>Alimentación: o fallo parvo máis frecuente</h2>
+    <h2 id="alimentacion">Alimentación: o fallo parvo máis frecuente</h2>
     <p>Os lectores de sobremesa consomen máis do que parece. Conectado a un hub USB-C sen alimentación propia — ou a un monitor que fai de hub — un lector pode aparecer e desaparecer, ou non chegar a inicializarse. Apple advirte do mesmo para os lectores CCID de sobremesa conectados a un iPhone ou un iPad. Antes de concluír que o lector está roto, <strong>próbao nun porto do propio Mac</strong>, ou nun hub con alimentación.</p>
 
-    <h2>E o NFC? O DNIe 3.0 e 4.0 lévano, pero o Mac non</h2>
+    <h2 id="nfc">E o NFC? O DNIe 3.0 e 4.0 lévano, pero o Mac non</h2>
     <p>As versións recentes do DNIe incorporan unha interface sen contacto (NFC), que é o que permite lelo achegándoo a un móbil. Nun Mac iso non é unha alternativa: <strong>os Mac non teñen lector NFC accesible para as aplicacións</strong>, así que a vía por contacto — a tarxeta inserida nun lector — é a única dispoñible. Que o teu DNIe sexa 3.0 ou 4.0 non cambia que lector precisas.</p>
     <p>Tampouco serve DNIeRemote, a aplicación da Policía que converte un móbil Android con NFC en lector do DNIe 3.0: a 16 de setembro de 2026 só publica a súa aplicación de escritorio para Windows e Linux, non para Mac (<a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">dnielectronico.es</a>).</p>
+    <p>Para o NFC está o teléfono: <a href="app-dnie-mobil.html">ler o DNI electrónico co móbil por NFC</a> é o que fai DNIe NFC, a nosa app para iPhone e Android. O que xa se pode facer hoxe sen lector está en <a href="dnie-sen-lector.html">como usar o DNI electrónico sen lector de tarxetas</a>.</p>
 
-    <h2>O lector funciona, pero non le o DNIe</h2>
+    <h2 id="no-lee">O lector funciona, pero non le o DNIe</h2>
     <p>É a situación máis confusa, e case nunca é culpa do lector. Por orde de probabilidade:</p>
     <ul>
       <li><strong>A tarxeta non está ben inserida</strong> — o chip debe entrar mirando cara arriba e chegar ao fondo.</li>
@@ -347,7 +403,7 @@
     <p>O da FNMT pídeche que te identifiques co certificado do DNIe desde o navegador, así que nun Mac precisa Firefox co módulo oficial ou unha app que publique o DNIe no chaveiro de macOS, como DNIe Pro, a función de pagamento de DNIe para Mac. Se todo está ben, o estado que aparece é «Válido y no revocado», segundo a <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/comprobaciones-tecnicas-funcionamiento-dnie/comprobaciones-tecnicas-dnie-mozilla-firefox-macintosh.html" rel="noopener">Agencia Tributaria</a>. VALIDe, pola contra, le o certificado a través de AutoFirma ou dun ficheiro co certificado.</p>
     <p>Sen pasar polo navegador, DNIe para Mac le a tarxeta gratis e marca cada certificado como «Vixente», «Caducado» ou «Revogado»; para saber se segue vixente ou está revogado consulta o servizo OCSP, así que precisa conexión a Internet. Se os certificados están caducados ou revogados, ou o PIN está bloqueado, segue a guía de <a href="pin-bloqueado.html">PIN bloqueado ou caducado</a>.</p>
 
-    <h2>Que mirar ao mercar, resumido</h2>
+    <h2 id="comprar">Que mirar ao mercar, resumido</h2>
     <table>
       <thead><tr><th>Mira isto</th><th>Por que</th></tr></thead>
       <tbody>
@@ -359,10 +415,16 @@
       </tbody>
     </table>
 
-    <h2>Onde encaixa DNIe para Mac</h2>
-    <p>DNIe para Mac fala co lector a través do propio subsistema de tarxetas de macOS, así que <strong>se o sistema ve o lector, a app tamén</strong>. Non instala drivers nin pide permisos especiais, e cando algo falla diche que é —tarxeta mal inserida, PIN bloqueado, certificado caducado— en vez dun erro xenérico. Podes ver <a href="./#como-funciona">como funciona</a> ou <a href="./#descargar">levalo ao Mac</a>.</p>
+    <h2 id="dnie-para-mac">Onde encaixa DNIe para Mac</h2>
+    <p><a href="./">DNIe para Mac, a app para usar o DNI electrónico no Mac</a>, fala co lector a través do propio subsistema de tarxetas de macOS, así que <strong>se o sistema ve o lector, a app tamén</strong>. Non instala drivers nin pide permisos especiais, e cando algo falla diche que é —tarxeta mal inserida, PIN bloqueado, certificado caducado— en vez dun erro xenérico. Podes ver <a href="./#como-funciona">como funciona</a> ou <a href="./#descargar">levalo ao Mac</a>.</p>
     <p>O lector é só o primeiro paso. Que máis precisas segundo o navegador que uses, e cando fai falta AutoFirma, explícao a guía para <a href="instalar-dnie-mac.html">instalar o DNIe nun Mac</a>. Co lector listo, tamén podes <a href="asinar-pdf-dnie-mac.html">asinar un PDF co DNIe</a> ou, se usas Firefox sen a app, <a href="dnie-firefox-mac.html">cargar o módulo do DNIe en Firefox</a>.</p>
 
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> le o teu DNIe, asina PDF con el e valida sinaturas, gratis. Precisas macOS 13 ou posterior e un lector de tarxetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgao no</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
     <div class="faq">
       <details>
         <summary>Preciso instalar algún driver para o lector en macOS?</summary>
@@ -385,7 +447,7 @@
       <details>
         <summary>Podo ler o DNIe no Mac por NFC, sen lector?</summary>
         <div class="answer">
-          <p>Non. Aínda que o DNIe 3.0 e 4.0 teñen interface NFC, os Mac non expoñen un lector NFC ás aplicacións. En macOS a única vía é un lector de contacto por USB.</p>
+          <p>Non. Aínda que o DNIe 3.0 e 4.0 teñen interface NFC, os Mac non expoñen un lector NFC ás aplicacións. En macOS a única vía é un lector de contacto por USB. Cun móbil si que se len por NFC: é o que fai <a href="app-dnie-mobil.html">a app DNIe NFC para iPhone e Android</a>. Como funciona no teléfono: <a href="dnie-iphone.html">o DNI electrónico no iPhone por NFC</a>.</p>
         </div>
       </details>
       <details>
@@ -412,40 +474,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Produto non oficial.</strong> DNIe para Mac non está afiliado nin respaldado pola Dirección General de la Policía, o Ministerio del Interior nin o Gobierno de España. «DNIe» designa o Documento Nacional de Identidad electrónico, expedido pola Dirección General de la Policía. Todo o tratamento do DNIe ocorre no teu dispositivo; non se transmite ningún dato persoal.</p>
-      <ul class="foot-nav">
-        <li><a href="certificado-dixital-mac.html">Certificado dixital en Mac</a></li>
-        <li><a href="quen-somos.html">Quen somos</a></li>
-        <li><a href="privacidade.html">Política de privacidade</a></li>
-        <li><a href="condicions.html">Condicións de uso</a></li>
-        <li><a href="instalar-dnie-mac.html">Instalar o DNIe en Mac</a></li>
-        <li><a href="pin-bloqueado.html">PIN bloqueado ou caducado</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
-        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
-        <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a></li>
-        <li><a href="glosario.html">Glosario</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Canle de Telegram</a></li>
-        <li><a href="../lector-dnie-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/dnie-card-reader-mac.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../ca/lector-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../eu/dnie-irakurgailua-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="#" class="consent-reopen">Preferencias de cookies</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guías</p>
+          <ul class="foot-nav">
+            <li><a href="instalar-dnie-mac.html">Instalar o DNIe en Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari e Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
+            <li><a href="asinar-pdf-dnie-mac.html">Asinar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloqueado.html">PIN bloqueado ou caducado</a></li>
+            <li><a href="certificado-dixital-mac.html">Certificado dixital en Mac</a></li>
+            <li><a href="exportar-certificado-dixital-mac.html">Exportar un certificado (.p12)</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produto</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe para Mac</a></li>
+            <li><a href="app-dnie-mobil.html">App DNIe para móbil</a></li>
+            <li><a href="quen-somos.html">Quen somos</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacidade.html">Política de privacidade</a></li>
+            <li><a href="condicions.html">Condicións de uso</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacto e idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canle de Telegram</a></li>
+            <li><a href="../lector-dnie-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/dnie-card-reader-mac.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/lector-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../eu/dnie-irakurgailua-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><button type="button" class="consent-reopen">Preferencias de cookies</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada por defecto</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
-      <div class="wrap consent-inner">
-        <p>Esta web usa <strong>Google Analytics</strong>, pero só co teu permiso: ata que o des, non se carga ningún recurso de Google nin se garda ningunha cookie de analítica. Podes cambiar de opinión cando queiras. Máis información na <a href="privacidade.html#analitica">política de privacidade</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Rexeitar</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

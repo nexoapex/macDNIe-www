@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cómo instalar el DNIe en un Mac: la vía oficial y la app</title>
+  <title>Instalar el DNI electrónico (DNIe) en Mac: guía paso a paso</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="El DNIe no se instala: se instala el software que lo lee. Qué necesitas, la vía oficial para Firefox, la app para Safari y Chrome, AutoFirma y macOS Tahoe.">
+  <meta name="description" content="Cómo instalar el DNI electrónico en un Mac: qué lector y software necesitas, la vía oficial (solo Firefox), la app para Safari y Chrome, y macOS Tahoe y 27.">
   <link rel="canonical" href="https://macdnie.com/instalar-dnie-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/instalar-dnie-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/install-dnie-mac.html">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/instalar-dnie-mac.html">
   <meta property="og:site_name" content="DNIe para Mac">
-  <meta property="og:title" content="Cómo instalar y usar el DNIe en un Mac">
+  <meta property="og:title" content="Cómo instalar el DNI electrónico (DNIe) en un Mac">
   <meta property="og:description" content="Qué necesitas, las dos vías (el módulo oficial de la Policía para Firefox o una app para Safari, Chrome y Edge), cuándo hace falta AutoFirma y qué revisar si falla.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="assets/site.min.css">
+  <link rel="stylesheet" href="assets/site.min.css?v=3">
+  <script defer src="assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/instalar-dnie-mac.html#webpage",
       "url": "https://macdnie.com/instalar-dnie-mac.html",
-      "name": "Cómo instalar el DNIe en un Mac: la vía oficial y la app",
+      "name": "Instalar el DNI electrónico (DNIe) en Mac: guía paso a paso",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://macdnie.com/#website"
@@ -189,7 +190,7 @@
         },
         {
           "@type": "WebPage",
-          "url": "https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12"
+          "url": "https://apps.apple.com/es/app/id6790735098"
         },
         {
           "@type": "WebPage",
@@ -249,7 +250,7 @@
         }
       ],
       "datePublished": "2026-09-29",
-      "dateModified": "2026-09-29",
+      "dateModified": "2026-12-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -271,7 +272,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Instalar el DNIe en un Mac",
+          "name": "Guías",
+          "item": "https://macdnie.com/guias.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Instalar el DNI electrónico en un Mac",
           "item": "https://macdnie.com/instalar-dnie-mac.html"
         }
       ]
@@ -279,7 +286,7 @@
     {
       "@type": "HowTo",
       "@id": "https://macdnie.com/instalar-dnie-mac.html#howto",
-      "name": "Instalar y usar el DNIe en un Mac con DNIe para Mac",
+      "name": "Instalar y usar el DNI electrónico (DNIe) en un Mac con DNIe para Mac",
       "inLanguage": "es",
       "description": "Instalar DNIe para Mac desde el Mac App Store, leer el DNIe y firmar con él, y activar DNIe Pro para identificarte en Safari, Chrome, Edge y Firefox.",
       "totalTime": "PT5M",
@@ -294,25 +301,25 @@
           "@type": "HowToStep",
           "position": 2,
           "name": "Descarga la app del Mac App Store",
-          "text": "Descarga gratis «DNIe - Firma y autenticación» del Mac App Store y ábrela."
+          "text": "Descarga gratis «DNIe: lector y firma digital» del Mac App Store y ábrela."
         },
         {
           "@type": "HowToStep",
           "position": 3,
           "name": "Deja que la app lea los certificados",
-          "text": "La app detecta la tarjeta, lee tus certificados sin pedir el PIN y marca cada uno como «Vigente», «Caducado» o «Revocado»; para «Vigente» y «Revocado» necesita conexión a Internet."
+          "text": "La app detecta el lector y la tarjeta sin que pulses nada, lee tus certificados sin pedir el PIN y te saluda por tu nombre. En «Ver mis datos» marca cada certificado como «Vigente», «Caducado» o «Revocado»; para «Vigente» y «Revocado» necesita conexión a Internet."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Conecta el DNIe con tu PIN",
-          "text": "Pulsa «Conectar» e introduce tu PIN. Se activan «Mostrar datos», con tu filiación y tu foto, y «Firmar documento»."
+          "name": "Elige qué quieres hacer",
+          "text": "Elige qué quieres hacer: «Firmar un documento», «Entrar en webs con tu DNIe», «Comprobar una firma» o «Ver mis datos». La app solo pide el PIN cuando hace falta: para firmar, y para mostrar tu filiación y tu foto («Mostrar con PIN»)."
         },
         {
           "@type": "HowToStep",
           "position": 5,
           "name": "Activa DNIe Pro para el navegador",
-          "text": "Para identificarte en el navegador, pulsa «Desbloquear» en «Tu DNIe en el navegador» y elige la suscripción anual o la licencia de por vida. Con DNIe Pro activo, también durante la prueba, tu certificado aparece en el diálogo de Safari, Chrome, Edge y Firefox."
+          "text": "Para identificarte en el navegador, pulsa «Entrar en webs con tu DNIe». Si aún no tienes DNIe Pro, la app te ofrece la suscripción anual o la licencia de por vida. Con DNIe Pro, también durante la prueba, la app te pide el PIN («Activar con tu PIN»); cuando indica «Activo en todos los navegadores» (o «Prueba activa · en todos los navegadores» durante la prueba), tu certificado aparece en el diálogo de Safari, Chrome, Edge y Firefox."
         }
       ]
     },
@@ -366,7 +373,7 @@
           "name": "¿Puedo usar el DNIe en el Mac sin lector?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. El Mac no tiene un lector NFC que puedan usar las aplicaciones, así que necesitas un lector USB de contacto. DNIeRemote, la aplicación de la Policía que convierte un móvil Android con NFC en lector del DNIe 3.0, a 16 de septiembre de 2026 solo publica su parte de escritorio para Windows y Linux."
+            "text": "No. El Mac no tiene un lector NFC que puedan usar las aplicaciones, así que necesitas un lector USB de contacto. DNIeRemote, la aplicación de la Policía que convierte un móvil Android con NFC en lector del DNIe 3.0, a 16 de septiembre de 2026 solo publica su parte de escritorio para Windows y Linux. Lo que sí puedes es usar el DNI electrónico desde el móvil, sin lector, por NFC y con un DNIe 3.0 o 4.0: lo hace DNIe NFC, nuestra app para iPhone y Android. Todas las opciones: el DNI electrónico sin lector de tarjetas."
           }
         },
         {
@@ -385,6 +392,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Esta web usa <strong>Google Analytics</strong>, pero solo con tu permiso: hasta que lo des, no se carga ningún recurso de Google ni se guarda ninguna cookie de analítica. Puedes cambiar de opinión cuando quieras. Más información en la <a href="privacidad.html#analitica">política de privacidad</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rechazar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe para Mac, inicio">
@@ -406,9 +423,10 @@
     <nav class="site-nav" aria-label="Principal">
       <a class="nav-link" href="./#funciones">Funciones</a>
       <a class="nav-link" href="./#precio">Precio</a>
+      <a class="nav-link" href="./#ayuda">Ayuda</a>
       <a class="nav-link" href="./#faq">Preguntas</a>
       <details class="lang-menu">
-        <summary aria-label="Cambiar idioma">ES</summary>
+        <summary aria-label="ES, idioma: español. Cambiar idioma">ES</summary>
         <div class="lang-menu-list">
           <a href="en/install-dnie-mac.html" hreflang="en" lang="en">English</a>
           <a href="ca/installar-dnie-mac.html" hreflang="ca" lang="ca">Català</a>
@@ -417,28 +435,64 @@
         </div>
       </details>
       <a class="nav-cta" href="./#descargar">Descargar</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funciones</a>
+          <a href="./#precio">Precio</a>
+          <a href="./#ayuda">Ayuda</a>
+          <a href="./#faq">Preguntas</a>
+          <a href="app-dnie-movil.html">App para móvil</a>
+          <div class="nav-menu-langs">
+            <a href="en/install-dnie-mac.html" hreflang="en" lang="en">English</a>
+            <a href="ca/installar-dnie-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="eu/dnie-instalatu-mac.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="gl/instalar-dnie-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
-    <p class="eyebrow">Ayuda</p>
-    <h1>Cómo instalar y usar el DNIe (DNI electrónico) en un Mac</h1>
-    <p class="updated">Guía actualizada: <time datetime="2026-09-29">29 de septiembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
+    <p class="eyebrow"><a href="guias.html">Guías</a> · Empezar</p>
+    <h1>Cómo instalar el DNI electrónico (DNIe) en un Mac</h1>
+    <p class="updated">Guía actualizada: <time datetime="2026-12-21">21 de diciembre de 2026</time> · por <a href="quienes-somos.html">David Pelayo (nexoapex)</a></p>
 
-    <p class="lead">Instalar el DNIe (DNI electrónico) en un Mac es instalar el software que lo lee: sus claves privadas no salen del chip. Hay dos vías: el módulo oficial de la Policía, gratis pero solo para Firefox, o una app como DNIe para Mac, que lee y firma gratis y, con DNIe Pro, te identifica en Safari, Chrome, Edge y Firefox.</p>
+    <p class="lead">Instalar el DNI electrónico (DNIe) en un Mac es instalar el software que lo lee: sus claves privadas no salen del chip. Hay dos vías: el módulo oficial de la Policía, gratis pero solo para Firefox, o una app como DNIe para Mac, que lee y firma gratis y, con DNIe Pro, te identifica en Safari, Chrome, Edge y Firefox.</p>
     <ul>
       <li><strong>Solo usas Firefox:</strong> la <a href="#via-oficial">vía oficial</a>, configurada a mano.</li>
       <li><strong>Usas Safari, Chrome o Edge:</strong> una app que publique el DNIe en el llavero de macOS, como <a href="#via-app">DNIe para Mac con DNIe Pro</a>.</li>
       <li><strong>Quieres leer tus datos o firmar un PDF tuyo:</strong> DNIe para Mac, gratis (para firmar también sirve AutoFirma). Si la firma la pide la sede, <a href="#autofirma">AutoFirma</a>.</li>
     </ul>
 
+    <nav class="toc" aria-label="En esta guía">
+      <p class="toc-h">En esta guía</p>
+      <ol>
+        <li><a href="#no-se-instala">¿Hay que instalar el DNIe o su certificado en el Mac?</a></li>
+        <li><a href="#que-necesitas">¿Qué necesitas antes de empezar?</a></li>
+        <li><a href="#via-oficial">Vía oficial: el módulo PKCS#11 de la Policía, solo para Firefox</a></li>
+        <li><a href="#via-app">Vía app: DNIe para Mac, desde el Mac App Store</a></li>
+        <li><a href="#navegadores">¿En qué navegador funciona cada vía?</a></li>
+        <li><a href="#autofirma">¿Hace falta AutoFirma en el Mac?</a></li>
+        <li><a href="#macos">El DNIe en macOS Tahoe, macOS 27 y los Mac con chip de Apple</a></li>
+        <li><a href="#no-funciona">El DNIe no funciona en tu Mac: por dónde empezar</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ol>
+    </nav>
+
     <h2 id="no-se-instala">¿Hay que instalar el DNIe o su certificado en el Mac?</h2>
     <p>No. Los certificados están en la tarjeta. Según la <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1010" rel="noopener">página de la Policía sobre la seguridad del DNIe</a>, las claves se generan dentro de la tarjeta y las privadas, las que firman, «no se pueden extraer nunca de la tarjeta». Por eso el DNIe tiene que estar en el lector cada vez que te identificas o firmas: el chip hace la operación después de que introduzcas el PIN.</p>
     <p>Lo que se instala es el software que habla con la tarjeta, y cada programa busca tu certificado en un sitio distinto: Firefox puede cargar un <a href="glosario.html#pkcs11">módulo PKCS#11</a>, Safari y Chrome lo toman del llavero de macOS y AutoFirma lee la tarjeta por su cuenta.</p>
 
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
+
     <h2 id="que-necesitas">¿Qué necesitas antes de empezar?</h2>
     <ul>
-      <li><strong>Un lector USB de contacto.</strong> macOS es <a href="https://support.apple.com/es-es/guide/deployment/depd0b888248/web" rel="noopener">compatible de serie con los lectores USB conformes con CCID</a>, sin drivers. Tiene que ser de contacto, con ranura para el chip: el Mac no tiene un lector NFC que puedan usar las aplicaciones (<a href="lector-dnie-mac.html">qué lector elegir</a>).</li>
+      <li><strong>Un lector USB de contacto.</strong> macOS es <a href="https://support.apple.com/es-es/guide/deployment/depd0b888248/web" rel="noopener">compatible de serie con los lectores USB conformes con CCID</a>, sin drivers. Tiene que ser de contacto, con ranura para el chip: el Mac no tiene un lector NFC que puedan usar las aplicaciones (<a href="lector-dnie-mac.html">qué lector elegir</a>). Leerlo sin lector es otra vía: <a href="app-dnie-movil.html#requisitos">con el móvil no hace falta lector</a>, porque los DNIe 3.0 y 4.0 se leen por NFC.</li>
       <li><strong>Los certificados vigentes.</strong> Caducan a los dos años (artículo 11.3 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601" rel="noopener">Real Decreto 255/2025</a>). Si están caducados o revocados, la tarjeta se sigue leyendo, pero no sirven para identificarte ni para firmar. Se renuevan <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1046" rel="noopener">gratis y sin cita previa</a>, en persona, en un <a href="glosario.html#pad">Punto de Actualización del DNIe</a> (PAD).</li>
       <li><strong>El PIN.</strong> El inicial venía en un sobre ciego. <a href="https://www.dnielectronico.es/PDFs/ComprobacionBloqueoPIN.pdf" rel="noopener">Tres PIN incorrectos seguidos lo bloquean</a>, no hay PUK y el PIN <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_330" rel="noopener">no se puede cambiar por Internet</a>: se resuelve en un PAD, como explica la guía de <a href="pin-bloqueado.html">PIN bloqueado o caducado</a>.</li>
       <li><strong>Saber qué Mac tienes.</strong> Menú Apple &gt; Acerca de este Mac muestra la versión de macOS y, <a href="https://support.apple.com/es-es/116943" rel="noopener">según Apple</a>, una línea «Chip» o «Procesador». Si el chip es de Apple, elige las descargas para chip de Apple; si es Intel, las de Intel.</li>
@@ -456,19 +510,19 @@
     <p>Es gratis, pero se configura a mano. El certificado raíz, el error «No es posible añadir el módulo» y cómo quitarlo: <a href="dnie-firefox-mac.html">el DNIe en Firefox en un Mac</a>.</p>
 
     <h2 id="via-app">Vía app: DNIe para Mac, desde el Mac App Store</h2>
-    <p>DNIe para Mac es una app no oficial de nexoapex, sin Java ni módulos que configurar. En el Mac App Store se llama <a href="https://apps.apple.com/es/app/dnie-firma-y-autenticaci%C3%B3n/id6790735098?mt=12" rel="noopener">«DNIe - Firma y autenticación»</a> y requiere macOS 13 o posterior.</p>
+    <p>DNIe para Mac es una app no oficial de nexoapex, sin Java ni módulos que configurar. En el Mac App Store se llama <a href="https://apps.apple.com/es/app/id6790735098" rel="noopener">«DNIe: lector y firma digital»</a> y requiere macOS 13 o posterior.</p>
     <ol>
       <li>Conecta el lector e inserta el DNIe con el chip hacia arriba.</li>
-      <li>Descarga gratis «DNIe - Firma y autenticación» del <a href="./#descargar">Mac App Store</a> y ábrela.</li>
-      <li>La app detecta la tarjeta, lee tus certificados sin pedir el PIN y marca cada uno como «Vigente», «Caducado» o «Revocado»; para «Vigente» y «Revocado» necesita conexión a Internet.</li>
-      <li>Pulsa «Conectar» e introduce tu PIN. Se activan «Mostrar datos», con tu filiación y tu foto, y «Firmar documento».</li>
-      <li>Para identificarte en el navegador, pulsa «Desbloquear» en «Tu DNIe en el navegador» y elige la suscripción anual o la licencia de por vida. Con DNIe Pro activo, también durante la prueba, tu certificado aparece en el diálogo de Safari, Chrome, Edge y Firefox.</li>
+      <li>Descarga gratis «DNIe: lector y firma digital» del <a href="https://apps.apple.com/es/app/id6790735098" rel="noopener">Mac App Store</a> y ábrela.</li>
+      <li>La app detecta el lector y la tarjeta sin que pulses nada, lee tus certificados sin pedir el PIN y te saluda por tu nombre. En «Ver mis datos» marca cada certificado como «Vigente», «Caducado» o «Revocado»; para «Vigente» y «Revocado» necesita conexión a Internet.</li>
+      <li>Elige qué quieres hacer: «Firmar un documento», «Entrar en webs con tu DNIe», «Comprobar una firma» o «Ver mis datos». La app solo pide el PIN cuando hace falta: para firmar, y para mostrar tu filiación y tu foto («Mostrar con PIN»).</li>
+      <li>Para identificarte en el navegador, pulsa «Entrar en webs con tu DNIe». Si aún no tienes DNIe Pro, la app te ofrece la suscripción anual o la licencia de por vida. Con DNIe Pro, también durante la prueba, la app te pide el PIN («Activar con tu PIN»); cuando indica «Activo en todos los navegadores» (o «Prueba activa · en todos los navegadores» durante la prueba), tu certificado aparece en el diálogo de Safari, Chrome, Edge y Firefox.</li>
     </ol>
-    <p>Con DNIe Pro, insertar la tarjeta no basta: la app solo publica el DNIe en el llavero después de conectarlo con tu PIN. Déjala abierta mientras te identificas; al sacar la tarjeta, el certificado deja de aparecer.</p>
+    <p>Con DNIe Pro, insertar la tarjeta no basta: la app solo publica el DNIe en el llavero después de que lo actives con tu PIN, y hay que activarlo de nuevo cada vez que abres la app o vuelves a insertar la tarjeta. Déjala abierta mientras te identificas; al sacar la tarjeta, el certificado deja de aparecer.</p>
     <p>Son gratis y sin caducidad la lectura de tus datos, la firma en PAdES, CAdES y XAdES, la validación de PDF firmados, el estado de los certificados y el lanzador de sedes. <strong>DNIe Pro</strong>, la identificación en el navegador, es la única función de pago: 9,99 € al año con 3 días de prueba, o 44,99 € una sola vez (<a href="./#precio">precios</a> del Mac App Store en España a 16 de septiembre de 2026). La suscripción se renueva sola salvo que la canceles al menos 24 horas antes.</p>
 
     <h2 id="navegadores">¿En qué navegador funciona cada vía?</h2>
-    <div class="compare-wrap">
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="¿En qué navegador funciona cada vía?">
       <table class="compare">
         <tr><th></th><th scope="col">Vía oficial (módulo PKCS#11)</th><th scope="col">DNIe para Mac con DNIe Pro</th></tr>
         <tr><th scope="row">Safari</th><td>No</td><td>Sí</td></tr>
@@ -506,13 +560,18 @@
       <li><strong>El lector va, pero no sabes si el DNIe sirve.</strong> Lee <a href="lector-dnie-mac.html#comprobar-dnie">cómo comprobar que el DNIe funciona</a>.</li>
       <li><strong>PIN bloqueado, o certificados caducados o revocados.</strong> No se arregla por Internet: <a href="pin-bloqueado.html">PIN bloqueado o caducado</a>.</li>
       <li><strong>Firefox dice «No es posible añadir el módulo» o «Falló el inicio de sesión».</strong> <a href="dnie-firefox-mac.html">El DNIe en Firefox en un Mac</a>.</li>
-      <li><strong>Safari, Chrome o Edge no muestran el certificado.</strong> Con DNIe Pro, comprueba que la app está abierta y la tarjeta conectada con tu PIN. Si sigue sin salir: <a href="dnie-safari-chrome-mac.html#safari-no-pide">Safari no pide el certificado</a> o <a href="dnie-safari-chrome-mac.html#chrome-edge">Chrome o Edge no lo reconocen</a>.</li>
+      <li><strong>Safari, Chrome o Edge no muestran el certificado.</strong> Con DNIe Pro, comprueba que la app está abierta y que «Entrar en webs con tu DNIe» indica «Activo en todos los navegadores». Si sigue sin salir: <a href="dnie-safari-chrome-mac.html#safari-no-pide">Safari no pide el certificado</a> o <a href="dnie-safari-chrome-mac.html#chrome-edge">Chrome o Edge no lo reconocen</a>.</li>
       <li><strong>La Agencia Tributaria da un error de conexión o un error 403 con el DNIe.</strong> Mira <a href="dnie-safari-chrome-mac.html#error-conexion-mac">qué dicen sus ayudas para Mac</a>.</li>
       <li><strong>AutoFirma dice «No se han encontrado certificados válidos en el almacén».</strong> <a href="autofirma-mac.html#saf19">Qué significa y qué revisar</a>.</li>
-      <li><strong>«No se pudo contactar con AutoFirma», o macOS no deja abrirla.</strong> <a href="autofirma-mac.html#problemas">Los fallos de AutoFirma en macOS</a>.</li>
+      <li><strong>La sede dice <a href="autofirma-mac.html#no-contacta">«No se ha podido conectar con AutoFirma»</a> o «No se pudo contactar con AutoFirma», o macOS no deja abrirla.</strong> <a href="autofirma-mac.html#problemas">Los fallos de AutoFirma en macOS</a>.</li>
     </ul>
 
-    <h2>Preguntas frecuentes</h2>
+    <aside class="guide-cta" aria-label="DNIe para Mac">
+      <p><strong>DNIe para Mac</strong> lee tu DNIe, firma PDF con él y valida firmas, gratis. Necesitas macOS 13 o posterior y un lector de tarjetas USB.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098" rel="noopener"><span class="two-line"><small>Descárgalo en el</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
     <div class="faq">
       <details>
         <summary>¿Hace falta instalar el certificado del DNIe en el Mac?</summary>
@@ -547,7 +606,7 @@
       <details>
         <summary>¿Puedo usar el DNIe en el Mac sin lector?</summary>
         <div class="answer">
-          <p>No. El Mac no tiene un lector NFC que puedan usar las aplicaciones, así que necesitas un lector USB de contacto. DNIeRemote, la aplicación de la Policía que convierte un móvil Android con NFC en lector del DNIe 3.0, a 16 de septiembre de 2026 <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">solo publica su parte de escritorio para Windows y Linux</a>.</p>
+          <p>No. El Mac no tiene un lector NFC que puedan usar las aplicaciones, así que necesitas un lector USB de contacto. DNIeRemote, la aplicación de la Policía que convierte un móvil Android con NFC en lector del DNIe 3.0, a 16 de septiembre de 2026 <a href="https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1015" rel="noopener">solo publica su parte de escritorio para Windows y Linux</a>. Lo que sí puedes es <a href="app-dnie-movil.html">usar el DNI electrónico desde el móvil, sin lector</a>, por NFC y con un DNIe 3.0 o 4.0: lo hace DNIe NFC, nuestra app para iPhone y Android. Todas las opciones: <a href="dnie-sin-lector.html">el DNI electrónico sin lector de tarjetas</a>.</p>
         </div>
       </details>
       <details>
@@ -565,40 +624,53 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Producto no oficial.</strong> DNIe para Mac no está afiliado ni respaldado por la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Documento Nacional de Identidad electrónico, expedido por la Dirección General de la Policía. Todo el tratamiento del DNIe ocurre en tu dispositivo; no se transmite ningún dato personal.</p>
-      <ul class="foot-nav">
-        <li><a href="certificado-digital-mac.html">Certificado digital en Mac</a></li>
-        <li><a href="quienes-somos.html">Quiénes somos</a></li>
-        <li><a href="privacidad.html">Política de privacidad</a></li>
-        <li><a href="condiciones.html">Condiciones de uso</a></li>
-        <li><a href="instalar-dnie-mac.html">Instalar el DNIe en Mac</a></li>
-        <li><a href="pin-bloqueado.html">PIN bloqueado o caducado</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
-        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
-        <li><a href="firmar-pdf-dnie-mac.html">Firmar un PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari y Chrome</a></li>
-        <li><a href="glosario.html">Glosario</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
-        <li><a href="en/install-dnie-mac.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="ca/installar-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="eu/dnie-instalatu-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="gl/instalar-dnie-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Preferencias de cookies</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guías</p>
+          <ul class="foot-nav">
+            <li><a href="instalar-dnie-mac.html">Instalar el DNIe en Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe en Safari y Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe en Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma en Mac</a></li>
+            <li><a href="firmar-pdf-dnie-mac.html">Firmar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloqueado.html">PIN bloqueado o caducado</a></li>
+            <li><a href="certificado-digital-mac.html">Certificado digital en Mac</a></li>
+            <li><a href="exportar-certificado-digital-mac.html">Exportar un certificado (.p12)</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Producto</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe para Mac</a></li>
+            <li><a href="app-dnie-movil.html">App DNIe para móvil</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="condiciones.html">Condiciones de uso</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacto e idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+            <li><a href="en/install-dnie-mac.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="ca/installar-dnie-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="eu/dnie-instalatu-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="gl/instalar-dnie-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Preferencias de cookies</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada por defecto</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferencias de cookies" hidden>
-      <div class="wrap consent-inner">
-        <p>Esta web usa <strong>Google Analytics</strong>, pero solo con tu permiso: hasta que lo des, no se carga ningún recurso de Google ni se guarda ninguna cookie de analítica. Puedes cambiar de opinión cuando quieras. Más información en la <a href="privacidad.html#analitica">política de privacidad</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Rechazar</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Aceptar</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="assets/consent.min.js"></script>
+    <script defer src="assets/consent.min.js?v=2"></script>
 </body>
 </html>

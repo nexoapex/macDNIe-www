@@ -34,12 +34,13 @@
   <meta property="og:locale" content="en_US">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
-  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../../assets/site.min.css">
+  <link rel="stylesheet" href="/assets/site.min.css?v=3">
+  <script defer src="/assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,7 +114,7 @@
         "@id": "https://macdnie.com/#org"
       },
       "datePublished": "2026-11-11",
-      "dateModified": "2026-11-11",
+      "dateModified": "2026-12-21",
       "license": "https://macdnie.com/license.xml"
     },
     {
@@ -139,9 +140,19 @@
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+    <div class="wrap consent-inner">
+      <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="/en/privacy.html#analytics">privacy policy</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
-    <a class="brand" href="../" aria-label="DNIe for Mac, home">
+    <a class="brand" href="/en/" aria-label="DNIe for Mac, home">
       <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
         <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
@@ -158,34 +169,50 @@
       <b><span>DNIe</span> for Mac</b>
     </a>
     <nav class="site-nav" aria-label="Main">
-      <a class="nav-link" href="../#features">Features</a>
-      <a class="nav-link" href="../#pricing">Pricing</a>
-      <a class="nav-link" href="../#faq">FAQ</a>
+      <a class="nav-link" href="/en/dnie-nfc-phone-app.html#que-hace">Features</a>
+      <a class="nav-link" href="/en/dnie-nfc-phone-app.html#planes">Plans</a>
+      <a class="nav-link" href="/en/dnie-nfc-phone-app.html#faq">FAQ</a>
+      <a class="nav-link" href="/en/">DNIe for Mac</a>
       <details class="lang-menu">
-        <summary aria-label="Change language">EN</summary>
+        <summary aria-label="EN, language: English. Change language">EN</summary>
         <div class="lang-menu-list">
-          <a href="../../movil/" hreflang="es" lang="es">Español</a>
-          <a href="../../ca/mobil/" hreflang="ca" lang="ca">Català</a>
-          <a href="../../eu/mugikorra/" hreflang="eu" lang="eu">Euskara</a>
-          <a href="../../gl/mobil/" hreflang="gl" lang="gl">Galego</a>
+          <a href="/movil/" hreflang="es" lang="es">Español</a>
+          <a href="/ca/mobil/" hreflang="ca" lang="ca">Català</a>
+          <a href="/eu/mugikorra/" hreflang="eu" lang="eu">Euskara</a>
+          <a href="/gl/mobil/" hreflang="gl" lang="gl">Galego</a>
         </div>
       </details>
-      <a class="nav-cta" href="../#download">Download</a>
+      <a class="nav-cta" href="/en/dnie-nfc-phone-app.html#descarga">Download</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menu</span></summary>
+        <div class="nav-menu-list">
+          <a href="/en/dnie-nfc-phone-app.html#que-hace">Features</a>
+          <a href="/en/dnie-nfc-phone-app.html#planes">Plans</a>
+          <a href="/en/dnie-nfc-phone-app.html#faq">FAQ</a>
+          <a href="/en/">DNIe for Mac</a>
+          <div class="nav-menu-langs">
+            <a href="/movil/" hreflang="es" lang="es">Español</a>
+            <a href="/ca/mobil/" hreflang="ca" lang="ca">Català</a>
+            <a href="/eu/mugikorra/" hreflang="eu" lang="eu">Euskara</a>
+            <a href="/gl/mobil/" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="content" class="wrap prose">
     <p class="eyebrow">Phone app</p>
     <h1>DNIe NFC phone app: getting started and support</h1>
-    <p class="updated">Last updated: <time datetime="2026-11-11">11 November 2026</time></p>
+    <p class="updated">Last updated: <time datetime="2026-12-21">21 December 2026</time></p>
 
-    <p class="lead">“DNIe NFC: Spanish ID &amp; e-sign” (in Spanish, "DNIe NFC: firma y trámites") is NEXO APEX S.L.'s app for iPhone and Android that reads your Spanish DNIe over NFC: your details and certificates, PDF signing and access to Spanish government e-offices (sedes electrónicas). Your DNIe and your PIN never leave the phone. This is its help page; the Mac app is on the <a href="../">home page</a>. What it does and how to get it: <a href="../dnie-nfc-phone-app.html">the DNIe NFC app for iPhone and Android</a>.</p>
+    <p class="lead">“DNIe NFC: Spanish ID &amp; e-sign” (in Spanish, "DNIe NFC: firma y trámites") is NEXO APEX S.L.'s app for iPhone and Android that reads your Spanish DNIe over NFC: your details and certificates, PDF signing and access to Spanish government e-offices (sedes electrónicas). Your DNIe and your PIN never leave the phone. This is its help page; the Mac app is on the <a href="/en/">home page</a>. Features and downloads: <a href="/en/dnie-nfc-phone-app.html">the DNIe NFC app for iPhone and Android</a>.</p>
 
     <h2 id="que-hace">What the app does</h2>
     <ul>
       <li><strong>Reads your DNIe</strong> over NFC: name, number, expiry date, address, photo and the status of your certificates.</li>
       <li><strong>Signs documents</strong>: PDFs with the DNIe's signing certificate (PAdES) and other files with a detached CAdES signature. It also validates signed documents.</li>
-      <li><strong>Logs you in to e-offices</strong> from its DNIe Browser, with the DNIe or with a .p12 or .pfx certificate (Plus and Pro plans).</li>
+      <li><strong>Logs you in to e-offices</strong> from its DNIe Browser, with the DNIe or with a .p12 or .pfx certificate (Plus and Pro plans). If yours is in a Mac's keychain, you can <a href="/en/export-digital-certificate-mac.html">export your certificate to a .p12 file</a>.</li>
       <li><strong>Reads passports and TIE/NIE cards</strong> and checks that the chip data has not been altered.</li>
       <li><strong>Procedures</strong>: a catalogue of nearly 200 common procedures and a guide to getting an FNMT certificate.</li>
     </ul>
@@ -194,7 +221,7 @@
     <ul>
       <li>An <strong>iPhone</strong> with iOS 17 or later. Every iPhone that supports iOS 17 has NFC. The iOS app is for iPhone only: it is not available for iPad.</li>
       <li>An <strong>Android phone</strong> with Android 8.0 or later and NFC.</li>
-      <li>A <strong>DNIe 3.0 or 4.0</strong>, the versions with NFC, with its <strong>CAN</strong> (the 6-digit number printed on the card) and your <strong>PIN</strong> to sign or log in.</li>
+      <li>A <strong>DNIe 3.0 or 4.0</strong>, the versions with NFC, with its <strong>CAN</strong> (the 6-digit number printed on the card: <a href="/en/dnie-can-number.html">where the CAN is</a>) and your <strong>PIN</strong> to sign or log in.</li>
     </ul>
 
     <h2 id="leer">How to read the DNIe</h2>
@@ -203,7 +230,7 @@
       <li>Hold the DNIe against the top of the back of the iPhone, or around your Android phone's NFC antenna, and keep it still until the reading finishes.</li>
       <li>To sign or log in to an e-office, the app asks for your PIN. It only keeps it in memory for a few minutes, to retry a tap that failed.</li>
     </ol>
-    <p>If it is not detected: remove the case if it is thick or metal, check on Android that NFC is switched on, check the CAN and try again without moving the card. If your PIN is blocked or forgotten, it is changed at a police DNIe Update Point (PAD); our <a href="../dnie-pin-blocked.html">blocked or expired PIN</a> guide explains how.</p>
+    <p>If it is not detected: remove the case if it is thick or metal, check on Android that NFC is switched on, check the CAN and try again without moving the card. All the causes, one by one, are in <a href="/en/dnie-nfc-not-working.html">phone won't read the DNIe over NFC</a>. If your PIN is blocked or forgotten, it is changed at a police DNIe Update Point (PAD); our <a href="/en/dnie-pin-blocked.html">blocked or expired PIN</a> guide explains how.</p>
 
     <h2 id="planes">Plans</h2>
     <ul>
@@ -211,7 +238,7 @@
       <li><strong>Plus</strong>, €12.99/year, with ads: every feature.</li>
       <li><strong>Pro</strong>, €19.99/year, no ads: every feature, with a 3-day free trial.</li>
     </ul>
-    <p>Subscriptions renew automatically every year unless cancelled at least 24&nbsp;hours before the end of the period. The full details are in the <a href="terms.html#suscripciones">app's terms</a>.</p>
+    <p>Subscriptions renew automatically every year unless cancelled at least 24&nbsp;hours before the end of the period. The full details are in the <a href="/en/mobile/terms.html#suscripciones">app's terms</a>.</p>
 
     <h2 id="restaurar">Restoring purchases</h2>
     <p>If you change phones, reinstall the app or your plan does not show, open "Plans" and tap "Restore purchases". Use the same Apple or Google account you bought with: each purchase is tied to the store it was made in, so an App&nbsp;Store subscription is restored on an iPhone and a Google Play one on an Android phone.</p>
@@ -225,52 +252,64 @@
     <p>To avoid being charged for the next renewal, cancel at least 24&nbsp;hours before the end of the period; you keep the plan until the end of the period you paid for. Refunds are decided by Apple (<a href="https://reportaproblem.apple.com/" rel="noopener">reportaproblem.apple.com</a>) or Google (<a href="https://support.google.com/googleplay/answer/2479637?hl=en-GB" rel="noopener">Google Play refunds</a>) under their own terms.</p>
 
     <h2 id="anuncios">Ads and privacy</h2>
-    <p>The Free and Plus plans show non-personalised Google AdMob ads, never on screens with your personal data, the PIN or the DNIe reading. In the European Economic Area the app asks for your consent with Google's tool, and you can change it under "About DNIe" › "Ad privacy options". The Pro plan has no ads. What the app processes, and what never leaves the phone, is in its <a href="privacy.html">privacy policy</a>.</p>
+    <p>The Free and Plus plans show non-personalised Google AdMob ads, never on screens with your personal data, the PIN or the DNIe reading. In the European Economic Area the app asks for your consent with Google's tool, and you can change it under "About DNIe" › "Ad privacy options". The Pro plan has no ads. What the app processes, and what never leaves the phone, is in its <a href="/en/mobile/privacy.html">privacy policy</a>.</p>
 
     <h2 id="contacto">Contact</h2>
     <p>Write to us at <a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a>. To help you faster, tell us your phone model, the system and app versions, and what you see on screen. <strong>Never send us your PIN, your CAN or photos of your DNIe</strong>: we do not need them.</p>
-    <p>The app's legal documents: <a href="privacy.html">privacy policy</a> · <a href="terms.html">terms of use and subscriptions</a>.</p>
+    <p>The app's legal documents: <a href="/en/mobile/privacy.html">privacy policy</a> · <a href="/en/mobile/terms.html">terms of use and subscriptions</a>.</p>
     <p><strong>Unofficial app.</strong> “DNIe NFC: Spanish ID &amp; e-sign” is an independent app by NEXO APEX S.L. It is not affiliated with or endorsed by the Spanish National Police, the FNMT, the Spanish Tax Agency or any other public body. Procedures are completed directly on each organisation's own e-office.</p>
   </main>
 
   <footer class="site-foot">
     <div class="wrap">
-      <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
-      <ul class="foot-nav">
-        <li><a href="../digital-certificate-mac.html">Digital certificate on Mac</a></li>
-        <li><a href="../about.html">About us</a></li>
-        <li><a href="../privacy.html">Privacy policy</a></li>
-        <li><a href="../terms.html">Terms of use</a></li>
-        <li><a href="../install-dnie-mac.html">Install the DNIe on a Mac</a></li>
-        <li><a href="../dnie-pin-blocked.html">Blocked or expired PIN</a></li>
-        <li><a href="../autofirma-mac.html">AutoFirma on Mac</a></li>
-        <li><a href="../dnie-card-reader-mac.html">DNIe card reader</a></li>
-        <li><a href="../sign-pdf-dnie-mac.html">Sign a PDF</a></li>
-        <li><a href="../dnie-firefox-mac.html">DNIe in Firefox</a></li>
-        <li><a href="../dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
-        <li><a href="../dnie-glossary.html">Glossary</a></li>
-        <li><a href="../dnie-nfc-phone-app.html">DNIe phone app</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
-        <li><a href="../../movil/" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../../ca/mobil/" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../../eu/mugikorra/" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../../gl/mobil/" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
-      </ul>
+      <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac and DNIe NFC are not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guides</p>
+          <ul class="foot-nav">
+            <li><a href="/en/install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+            <li><a href="/en/dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+            <li><a href="/en/dnie-firefox-mac.html">DNIe in Firefox</a></li>
+            <li><a href="/en/autofirma-mac.html">AutoFirma on Mac</a></li>
+            <li><a href="/en/sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+            <li><a href="/en/dnie-card-reader-mac.html">DNIe card reader</a></li>
+            <li><a href="/en/dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+            <li><a href="/en/digital-certificate-mac.html">Digital certificate on Mac</a></li>
+            <li><a href="/en/export-digital-certificate-mac.html">Export a certificate (.p12)</a></li>
+            <li><a href="/en/dnie-glossary.html">Glossary</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Product</p>
+          <ul class="foot-nav">
+            <li><a href="/en/">DNIe for Mac</a></li>
+            <li><a href="/en/dnie-nfc-phone-app.html">DNIe phone app</a></li>
+            <li><a href="/en/about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="/en/privacy.html">Privacy policy</a></li>
+            <li><a href="/en/terms.html">Terms of use</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contact and language</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+            <li><a href="/movil/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="/ca/mobil/" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="/eu/mugikorra/" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="/gl/mobil/" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookie preferences</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
-      <div class="wrap consent-inner">
-        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="../privacy.html#analytics">privacy policy</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../../assets/consent.min.js"></script>
+    <script defer src="/assets/consent.min.js?v=2"></script>
 </body>
 </html>

@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF bat NAN elektronikoarekin sinatu mugikorretik</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="nexoapex">
+  <meta name="description" content="Sinatu PDF bat NAN elektronikoarekin iPhonetik edo Androidetik, NFC bidez eta irakurgailurik gabe: doako PAdES sinadura, zigilu ikusgaia eta nola egiaztatu.">
+  <link rel="canonical" href="https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html">
+  <link rel="alternate" hreflang="es" href="https://macdnie.com/firmar-pdf-dnie-movil.html">
+  <link rel="alternate" hreflang="en" href="https://macdnie.com/en/sign-pdf-dnie-phone.html">
+  <link rel="alternate" hreflang="ca" href="https://macdnie.com/ca/signar-pdf-dnie-mobil.html">
+  <link rel="alternate" hreflang="eu" href="https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html">
+  <link rel="alternate" hreflang="gl" href="https://macdnie.com/gl/asinar-pdf-dnie-mobil.html">
+  <link rel="alternate" hreflang="x-default" href="https://macdnie.com/firmar-pdf-dnie-movil.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html">
+  <meta property="og:site_name" content="DNIe Mac-erako">
+  <meta property="og:title" content="Nola sinatu PDF bat NAN elektronikoarekin mugikorretik">
+  <meta property="og:description" content="PDFa aukeratu, PINa idatzi eta DNIea mugikorrera hurbildu. Urratsak iPhonean eta Androiden, zer den doakoa, zer gehitzen duten Plus eta Pro planek, eta sinadura nola balidatu.">
+  <meta property="og:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="DNIe NFC aplikazioaren ikonoa: urrezko txip bat NFC uhinekin">
+  <meta property="og:locale" content="eu_ES">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="gl_ES">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
+  <meta name="twitter:image:alt" content="DNIe NFC aplikazioaren ikonoa: urrezko txip bat NFC uhinekin">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e7e7e2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://macdnie.com/#org",
+      "name": "nexoapex",
+      "alternateName": "Nexo Apex",
+      "url": "https://macdnie.com/",
+      "email": "macdnie@nexoapex.com",
+      "legalName": "NEXO APEX S.L.",
+      "taxID": "B55467146",
+      "telephone": "+34659696741",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edificio Camí Reial, c/ Camí Reial 13-17, 3a planta",
+        "postalCode": "43700",
+        "addressLocality": "El Vendrell",
+        "addressRegion": "Tarragona",
+        "addressCountry": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo",
+        "sameAs": [
+          "https://x.com/pelayocodes"
+        ]
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://macdnie.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "macdnie@nexoapex.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "es",
+          "en"
+        ]
+      },
+      "sameAs": [
+        "https://nexoapex.com",
+        "https://t.me/macDNIe",
+        "https://apps.apple.com/es/developer/nexo-apex/id1804623294"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://macdnie.com/eu/#website",
+      "url": "https://macdnie.com/eu/",
+      "name": "DNIe Mac-erako",
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html#webpage",
+      "url": "https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html",
+      "name": "PDF bat NAN elektronikoarekin sinatu mugikorretik",
+      "inLanguage": "eu",
+      "isPartOf": {
+        "@id": "https://macdnie.com/eu/#website"
+      },
+      "publisher": {
+        "@id": "https://macdnie.com/#org"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
+      },
+      "description": "Sinatu PDF bat NAN elektronikoarekin iPhonetik edo Androidetik, NFC bidez eta irakurgailurik gabe: doako PAdES sinadura, zigilu ikusgaia eta nola egiaztatu.",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "DNIe",
+          "sameAs": "https://en.wikipedia.org/wiki/Documento_Nacional_de_Identidad_(Spain)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Electronic signature",
+          "sameAs": "https://en.wikipedia.org/wiki/Electronic_signature"
+        },
+        {
+          "@type": "Thing",
+          "name": "PDF",
+          "sameAs": "https://en.wikipedia.org/wiki/PDF"
+        },
+        {
+          "@type": "Thing",
+          "name": "NFC",
+          "sameAs": "https://en.wikipedia.org/wiki/Near-field_communication"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "WebPage",
+          "url": "https://valide.redsara.es/valide/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://firmaelectronica.gob.es/descargas.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://apps.apple.com/es/app/cliente-firma-movil/id627410001"
+        }
+      ],
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-12-21",
+      "license": "https://macdnie.com/license.xml",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Hasiera",
+          "item": "https://macdnie.com/eu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Gidak",
+          "item": "https://macdnie.com/eu/gidak.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PDF bat mugikorretik sinatu",
+          "item": "https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html#howto",
+      "name": "PDF bat NAN elektronikoarekin mugikorretik sinatzea, DNIe NFC aplikazioarekin",
+      "inLanguage": "eu",
+      "description": "PDF bat PAdES formatuan sinatzea DNIe 3.0 edo 4.0 baten sinadura-ziurtagiriarekin, NFC bidez, iPhone batetik edo Android batetik.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Ireki «Dokumentu bat sinatu»",
+          "text": "Hasierako pantailan dago, «Zer egin nahi duzu?» galderaren azpian. Oraindik zure DNIearen CANa gorde ez baduzu, aplikazioak lehenago eskatzen dizu."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Aukeratu PDFa",
+          "text": "iPhonean, «Aukeratu Fitxategiak aplikazioan» botoiarekin; beste aplikazio batetik ere ireki dezakezu, Partekatu aukerarekin. Androiden, irekitzen den fitxategi-hautatzailean."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Berrikusi sinaduraren aukerak",
+          "text": "«Sinadura ikusgai PDFan» aukerak zigilu bat jartzen du zuk aukeratutako orrian: lehenengoan, azkenekoan edo guztietan. Behean eskuinean doa. Plus edo Pro planarekin, «Aukeratu zigilua non joan», «Gehitu nire errubrika» eta «Iraupen luzeko sinadura (LTV)» aukerak aktiba ditzakezu."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Idatzi DNIearen PINa eta sakatu «Sinatu»",
+          "text": "PINa sinadura honetarako erabiltzen da, eta ez da inoiz gordetzen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Hurbildu DNIea eta ez mugitu",
+          "text": "Aplikazioak «PINa egiaztatzen…» eta «Zure DNIearekin sinatzen…» mezuak erakusten ditu. Amaitu duela adierazten duenean, txartela ken dezakezu."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Gorde edo partekatu sinatutako PDFa",
+          "text": "«Dokumentua sinatuta» pantailan, erabili «Gorde Fitxategiak aplikazioan» edo «Partekatu»; Androiden, «Gorde…» edo «Partekatu». Gorde gabe irteten bazara, berriro sinatu beharko duzu."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/eu/pdf-sinatu-dnie-mugikorra.html#faq",
+      "inLanguage": "eu",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "PDF bat NAN elektronikoarekin sina daiteke mugikorretik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bai, NFCa duen mugikor batekin, DNIe 3.0 edo 4.0 batekin eta haren PINarekin. Txartelaren txipak egiten du sinadura, txartela mugikorrean jarrita dagoen bitartean, eta emaitza PAdES formatuan sinatutako PDF bat da."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Doakoa da PDF bat DNIe NFC aplikazioarekin sinatzea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bai: DNIearekin egindako PDFen oinarrizko sinadura Doako planean dago. Plan horrek iragarkiak ditu, baina inoiz ez PINaren edo sinaduraren pantailetan. Zigilua kokatzea, eskuzko sinadura gehitzea, iraupen luzeko sinadura eta .p12 batekin sinatzea Plus (12,99 €/urtean) eta Pro (19,99 €/urtean) planetan daude."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zer balio du mugikorretik DNIearekin sinatutako PDF batek?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sinadura txipak sortzen du, zure sinadura-ziurtagiriarekin, ordenagailu bateko irakurgailu batekin bezalaxe, eta sinadura elektroniko kualifikatua da. Aldatzen den gauza bakarra txartela nola komunikatzen den da: NFC bidez, kontaktu bidez beharrean."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sinatzen dudan bakoitzean hurbildu behar dut NANa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bai. Sinadura-gakoa ez da txipetik ateratzen; beraz, sinadura bakoitzak txartela mugikorrean jarrita egotea eta PINa behar ditu. Hurbiltzeak huts egiten badu, ez dago PINa berriro idatzi beharrik: aplikazioak minutu batzuez gogoratzen du memorian."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Word dokumentu bat edo irudi bat sina dezaket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bai, baina ez sinatutako PDF gisa: PDF ez diren fitxategiek CAdES sinadura bat jasotzen dute, aparteko .csig fitxategi batean. Jasotzaileak sinatutako PDF bat espero badu, bihurtu lehenik dokumentua PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zergatik ez dit uzten DNIearekin sinatzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ohiko arrazoiak hauek dira: ziurtagiriak iraungita egotea, bi urtean behin berritzen baitira DNIe Eguneratzeko Gune batean; PIN oker edo blokeatu bat; eta txartela sinatu bitartean mugitzea. Berrikusi zer egiaztatu mugikorrak NANa irakurtzen ez badu."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Joan edukira</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
+    <div class="wrap consent-inner">
+      <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="wrap site-head">
+    <a class="brand" href="./" aria-label="DNIe Mac-erako, hasiera">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M33 17 C 37 9.5, 46 9, 46 9 C 46 9, 45 17.5, 38.5 20 C 35.3 21.1, 33.4 19.6, 33 17 Z" fill="var(--gold)"/>
+        <path d="M31.4 18.5 C 30.8 14.5, 30.2 12, 28.4 10" fill="none" stroke="var(--ink)" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 21.5 C 26.5 13.8, 14 12.8, 10.5 23.2 C 7.4 32.4, 11.6 50.8, 23 54.2 C 27 55.4, 29.9 53.6, 32 53.6 C 34.1 53.6, 37 55.4, 41 54.2 C 52.4 50.8, 56.6 32.4, 53.5 23.2 C 50 12.8, 37.5 13.8, 32 21.5 Z" fill="var(--ink)"/>
+        <rect x="22.3" y="30" width="19.4" height="14.6" rx="2.4" fill="#c79a2e"/>
+        <g stroke="#17130a" stroke-width="1.3" fill="none" opacity="0.9">
+          <rect x="27.4" y="33.2" width="9.2" height="8.2" rx="1.3"/>
+          <line x1="22.3" y1="37.3" x2="27.4" y2="37.3"/>
+          <line x1="36.6" y1="37.3" x2="41.7" y2="37.3"/>
+          <line x1="32" y1="30" x2="32" y2="33.2"/>
+          <line x1="32" y1="41.4" x2="32" y2="44.6"/>
+        </g>
+      </svg>
+      <b><span>DNIe</span> Mac-erako</b>
+    </a>
+    <nav class="site-nav" aria-label="Nagusia">
+      <a class="nav-link" href="./#funciones">Funtzioak</a>
+      <a class="nav-link" href="./#precio">Prezioa</a>
+      <a class="nav-link" href="./#laguntza">Laguntza</a>
+      <a class="nav-link" href="./#faq">Galderak</a>
+      <details class="lang-menu">
+        <summary aria-label="EU, hizkuntza: euskara. Aldatu hizkuntza">EU</summary>
+        <div class="lang-menu-list">
+          <a href="../firmar-pdf-dnie-movil.html" hreflang="es" lang="es">Español</a>
+          <a href="../en/sign-pdf-dnie-phone.html" hreflang="en" lang="en">English</a>
+          <a href="../ca/signar-pdf-dnie-mobil.html" hreflang="ca" lang="ca">Català</a>
+          <a href="../gl/asinar-pdf-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a>
+        </div>
+      </details>
+      <a class="nav-cta" href="./#descargar">Deskargatu</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menua</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#funciones">Funtzioak</a>
+          <a href="./#precio">Prezioa</a>
+          <a href="./#laguntza">Laguntza</a>
+          <a href="./#faq">Galderak</a>
+          <a href="dnie-aplikazioa-mugikorra.html">Mugikorrerako aplikazioa</a>
+          <div class="nav-menu-langs">
+            <a href="../firmar-pdf-dnie-movil.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/sign-pdf-dnie-phone.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/signar-pdf-dnie-mobil.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../gl/asinar-pdf-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main id="contenido" class="wrap prose">
+    <p class="eyebrow"><a href="gidak.html">Gidak</a> · Sinatu</p>
+    <h1>Nola sinatu PDF bat NAN elektronikoarekin mugikorretik</h1>
+    <p class="updated">Gida eguneratua: <time datetime="2026-12-21">2026ko abenduaren 21a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+
+    <p class="lead">PDF bat NAN elektronikoarekin mugikorretik sinatzeko, hauek behar dituzu: NFCa duen iPhone edo Android bat, ziurtagiriak indarrean dituen DNIe 3.0 edo 4.0 bat, haren CANa eta zure PINa. PDFa aukeratu, PINa idatzi eta txartela hurbiltzen duzu: sinadura txipak egiten du, eta emaitza PAdES formatuko PDF bat da.</p>
+
+    <h2 id="firma-de-verdad">DNIearekin sinatzea ez da sinadura marraztea</h2>
+    <p>Aplikazio askok PDF bat «sinatzen» dute zure eskuzko sinaduraren irudia gainean itsatsiz. Irudi horrek ez darama ziurtagiririk: ez du egiaztatzen nork sinatu duen, eta ez du antzematen dokumentua gero aldatzen den. DNIearekin egindako sinadura beste gauza bat da: txipak egiten du, zure sinadura-ziurtagiriarekin; PDFaren barruan geratzen da, eta edonork egiazta dezake. Aldea, xehetasun gehiagorekin, hemen: <a href="pdf-sinatu-dnie-mac.html">nola sinatu PDF bat DNIearekin Mac batean</a>.</p>
+    <p>DNIe NFC aplikazioak sinadura bakoitzaren aurretik gogorarazten dizu: DNIearen sinadura-ziurtagiriarekin egindako sinadura sinadura elektroniko kualifikatua da; beraz, berrikusi dokumentua sinatu aurretik.</p>
+
+    <h2 id="que-necesitas">Zer behar duzun</h2>
+    <ul>
+      <li>iPhone bat, iOS 17 edo berriagoarekin, edo Android mugikor bat, Android 8.0 edo berriagoarekin eta NFCarekin.</li>
+      <li>DNIe 3.0 edo 4.0 bat, sinadura-ziurtagiria indarrean duela.</li>
+      <li>Txartelaren <a href="dnie-can-zenbakia.html">CANa</a> eta zure PINa.</li>
+      <li>PDFa mugikorrean.</li>
+      <li>Interneteko konexioa, denbora-zigilua edo iraupen luzeko sinadura gehitzen baduzu bakarrik.</li>
+    </ul>
+
+    <h2 id="paso-a-paso">PDF bat DNIe NFC aplikazioarekin sinatu, urratsez urrats</h2>
+    <div class="availability" id="descarga">
+      <p><strong>Orain eskuragarri iPhonerako App Store-n eta Androiderako Google Play-n.</strong></p>
+      <div class="cta-row">
+        <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6833098745" rel="noopener"><span class="two-line"><small>Deskargatu hemen:</small> App Store (iPhone)</span></a>
+        <a class="btn btn-appstore btn-ghost" href="https://play.google.com/store/apps/details?id=com.nexoapex.dnie" rel="noopener"><span class="two-line"><small>Eskuragarri hemen:</small> Google Play (Android)</span></a>
+      </div>
+    </div>
+    <p>Aplikazioaren funtzioak eta prezioak: <a href="dnie-aplikazioa-mugikorra.html">DNIe NFC iPhone eta Androiderako</a>.</p>
+    <ol>
+      <li><strong>Ireki «Dokumentu bat sinatu».</strong> Hasierako pantailan dago, «Zer egin nahi duzu?» galderaren azpian. Oraindik zure DNIearen CANa gorde ez baduzu, aplikazioak lehenago eskatzen dizu.</li>
+      <li><strong>Aukeratu PDFa.</strong> iPhonean, «Aukeratu Fitxategiak aplikazioan» botoiarekin; beste aplikazio batetik ere ireki dezakezu, Partekatu aukerarekin. Androiden, irekitzen den fitxategi-hautatzailean.</li>
+      <li><strong>Berrikusi sinaduraren aukerak.</strong> «Sinadura ikusgai PDFan» aukerak zigilu bat jartzen du zuk aukeratutako orrian: lehenengoan, azkenekoan edo guztietan. Behean eskuinean doa. Plus edo Pro planarekin, «Aukeratu zigilua non joan», «Gehitu nire errubrika» eta «Iraupen luzeko sinadura (LTV)» aukerak aktiba ditzakezu.</li>
+      <li><strong>Idatzi DNIearen PINa eta sakatu «Sinatu».</strong> PINa sinadura honetarako erabiltzen da, eta ez da inoiz gordetzen.</li>
+      <li><strong>Hurbildu DNIea eta ez mugitu.</strong> Aplikazioak «PINa egiaztatzen…» eta «Zure DNIearekin sinatzen…» mezuak erakusten ditu. Amaitu duela adierazten duenean, txartela ken dezakezu.</li>
+      <li><strong>Gorde edo partekatu sinatutako PDFa.</strong> «Dokumentua sinatuta» pantailan, erabili «Gorde Fitxategiak aplikazioan» edo «Partekatu»; Androiden, «Gorde…» edo «Partekatu». Gorde gabe irteten bazara, berriro sinatu beharko duzu.</li>
+    </ol>
+    <div class="shots phones">
+      <figure class="shot"><img src="../assets/movil-eu-home.webp" width="540" height="960" loading="lazy" decoding="async" alt="DNIe NFC aplikazioaren hasierako pantaila Androiden, erakustaldiko txartel batekin: ziurtagiri baliodunak eta Dokumentu bat sinatu eta Sinadura bat egiaztatu sarbideak"><figcaption>Zure DNIea, ukitu bakar batez</figcaption></figure>
+      <figure class="shot"><img src="../assets/movil-eu-sign.webp" width="540" height="960" loading="lazy" decoding="async" alt="Dokumentua sinatu DNIe NFC aplikazioan: adibideko PDF bat, urrezko sinadura-zigilua orrian jarrita eta eskuzko sinaduraren aukerarekin"><figcaption>Sinatu PDFak eta jarri zigilua</figcaption></figure>
+    </div>
+    <p>Aplikazioaren benetako pantaila-argazkiak Androiden, erakustaldiko txartel batekin.</p>
+
+    <h2 id="gratis-y-de-pago">Zer den doakoa eta zer dagoen Plus edo Pro planetan</h2>
+    <ul>
+      <li><strong>Doan, iragarkiekin</strong>: PDFak DNIearekin sinatzea, zigilu ikusgaia kokapen estandarrean duela, eta sinadurak egiaztatzea.</li>
+      <li><strong>Plus</strong> (12,99&nbsp;€/urtean, iragarkiekin) eta <strong>Pro</strong> (19,99&nbsp;€/urtean, iragarkirik gabe eta 3 eguneko doako probarekin): zigilua nahi duzun tokian jartzea eta haren tamaina aldatzea, zigiluaren ondoan zure eskuzko sinadura marraztua (errubrika) gehitzea, iraupen luzeko sinadura (LTV), sinatu aurretik errebokazioa egiaztatuta, eta inportatutako .p12 ziurtagiri batekin sinatzea.</li>
+    </ul>
+    <p>Iragarkiak ez dira inoiz agertzen PINaren, DNIearen irakurketaren eta sinaduraren pantailetan. Plan bakoitzak dakarren guztia: <a href="dnie-aplikazioa-mugikorra.html#planes">DNIe NFC aplikazioaren planak eta prezioa</a>.</p>
+
+    <h2 id="resultado">Zer lortzen duzun: PAdES, denbora-zigilua eta iraupen luzeko sinadura</h2>
+    <p>Sinatutako fitxategia PDF arrunt bat da, sinadura barruan duela, <a href="glosarioa.html#pades">PAdES</a> formatuan: edozein PDF irakurgailurekin irekitzen da eta, sinadura ikusgaia aukeratu baduzu, zure zigilua darama orrian.</p>
+    <ul>
+      <li><strong>Denbora-zigilua.</strong> Kanpoko agintari batek sinaduraren data eta ordua ziurtatzen ditu; zigilurik gabe, data mugikorraren erlojuarena da. Aplikazioak amaieran gehitzen du, txartela behar izan gabe jada, eta konexioa behar du. Zigilatze-zerbitzariak erantzuten ez badu, denbora-zigilurik gabe sinatzen uzten dizu.</li>
+      <li><strong>Iraupen luzeko sinadura (LTV).</strong> Sinatu aurretik, zure ziurtagiria errebokatuta ez dagoela egiaztatzen du, eta froga hori PDFaren barruan gordetzen du, denbora-zigilu batekin batera, sinadura urte batzuk barru ere egiaztatu ahal izateko. Komeni da kontratuetan eta gordeko dituzun dokumentuetan. Plus eta Pro planetan dago.</li>
+    </ul>
+
+    <h2 id="comprobar">Nola egiaztatu sinadura baliozkoa dela</h2>
+    <p>Orrian zigilu bat ikusteak ez du ezer frogatzen: balio duena balidazioa da.</p>
+    <ul>
+      <li><strong>Aplikazioan</strong>, doan: «Sinadura bat egiaztatu» aukerak sinatutako PDF bat aztertzen du mugikorrean bertan, DNIerik gabe eta dokumentua inora bidali gabe. Honako hauek adierazten ditu: sinadura baliozkoa den, nork sinatu duen, data, ziurtagiriaren jaulkitzailea eta sinadurak dokumentu osoa hartzen duen.</li>
+      <li><strong>VALIDen</strong>, Estatuko Administrazio Orokorraren zerbitzuan: <a href="https://valide.redsara.es/valide/" rel="noopener">valide.redsara.es</a> gunean, «Validar Firma» aukerarekin.</li>
+    </ul>
+
+    <h2 id="otros-archivos">PDF ez diren fitxategiak</h2>
+    <p>PDF ez den fitxategi bat aukeratzen baduzu, aplikazioak ohartarazi egiten dizu: «Ez da PDF bat: sinadura aparteko fitxategi batean gordeko da (CAdES, .csig)». Emaitza <a href="glosarioa.html#cades">CAdES</a> sinadura bereizi bat da: jatorrizkoarekin batera doan .csig fitxategi bat; beraz, biak entregatu behar dira. «Sinadura bat egiaztatu» aukerak sinatutako PDFak bakarrik balidatzen ditu.</p>
+
+    <h2 id="certificado-software">Ziurtagiri digital batekin, DNIearen ordez</h2>
+    <p>DNIe NFC aplikazioak software-ziurtagiri batekin ere sinatzen du, FNMTrenarekin adibidez. «Ziurtagiriak» atalean, .p12 edo .pfx fitxategia inportatzen duzu, bere pasahitzarekin. Inportatzea eta noiz iraungitzen den ikustea doakoa da; harekin sinatzea Plus eta Pro planetan dago. Gakoa mugikorraren biltegi seguruan geratzen da, eta ezin da berriro esportatu; beraz, gorde fitxategiaren zure kopia. Ziurtagiria Mac batean badago: <a href="ziurtagiri-digitala-esportatu-mac.html">nola esportatu .p12 fitxategi batera</a>.</p>
+    <p>Mugikorretik ziurtagiri batekin sinatzeko bide ofiziala Autofirma App da, Espainiako Gobernuarena, iPhone eta Androiderako (<a href="https://firmaelectronica.gob.es/descargas.html" rel="noopener">firmaelectronica.gob.es</a>).</p>
+
+    <h2 id="autofirma">Egoitzak AutoFirma eskatzen duenean</h2>
+    <p>Bi egoera desberdin daude. Entregatu behar duzuna dagoeneko sinatuta dagoen dokumentu bat bada, hemen azaltzen den bezala sina dezakezu, eta gero igo. Egoitzak berak abiarazten badu sinadura izapidearen barruan, egoitzak deitzen duen programak egiten du: mugikorrean, Autofirma App aplikazioak, harekin bateragarriak diren web-izapideetan; ordenagailu batean, AutoFirmak. Kasu horretan, DNIe NFC aplikazioak ez du hura ordezkatzen. Ordenagailurako: <a href="autofirma-mac.html">AutoFirma Macen</a>.</p>
+
+    <h2 id="faq">Ohiko galderak</h2>
+    <div class="faq">
+      <details>
+        <summary>PDF bat NAN elektronikoarekin sina daiteke mugikorretik?</summary>
+        <div class="answer">
+          <p>Bai, NFCa duen mugikor batekin, DNIe 3.0 edo 4.0 batekin eta haren PINarekin. Txartelaren txipak egiten du sinadura, txartela mugikorrean jarrita dagoen bitartean, eta emaitza PAdES formatuan sinatutako PDF bat da.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Doakoa da PDF bat DNIe NFC aplikazioarekin sinatzea?</summary>
+        <div class="answer">
+          <p>Bai: DNIearekin egindako PDFen oinarrizko sinadura Doako planean dago. Plan horrek iragarkiak ditu, baina inoiz ez PINaren edo sinaduraren pantailetan. Zigilua kokatzea, eskuzko sinadura gehitzea, iraupen luzeko sinadura eta .p12 batekin sinatzea Plus (12,99&nbsp;€/urtean) eta Pro (19,99&nbsp;€/urtean) planetan daude.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Zer balio du mugikorretik DNIearekin sinatutako PDF batek?</summary>
+        <div class="answer">
+          <p>Sinadura txipak sortzen du, zure sinadura-ziurtagiriarekin, ordenagailu bateko irakurgailu batekin bezalaxe, eta sinadura elektroniko kualifikatua da. Aldatzen den gauza bakarra txartela nola komunikatzen den da: NFC bidez, kontaktu bidez beharrean.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Sinatzen dudan bakoitzean hurbildu behar dut NANa?</summary>
+        <div class="answer">
+          <p>Bai. Sinadura-gakoa ez da txipetik ateratzen; beraz, sinadura bakoitzak txartela mugikorrean jarrita egotea eta PINa behar ditu. Hurbiltzeak huts egiten badu, ez dago PINa berriro idatzi beharrik: aplikazioak minutu batzuez gogoratzen du memorian.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Word dokumentu bat edo irudi bat sina dezaket?</summary>
+        <div class="answer">
+          <p>Bai, baina ez sinatutako PDF gisa: PDF ez diren fitxategiek CAdES sinadura bat jasotzen dute, aparteko .csig fitxategi batean. Jasotzaileak sinatutako PDF bat espero badu, bihurtu lehenik dokumentua PDF.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Zergatik ez dit uzten DNIearekin sinatzen?</summary>
+        <div class="answer">
+          <p>Ohiko arrazoiak hauek dira: ziurtagiriak iraungita egotea, bi urtean behin berritzen baitira DNIe Eguneratzeko Gune batean; PIN oker edo blokeatu bat; eta txartela sinatu bitartean mugitzea. Berrikusi <a href="dnie-nfc-ez-dabil.html">zer egiaztatu mugikorrak NANa irakurtzen ez badu</a>.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2 id="sigue">Jarraitu irakurtzen</h2>
+    <ul>
+      <li><a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin sinatu Mac batean</a>: txartel-irakurgailuarekin.</li>
+      <li><a href="dnie-nfc-ez-dabil.html">Mugikorrak ez du NANa NFC bidez irakurtzen</a>: sinadura eteten bada.</li>
+      <li><a href="dnie-iphone.html">NAN elektronikoa iPhonean</a>: baldintzak eta urratsak.</li>
+    </ul>
+
+    <p><strong>Aplikazio ez-ofiziala.</strong> «DNIe NFC: sinadura, izapideak» NEXO APEX S.L.-ren aplikazio independentea da. Ez dago Polizia Nazionalarekin, FNMTrekin, Zerga Agentziarekin edo beste inongo administrazio publikorekin lotuta, ezta haien babesik ere. Izapideak erakunde bakoitzaren egoitzan egiten dira zuzenean.</p>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako aplikazioa ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktua, eta erakunde horiek ez dute babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Gidak</p>
+          <ul class="foot-nav">
+            <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
+            <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
+            <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
+            <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
+            <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
+            <li><a href="ziurtagiri-digitala-esportatu-mac.html">Ziurtagiria esportatu (.p12)</a></li>
+            <li><a href="glosarioa.html">Glosarioa</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produktua</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe Mac-erako</a></li>
+            <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
+            <li><a href="nor-gara.html">Nor gara</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Lege-oharrak</p>
+          <ul class="foot-nav">
+            <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
+            <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Harremana eta hizkuntza</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
+            <li><a href="../firmar-pdf-dnie-movil.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/sign-pdf-dnie-phone.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/signar-pdf-dnie-mobil.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../gl/asinar-pdf-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookien hobespenak</button></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot-meta">© 2026 nexoapex · macdnie.com · analitika aukerakoa, lehenespenez desaktibatuta</p>
+    </div>
+  </footer>
+    <script defer src="../assets/consent.min.js?v=2"></script>
+</body>
+</html>

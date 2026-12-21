@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DNIe NFC aplikazioa: NAN elektronikoa mugikorrean</title>
+  <title>NAN elektronikoa mugikorrean: DNIe NFC (iPhone eta Android)</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Irakurri DNIea (NAN elektronikoa) NFC bidez iPhonearekin edo Androidarekin, sinatu PDFak eta sartu egoitza elektronikoetan DNIearekin edo .p12 batekin.">
+  <meta name="description" content="DNIe NFC, NAN elektronikoa iPhone edo Androidarekin NFC bidez irakurri, PDFak sinatu eta egoitzetan DNIeaz edo .p12 batez identifikatzeko aplikazioa.">
   <link rel="canonical" href="https://macdnie.com/eu/dnie-aplikazioa-mugikorra.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/app-dnie-movil.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-nfc-phone-app.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/eu/dnie-aplikazioa-mugikorra.html">
   <meta property="og:site_name" content="DNIe Mac-erako">
-  <meta property="og:title" content="DNIe NFC aplikazioa: NAN elektronikoa mugikorrean">
-  <meta property="og:description" content="DNIe NFC aplikazioak NAN elektronikoa NFC bidez irakurtzen du mugikorrarekin, PDFak sinatzen ditu (PAdES) eta egoitzetan identifikatzen zaitu.">
+  <meta property="og:title" content="NAN elektronikoa mugikorrean: DNIe NFC (iPhone eta Android)">
+  <meta property="og:description" content="DNIe NFC aplikazioak NAN elektronikoa NFC bidez irakurtzen du mugikorrarekin, PDFak sinatzen ditu (PAdES) eta egoitzetan identifikatzen zaitu. iPhone eta Android.">
   <meta property="og:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="512">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/eu/dnie-aplikazioa-mugikorra.html#webpage",
       "url": "https://macdnie.com/eu/dnie-aplikazioa-mugikorra.html",
-      "name": "DNIe NFC aplikazioa: NAN elektronikoa mugikorrean",
+      "name": "NAN elektronikoa mugikorrean: DNIe NFC (iPhone eta Android)",
       "inLanguage": "eu",
       "isPartOf": {
         "@id": "https://macdnie.com/eu/#website"
@@ -117,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Irakurri DNIea (NAN elektronikoa) NFC bidez iPhonearekin edo Androidarekin, sinatu PDFak eta sartu egoitza elektronikoetan DNIearekin edo .p12 batekin.",
+      "description": "DNIe NFC, NAN elektronikoa iPhone edo Androidarekin NFC bidez irakurri, PDFak sinatu eta egoitzetan DNIeaz edo .p12 batez identifikatzeko aplikazioa.",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://macdnie.com/assets/app-dnie-nfc-512.png",
@@ -214,7 +215,7 @@
           "name": "Zenbat balio du DNIe NFC aplikazioak?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Doan deskargatzen da, eta Doako planak iragarkiak ditu. Plusek 12,99 € balio du urtean, iragarkiekin, eta Prok 19,99 € urtean, iragarkirik gabe eta 3 eguneko doako probarekin. Harpidetzak zure Apple edo Google kontuan kudeatzen dira."
+            "text": "Deskarga doakoa da, eta Doako planak iragarkiak ditu. Plusek 12,99 € balio du urtean, iragarkiekin, eta Prok 19,99 € urtean, iragarkirik gabe eta 3 eguneko doako probarekin. Harpidetzak zure Apple edo Google kontuan kudeatzen dira."
           }
         },
         {
@@ -249,6 +250,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Joan edukira</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
+    <div class="wrap consent-inner">
+      <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe Mac-erako, hasiera">
@@ -268,11 +279,12 @@
       <b><span>DNIe</span> Mac-erako</b>
     </a>
     <nav class="site-nav" aria-label="Nagusia">
-      <a class="nav-link" href="./#funciones">Funtzioak</a>
-      <a class="nav-link" href="./#precio">Prezioa</a>
-      <a class="nav-link" href="./#faq">Galderak</a>
+      <a class="nav-link" href="#que-hace">Funtzioak</a>
+      <a class="nav-link" href="#planes">Planak</a>
+      <a class="nav-link" href="#faq">Galderak</a>
+      <a class="nav-link" href="./">DNIe Mac-erako</a>
       <details class="lang-menu">
-        <summary aria-label="Aldatu hizkuntza">EU</summary>
+        <summary aria-label="EU, hizkuntza: euskara. Aldatu hizkuntza">EU</summary>
         <div class="lang-menu-list">
           <a href="../app-dnie-movil.html" hreflang="es" lang="es">Español</a>
           <a href="../en/dnie-nfc-phone-app.html" hreflang="en" lang="en">English</a>
@@ -280,19 +292,34 @@
           <a href="../gl/app-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a>
         </div>
       </details>
-      <a class="nav-cta" href="./#descargar">Deskargatu</a>
+      <a class="nav-cta" href="#descarga">Deskargatu</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menua</span></summary>
+        <div class="nav-menu-list">
+          <a href="#que-hace">Funtzioak</a>
+          <a href="#planes">Planak</a>
+          <a href="#faq">Galderak</a>
+          <a href="./">DNIe Mac-erako</a>
+          <div class="nav-menu-langs">
+            <a href="../app-dnie-movil.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/dnie-nfc-phone-app.html" hreflang="en" lang="en">English</a>
+            <a href="../ca/app-dnie-mobil.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../gl/app-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="contenido" class="wrap prose">
     <p class="eyebrow">iPhone eta Androiderako aplikazioa</p>
     <h1>NAN elektronikoa mugikorrarekin irakurri: DNIe NFC aplikazioa iPhone eta Androiderako</h1>
-    <p class="updated">Azken eguneraketa: <time datetime="2026-12-21">2026ko abenduaren 21</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
+    <p class="updated">Azken eguneraketa: <time datetime="2026-12-21">2026ko abenduaren 21a</time> · egilea: <a href="nor-gara.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">«DNIe NFC: sinadura, izapideak» («DNIe NFC: firma y trámites» gaztelaniaz) NEXO APEX S.L.-ren aplikazioa da, eta zure mugikorra NAN elektronikoaren (DNIe) irakurgailu bihurtzen du. DNIe 3.0 edo 4.0 iPhonearen edo Androidaren atzealdera hurbiltzen duzu, eta aplikazioak txipa NFC bidez irakurtzen du: zure datuak, argazkia eta ziurtagiriak. Keinu berarekin PDF bat sinatu edo DNIea onartzen duten egoitza elektronikoetan identifika zaitezke. Txartel-irakurgailurik gabe, eta zure DNIea eta PINa mugikorretik atera gabe.</p>
 
     <img class="app-icon" src="../assets/app-dnie-nfc-256.webp" width="256" height="256" alt="DNIe NFC aplikazioaren ikonoa: urrezko txip bat NFC uhinekin">
-    <div class="cta-row">
+    <div class="cta-row" id="descarga">
       <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6833098745" rel="noopener"><span class="two-line"><small>Deskargatu</small> App Store-n (iPhone)</span></a>
       <a class="btn btn-appstore btn-ghost" href="https://play.google.com/store/apps/details?id=com.nexoapex.dnie" rel="noopener"><span class="two-line"><small>Eskuragarri</small> Google Play-n (Android)</span></a>
     </div>
@@ -317,21 +344,21 @@
     </ul>
 
     <h2 id="leer-nfc">Nola irakurri DNIea mugikorrarekin NFC bidez</h2>
-    <p>DNIe 3.0 (2015) eta 4.0 (2021) txartelek, kontaktuez gain, kontakturik gabeko txip bat dute, eta mugikorrak NFC bidez irakurtzen du. Komunikazioa irekitzeko, txartelak bere CANa eskatzen du; sinatzeko edo identifikatzeko, gainera, zure PINa.</p>
+    <p>NAN elektronikoa mugikorrarekin NFC bidez irakurtzeko, bi gauza behar dituzu: DNIe 3.0 (2015) edo 4.0 (2021) bat, kontaktuez gain kontakturik gabeko txip bat dutelako, eta NFCa duen mugikor bat, hau da, iOS 17 edo berriagoa duen iPhone bat edo 8.0 bertsioa edo berriagoa duen Android bat. Aplikazioan <a href="dnie-can-zenbakia.html">CANa</a> idazten duzu, txartelaren aurrealdean inprimatutako 6 digituko zenbakia, txiparekiko komunikazioa irekitzen duena. Ondoren, DNIea lau jartzen duzu mugikorraren NFC antenaren kontra: iPhonean atzealdeko goiko aldean dago, eta Androiden atzealdearen erdian edo goiko erdian egon ohi da. Ez mugitu irakurketa amaitu arte. CANarekin, aplikazioak zure datuak, argazkia eta ziurtagiriak irakurtzen ditu; PINa dokumentu bat sinatzeko edo egoitza elektroniko batean identifikatzeko bakarrik behar da.</p>
     <ol>
       <li><strong>Izan CANa eskura</strong>: DNIearen aurrealdean inprimatutako 6 digituko zenbakia. Aplikazioak lehen aldian eskatzen du eta zifratuta gordetzen du (iPhonearen gako-biltegian edo Androiden biltegi zifratuan); nahi duzunean ezaba dezakezu.</li>
       <li><strong>Bilatu NFC antena</strong>. iPhonean atzealdeko goiko aldean dago. Androiden kokapena modeloaren arabera aldatzen da: normalean atzealdearen erdian edo goiko erdian egoten da.</li>
       <li><strong>Jarri DNIea lau</strong> gune horren kontra eta ez mugitu irakurketa amaitu arte.</li>
       <li><strong>Idatzi zure PINa</strong> aplikazioak sinatzeko edo egoitza batean sartzeko eskatzen dizunean. Minutu batzuez bakarrik gogoratzen du memorian, huts egindako hurbiltze bat errepikatzeko, eta ez du inoiz diskoan gordetzen.</li>
     </ol>
-    <p>Detektatzen ez badu: kendu zorroa lodia edo metalezkoa bada, egiaztatu Androiden NFCa aktibatuta dagoela, berrikusi CANa eta saiatu berriro txartela mugitu gabe. PINa blokeatuta badago edo ahaztu baduzu, ez dago hura desblokeatzen duen aplikaziorik: DNIe Eguneratzeko Gune batean aldatzen da, <a href="pin-blokeatua.html">PIN blokeatua edo iraungia</a> gidan azaltzen dugunez. 3.0 baino lehenagoko DNIe batek ez du NFCrik, eta txartel-irakurgailu batekin bakarrik irakur daiteke.</p>
+    <p>Detektatzen ez badu: kendu zorroa lodia edo metalezkoa bada, egiaztatu Androiden NFCa aktibatuta dagoela, berrikusi CANa eta saiatu berriro txartela mugitu gabe; diagnostiko osoa <a href="dnie-nfc-ez-dabil.html">mugikorrak ez du NANa NFC bidez irakurtzen</a> gidan dago. PINa blokeatuta badago edo ahaztu baduzu, ez dago hura desblokeatzen duen aplikaziorik: DNIe Eguneratzeko Gune batean aldatzen da, <a href="pin-blokeatua.html">PIN blokeatua edo iraungia</a> gidan azaltzen dugunez. 3.0 baino lehenagoko DNIe batek ez du NFCrik, eta txartel-irakurgailu batekin bakarrik irakur daiteke.</p>
 
     <h2 id="firmar">DNIearekin sinatu mugikorretik</h2>
     <p>Aplikazioak zure DNIearen sinadura-ziurtagiriarekin sinatzen du: PDFak <a href="glosarioa.html#pades">PAdES</a> formatuan, orrian zigilu ikusgarri batekin, eta beste edozein fitxategi <a href="glosarioa.html#cades">CAdES</a> sinadura bereizi batekin (.csig). Sinadura-gakoa ez da txipetik ateratzen; beraz, sinadura bakoitzean DNIea hurbildu eta PINa idatzi beharko duzu.</p>
-    <p>Doako planak PDFen oinarrizko sinadura dakar. Plus edo Pro planarekin zigilua nahi duzun tokian jartzen duzu, zure eskuzko sinadura, denbora-zigilua eta epe luzeko sinadura (LTV) gehitzen dituzu, eta aplikazioak ziurtagiriaren errebokazioa egiaztatzen du sinatu aurretik. Sinatutako PDF bat ere balidatzen du: nork sinatu zuen, noiz eta geroago aldatu den. Marraztutako sinadura bat zergatik ez den sinadura elektronikoa <a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin nola sinatu</a> gidan azaltzen dugu, Mac-erako gidan.</p>
+    <p>Doako planak PDFen oinarrizko sinadura dakar. Plus edo Pro planarekin zigilua nahi duzun tokian jartzen duzu, zure eskuzko sinadura, denbora-zigilua eta epe luzeko sinadura (LTV) gehitzen dituzu, eta aplikazioak ziurtagiriaren errebokazioa egiaztatzen du sinatu aurretik. Sinatutako PDF bat ere balidatzen du: nork sinatu zuen, noiz eta geroago aldatu den. Prozesua, urratsez urrats, <a href="pdf-sinatu-dnie-mugikorra.html">nola sinatu PDF bat NAN elektronikoarekin mugikorretik</a> gidan dago; marraztutako sinadura bat zergatik ez den sinadura elektronikoa <a href="pdf-sinatu-dnie-mac.html">PDF bat DNIearekin nola sinatu</a> gidan azaltzen dugu, Mac-erako gidan.</p>
 
     <h2 id="sedes">Egoitza elektronikoetan sartu DNIearekin edo ziurtagiri batekin</h2>
-    <p>Plus edo Pro planarekin, aplikazioaren DNIe nabigatzaileak <a href="glosarioa.html#sede">egoitza elektronikoa</a> irekitzen du, egoitzak zure ziurtagiria eskatzen duenean DNIea hurbiltzeko eskatzen dizu, eta zure autentifikazio-ziurtagiriarekin sartzen zara. Software-ziurtagiriekin ere badabil (.p12 edo .pfx), FNMTrena adibidez: aplikaziora inportatzen dituzu eta haien gako pribatua mugikorraren biltegi seguruan geratzen da, berriro esportatu ezin dela; beraz, gorde fitxategiaren zure kopia.</p>
+    <p>Plus edo Pro planarekin, aplikazioaren DNIe nabigatzaileak <a href="glosarioa.html#sede">egoitza elektronikoa</a> irekitzen du, egoitzak zure ziurtagiria eskatzen duenean DNIea hurbiltzeko eskatzen dizu, eta zure autentifikazio-ziurtagiriarekin sartzen zara. Software-ziurtagiriekin ere badabil (.p12 edo .pfx), FNMTrena adibidez: aplikaziora inportatzen dituzu eta haien gako pribatua mugikorraren biltegi seguruan geratzen da, berriro esportatu ezin dela; beraz, gorde fitxategiaren zure kopia. Ziurtagiria Mac baten giltza-sortan badago, ikusi <a href="ziurtagiri-digitala-esportatu-mac.html">nola esportatu ziurtagiri digitala Mac-etik .p12 fitxategi batera</a>.</p>
     <p>DNIea edo ziurtagiri elektronikoa onartzen duten egoitzetan balio du. Izapideen katalogoak izapide bakoitzean adierazten du bere egoitzak DNIea, ziurtagiri elektronikoa edo Cl@ve onartzen dituen. Oraindik FNMTren ziurtagiririk ez baduzu, aplikazioak hura eskatzeko gida bat dakar; ordenagailu batetik, <a href="ziurtagiri-digitala-mac.html#obtener-con-dnie">FNMTren ziurtagiria DNIearekin nola lortu</a> azaltzen dugu.</p>
 
     <h2 id="tramites">200 izapide inguru, pasaporteak eta TIE/NIE</h2>
@@ -352,6 +379,7 @@
       <li><strong>Android mugikor</strong> bat, Android 8.0 edo berriagoarekin eta NFCarekin.</li>
       <li><strong>DNIe 3.0 edo 4.0</strong>, NFCa dutenak, bere CANarekin eta zure PINarekin, sinatzeko edo identifikatzeko.</li>
     </ul>
+    <p>Xehetasun gehiago gidetan: <a href="dnie-iphone.html">NAN elektronikoa iPhonean, NFC bidez</a> eta, irakurgailurik behar duzun zalantza baduzu, <a href="dnie-irakurgailurik-gabe.html">nola erabili NAN elektronikoa txartel-irakurgailurik gabe</a>.</p>
 
     <h2 id="privacidad">Pribatutasuna: zure DNIea eta PINa ez dira mugikorretik ateratzen</h2>
     <p>Txartelarekin egiten den lan guztia zure mugikorrean egiten da: konturik gabe, zerbitzari propiorik gabe eta analitikarik gabe. Konexio bakarrak hauek dira: errebokazio-egiaztapena (OCSP) eta denbora-zigilua ziurtapen-agintariekin, zuk irekitzen dituzun egoitzak, Apple edo Google bidezko erosketak eta, Doako eta Plus planetan, iragarki ez-pertsonalizatuak, inoiz ez zure datu pertsonalak, PINa edo DNIearen irakurketa dituzten pantailetan. Dena <a href="mugikorra/pribatutasun-politika.html">aplikazioaren pribatutasun-politikan</a> dago.</p>
@@ -394,7 +422,7 @@
       <details>
         <summary>Zenbat balio du DNIe NFC aplikazioak?</summary>
         <div class="answer">
-          <p>Doan deskargatzen da, eta Doako planak iragarkiak ditu. Plusek 12,99&nbsp;€ balio du urtean, iragarkiekin, eta Prok 19,99&nbsp;€ urtean, iragarkirik gabe eta 3 eguneko doako probarekin. Harpidetzak zure Apple edo Google kontuan kudeatzen dira.</p>
+          <p>Deskarga doakoa da, eta Doako planak iragarkiak ditu. Plusek 12,99&nbsp;€ balio du urtean, iragarkiekin, eta Prok 19,99&nbsp;€ urtean, iragarkirik gabe eta 3 eguneko doako probarekin. Harpidetzak zure Apple edo Google kontuan kudeatzen dira.</p>
         </div>
       </details>
       <details>
@@ -423,42 +451,54 @@
 
   <footer class="site-foot">
     <div class="wrap">
-      <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako aplikazioa ez da Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktua, eta erakunde horiek ez dute babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
-      <ul class="foot-nav">
-        <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
-        <li><a href="nor-gara.html">Nor gara</a></li>
-        <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
-        <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
-        <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
-        <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
-        <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
-        <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
-        <li><a href="glosarioa.html">Glosarioa</a></li>
-        <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
-        <li><a href="../app-dnie-movil.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/dnie-nfc-phone-app.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../ca/app-dnie-mobil.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../gl/app-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookien hobespenak</a></li>
-      </ul>
+      <p class="disclaimer"><strong>Produktu ez-ofiziala.</strong> DNIe Mac-erako eta DNIe NFC aplikazioak ez dira Dirección General de la Policíaren, Ministerio del Interiorren edo Gobierno de Españaren mendeko produktuak, eta erakunde horiek ez dituzte babesten. «DNIe» Espainiako nortasun-agiri elektroniko ofiziala da, Dirección General de la Policíak emana. DNIearen tratamendu osoa zure gailuan bertan gertatzen da; ez da datu pertsonalik transmititzen.</p>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Gidak</p>
+          <ul class="foot-nav">
+            <li><a href="dnie-instalatu-mac.html">DNIea Macen instalatu</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIea Safarin eta Chromen</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIea Firefoxen</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma Macen</a></li>
+            <li><a href="pdf-sinatu-dnie-mac.html">PDF bat sinatu</a></li>
+            <li><a href="dnie-irakurgailua-mac.html">DNIe irakurgailua</a></li>
+            <li><a href="pin-blokeatua.html">PIN blokeatua edo iraungita</a></li>
+            <li><a href="ziurtagiri-digitala-mac.html">Ziurtagiri digitala Mac-ean</a></li>
+            <li><a href="ziurtagiri-digitala-esportatu-mac.html">Ziurtagiria esportatu (.p12)</a></li>
+            <li><a href="glosarioa.html">Glosarioa</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Produktua</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe Mac-erako</a></li>
+            <li><a href="dnie-aplikazioa-mugikorra.html">DNIe aplikazioa mugikorrerako</a></li>
+            <li><a href="nor-gara.html">Nor gara</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Lege-oharrak</p>
+          <ul class="foot-nav">
+            <li><a href="pribatutasun-politika.html">Pribatutasun-politika</a></li>
+            <li><a href="erabilera-baldintzak.html">Erabilera-baldintzak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Harremana eta hizkuntza</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram kanala</a></li>
+            <li><a href="../app-dnie-movil.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/dnie-nfc-phone-app.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../ca/app-dnie-mobil.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../gl/app-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookien hobespenak</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analitika aukerakoa, lehenespenez desaktibatuta</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookien hobespenak" hidden>
-      <div class="wrap consent-inner">
-        <p>Webgune honek <strong>Google Analytics</strong> erabiltzen du, baina zure baimenarekin bakarrik: baimena eman arte, ez da Google-ren baliabiderik kargatzen, ez analitika-cookierik gordetzen. Iritzia alda dezakezu nahi duzunean. Informazio gehiago <a href="pribatutasun-politika.html#analitika">pribatutasun-politikan</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Baztertu</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Onartu</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

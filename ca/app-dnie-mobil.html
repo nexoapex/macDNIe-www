@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>App DNIe NFC: llegeix i signa amb el DNI al mòbil</title>
+  <title>DNI electrònic al mòbil: app DNIe NFC (iPhone i Android)</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Llegeix el DNIe per NFC amb l&#x27;iPhone o l&#x27;Android, signa PDF i entra a les seus electròniques amb el DNIe o un .p12. Gratis amb anuncis; Plus i Pro.">
+  <meta name="description" content="DNIe NFC, l'app per llegir el DNI electrònic per NFC amb l'iPhone o l'Android, signar PDF i identificar-te a les seus amb el DNIe o un .p12.">
   <link rel="canonical" href="https://macdnie.com/ca/app-dnie-mobil.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/app-dnie-movil.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/dnie-nfc-phone-app.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/ca/app-dnie-mobil.html">
   <meta property="og:site_name" content="DNIe per a Mac">
-  <meta property="og:title" content="App DNIe NFC: llegeix i signa amb el DNI al mòbil">
-  <meta property="og:description" content="L&#x27;app DNIe NFC llegeix el DNI electrònic per NFC amb el mòbil, signa PDF (PAdES) i t&#x27;identifica a les seus. iPhone i Android.">
+  <meta property="og:title" content="DNI electrònic al mòbil: app DNIe NFC (iPhone i Android)">
+  <meta property="og:description" content="L'app DNIe NFC llegeix el DNI electrònic per NFC amb el mòbil, signa PDF (PAdES) i t'identifica a les seus. iPhone i Android.">
   <meta property="og:image" content="https://macdnie.com/assets/app-dnie-nfc-512.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="512">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/ca/app-dnie-mobil.html#webpage",
       "url": "https://macdnie.com/ca/app-dnie-mobil.html",
-      "name": "App DNIe NFC: llegeix i signa amb el DNI al mòbil",
+      "name": "DNI electrònic al mòbil: app DNIe NFC (iPhone i Android)",
       "inLanguage": "ca",
       "isPartOf": {
         "@id": "https://macdnie.com/ca/#website"
@@ -117,7 +118,7 @@
         "@id": "https://macdnie.com/#david",
         "name": "David Pelayo"
       },
-      "description": "Llegeix el DNIe per NFC amb l'iPhone o l'Android, signa PDF i entra a les seus electròniques amb el DNIe o un .p12. Gratis amb anuncis; Plus i Pro.",
+      "description": "DNIe NFC, l'app per llegir el DNI electrònic per NFC amb l'iPhone o l'Android, signar PDF i identificar-te a les seus amb el DNIe o un .p12.",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://macdnie.com/assets/app-dnie-nfc-512.png",
@@ -214,7 +215,7 @@
           "name": "Quant costa l'app DNIe NFC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Es descarrega gratis i el pla Gratis té anuncis. Plus costa 12,99 €/any, amb anuncis, i Pro 19,99 €/any, sense anuncis i amb 3 dies de prova gratuïta. Les subscripcions es gestionen al teu compte d'Apple o de Google."
+            "text": "La descàrrega és gratuïta i el pla Gratis té anuncis. Plus costa 12,99 €/any, amb anuncis, i Pro 19,99 €/any, sense anuncis i amb 3 dies de prova gratuïta. Les subscripcions es gestionen al teu compte d'Apple o de Google."
           }
         },
         {
@@ -249,6 +250,16 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Salta al contingut</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
+    <div class="wrap consent-inner">
+      <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe per a Mac, inici">
@@ -268,11 +279,12 @@
       <b><span>DNIe per a Mac</span></b>
     </a>
     <nav class="site-nav" aria-label="Principal">
-      <a class="nav-link" href="./#funciones">Funcions</a>
-      <a class="nav-link" href="./#precio">Preu</a>
-      <a class="nav-link" href="./#faq">Preguntes</a>
+      <a class="nav-link" href="#que-hace">Funcions</a>
+      <a class="nav-link" href="#planes">Plans</a>
+      <a class="nav-link" href="#faq">Preguntes</a>
+      <a class="nav-link" href="./">DNIe per a Mac</a>
       <details class="lang-menu">
-        <summary aria-label="Canviar d'idioma">CA</summary>
+        <summary aria-label="CA, idioma: català. Canviar d'idioma">CA</summary>
         <div class="lang-menu-list">
           <a href="../app-dnie-movil.html" hreflang="es" lang="es">Español</a>
           <a href="../en/dnie-nfc-phone-app.html" hreflang="en" lang="en">English</a>
@@ -280,7 +292,22 @@
           <a href="../gl/app-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a>
         </div>
       </details>
-      <a class="nav-cta" href="./#descargar">Descarrega</a>
+      <a class="nav-cta" href="#descarga">Descarrega</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menú</span></summary>
+        <div class="nav-menu-list">
+          <a href="#que-hace">Funcions</a>
+          <a href="#planes">Plans</a>
+          <a href="#faq">Preguntes</a>
+          <a href="./">DNIe per a Mac</a>
+          <div class="nav-menu-langs">
+            <a href="../app-dnie-movil.html" hreflang="es" lang="es">Español</a>
+            <a href="../en/dnie-nfc-phone-app.html" hreflang="en" lang="en">English</a>
+            <a href="../eu/dnie-aplikazioa-mugikorra.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/app-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
@@ -292,7 +319,7 @@
     <p class="lead">«DNIe NFC: signatura i tràmits» («DNIe NFC: firma y trámites» en castellà) és l'app de NEXO APEX S.L. que converteix el teu mòbil en lector del DNI electrònic. Acostes el DNIe 3.0 o 4.0 al darrere de l'iPhone o de l'Android i l'app llegeix el xip per NFC: les teves dades, la teva foto i els teus certificats. Amb el mateix gest signes un PDF o t'identifiques a les seus electròniques que admeten DNIe. Sense lector de targetes, i sense que el teu DNIe ni el teu PIN surtin del mòbil.</p>
 
     <img class="app-icon" src="../assets/app-dnie-nfc-256.webp" width="256" height="256" alt="Icona de l'app DNIe NFC: un xip daurat amb ones NFC">
-    <div class="cta-row">
+    <div class="cta-row" id="descarga">
       <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6833098745" rel="noopener"><span class="two-line"><small>Descarrega-la a l'</small> App Store (iPhone)</span></a>
       <a class="btn btn-appstore btn-ghost" href="https://play.google.com/store/apps/details?id=com.nexoapex.dnie" rel="noopener"><span class="two-line"><small>Disponible a</small> Google Play (Android)</span></a>
     </div>
@@ -317,21 +344,21 @@
     </ul>
 
     <h2 id="leer-nfc">Com llegir el DNIe amb el mòbil per NFC</h2>
-    <p>Els DNIe 3.0 (2015) i 4.0 (2021) porten, a més dels contactes, un xip sense contacte que el mòbil llegeix per NFC. Per obrir la comunicació, la targeta demana el seu CAN; per signar o identificar-te, a més, el teu PIN.</p>
+    <p>Per llegir el DNI electrònic amb el mòbil per NFC necessites un DNIe 3.0 (2015) o 4.0 (2021), que a més dels contactes porten un xip sense contacte, i un mòbil amb NFC: un iPhone amb iOS 17 o posterior, o un Android amb la versió 8.0 o posterior. A l'app hi escrius el <a href="can-dnie.html">CAN</a>, el número de 6 xifres imprès a la cara davantera de la targeta, que obre la comunicació amb el xip. Després recolzes el DNIe pla contra l'antena NFC del mòbil: a l'iPhone és a la part superior del darrere i a Android sol ser al centre o a la meitat superior del darrere. No el moguis fins que acabi la lectura. Amb el CAN, l'app llegeix les teves dades, la teva foto i els teus certificats; el PIN només cal per signar un document o identificar-te a una seu electrònica.</p>
     <ol>
       <li><strong>Tingues a mà el CAN</strong>: el número de 6 xifres imprès a la cara davantera del DNIe. L'app el demana la primera vegada i el desa xifrat (al clauer de l'iPhone o al magatzem xifrat d'Android); el pots esborrar quan vulguis.</li>
       <li><strong>Busca l'antena NFC</strong>. A l'iPhone és a la part superior del darrere. A Android la posició canvia segons el model: sol ser al centre o a la meitat superior del darrere.</li>
       <li><strong>Recolza el DNIe pla</strong> contra aquesta zona i no el moguis fins que acabi la lectura.</li>
       <li><strong>Escriu el PIN</strong> quan l'app te'l demani per signar o entrar a una seu. Només el recorda a la memòria uns minuts, per repetir un acostament fallit, i no el desa mai al disc.</li>
     </ol>
-    <p>Si no el detecta: treu la funda si és gruixuda o metàl·lica, comprova a Android que l'NFC està activat, revisa el CAN i torna-ho a provar sense moure la targeta. Si el PIN està bloquejat o l'has oblidat, cap app el desbloqueja: es canvia en un Punt d'Actualització del DNIe, com expliquem a la guia del <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>. Un DNIe anterior al 3.0 no té NFC i només es llegeix amb un lector de targetes.</p>
+    <p>Si no el detecta: treu la funda si és gruixuda o metàl·lica, comprova a Android que l'NFC està activat, revisa el CAN i torna-ho a provar sense moure la targeta; tens el diagnòstic complet a la guia <a href="dnie-nfc-no-funciona.html">el mòbil no llegeix el DNI per NFC</a>. Si el PIN està bloquejat o l'has oblidat, cap app el desbloqueja: es canvia en un Punt d'Actualització del DNIe, com expliquem a la guia del <a href="pin-bloquejat.html">PIN bloquejat o caducat</a>. Un DNIe anterior al 3.0 no té NFC i només es llegeix amb un lector de targetes.</p>
 
     <h2 id="firmar">Signar amb el DNIe des del mòbil</h2>
     <p>L'app signa amb el certificat de signatura del teu DNIe: els PDF en <a href="glossari.html#pades">PAdES</a>, amb un segell visible a la pàgina, i qualsevol altre fitxer amb una signatura <a href="glossari.html#cades">CAdES</a> separada (.csig). La clau de signatura no surt del xip, així que cada signatura et demana acostar el DNIe i escriure el PIN.</p>
-    <p>El pla Gratis inclou la signatura bàsica de PDF. Amb Plus o Pro col·loques el segell on vulguis, hi afegeixes la teva rúbrica, segell de temps i signatura longeva (LTV), i l'app comprova la revocació del certificat abans de signar. També valida un PDF signat: qui el va signar, quan i si s'ha modificat després. Per què una signatura dibuixada no és una signatura electrònica ho expliquem a <a href="signar-pdf-dnie-mac.html">com signar un PDF amb el DNIe</a>, la nostra guia per a Mac.</p>
+    <p>El pla Gratis inclou la signatura bàsica de PDF. Amb Plus o Pro col·loques el segell on vulguis, hi afegeixes la teva rúbrica, segell de temps i signatura longeva (LTV), i l'app comprova la revocació del certificat abans de signar. També valida un PDF signat: qui el va signar, quan i si s'ha modificat després. El procés, pas a pas, és a <a href="signar-pdf-dnie-mobil.html">com signar un PDF amb el DNI electrònic des del mòbil</a>; per què una signatura dibuixada no és una signatura electrònica ho expliquem a <a href="signar-pdf-dnie-mac.html">com signar un PDF amb el DNIe</a>, la nostra guia per a Mac.</p>
 
     <h2 id="sedes">Entrar a les seus electròniques amb el DNIe o un certificat</h2>
-    <p>Amb Plus o Pro, el Navegador DNIe de l'app obre la <a href="glossari.html#sede">seu electrònica</a>, et demana acostar el DNIe quan la seu sol·licita el certificat i entres amb el teu certificat d'autenticació. També funciona amb certificats de programari .p12 o .pfx, com el de la FNMT: els importes a l'app i la clau privada queda al magatzem segur del mòbil, sense que es pugui tornar a exportar, així que conserva la teva còpia del fitxer.</p>
+    <p>Amb Plus o Pro, el Navegador DNIe de l'app obre la <a href="glossari.html#sede">seu electrònica</a>, et demana acostar el DNIe quan la seu sol·licita el certificat i entres amb el teu certificat d'autenticació. També funciona amb certificats de programari .p12 o .pfx, com el de la FNMT: els importes a l'app i la clau privada queda al magatzem segur del mòbil, sense que es pugui tornar a exportar, així que conserva la teva còpia del fitxer. Si el certificat és al clauer d'un Mac, mira <a href="exportar-certificat-digital-mac.html">com exportar el certificat digital del Mac a un .p12</a>.</p>
     <p>Serveix a les seus que admeten DNIe o certificat electrònic. El catàleg de tràmits indica en cadascun si la seu admet DNIe, certificat electrònic o Cl@ve. Si encara no tens certificat de la FNMT, l'app inclou una guia per demanar-lo; des d'un ordinador, ho expliquem a <a href="certificat-digital-mac.html#obtener-con-dnie">com obtenir el certificat de la FNMT amb el DNIe</a>.</p>
 
     <h2 id="tramites">Prop de 200 tràmits, passaports i TIE/NIE</h2>
@@ -352,6 +379,7 @@
       <li><strong>Mòbil Android</strong> amb Android 8.0 o posterior i NFC.</li>
       <li><strong>DNIe 3.0 o 4.0</strong>, que són els que tenen NFC, amb el seu CAN i el teu PIN per signar o identificar-te.</li>
     </ul>
+    <p>Més detall a les guies: <a href="dnie-iphone.html">el DNI electrònic a l'iPhone per NFC</a> i, si el teu dubte és si necessites un lector, <a href="dnie-sense-lector.html">com fer servir el DNI electrònic sense lector de targetes</a>.</p>
 
     <h2 id="privacidad">Privadesa: el teu DNIe i el teu PIN no surten del mòbil</h2>
     <p>Tota la feina amb la targeta es fa al teu mòbil: sense comptes, sense servidors propis i sense analítica. Les úniques connexions són la comprovació de revocació (OCSP) i el segell de temps amb les autoritats de certificació, les seus que obres tu, les compres amb Apple o Google i, als plans Gratis i Plus, anuncis no personalitzats, mai en pantalles amb les teves dades personals, el PIN o la lectura del DNIe. Tot és a la <a href="mobil/privadesa.html">política de privadesa de l'app</a>.</p>
@@ -394,7 +422,7 @@
       <details>
         <summary>Quant costa l'app DNIe NFC?</summary>
         <div class="answer">
-          <p>Es descarrega gratis i el pla Gratis té anuncis. Plus costa 12,99&nbsp;€/any, amb anuncis, i Pro 19,99&nbsp;€/any, sense anuncis i amb 3 dies de prova gratuïta. Les subscripcions es gestionen al teu compte d'Apple o de Google.</p>
+          <p>La descàrrega és gratuïta i el pla Gratis té anuncis. Plus costa 12,99&nbsp;€/any, amb anuncis, i Pro 19,99&nbsp;€/any, sense anuncis i amb 3 dies de prova gratuïta. Les subscripcions es gestionen al teu compte d'Apple o de Google.</p>
         </div>
       </details>
       <details>
@@ -423,42 +451,54 @@
 
   <footer class="site-foot">
     <div class="wrap">
-      <p class="disclaimer"><strong>Producte no oficial.</strong> DNIe per a Mac no està afiliat ni avalat per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. Tot el tractament del DNIe té lloc al teu dispositiu; no es transmet cap dada personal.</p>
-      <ul class="foot-nav">
-        <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
-        <li><a href="qui-som.html">Qui som</a></li>
-        <li><a href="privadesa.html">Política de privadesa</a></li>
-        <li><a href="condicions.html">Condicions d'ús</a></li>
-        <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
-        <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
-        <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
-        <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
-        <li><a href="glossari.html">Glossari</a></li>
-        <li><a href="app-dnie-mobil.html">App DNIe per a mòbil</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
-        <li><a href="../app-dnie-movil.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../en/dnie-nfc-phone-app.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="../eu/dnie-aplikazioa-mugikorra.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/app-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Preferències de cookies</a></li>
-      </ul>
+      <p class="disclaimer"><strong>Producte no oficial.</strong> DNIe per a Mac i DNIe NFC no estan afiliats ni avalats per la Dirección General de la Policía, el Ministerio del Interior ni el Gobierno de España. «DNIe» designa el Document Nacional d'Identitat electrònic, expedit per la Dirección General de la Policía. Tot el tractament del DNIe té lloc al teu dispositiu; no es transmet cap dada personal.</p>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guies</p>
+          <ul class="foot-nav">
+            <li><a href="installar-dnie-mac.html">Instal·lar el DNIe al Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe al Safari i al Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe al Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma al Mac</a></li>
+            <li><a href="signar-pdf-dnie-mac.html">Signar un PDF</a></li>
+            <li><a href="lector-dnie-mac.html">Lector de DNIe</a></li>
+            <li><a href="pin-bloquejat.html">PIN bloquejat o caducat</a></li>
+            <li><a href="certificat-digital-mac.html">Certificat digital al Mac</a></li>
+            <li><a href="exportar-certificat-digital-mac.html">Exportar un certificat (.p12)</a></li>
+            <li><a href="glossari.html">Glossari</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Producte</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe per a Mac</a></li>
+            <li><a href="app-dnie-mobil.html">App DNIe per a mòbil</a></li>
+            <li><a href="qui-som.html">Qui som</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privadesa.html">Política de privadesa</a></li>
+            <li><a href="condicions.html">Condicions d'ús</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacte i idioma</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Canal de Telegram</a></li>
+            <li><a href="../app-dnie-movil.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../en/dnie-nfc-phone-app.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="../eu/dnie-aplikazioa-mugikorra.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/app-dnie-mobil.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Preferències de cookies</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · analítica opcional, desactivada per defecte</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Preferències de cookies" hidden>
-      <div class="wrap consent-inner">
-        <p>Aquesta web utilitza <strong>Google Analytics</strong>, però només amb el teu permís: mentre no el donis, no es carrega cap recurs de Google ni es guarda cap cookie d'analítica. Pots canviar d'opinió quan vulguis. Més informació a la <a href="privadesa.html#analitica">política de privadesa</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Rebutjar</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Acceptar</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>

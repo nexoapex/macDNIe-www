@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FNMT certificate on Mac: install, find and use it</title>
+  <title>Spanish digital certificate on Mac: install the FNMT .p12</title>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="nexoapex">
-  <meta name="description" content="Install your FNMT digital certificate on Mac from a .p12 or .pfx backup. Find it in Keychain Access, fix common issues and distinguish it from DNIe.">
+  <meta name="description" content="Install your Spanish (FNMT) digital certificate on a Mac from a .p12 or .pfx file, find it in Keychain Access or Firefox, and fix it when sites don't see it.">
   <link rel="canonical" href="https://macdnie.com/en/digital-certificate-mac.html">
   <link rel="alternate" hreflang="es" href="https://macdnie.com/certificado-digital-mac.html">
   <link rel="alternate" hreflang="en" href="https://macdnie.com/en/digital-certificate-mac.html">
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://macdnie.com/en/digital-certificate-mac.html">
   <meta property="og:site_name" content="DNIe for Mac">
-  <meta property="og:title" content="FNMT certificate on Mac: install, find and use it">
-  <meta property="og:description" content="Install your FNMT digital certificate on Mac from a .p12 or .pfx backup. Find it in Keychain Access, fix common issues and distinguish it from DNIe.">
+  <meta property="og:title" content="Spanish digital certificate on Mac: install the FNMT .p12">
+  <meta property="og:description" content="Install your Spanish (FNMT) digital certificate on a Mac from a .p12 or .pfx file, find it in Keychain Access or Firefox, and fix it when sites don't see it.">
   <meta property="og:image" content="https://macdnie.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -39,7 +39,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="license" type="application/rsl+xml" href="https://macdnie.com/license.xml">
-  <link rel="stylesheet" href="../assets/site.min.css">
+  <link rel="stylesheet" href="../assets/site.min.css?v=3">
+  <script defer src="../assets/site.min.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
       "@type": "WebPage",
       "@id": "https://macdnie.com/en/digital-certificate-mac.html#webpage",
       "url": "https://macdnie.com/en/digital-certificate-mac.html",
-      "name": "FNMT certificate on Mac: install, find and use it",
+      "name": "Spanish digital certificate on Mac: install the FNMT .p12",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://macdnie.com/en/#website"
@@ -113,9 +114,11 @@
         "@id": "https://macdnie.com/#org"
       },
       "author": {
-        "@id": "https://macdnie.com/#org"
+        "@type": "Person",
+        "@id": "https://macdnie.com/#david",
+        "name": "David Pelayo"
       },
-      "description": "Install your FNMT digital certificate on Mac from a .p12 or .pfx backup. Find it in Keychain Access, fix common issues and distinguish it from DNIe.",
+      "description": "Install your Spanish (FNMT) digital certificate on a Mac from a .p12 or .pfx file, find it in Keychain Access or Firefox, and fix it when sites don't see it.",
       "about": [
         {
           "@type": "Thing",
@@ -179,10 +182,42 @@
         {
           "@type": "WebPage",
           "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/guide/keychain-access/kyca1083/mac"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/en-gb/121672"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/en-gb/126047"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/descargas/certificados-raiz-de-la-fnmt"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/en-gb/guide/deployment/depcdc9a6a3f/web"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://support.apple.com/guide/keychain-access/kyca11871/mac"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico/seleccion-certificado-google-chrome.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica/verificar-estado"
         }
       ],
       "datePublished": "2026-09-29",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-21",
       "license": "https://macdnie.com/license.xml",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -204,8 +239,69 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Guides",
+          "item": "https://macdnie.com/en/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Digital certificate on Mac",
           "item": "https://macdnie.com/en/digital-certificate-mac.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://macdnie.com/en/digital-certificate-mac.html#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where is a digital certificate stored on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Keychain Access, in the “login” keychain, under “My Certificates”: that is where Safari and Chrome take it from. Firefox uses its own store, under Settings > Privacy & Security > Certificates > View Certificates > Your Certificates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Keychain Access in macOS Sequoia and Tahoe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open it from Spotlight: type “Keychain Access” and press Return. That is the way Apple gives for macOS Sequoia 15, macOS Tahoe 26 and macOS 27. The Passwords app is something else: it shows passwords, passkeys and verification codes, not certificates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my digital certificate show as not trusted on my Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because Keychain Access cannot link it to a root authority that macOS trusts; the FNMT’s intermediate certificate is usually what is missing. Download the certificate of the authority that issued yours from the FNMT’s root certificates page (“Certificados raíz de la FNMT”) and add it to the “login” keychain. Do not force “Always Trust” on your personal certificate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn’t Chrome offer my digital certificate on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chrome uses the macOS keychain. Check that the certificate is under “login > My Certificates” with its private key and that it has not expired; if you only imported it into Firefox, import it into the keychain too. Then quit Chrome completely and repeat the procedure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a .cer or .crt file to log in to a Spanish government website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A .cer or .crt file holds only the public certificate, without the private key. To identify yourself or sign you need your personal .p12 or .pfx backup, protected with a password."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the digital certificate I have on my Mac on an iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Export it from Keychain Access to a password-protected .p12 file and send it to the iPhone by AirDrop or with the Files app. When you open it, iOS lets you add it to the device and asks for the backup’s password."
+          }
         }
       ]
     }
@@ -215,6 +311,16 @@
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
+  <!-- ── cookie / analytics consent ── -->
+  <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
+    <div class="wrap consent-inner">
+      <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
+      <div class="consent-actions">
+        <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
+        <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
+      </div>
+    </div>
+  </div>
 
   <header class="wrap site-head">
     <a class="brand" href="./" aria-label="DNIe for Mac, home">
@@ -236,9 +342,10 @@
     <nav class="site-nav" aria-label="Main">
       <a class="nav-link" href="./#features">Features</a>
       <a class="nav-link" href="./#pricing">Pricing</a>
+      <a class="nav-link" href="./#help">Help</a>
       <a class="nav-link" href="./#faq">FAQ</a>
       <details class="lang-menu">
-        <summary aria-label="Change language">EN</summary>
+        <summary aria-label="EN, language: English. Change language">EN</summary>
         <div class="lang-menu-list">
           <a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
           <a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
@@ -247,19 +354,53 @@
         </div>
       </details>
       <a class="nav-cta" href="./#download">Download</a>
+      <details class="nav-menu">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="vh">Menu</span></summary>
+        <div class="nav-menu-list">
+          <a href="./#features">Features</a>
+          <a href="./#pricing">Pricing</a>
+          <a href="./#help">Help</a>
+          <a href="./#faq">FAQ</a>
+          <a href="dnie-nfc-phone-app.html">Phone app</a>
+          <div class="nav-menu-langs">
+            <a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a>
+            <a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a>
+            <a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a>
+            <a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a>
+          </div>
+        </div>
+      </details>
     </nav>
   </header>
 
   <main id="content" class="wrap prose">
-    <p class="eyebrow">Help</p>
+    <p class="eyebrow"><a href="guides.html">Guides</a> · Digital certificate</p>
     <h1>Digital certificate on Mac: install it and find it</h1>
-    <p class="updated">Guide updated: <time datetime="2026-10-23">23 October 2026</time> · by <a href="about.html">nexoapex</a></p>
+    <p class="updated">Guide updated: <time datetime="2026-12-21">21 December 2026</time> · by <a href="about.html">David Pelayo (nexoapex)</a></p>
 
     <p class="lead">To install a backup of your FNMT digital certificate on a Mac, import the .p12 or .pfx file into Keychain Access so Safari and Chrome can use it. If you have an electronic ID card, follow the <a href="install-dnie-mac.html">DNIe guide</a>: its private key stays on the card. These are two different ways to identify yourself and sign.</p>
 
+    <nav class="toc" aria-label="In this guide">
+      <p class="toc-h">In this guide</p>
+      <ol>
+        <li><a href="#elegir">Do you have a file or a card?</a></li>
+        <li><a href="#instalar">How to install a digital certificate for Safari and Chrome</a></li>
+        <li><a href="#donde-esta">Where is my digital certificate on a Mac?</a></li>
+        <li><a href="#acceso-a-llaveros">Where is Keychain Access in macOS Sequoia, Tahoe and macOS 27?</a></li>
+        <li><a href="#no-funciona">It is installed but does not work: what to check</a></li>
+        <li><a href="#no-fiable">The certificate shows as not trusted (“no es fiable” or “no es de confianza”)</a></li>
+        <li><a href="#chrome">Chrome does not show the certificate on a Mac</a></li>
+        <li><a href="#obtener-con-dnie">Can I obtain an FNMT certificate using my DNIe on Mac?</a></li>
+        <li><a href="#copia">How do I make a backup for another computer?</a></li>
+        <li><a href="#iphone">Move the digital certificate from your Mac to an iPhone</a></li>
+        <li><a href="#macdnie">When do you need DNIe for Mac?</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
     <h2 id="elegir">Do you have a file or a card?</h2>
     <p>Before installing anything, identify what you have. This determines which instructions you need:</p>
-    <div class="compare-wrap"><table class="compare">
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="Do you have a file or a card?"><table class="compare">
       <thead><tr><th scope="col">What you have</th><th scope="col">Next step</th></tr></thead>
       <tbody>
         <tr><th scope="row">Personal .p12 or .pfx backup</th><td><a href="#instalar">Import it on your Mac</a> using the backup password.</td></tr>
@@ -283,13 +424,35 @@
     <p>For Safari and Chrome, look in Keychain Access, login, My Certificates. If you imported it into Firefox, also check its own certificate store: <strong>Settings &gt; Privacy &amp; Security &gt; Certificates &gt; View Certificates &gt; Your Certificates</strong>.</p>
     <p>To import it directly into Firefox, click <strong>Import</strong> in that tab and select the .p12 or .pfx backup. The <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-mozilla-firefox.html" rel="noopener">AEAT guide for Firefox</a> explains the backup password. Do not confuse this step with loading the <a href="dnie-firefox-mac.html">DNIe PKCS#11 module</a>.</p>
 
+    <h2 id="acceso-a-llaveros">Where is Keychain Access in macOS Sequoia, Tahoe and macOS 27?</h2>
+    <p>Open it from Spotlight: press ⌘ and the space bar, type “Keychain Access” and press Return. That is what <a href="https://support.apple.com/guide/keychain-access/kyca1083/mac" rel="noopener">Apple says in the app’s user guide</a> for macOS Sequoia 15, macOS Tahoe 26 and macOS 27, so there is no need to hunt for it through the Finder’s folders. The AEAT’s help pages still point to <em>Finder → Applications → Utilities</em>; if you do not see it there, use Spotlight.</p>
+    <p>Since Sequoia there is also an app called <strong>Passwords</strong>, and the two are easy to confuse. According to the same guide, Passwords shows your passwords, passkeys and verification codes; certificates are still managed in Keychain Access. Once inside, your personal certificate is in the <em>login</em> keychain, in the <em>My Certificates</em> category.</p>
+
     <h2 id="no-funciona">It is installed but does not work: what to check</h2>
     <ul>
       <li><strong>It does not appear when you open a government website:</strong> check that you imported an identity with its private key into the store your browser uses. A .cer file alone is not enough.</li>
       <li><strong>It has expired:</strong> importing the same backup again does not renew its validity. Check its status with the issuer. The <a href="https://www3.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico.html" rel="noopener">AEAT explains how to find expired certificates</a>.</li>
-      <li><strong>You can log in, but signing fails:</strong> identification and signing are separate steps. If the website opens AutoFirma, see <a href="autofirma-mac.html">AutoFirma errors on Mac</a>.</li>
+      <li><strong>You can log in, but signing fails:</strong> identification and signing are separate steps. If the website opens AutoFirma, see <a href="autofirma-mac.html">AutoFirma errors on Mac</a>; if what happens is that <a href="autofirma-mac.html#saf19">AutoFirma finds no certificates</a>, start with that section.</li>
       <li><strong>It is your DNIe certificate:</strong> follow the checks for <a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a> and <a href="dnie-pin-blocked.html">DNIe PIN and certificates</a>. Do not try to convert it into a .p12 file.</li>
     </ul>
+
+    <h2 id="no-fiable">The certificate shows as not trusted (“no es fiable” or “no es de confianza”)</h2>
+    <p>Keychain Access shows that warning when it cannot link your certificate to a root authority that macOS trusts. It is about the chain of trust on your Mac, not about expiry. Open your certificate and look at who issued it: the FNMT’s certificates for individuals come from an intermediate authority, which in turn depends on an FNMT root. The root “AC RAIZ FNMT-RCM” ships with the system: it is on Apple’s lists of root certificates for <a href="https://support.apple.com/en-gb/121672" rel="noopener">macOS 15</a> and <a href="https://support.apple.com/en-gb/126047" rel="noopener">macOS 26</a>. The intermediate one may be missing from your keychain.</p>
+    <ol>
+      <li>Open the FNMT’s <a href="https://www.sede.fnmt.gob.es/descargas/certificados-raiz-de-la-fnmt" rel="noopener">root certificates page</a> (“Certificados raíz de la FNMT”) and download the certificate of the authority that issued yours: among others, it lists “AC FNMT Usuarios” and “AC Usuarios G2”.</li>
+      <li>Double-click the downloaded file and add it to the <em>login</em> keychain. That is the procedure <a href="https://support.apple.com/en-gb/guide/deployment/depcdc9a6a3f/web" rel="noopener">Apple describes for installing certificates by hand on a Mac</a>.</li>
+      <li>Open your personal certificate again: with the full chain in place, macOS can now verify it.</li>
+    </ol>
+    <p>Do not fix it by forcing <em>Always Trust</em> on your personal certificate. Apple explains <a href="https://support.apple.com/guide/keychain-access/kyca11871/mac" rel="noopener">how to change a certificate’s trust settings</a>, but in AutoFirma 1.8.3 and 1.8.4 that setting made the app stop seeing the certificate, as the <a href="autofirma-mac.html#saf19">AutoFirma guide</a> explains. And remember that the warning comes from your Mac: the government website checks the certificate on its own. If the website is the one rejecting it, <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/verificar-estado" rel="noopener">check its status with the FNMT</a>.</p>
+
+    <h2 id="chrome">Chrome does not show the certificate on a Mac</h2>
+    <p>Chrome has no certificate store of its own on a Mac: it uses the macOS one, as Safari does. The <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/importar-copia-valida-certificado-electronico/macintosh-importar-copia-certificado-google-chrome.html" rel="noopener">AEAT</a> says as much: with Chrome on a Mac, the certificate has to be installed in Keychain Access. If Chrome does not offer it, check these points in order:</p>
+    <ol>
+      <li><strong>It is in the keychain.</strong> Look for it under <em>login → My Certificates</em>. If you only imported it into Firefox, Chrome cannot see it: <a href="#instalar">import it into the keychain too</a>.</li>
+      <li><strong>It is a complete, unexpired identity.</strong> It has to keep its private key and must not have expired. A .cer file by itself cannot identify you.</li>
+      <li><strong>Chrome asks again.</strong> If you cancelled the dialog earlier or picked a different certificate, quit Chrome completely (⌘Q; closing the window is not enough) and repeat the procedure. That is what the <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/posibles-errores-uso-certificado-electronico/seleccion-certificado-google-chrome.html" rel="noopener">AEAT says to do when Chrome will not let you choose a certificate</a>.</li>
+    </ol>
+    <p>If it does not appear in Safari either, the problem is not Chrome: go back to <a href="#no-funciona">what to check</a>.</p>
 
     <h2 id="obtener-con-dnie">Can I obtain an FNMT certificate using my DNIe on Mac?</h2>
     <p>The <a href="https://www.sede.fnmt.gob.es/es/certificados/persona-fisica/obtener-certificado-con-dnie" rel="noopener">FNMT lets you apply for a certificate using a valid, unrevoked DNIe</a>, without visiting an office to prove your identity. A separate certificate is issued: the card’s private key is not exported.</p>
@@ -303,48 +466,110 @@
     <h2 id="copia">How do I make a backup for another computer?</h2>
     <p>In Keychain Access, select your personal certificate and choose <strong>File &gt; Export Items</strong>. Choose .p12 and protect the backup with a password. The <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/realizar-copia-seguridad-certificado-electronico/macintosh-copia-certificado-safari.html" rel="noopener">AEAT documents how to make a backup on a Mac</a>. If .p12 is unavailable, check that you have the private key; exporting only the public certificate does not create a backup you can use for signing. <a href="export-digital-certificate-mac.html">See the full Mac certificate export guide for steps and troubleshooting.</a></p>
 
+    <h2 id="iphone">Move the digital certificate from your Mac to an iPhone</h2>
+    <p>The same file works. <a href="export-digital-certificate-mac.html">Export the certificate to a password-protected .p12 file</a> and send it to the iPhone by AirDrop or with the Files app rather than by email. According to <a href="https://support.apple.com/en-gb/guide/deployment/depcdc9a6a3f/web" rel="noopener">Apple’s documentation</a>, when you receive a certificate on an iPhone you tap it to review its contents and tap again to add it to the device; if it is an identity certificate, you are asked for the password that protects it.</p>
+    <p>There is another route: DNIe NFC, our app for iPhone and Android, lets you <a href="dnie-nfc-phone-app.html#sedes">use your .p12 certificate on an iPhone or on Android</a> from its own browser, to log in to Spanish government websites. The app is available on the App Store and Google Play.</p>
+
     <h2 id="macdnie">When do you need DNIe for Mac?</h2>
     <p>To use your DNIe card. The app lets you read it and sign documents with it; DNIe Pro adds browser integration. <strong>It does not import or manage FNMT software certificates in .p12/.pfx files.</strong> If you already have one, follow the instructions above; to sign with it, see <a href="autofirma-mac.html">AutoFirma</a>. To use your card, start by <a href="install-dnie-mac.html">setting up your DNIe on Mac</a>.</p>
 
+
+    <aside class="guide-cta" aria-label="DNIe for Mac">
+      <p><strong>DNIe for Mac</strong> reads your DNIe, signs PDFs with it and validates signatures, for free. You need macOS 13 or later and a USB card reader.</p>
+      <a class="btn btn-appstore btn-gold" href="https://apps.apple.com/es/app/id6790735098?l=en-GB" rel="noopener"><span class="two-line"><small>Download on the</small> Mac App Store</span></a>
+    </aside>
+
+    <h2 id="faq">Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Where is a digital certificate stored on a Mac?</summary>
+        <div class="answer">
+          <p>In Keychain Access, in the “login” keychain, under “My Certificates”: that is where Safari and Chrome take it from. Firefox uses its own store, under Settings &gt; Privacy &amp; Security &gt; Certificates &gt; View Certificates &gt; Your Certificates.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Where is Keychain Access in macOS Sequoia and Tahoe?</summary>
+        <div class="answer">
+          <p>Open it from Spotlight: type “Keychain Access” and press Return. That is the way Apple gives for macOS Sequoia 15, macOS Tahoe 26 and macOS 27. The Passwords app is something else: it shows passwords, passkeys and verification codes, not certificates.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Why does my digital certificate show as not trusted on my Mac?</summary>
+        <div class="answer">
+          <p>Because Keychain Access cannot link it to a root authority that macOS trusts; the FNMT’s intermediate certificate is usually what is missing. Download the certificate of the authority that issued yours from the FNMT’s root certificates page (“Certificados raíz de la FNMT”) and add it to the “login” keychain. Do not force “Always Trust” on your personal certificate.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Why doesn’t Chrome offer my digital certificate on a Mac?</summary>
+        <div class="answer">
+          <p>Chrome uses the macOS keychain. Check that the certificate is under “login &gt; My Certificates” with its private key and that it has not expired; if you only imported it into Firefox, import it into the keychain too. Then quit Chrome completely and repeat the procedure.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Can I use a .cer or .crt file to log in to a Spanish government website?</summary>
+        <div class="answer">
+          <p>No. A .cer or .crt file holds only the public certificate, without the private key. To identify yourself or sign you need your personal .p12 or .pfx backup, protected with a password.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Can I use the digital certificate I have on my Mac on an iPhone?</summary>
+        <div class="answer">
+          <p>Yes. Export it from Keychain Access to a password-protected .p12 file and send it to the iPhone by AirDrop or with the Files app. When you open it, iOS lets you add it to the device and asks for the backup’s password.</p>
+        </div>
+      </details>
+    </div>
   </main>
 
   <footer class="site-foot">
     <div class="wrap">
       <p class="disclaimer"><strong>Unofficial product.</strong> DNIe for Mac is not affiliated with or endorsed by the Dirección General de la Policía, the Ministry of the Interior or the Government of Spain. "DNIe" refers to the Spanish electronic national identity document, issued by the Dirección General de la Policía. All DNIe processing happens on your device; no personal data is ever transmitted.</p>
-      <ul class="foot-nav">
-        <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
-        <li><a href="about.html">About us</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
-        <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
-        <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
-        <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
-        <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
-        <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
-        <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
-        <li><a href="dnie-glossary.html">Glossary</a></li>
-        <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
-        <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
-        <li><a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
-        <li><a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
-        <li><a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
-        <li><a href="#" class="consent-reopen">Cookie preferences</a></li>
-      </ul>
+      <div class="foot-groups">
+        <div>
+          <p class="foot-h">Guides</p>
+          <ul class="foot-nav">
+            <li><a href="install-dnie-mac.html">Install the DNIe on a Mac</a></li>
+            <li><a href="dnie-safari-chrome-mac.html">DNIe in Safari and Chrome</a></li>
+            <li><a href="dnie-firefox-mac.html">DNIe in Firefox</a></li>
+            <li><a href="autofirma-mac.html">AutoFirma on Mac</a></li>
+            <li><a href="sign-pdf-dnie-mac.html">Sign a PDF</a></li>
+            <li><a href="dnie-card-reader-mac.html">DNIe card reader</a></li>
+            <li><a href="dnie-pin-blocked.html">Blocked or expired PIN</a></li>
+            <li><a href="digital-certificate-mac.html">Digital certificate on Mac</a></li>
+            <li><a href="export-digital-certificate-mac.html">Export a certificate (.p12)</a></li>
+            <li><a href="dnie-glossary.html">Glossary</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Product</p>
+          <ul class="foot-nav">
+            <li><a href="./">DNIe for Mac</a></li>
+            <li><a href="dnie-nfc-phone-app.html">DNIe phone app</a></li>
+            <li><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Legal</p>
+          <ul class="foot-nav">
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contact and language</p>
+          <ul class="foot-nav">
+            <li><a href="mailto:macdnie@nexoapex.com">macdnie@nexoapex.com</a></li>
+            <li><a href="https://t.me/macDNIe" rel="noopener">Telegram channel</a></li>
+            <li><a href="../certificado-digital-mac.html" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../ca/certificat-digital-mac.html" hreflang="ca" lang="ca">Català</a></li>
+            <li><a href="../eu/ziurtagiri-digitala-mac.html" hreflang="eu" lang="eu">Euskara</a></li>
+            <li><a href="../gl/certificado-dixital-mac.html" hreflang="gl" lang="gl">Galego</a></li>
+            <li><button type="button" class="consent-reopen">Cookie preferences</button></li>
+          </ul>
+        </div>
+      </div>
       <p class="foot-meta">© 2026 nexoapex · macdnie.com · optional analytics, off by default</p>
     </div>
   </footer>
-    <!-- ── cookie / analytics consent ── -->
-    <div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie preferences" hidden>
-      <div class="wrap consent-inner">
-        <p>This site uses <strong>Google Analytics</strong>, but only with your permission: until you give it, no Google resource loads and no analytics cookie is set. You can change your mind anytime. More in the <a href="privacy.html#analytics">privacy policy</a>.</p>
-        <div class="consent-actions">
-          <button type="button" id="consent-reject" class="btn btn-ghost">Reject</button>
-          <button type="button" id="consent-accept" class="btn btn-gold">Accept</button>
-        </div>
-      </div>
-    </div>
-    <script defer src="../assets/consent.min.js"></script>
+    <script defer src="../assets/consent.min.js?v=2"></script>
 </body>
 </html>
